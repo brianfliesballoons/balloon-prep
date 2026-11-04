@@ -506,6 +506,174 @@ button.pstr{cursor:pointer}button.pstr:hover{border-color:var(--ink)}
 .rptl{font-family:var(--f-num);font-size:.8rem}
 .done-chip{align-self:flex-start;display:flex;align-items:center;gap:6px;font-weight:700;color:var(--good)}
 .done-chip svg{width:18px;height:18px}
+/* ---------- round 4 (2026-11-04): readiness, knowledge check, drill my weakest areas, talk to the tower. Scoped names: .rdy-* .kc-* .wk-* .tw-* ---------- */
+:root{--kc-rim:#a9b8b2;--ptt:#c62f28;--ptt-ring:#f9e6e3;--good-ink:#1b5f3c}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--kc-rim:#4a5d69;--ptt-ring:#3a1f1d;--good-ink:#4cc48b}}
+:root[data-theme="dark"]{--kc-rim:#4a5d69;--ptt-ring:#3a1f1d;--good-ink:#4cc48b}
+.rdy-card{border:1.5px solid var(--ink)}.rdy-card.ok{border:2px solid var(--good)}
+.rdy-g{display:flex;flex-direction:column;align-items:center;gap:2px}
+.rdy-svg{display:block;max-width:100%;height:auto}
+.rdy-svg text{font-family:var(--f-num);font-size:12px;fill:var(--muted)}
+.rdy-svg .rdy-n{font-family:var(--f-display);font-weight:700;font-size:56px;fill:var(--ink)}
+.rdy-svg.sm .rdy-n{font-size:64px}
+.rdy-svg .rdy-of{font-family:var(--f-body);font-size:14px}
+.rdy-lab{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-display);font-weight:700;font-size:1.38rem;line-height:1.2}
+.rdy-lab svg{width:20px;height:20px;flex:none}
+.rdy-lab.close{color:var(--flag-ink)}.rdy-lab.notyet{color:var(--muted)}.rdy-lab.ready{color:var(--good)}
+.rdy-row{display:flex;gap:14px;align-items:center}.rdy-row>div{display:flex;flex-direction:column;gap:2px;min-width:0;font-size:.95rem}
+.rdy-row .rdy-svg{flex:none;width:120px;height:65px}
+.rdy-next{background:var(--good-bg);border-radius:10px;padding:10px 14px;display:flex;flex-direction:column;gap:4px;font-size:.95rem}
+.rdy-res{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0 10px;border-top:1px solid var(--line);margin-top:10px;font-size:.95rem}
+.rdy-res .lnk{color:var(--user);min-width:44px;padding:0 6px}
+.rdyd>*+*{margin-top:14px}.rdyd h2{font-size:1.6rem;line-height:1.1}.rdyd h3{font-family:var(--f-display);font-size:1.3rem;margin:20px 0 0}
+.rdy-sum{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;background:var(--chip);border-radius:10px;padding:10px 14px}
+.rdy-sum .rdy-big{font-family:var(--f-display);font-weight:700;font-size:2.5rem;line-height:1}
+.rdy-sum .rdy-lab{font-size:1.25rem}
+.rdy-part{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--paper);font-size:.95rem}
+.rdy-ph{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.rdy-ph b{font-family:var(--f-display);font-size:1.25rem}.rdy-ph span{font-family:var(--f-num);font-size:.95rem}
+.rdy-bar{height:10px;background:var(--chip);border-radius:5px;overflow:hidden}.rdy-bar i{display:block;height:100%;background:var(--pa)}
+.rdy-ck{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:.95rem}.rdy-ck li{display:flex;gap:10px;align-items:flex-start}
+.rdy-ck svg{width:22px;height:22px;flex:none}.rdy-ck .ok{color:var(--good)}.rdy-ck .no{color:var(--bad)}
+.rdy-mv{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.rdy-mv>div{display:flex;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid var(--line);font-size:.95rem}.rdy-mv>div:first-child{border-top:0}
+.rdy-mv .rdy-pt{font-family:var(--f-num);color:var(--good);width:34px;flex:none}.rdy-mv .rdy-pt.dn{color:var(--bad)}
+.rdy-mv>div>span:nth-child(2){flex:1;min-width:0}.rdy-mv .btn{flex:none;min-height:44px}
+.kc-mini{display:flex;align-items:center;gap:14px}.kc-mini svg{width:120px;height:120px;flex:none}
+.kc-sw{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:.95rem;line-height:1.35}
+.kc-w{color:var(--flag-ink)}
+.kc-chart{padding:10px 6px 12px;display:flex;flex-direction:column;gap:6px}
+.kc-svg{display:block;width:100%;max-width:520px;height:auto;margin:0 auto}
+.kc-svg text{font-family:var(--f-body);font-size:14px;fill:var(--ink)}
+.kc-svg .kc-lw{font-weight:700;fill:var(--flag-ink)}
+.kc-svg .kc-70{font-family:var(--f-num);font-size:12px;fill:var(--muted)}
+.kc-svg .kc-ax{cursor:pointer;outline:none}.kc-svg .kc-hit{fill:transparent;stroke:none}
+.kc-svg .kc-ax:focus-visible .kc-hit{stroke:var(--user);stroke-width:2}
+.kc-leg{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:center;font-size:.88rem;color:var(--muted);padding:0 10px}.kc-leg span{display:flex;align-items:center;gap:6px}.kc-leg svg{flex:none}
+.kc-list{padding:0;overflow:hidden;display:flex;flex-direction:column;border-radius:14px}
+.kc-lh{display:flex;justify-content:space-between;gap:8px;padding:10px 14px 6px;font-family:var(--f-display);font-weight:600;font-size:.88rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.kc-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;width:100%;text-align:left;font:inherit;color:var(--ink);background:transparent;border:0;border-top:1px solid var(--line);padding:10px 14px;min-height:56px;cursor:pointer}
+.kc-row:hover{background:var(--chip)}
+.kc-nm{font-weight:700;min-width:0}.kc-nm.w{color:var(--flag-ink)}
+.kc-pc{font-family:var(--f-num);font-size:.95rem;white-space:nowrap;text-align:right}
+.kc-d.up{color:var(--good)}.kc-d.dn{color:var(--bad)}.kc-d.nw,.kc-d.eq{color:var(--muted)}
+.kc-bar{position:relative;height:8px;background:var(--chip);border-radius:4px}
+.kc-bar i{position:absolute;left:0;top:0;bottom:0;background:var(--pa);border-radius:4px}.kc-bar i.w{background:var(--hl)}
+.kc-bar i.few{background:repeating-linear-gradient(90deg,var(--pa) 0 6px,var(--kc-rim) 6px 9px)}.kc-bar i.w.few{background:repeating-linear-gradient(90deg,var(--hl) 0 6px,var(--kc-rim) 6px 9px)}
+.kc-bar s{position:absolute;left:70%;top:-3px;bottom:-3px;width:2px;background:var(--muted)}
+.kc-ct{font-size:.82rem;color:var(--muted);white-space:nowrap;text-align:right}
+.kcd>*+*{margin-top:12px}.kcd h2{font-size:1.6rem;line-height:1.1}
+.kc-st{display:flex;gap:8px}.kc-st>div{flex:1;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px;text-align:center;font-size:.88rem;color:var(--muted)}
+.kc-st b{display:block;font-family:var(--f-display);font-size:1.65rem;line-height:1.1;color:var(--ink)}.kc-st b.w{color:var(--flag-ink)}
+.kc-tl{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:.95rem}
+.kc-tr{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:8px 12px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.kc-tr:first-child{border-top:0}.kc-tr>span:nth-child(2){flex:1;min-width:0}.kc-tr .kc-lv{color:var(--muted);font-size:.88rem;white-space:nowrap}
+.kc-tr.more{color:var(--user);text-decoration:underline}
+.wk-bar{position:sticky;top:var(--hh,0px);z-index:20;background:var(--bg);display:flex;flex-direction:column;gap:6px;padding:2px 0 10px;border-bottom:1px solid var(--line)}
+.wk-bt{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wk-bt b{font-family:var(--f-display);font-size:1.2rem;text-align:center}
+.wk-bt .num{min-width:64px;text-align:right;font-size:.95rem}
+.wk-bt .back{min-width:64px}
+.wk-prog{display:grid;grid-template-columns:repeat(var(--n,10),minmax(0,1fr));gap:4px}
+.wk-prog i{height:8px;border-radius:4px;background:var(--line)}.wk-prog i.ok{background:var(--good)}.wk-prog i.no{background:var(--hl)}
+.wk-prog i.cur{box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--ink)}
+.meta.wk-m{display:flex;flex-wrap:wrap;gap:6px;align-items:center;text-transform:none;letter-spacing:0;margin-top:4px}
+.wk-c{font-family:var(--f-display);font-weight:600;font-size:.95rem;color:var(--ink);background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.wk-c.due{color:var(--flag-ink);background:var(--surface);border-color:var(--hl)}
+.wk-id{font-family:var(--f-num);font-size:.82rem;font-weight:500;color:var(--muted);margin-left:auto}
+body.wkmode #next{flex:1 1 100%;min-height:52px;font-size:1.12rem;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:10px}
+body.wkmode #next svg{width:20px;height:20px}
+body.wkmode .qhead{justify-content:flex-end}
+body.nofig .wk-bar{max-width:760px;width:100%;margin-inline:auto}
+.wkd>*+*{margin-top:14px}.wkd h2{font-size:1.75rem;line-height:1.1}
+.wk-g{display:flex;flex-direction:column;gap:8px}.wk-h{font-family:var(--f-display);font-size:1.2rem}
+.wk-chips{display:flex;flex-wrap:wrap;gap:8px}
+.wk-chip{min-height:44px;font-family:var(--f-display);font-weight:600;font-size:1rem;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 14px;cursor:pointer}
+.wk-chip[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.wk-chip span{font-family:var(--f-num);font-size:.8rem;opacity:.85;margin-left:4px}
+.wk-chip.add{border:1px dashed var(--muted)}
+.wk-n{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:4px}
+.wk-n .mode{min-height:48px;font-size:1.1rem;border-radius:7px}
+.wk-box{display:flex;flex-direction:column;gap:6px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.wk-box ol{margin:0;padding-left:1.3em;font-size:.95rem;display:flex;flex-direction:column;gap:4px}
+.wkd .btn.big{width:100%}.wkd .linkb{display:block;margin:0 auto}
+.wk-dh{text-align:center;font-family:var(--f-display);font-weight:700;font-size:1.2rem;padding:4px 0 10px;border-bottom:1px solid var(--line)}
+.wk-sc{display:flex;align-items:baseline;gap:10px}.wk-sc b{font-family:var(--f-display);font-size:3.25rem;line-height:1}.wk-sc span{font-size:1.25rem}
+.wk-ar{display:flex;flex-direction:column}.wk-ar>div{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--line)}.wk-ar>div:first-child{border-top:0}
+.wk-ar span:last-child{font-family:var(--f-num);font-size:.95rem;white-space:nowrap}
+.wk-rd{background:var(--chip);border-radius:10px;padding:8px 12px;font-size:.95rem}
+.wk-mq{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:48px;text-align:left;font:inherit;font-size:.95rem;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer}
+.wk-mq:hover{border-color:var(--ink)}.wk-mq>span:first-child{font-family:var(--f-num);font-size:.82rem;color:var(--muted)}
+.tw-hd{display:flex;align-items:center;justify-content:space-between;gap:4px 8px;flex-wrap:wrap}.tw-hd>b{font-family:var(--f-display);font-size:1.12rem}
+.learn .tw-hd .back{align-self:center}
+.tw-tag{font-family:var(--f-display);font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--user)}
+.tw-fq{font-family:var(--f-num);font-size:.88rem;color:var(--muted)}
+.tw-sc{display:flex;flex-direction:column;gap:4px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer}
+.tw-sc:hover{border-color:var(--ink)}.tw-sc.tw-first{border:1.5px solid var(--ink)}
+.tw-sc b{font-family:var(--f-display);font-size:1.32rem;line-height:1.15}.tw-sc .mut{font-size:.95rem}
+.tw-r1{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.tw-st{font-size:.88rem;color:var(--muted);white-space:nowrap}.tw-st.ok{color:var(--good)}
+.tw-how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;background:var(--chip);border:1px solid var(--line);border-radius:10px;padding:4px}
+.tw-how .mode{min-height:44px;font-size:1.06rem;border-radius:7px}.tw-how .mode[disabled]{opacity:.5;cursor:default}
+.tw-les{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;cursor:pointer}
+.tw-les>span:first-child{flex:1;min-width:0}
+.tw-map{padding:0;overflow:hidden}.tw-map svg{display:block;width:100%;height:auto}
+.tw-map text{font-family:var(--f-body)}.tw-map .mono{font-family:var(--f-num)}
+.tw-facts{padding:4px 14px}
+.tw-fr{display:grid;grid-template-columns:96px minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid var(--line);font-size:.95rem}.tw-fr:first-child{border-top:0}.tw-fr>span:first-child{color:var(--muted)}
+.learn details.tw-tips{padding:0 14px;border-radius:12px}.learn .tw-tips summary{font-family:var(--f-body);font-size:1rem;min-height:44px}
+.tw-tips ul{margin:0 0 12px;padding-left:1.2em;font-size:.95rem;display:flex;flex-direction:column;gap:4px}
+.tw-quiet{display:flex;align-items:center;gap:8px;justify-content:center;font-size:.95rem;color:var(--muted)}
+.tw-dot{width:10px;height:10px;border-radius:50%;background:var(--good);flex:none}.tw-dot.on{background:var(--ptt)}
+.tw-in{display:flex;flex-direction:column;align-items:center;gap:10px;border:1px solid transparent;border-radius:16px;padding:12px}
+.tw-in.on{background:var(--surface);border-color:var(--line)}
+/* nothing moves when transmitting starts: the row and waveform keep their space, and the button keeps its centre, so a second tap lands on it */
+.tw-in .tw-off{visibility:hidden}.tw-pw{width:148px;height:148px;display:flex;align-items:center;justify-content:center;flex:none}
+.tw-ptt{width:132px;height:132px;flex:none;border-radius:50%;border:0;background:var(--ink);color:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;box-shadow:0 0 0 8px var(--line);cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;font-family:var(--f-display);font-weight:600;font-size:1.12rem}
+.tw-ptt svg{width:40px;height:40px}
+.tw-ptt.on{width:108px;height:108px;background:var(--ptt);color:#fff;box-shadow:0 0 0 8px var(--ptt-ring);font-size:1rem}.tw-ptt.on svg{width:34px;height:34px}
+.tw-ptt:focus-visible{outline:3px solid var(--user);outline-offset:10px}
+.tw-tx{display:flex;align-items:center;gap:8px;font-size:.95rem}.tw-tx .num{color:var(--muted);font-size:.95rem}
+.tw-wave{display:flex;align-items:center;gap:6px;height:36px}.tw-wave i{width:6px;height:8px;border-radius:3px;background:var(--pa);animation:twv 1.1s ease-in-out infinite}
+.tw-wave i:nth-child(2n){animation-delay:.25s}.tw-wave i:nth-child(3n){animation-delay:.5s}.tw-wave i:nth-child(5n){animation-delay:.7s}
+@keyframes twv{0%,100%{height:8px}50%{height:30px}}
+.tw-live{font-size:.95rem;min-height:1.5em;text-align:center;max-width:32rem}
+.tw-hint{font-size:.9rem;color:var(--muted);text-align:center;max-width:30rem}
+.tw-msg{font-size:.95rem;color:var(--flag-ink);text-align:center}.tw-msg:empty{display:none}
+.tw-in .fld{width:100%;font-weight:400}.tw-in textarea{min-height:88px}.tw-in .btn.big{width:100%}
+.tw-log{display:flex;flex-direction:column;gap:12px}
+.tw-b{max-width:88%;display:flex;flex-direction:column;gap:4px}
+.tw-b p{border-radius:14px;padding:10px 14px;font-size:1rem;overflow-wrap:anywhere}
+.tw-you{align-self:flex-end;align-items:flex-end}.tw-you p{background:var(--ink);color:var(--surface);border-radius:14px 14px 4px 14px}
+.tw-twr{align-self:flex-start;align-items:flex-start}.tw-twr p{background:var(--surface);border:1px solid var(--line);border-radius:14px 14px 14px 4px}
+.tw-who{font-size:.82rem;color:var(--muted)}
+.tw-mini{min-height:44px;display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.9rem;color:var(--user);background:none;border:0;padding:0;cursor:pointer}
+.tw-mini svg{width:16px;height:16px;flex:none}.tw-mini.u{text-decoration:underline}
+.tw-note{display:flex;gap:10px;align-items:flex-start;border-radius:10px;padding:10px 12px;font-size:.95rem}
+.tw-note svg{width:20px;height:20px;flex:none;margin-top:2px}.tw-note.ok{background:var(--good-bg)}.tw-note.ok svg{color:var(--good)}
+.tw-note.bad{background:var(--bad-bg)}.tw-note.bad svg{color:var(--bad)}.tw-note.info{background:var(--chip)}
+.tw-turn{display:flex;flex-direction:column;gap:4px;background:var(--surface);border:1.5px dashed var(--muted);border-radius:10px;padding:10px 12px;font-size:.95rem}
+.tw-sys{font-size:.92rem;color:var(--muted);font-style:italic;text-align:center}
+.tw-cite{color:var(--muted)}.tw-cite a{color:inherit}
+.tw-sum{display:grid;grid-template-columns:repeat(var(--n,2),minmax(0,1fr));gap:8px}
+.tw-sum>div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 6px;text-align:center;font-size:.88rem;color:var(--muted)}
+.tw-sum b{display:block;font-family:var(--f-display);font-size:1.5rem;line-height:1.15}.tw-sum b.ok{color:var(--good)}.tw-sum b.w{color:var(--flag-ink)}
+.tw-call{display:flex;flex-direction:column;gap:8px}.tw-call.fix{border:1.5px solid var(--hl)}
+.tw-call h3{margin:0;font-family:var(--f-display);font-size:1.25rem}.tw-call>p{font-size:.95rem}
+.tw-ok{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:.95rem}.tw-ok li,.tw-fx{display:flex;gap:8px;font-size:.95rem}
+.tw-ok .m{color:var(--good);font-weight:700;width:18px;flex:none}.tw-fx .m{color:var(--flag-ink);font-weight:700;width:18px;flex:none}
+.tw-good{background:var(--good-bg);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.tw-good .eyebrow{color:var(--good-ink)}.tw-good>p{font-size:1.06rem;font-weight:700}.tw-good>span{font-size:.9rem}
+.tw-sit{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.95rem}
+.tw-lt{display:inline-flex;align-items:center;gap:10px}
+.tw-light{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--ptt);flex:none;animation:twl 1s steps(2,jump-none) infinite}
+@keyframes twl{50%{opacity:.15}}
+.tw-set{display:flex;flex-direction:column;gap:2px}
+.tw-set button{display:flex;gap:10px;align-items:center;width:100%;min-height:44px;text-align:left;font:inherit;font-size:.95rem;color:var(--ink);background:none;border:0;border-top:1px solid var(--line);padding:6px 0;cursor:pointer}
+.tw-set button:first-child{border-top:0}.tw-set button[aria-current="true"]{font-weight:700}.tw-set .m{width:18px;flex:none;color:var(--good);font-weight:700}
+.kc-all{align-self:flex-start;padding-left:0}.rdyd .btn.big,.kcd .btn.big{width:100%}
+.tw-mh{margin:0;font-family:var(--f-display);font-size:1.15rem}
+@media (prefers-reduced-motion:reduce){.tw-wave i{animation:none;height:18px}.tw-light{animation:none}}
+@media print{.wk-bar,#rdyD,#kcD,#wkD{display:none!important}}
 
 /* ---------- quick reference ---------- */
 .ref{display:flex;flex-direction:column;gap:14px;max-width:920px;margin:0 auto 24px;width:100%}
@@ -654,6 +822,11 @@ body{padding-bottom:calc(32px + var(--ntch,0px))}
   <section class="card results" id="results" hidden></section>
   <section class="card results pst" id="past" aria-live="off" hidden></section>
 
+  <div class="wk-bar" id="wkBar" hidden>
+    <div class="wk-bt"><button class="back" id="wkStop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Stop</button><b id="wkPos">Drill</b><span class="num" id="wkRight"></span></div>
+    <div class="wk-prog" id="wkProg" role="progressbar" aria-valuemin="0"></div>
+  </div>
+
   <div class="grid" id="main">
     <section class="card" aria-label="Question">
       <p id="loadMsg" role="status">Loading questions…</p>
@@ -782,6 +955,9 @@ body{padding-bottom:calc(32px + var(--ntch,0px))}
   <p>Balloon Written Prep is free for every student and always will be. If it helped you, a tip helps keep it going. It's a tip, not a donation, so it isn't tax-deductible.</p>
   <div class="infoa"><button class="btn" data-tip-close>Maybe later</button><a class="btn primary" id="tipGo" target="_blank" rel="noopener">Leave a tip</a></div>
 </dialog>
+<dialog class="infod trkd trks rdyd" id="rdyD" aria-labelledby="rdyH"></dialog>
+<dialog class="infod trkd trks kcd" id="kcD" aria-labelledby="kcH"></dialog>
+<dialog class="infod trkd trks wkd" id="wkD" aria-labelledby="wkH"></dialog>
 <script>
 (function(){
 // ---------- data ----------
@@ -793,6 +969,11 @@ const AREA=Object.fromEntries(AREAS);
 // Anyone who used the app before (any progress, or S.newsSeen set) sees the newest entry once, on their next visit; a new student never does.
 // S.newsSeen = the newest v seen; it syncs with the account like the rest of S. The footer's What's new link shows the last few entries.
 const NEWS=[
+ {v:'2026-11-04',items:[
+  'Readiness: one score on the Learn page that shows how close you are to booking your test, and what would move it.',
+  'Knowledge check: every area of the test on one chart, weakest first. Tap an area to see its topics.',
+  'Drill my weakest areas: a quick round of 10 or 20 questions from the areas you score lowest in.',
+  'Talk to the tower: practise radio calls out loud or by typing, and see how each part of your call compares with the AIM.']},
  {v:'2026-10-26',items:[
   'My past tests: every practice test you finish is kept, and you can open one to go over the questions you missed. Find it on the Practice test page.',
   'Questions I keep missing gathers the ones you miss again and again, so you can practise just those.',
@@ -876,8 +1057,8 @@ function studyResume(){const a=SPOS();filter=a.f||'ALL';if(filter==='UNGRADED'&&
 function toggleShuffle(){const a=SPOS(),id=list[pos];a.sh=!a.sh;if(a.sh)a.seed=Math.floor(Math.random()*1e9);list=studyList();pos=Math.max(0,list.indexOf(id));save();renderAll();}
 
 // what the learner picked for a question in the current context
-function picked(id){if(mode==='due')return dueAns[id];if(mode==='drill')return drillAns[id];if(mode==='study')return S.study[id];if(mode==='review'&&RVS){const a=rvsAns();return a?a[id]:undefined;}if(S.test)return S.test.answers[id];}
-function revealed(id){if(GRADE)return true;if(mode==='due')return dueAns[id]!==undefined;if(mode==='drill')return drillAns[id]!==undefined;if(mode==='study')return S.study[id]!==undefined;return mode==='review';}
+function picked(id){if(mode==='due')return dueAns[id];if(mode==='drill')return drillAns[id];if(mode==='wk')return WK?WK.ans[id]:undefined;if(mode==='study')return S.study[id];if(mode==='review'&&RVS){const a=rvsAns();return a?a[id]:undefined;}if(S.test)return S.test.answers[id];}
+function revealed(id){if(GRADE)return true;if(mode==='due')return dueAns[id]!==undefined;if(mode==='drill')return drillAns[id]!==undefined;if(mode==='wk')return !!WK&&(WK.look||WK.ans[id]!==undefined);if(mode==='study')return S.study[id]!==undefined;return mode==='review';}
 const rvsAns=()=>{const e=RVS&&tHist().find(h=>h.end===RVS.end);return e&&e.m?Object.fromEntries(e.m):null;};
 
 // ---------- rendering ----------
@@ -905,6 +1086,8 @@ function renderQ(){
   $('qpos').textContent=`${pos+1} of ${list.length}`;
   $('meta').textContent=`${q.id} · ${AREA[q.area]||q.area}${q.topic?' · '+q.topic:''}`;
   const kd=kindOf(q.id);if(KINDS[kd]){const b=document.createElement('span');b.className='kind';b.textContent=KINDS[kd];b.title=kd==='bonus'?'Deeper understanding; not likely on the test':'Airmanship from real flying; not a regulation';$('meta').appendChild(b);}
+  $('meta').classList.toggle('wk-m',mode==='wk');document.body.classList.toggle('wkmode',mode==='wk');
+  if(mode==='wk'){const w=WK.why[q.id];$('meta').innerHTML=`<span class="wk-c">${esc(AREA[q.area]||q.area)}</span>${w==='due'?'<span class="wk-c due">Due for review</span>':w==='miss'?'<span class="wk-c due">Missed before</span>':''}<span class="wk-id">${esc(q.id)}</span>`;}
   $('qbody').textContent=q.stem;$('qfig').textContent='';
   const g=$('given');if(fig&&q.elev!==undefined){g.hidden=false;g.innerHTML=`<li><span>Field elevation</span><span>${fmt(q.elev)} ft MSL</span></li><li><span>Altimeter setting</span><span>${(+q.alt).toFixed(2)} in Hg</span></li><li><span>Outside air temperature</span><span>${q.oat}°C (${toF(q.oat).toFixed(0)}°F)</span></li>`;}else g.hidden=true;
   $('mini').textContent=fig&&q.elev!==undefined?`${q.id} · elev ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · OAT ${q.oat}°C (${toF(q.oat).toFixed(0)}°F)`:q.id;
@@ -912,11 +1095,11 @@ function renderQ(){
   q.choices.forEach((t,i)=>{const b=document.createElement('button');b.className='choice';b.innerHTML=`<b>${L[i]}</b><span></span>`;b.lastChild.textContent=t;
     if(rev){b.disabled=mode!=='test'||GRADE?true:false;if(i===q.answer)b.classList.add('right');else if(i===p)b.classList.add('wrong');}
     else if(i===p)b.classList.add('picked');
-    if(mode==='review'||((mode==='study'||mode==='due'||mode==='drill')&&rev)||GRADE)b.disabled=true;
+    if(mode==='review'||((mode==='study'||mode==='due'||mode==='drill'||mode==='wk')&&rev)||GRADE)b.disabled=true;
     b.onclick=e=>answer(i,!e.detail);box.appendChild(b);});
   const fb=$('fb');fb.innerHTML='';
   if(rev){const ok=p===q.answer;
-    if(!GRADE){const v=document.createElement('div');v.className='verdict '+(p===undefined?'':ok?'ok':'no');v.textContent=p===undefined?`Not answered. The answer is ${L[q.answer]}.`:ok?'Correct.':`Not this time. The answer is ${L[q.answer]}.`;fb.appendChild(v);}
+    if(!GRADE){const v=document.createElement('div');v.className='verdict '+(p===undefined?'':ok?'ok':'no');v.textContent=mode==='wk'?wkVerdict(q,p):p===undefined?`Not answered. The answer is ${L[q.answer]}.`:ok?'Correct.':`Not this time. The answer is ${L[q.answer]}.`;fb.appendChild(v);}
     const e=document.createElement('div');e.textContent=cleanExp(q.explanation);fb.appendChild(e);
     if(q.ref){const r=document.createElement('div');r.className='refl';r.textContent='Reference: '+q.ref;fb.appendChild(r);}
     fb.insertAdjacentHTML('beforeend',qLinks(q,rev));}
@@ -936,11 +1119,15 @@ function renderQ(){
     $('foot').textContent=!left?`Review done for today. Nice work.${dueSoon()?' Coming up: '+dueSoon()+'.':''}`:dueEnd?`Review done for now. ${left} you skipped ${left===1?'is':'are'} still due today.`:`Review ${pos+1} of ${list.length} · ${left} still due today.`;}
   else if(mode==='test')$('foot').textContent=`${done} of ${list.length} answered · ${list.filter(id=>S.flags[id]).length} flagged`;
   else if(mode==='drill'){const r=list.filter(id=>drillAns[id]===byId[id].answer).length;$('foot').textContent=done?`${r} of ${done} right · ${list.length-done} to go`:`Questions you keep missing: ${list.length}. Pick an answer to see the explanation.`;}
+  else if(mode==='wk')$('foot').textContent=WK.look?'Going over the ones you missed. Your answers are locked.':'The bar shows each answer as you go: green right, amber missed, grey still to come. No timer, no streak.';
   else if(RVS)$('foot').textContent='Reviewing the questions you missed on this test. Answers are locked.';
   else $('foot').textContent='Reviewing your test. Answers are locked.';
   $('dueBack').hidden=!dueEnd;$('next').hidden=dueEnd;
+  {const wk=mode==='wk',nx=$('next');$('prev').hidden=wk;$('navToggle').hidden=wk;
+   if(wk){$('navPanel').hidden=true;const last=pos>=list.length-1;nx.hidden=!WK.look&&picked(q.id)===undefined;nx.disabled=false;nx.innerHTML=last?(WK.look?'Back to the summary':'See how you did'):WK.look?'Next'+ICON.next:'Next question'+ICON.next;nx.dataset.wk='1';}
+   else if(nx.dataset.wk){nx.textContent='Next';delete nx.dataset.wk;}}
   const rd=$('redo');rd.hidden=!(mode==='study'&&!GRADE&&done);if(rd.dataset.armed!=='1')rd.textContent=`Clear my ${done} answer${done===1?'':'s'} in this set and try again`;
-  renderNav();
+  renderNav();if(mode==='wk')wkPaint();
   if(fig){marksKey=q.id;readoutIdle();req();}
 }
 function renderGrader(q){const el=$('grader');if(!GRADE){el.hidden=true;return;}el.hidden=false;const g=S.grade[q.id]||{};
@@ -959,9 +1146,11 @@ function copyNotes(){const lines=[];BANK.forEach(q=>{const g=S.grade[q.id];if(g)
 function fallbackCopy(text,done){const t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy');done();}catch(e){}t.remove();}
 
 function answer(i,kb){const q=cur();if(GRADE||mode==='review')return;
-  if(mode==='study'){if(S.study[q.id]!==undefined)return;S.study[q.id]=i;stamp(q.id);sched(q.id,i===q.answer);}
-  else if(mode==='due'){if(dueAns[q.id]!==undefined)return;dueAns[q.id]=i;sched(q.id,i===q.answer);}
-  else if(mode==='drill'){if(drillAns[q.id]!==undefined)return;drillAns[q.id]=i;sched(q.id,i===q.answer);}
+  if(mode==='study'){if(S.study[q.id]!==undefined)return;S.study[q.id]=i;stamp(q.id);sched(q.id,i===q.answer);laSet(q.id,i);}
+  else if(mode==='due'){if(dueAns[q.id]!==undefined)return;dueAns[q.id]=i;sched(q.id,i===q.answer);laSet(q.id,i);}
+  else if(mode==='drill'){if(drillAns[q.id]!==undefined)return;drillAns[q.id]=i;sched(q.id,i===q.answer);laSet(q.id,i);}
+  // a weakest-areas drill counts like Study (Brian approved the board 2026-11-04): it becomes the question's study answer, so topic levels and readiness move
+  else if(mode==='wk'){if(!WK||WK.look||WK.ans[q.id]!==undefined)return;WK.ans[q.id]=i;S.study[q.id]=i;stamp(q.id);sched(q.id,i===q.answer);laSet(q.id,i);}
   else if(mode==='test'){S.test.answers[q.id]=i;}
   const had=$('choices').contains(document.activeElement);
   save();renderQ();if(mode==='study')renderFilters();
@@ -978,7 +1167,8 @@ function go(i){if(i<0||i>=list.length)return;$('redo').dataset.armed='';if(walk)
 function renderAll(){
   // the Ask view reached from Study, Test or Review keeps the tab it came from lit (tm = the mode the tab bar reflects)
   const tm=mode==='learn'&&LV.v==='ask'&&/^resume:/.test(LV.back||'')?LV.back.slice(7):mode;
-  const lrn=tm==='learn'||tm==='due';$('mStudy').setAttribute('aria-pressed',String(tm==='study'));$('mTest').setAttribute('aria-pressed',String(tm!=='study'&&tm!=='ref'&&tm!=='help'&&!lrn));$('mRef').setAttribute('aria-pressed',String(tm==='ref'));
+  const lrn=tm==='learn'||tm==='due'||tm==='wk';$('wkBar').hidden=mode!=='wk';if(mode!=='wk')document.body.classList.remove('wkmode');
+  if(!(mode==='learn'&&LV.v==='twr'))twIdle();$('mStudy').setAttribute('aria-pressed',String(tm==='study'));$('mTest').setAttribute('aria-pressed',String(tm!=='study'&&tm!=='ref'&&tm!=='help'&&!lrn));$('mRef').setAttribute('aria-pressed',String(tm==='ref'));
   $('ref').hidden=mode!=='ref';if(mode==='ref')renderRef();$('mLearn').setAttribute('aria-pressed',String(lrn));
   $('learn').hidden=mode!=='learn';if(mode==='learn')renderLearn();
   $('help').hidden=mode!=='help';if(mode==='help')renderHelp();
@@ -1005,10 +1195,10 @@ function renderResults(){const T=S.test,el=$('results'),c=tCount(T),ids=c.ids,n=
   let to='';if(T.to){const t=tCount(T,T.to.a),ta=t.a.length,tr2=t.ok.length,tp=ta?Math.round(tr2/ta*100):0;
     to=`<p class="small">Time ran out with ${ta} of ${ids.length} answered. At that point you had ${tr2} right${ta?`: <b class="${tp>=PASS?'pass':'fail'}">${tp}%</b>${tp>=PASS?', a pass':`, below ${PASS}%`}`:''}. The real test would have ended there; the ${pct}% above counts the answers you gave after time too.</p>`;}
   const how=T.stop?`<p class="small">Stopped at question ${T.stop} of ${ids.length}. Scored on what you answered, not the whole test.</p>`:sk?`<p class="small">${sk} left unanswered. Scored on the ${n} you answered: unanswered questions are skipped, not missed.</p>`:'';
-  el.innerHTML=`<h2>${TRACKS[tr].name} practice test results${T.stop?' · stopped early':''}</h2><div class="big ${pass?'pass':'fail'}">${n?pct+'%':'No score'}</div><p style="margin:6px 0 0">${!n?'Nothing was answered, so there is nothing to score':sk?`${right} right of the ${n} you answered`:`${right} of ${n} correct`}${n?` · ${pass?'Passing':`Below the ${PASS}% passing score`}`:''} · ${secs<60?'under a minute':Math.floor(secs/60)+' min'}${T.used!=null?` of ${Math.round(tLim(T)/6e4)} on the clock`:''}</p>${how}${to}${rTiles(right,miss.length,sk)}
+  el.innerHTML=`<h2>${TRACKS[tr].name} practice test results${T.stop?' · stopped early':''}</h2><div class="big ${pass?'pass':'fail'}">${n?pct+'%':'No score'}</div><p style="margin:6px 0 0">${!n?'Nothing was answered, so there is nothing to score':sk?`${right} right of the ${n} you answered`:`${right} of ${n} correct`}${n?` · ${pass?'Passing':`Below the ${PASS}% passing score`}`:''} · ${secs<60?'under a minute':Math.floor(secs/60)+' min'}${T.used!=null?` of ${Math.round(tLim(T)/6e4)} on the clock`:''}</p>${rdyResLine(T,me)}${how}${to}${rTiles(right,miss.length,sk)}
    <table class="areas${prev?' tqv':''}"><thead><tr><th>Area</th><th></th><th>Score</th>${prev?'<th class="tqd" title="Change in percent since your previous test">vs last</th>':''}</tr></thead><tbody>${AREAS.filter(([k])=>by[k]).map(([k,n])=>{const a=by[k],p=Math.round(a.r/a.n*100);return `<tr><td>${n}</td><td><div class="meter"><i style="width:${p}%"></i></div></td><td>${a.r}/${a.n}</td>${prev?pa(k,p):''}</tr>`;}).join('')}</tbody></table>${S.cls&&T.done&&T.end&&me?`<section class="card tsc" id="tscCard">${scoInner(me,'res')}</section>`:''}
    <div class="row-btns"><button class="btn primary" id="rMiss"${miss.length?'':' disabled'}>${miss.length?`Review the ${miss.length} missed`:'No missed questions'}</button><button class="btn" id="rAll">Review all</button><button class="btn" id="rNew">New test</button><button class="btn" id="rPlan">Build my study plan</button></div>${sk?'<p class="small">Skipped questions never count as missed: not here, not in “Questions I keep missing”, and not in what your instructor sees.</p>':''}${TIP_URL?'<p class="small tipr">This app is free. If it helped, you can leave a tip. <button class="lnk" data-tip>Leave a tip</button></p>':''}${tHistHTML(H,T.end,tr)}`;
-  $('rPlan').onclick=()=>goLearn('plan');
+  $('rPlan').onclick=()=>goLearn('plan');{const w=el.querySelector('[data-go="rdy"]');if(w)w.onclick=()=>rdyOpen();}
   $('rMiss').onclick=()=>{RVS=null;list=miss.slice();pos=0;mode='review';renderAll();};
   $('rAll').onclick=()=>{RVS=null;list=ids.slice();pos=0;mode='review';renderAll();};
   $('rNew').onclick=()=>{mode='teststart';renderAll();};
@@ -1219,7 +1409,7 @@ document.addEventListener('click',e=>{const d=$('tipD');if(e.target.closest('[da
 // Finish and Stop end a test the same way (tEnd). Unanswered questions are skipped, never missed: the score is right ÷ answered, they never join the
 // review queue, the missed list, the study plan or what an instructor sees. A test with nothing answered can't be scored (Keep going or Quit only).
 function tEnd(stop){const T=S.test;if(!T||T.done)return;if(stop)T.stop=Math.min(T.list.length,(T.pos||0)+1);T.done=true;T.end=Date.now();histAdd();
-  T.list.forEach(id=>{if(T.answers[id]!==undefined&&byId[id])sched(id,T.answers[id]===byId[id].answer);});if(scoAuto())T.scAuto=1;save();mode='results';renderAll();window.scrollTo(0,0);}
+  T.list.forEach(id=>{if(T.answers[id]!==undefined&&byId[id]){sched(id,T.answers[id]===byId[id].answer);laSet(id,T.answers[id],T.end);}});if(scoAuto())T.scAuto=1;save();mode='results';renderAll();window.scrollTo(0,0);}
 let STOPW='stop';  // 'stop' = the Stop test button, 'finish' = Finish with questions left
 function stopOpen(w){const T=S.test;if(!T||T.done)return;STOPW=w;const c=tCount(T),n=c.ids.length,a=c.a.length,left=n-a,d=$('stopD'),q=$('stopQuit');
   q.dataset.armed='';q.textContent='Quit without scoring';
@@ -1237,15 +1427,15 @@ $('stopGo').onclick=()=>{$('stopD').close();tEnd(STOPW==='stop'&&tCount(S.test).
 $('stopQuit').onclick=()=>{const q=$('stopQuit');if(q.dataset.armed!=='1'){q.dataset.armed='1';q.textContent='Tap again to throw this test away';return;}
   $('stopD').close();tFold();tRun=0;S.test=null;save();mode='teststart';renderAll();window.scrollTo(0,0);};  // no history entry, nothing scheduled, nothing sent
 $('stopD').addEventListener('click',e=>{if(e.target===$('stopD'))$('stopD').close();});
-$('prev').onclick=()=>go(pos-1);$('next').onclick=()=>go(pos+1);$('dueBack').onclick=()=>goLearn('home');
+$('prev').onclick=()=>go(pos-1);$('next').onclick=()=>{if(mode==='wk'){wkNext();return;}go(pos+1);};$('dueBack').onclick=()=>goLearn('home');
 $('flag').onclick=()=>{const id=list[pos];if(S.flags[id])delete S.flags[id];else S.flags[id]=true;save();renderQ();if(mode==='study')renderFilters();};
 $('navToggle').onclick=()=>{const p=$('navPanel');p.hidden=!p.hidden;$('navToggle').setAttribute('aria-expanded',String(!p.hidden));navCenter();};
 // Start one study set over: clears only this set's study answers; flags, tests and the review queue stay.
 $('redo').onclick=()=>{const b=$('redo');if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent='Tap again to clear them. Flags, tests and your review queue stay.';return;}
-  b.dataset.armed='';list.forEach(id=>delete S.study[id]);save();pos=0;renderAll();};  // keep the same list, so a cleared Missed set can be redone
+  b.dataset.armed='';list.forEach(id=>{delete S.study[id];if(S.la)delete S.la[id];});save();pos=0;renderAll();};  // keep the same list, so a cleared Missed set can be redone
 $('wipe').onclick=()=>{const b=$('wipe');if(b.dataset.armed!=='1'){b.dataset.armed='1';b.textContent=ACCT?'Tap again to erase answers, flags and tests on this device and in your account':'Tap again to erase answers, flags and tests on this device';return;}S={study:{},flags:{},test:null,grade:S.grade,review:{},lessons:{},hubs:S.hubs,cls:S.cls,exam:S.exam,at:{},push:S.push,track:S.track};save();b.dataset.armed='';b.textContent='Progress reset';mode='study';list=studyList();pos=0;renderAll();};
 document.addEventListener('keydown',e=>{if(e.target.tagName==='TEXTAREA'||e.target.tagName==='INPUT'||$('main').hidden)return;const k=e.key.toLowerCase();
-  if(k==='a'||k==='b'||k==='c'){answer('abc'.indexOf(k),true);}else if(k==='arrowright')go(pos+1);else if(k==='arrowleft')go(pos-1);else if(k==='f')$('flag').click();
+  if(k==='a'||k==='b'||k==='c'){answer('abc'.indexOf(k),true);}else if(mode==='wk'&&(k==='arrowright'||k==='arrowleft')){if(k==='arrowright'&&!$('next').hidden)wkNext();}else if(k==='arrowright')go(pos+1);else if(k==='arrowleft')go(pos-1);else if(k==='f')$('flag').click();
   else if(k==='escape'&&document.body.classList.contains('max'))toggleMax(false);});
 
 // ---------- chart (density altitude) ----------
@@ -1483,10 +1673,12 @@ function pickChecks(t){const ids=TQ[t]||[];
   const fresh=ids.filter(id=>S.study[id]===undefined),missed=ids.filter(id=>S.study[id]!==undefined&&S.study[id]!==byId[id].answer);
   return [...shuffle(fresh.slice()),...missed].slice(0,4);}
 
-function vHome(){const n=nextStep(),due=dueIds().length,fl=BANK.filter(q=>S.flags[q.id]).length,p=buildPlan(),keys=Object.keys(LES.topics);let h='';
+function vHome(){const n=nextStep(),due=dueIds().length,fl=BANK.filter(q=>S.flags[q.id]).length,p=buildPlan(),keys=Object.keys(LES.topics);let h=rdyCard();
   if(n){const T=LES.topics[n.t],c=(TQ[n.t]||[]).length;
     h+=`<section class="card lc"><div class="eyebrow">Your next step</div><h2 class="lt">${esc(T.title)}</h2><p class="mut">${esc(n.why)} ${T.lesson?`One lesson, about ${T.minutes} minutes, with check questions built in.`:`Practice its ${nq(c)}.`}</p><button class="btn primary big" data-go="topic:${n.t}">${T.lesson?'Start lesson':'Open topic'}</button>${p?'<button class="linkb" data-go="plan">See your whole study plan</button>':''}</section>`;}
+  h+=kcCard();
   h+=`<div class="tiles"><button class="tile" data-go="due" ${due?'':'disabled'}>${ICON.review}<b>${due?due+' to review':'Nothing to review'}</b><span>${due?'Missed questions, back for another try':'Missed questions come back here the next day'}</span>${dueSoon()?`<span class="rsoon">${dueSoon()}</span>`:''}</button><button class="tile" data-go="flags" ${fl?'':'disabled'}>${ICON.flag}<b>${fl} flagged</b><span>Questions you marked to come back to</span></button>
+  <button class="tile wide" data-go="tower">${ICON.radio}<b>Talk to the tower</b><span>Practise radio calls out loud: Class D, CTAF, landing near an airport</span></button>
   <button class="tile wide" data-go="${p?'plan':'test'}">${ICON.plan}<b>${p?'Your study plan':'Get a study plan'}</b><span>${p?`From your last practice test (${p.pct}%): weakest areas first`:'Take a practice test and your plan is built from the results'}</span></button></div>`;
   Object.entries(S.hubs).forEach(([c,H])=>{h+=`<button class="tile wide" data-go="hub:${esc(c)}">${ICON.chat}<b>Instructor hub${H.name?': '+esc(H.name):''}</b><span>See and answer your students' questions</span></button>`;});
   h+=myQsHTML();
@@ -1561,7 +1753,8 @@ function vPlan(){const p=buildPlan();let h=`<button class="back" data-go="home">
   return h+'<p class="small center">The plan updates as you go. A topic is ticked once you finish its lesson or reach Proficient.</p>';}
 
 function renderLearn(){const el=$('learn');if((LV.v==='topic'||LV.v==='basics')&&!LES.topics[LV.t])LV={v:'home'};if(LV.v==='ask'&&!byId[LV.qid])LV={v:'home'};if(LV.v==='hub'&&!S.hubs[LV.code])LV={v:'home'};
-  el.innerHTML=LV.v==='topic'?vTopic(LV.t):LV.v==='basics'?vBasics(LV.t):LV.v==='plan'?vPlan():LV.v==='ask'?vAsk(LV.qid):LV.v==='hub'?vHub(LV.code):LV.v==='newclass'?vNewClass():LV.v==='join'?vJoin():vHome();wireWidgets();afterLearn();}
+  if(LV.v==='wkdone'&&!(WK&&WK.done))LV={v:'home'};if(LV.v==='twr'&&!twSc(LV.id))LV={v:'tower'};
+  el.innerHTML=LV.v==='check'?vCheck():LV.v==='wkdone'?vWkDone():LV.v==='tower'?vTower():LV.v==='twr'?vTwr():LV.v==='topic'?vTopic(LV.t):LV.v==='basics'?vBasics(LV.t):LV.v==='plan'?vPlan():LV.v==='ask'?vAsk(LV.qid):LV.v==='hub'?vHub(LV.code):LV.v==='newclass'?vNewClass():LV.v==='join'?vJoin():vHome();wireWidgets();afterLearn();}
 function vJoin(){return `<button class="back" data-go="home">${ICON.back}Learn</button><div><div class="eyebrow">Ask your instructor</div><h2 class="lt big">${S.cls?'You are in '+esc(S.cls.name):'Join your class'}</h2></div>${S.cls?`<button class="btn primary big" data-go="home">Go to Learn</button>`:askCard(null,null)}`;}
 function goLearn(g){const [k,a]=g.split(/:(.*)/);
   if(k==='home'||k==='plan'){mode='learn';LV={v:k};}
@@ -1577,11 +1770,22 @@ function goLearn(g){const [k,a]=g.split(/:(.*)/);
   else if(k==='resume'){mode=a;}
   else if(k==='hub'){mode='learn';LV={v:'hub',code:a,tab:'wait'};}
   else if(k==='newclass'){mode='learn';LV={v:'newclass'};}
+  // round 4: the knowledge check, the drill's summary, the tower list and one scenario are Learn views; the three sheets open over the page
+  else if(k==='check'||k==='tower'){mode='learn';LV={v:k};}
+  else if(k==='wkdone'){if(!WK||!WK.done)return;mode='learn';LV={v:'wkdone'};}
+  else if(k==='twr'){if(!twSc(a))return;mode='learn';LV=twLV(a);}
+  else if(k==='rdy'){rdyOpen();return;}
+  else if(k==='kc'){kcOpen(a);return;}
+  else if(k==='wk'){wkOpen(a?{n:+a}:null);return;}
+  else if(k==='wkagain'){wkOpen(WK?{areas:WK.areas,n:WK.ask}:null);return;}
+  else if(k==='wkarea'){wkStart([a],10,a);return;}
+  else if(k==='wklook'){if(!WK)return;const m=WK.list.filter(id=>WK.ans[id]!==undefined&&WK.ans[id]!==byId[id].answer);if(!m.length)return;WK.look=true;mode='wk';list=m;pos=0;}
+  else if(k==='kcles'){const ts=kcTopics(a);if(!ts.length)return;mode='learn';LV={v:'topic',t:ts[0],checks:pickChecks(ts[0])};}
   renderAll();window.scrollTo(0,0);if(k==='chart'&&window.innerWidth<860&&!$('bench').hidden)$('bench').scrollIntoView({block:'start'});}
 $('learn').addEventListener('click',e=>{const t=e.target.closest('[data-go],[data-ans],[data-basic],[data-act]');if(!t)return;
   if(t.dataset.act){qaAct(t);return;}
   if(t.dataset.go){goLearn(t.dataset.go);return;}
-  if(t.dataset.ans){const [id,i]=t.dataset.ans.split(':'),q=byId[id];if(!q||S.study[id]!==undefined)return;S.study[id]=+i;stamp(id);sched(id,+i===q.answer);
+  if(t.dataset.ans){const [id,i]=t.dataset.ans.split(':'),q=byId[id];if(!q||S.study[id]!==undefined)return;S.study[id]=+i;stamp(id);sched(id,+i===q.answer);laSet(id,+i);
     if(LV.v==='topic'&&LES.topics[LV.t]?.lesson&&LV.checks.every(x=>S.study[x]!==undefined))S.lessons[LV.t]=Date.now();save();
     const y=window.scrollY;renderLearn();window.scrollTo(0,y);
     const fb=$('learn').querySelector(`[data-ans^="${CSS.escape(id)}:"]`)?.closest('.cq')?.querySelector('.fb');if(fb){fb.tabIndex=-1;sayV(fb.querySelector('.verdict'));focusQuiet(fb,!e.detail);}return;}
@@ -1915,7 +2119,8 @@ function progCount(d){d=d||{};const n=o=>o?Object.keys(o).length:0,t=(d.hist||[]
 // A side that changed something since B wins it; when both changed the same thing, the newer answer wins, flags and test scores are kept from both.
 function mergeProg(B,L,R){L=L||{};R=R||{};const out=Object.assign({},R,L);
   const pick={study:(id,l,r)=>((L.at||{})[id]||0)>=((R.at||{})[id]||0)?l:r,at:(id,l,r)=>Math.max(l,r),
-    review:(id,l,r)=>(l.last??0)>=(r.last??0)?l:r,lessons:(id,l,r)=>Math.max(l,r),flags:(id,l,r)=>l||r,grade:(id,l)=>l,scSent:(id,l,r)=>Math.min(l,r),scMiss:(id,l,r)=>l||r};
+    review:(id,l,r)=>(l.last??0)>=(r.last??0)?l:r,lessons:(id,l,r)=>Math.max(l,r),flags:(id,l,r)=>l||r,grade:(id,l)=>l,scSent:(id,l,r)=>Math.min(l,r),scMiss:(id,l,r)=>l||r,
+    la:(id,l,r)=>((Array.isArray(l)&&l[1])||0)>=((Array.isArray(r)&&r[1])||0)?l:r,tw:(id,l,r)=>((l&&l.n)||0)>=((r&&r.n)||0)?l:r};
   for(const k of Object.keys(pick)){const b=(B&&B[k])||{},l=L[k]||{},r=R[k]||{},o={};
     for(const id of new Set([...Object.keys(b),...Object.keys(l),...Object.keys(r)])){const lv=l[id],rv=r[id];let v;
       if(!B)v=lv===undefined?rv:rv===undefined?lv:pick[k](id,lv,rv);
@@ -1926,7 +2131,7 @@ function mergeProg(B,L,R){L=L||{};R=R||{};const out=Object.assign({},R,L);
   if(B&&jeq(lh,bh))out.hist=rh;else if(B&&jeq(rh,bh))out.hist=lh;
   else{const m=new Map();[...rh,...lh].forEach(h=>{if(!h)return;const k=h.end+':'+h.pct,o=m.get(k);m.set(k,o&&o.m&&!h.m?o:h);});/* the copy that kept its questions wins */out.hist=[...m.values()].sort((a,b)=>a.end-b.end).slice(-50);}
   if(L.newsSeen||R.newsSeen)out.newsSeen=[L.newsSeen,R.newsSeen].filter(x=>typeof x==='string').sort().pop();  // What's new seen on any device counts everywhere
-  for(const k of ['test','exam','spos','cls','track','sendScores']){const lv=L[k],rv=R[k];out[k]=!B?(lv==null?rv:lv):!jeq(lv,B[k])?lv:rv;if(out[k]===undefined)delete out[k];}
+  for(const k of ['test','exam','spos','cls','track','sendScores','twm']){const lv=L[k],rv=R[k];out[k]=!B?(lv==null?rv:lv):!jeq(lv,B[k])?lv:rv;if(out[k]===undefined)delete out[k];}
   return out;}
 
 // put progress from the account onto this device (hub keys and push stay as they are)
@@ -2228,7 +2433,7 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
    ['What is Balloon Written Prep?',`<p>A free study app for the FAA knowledge test (the “written”) for a balloon pilot certificate, Private or Commercial. The tabs at the top hold four parts:</p>
     <ul><li><b>Study</b>: every question, one at a time. Pick an answer and you see right away if it’s right, with an explanation and its FAA reference.</li>
     <li><b>Practice test</b>: a timed test the same size as the real one.</li>
-    <li><b>Learn</b>: a short lesson for each topic, a review list of questions you missed, and a study plan.</li>
+    <li><b>Learn</b>: a short lesson for each topic, your readiness score, a knowledge check of every area, drills of your weakest areas, radio practice (Talk to the tower), a review list of questions you missed, and a study plan.</li>
     <li><b>Reference</b>: pocket cards to read or print.</li></ul>
     <p>Density altitude questions have the chart right beside them, with tools to zoom, draw a line and read it.</p>`],
    ['Is it free?',`<p>Yes. No ads, no subscription, and you don’t need an account.</p>${TIP_URL?'<p>If it helps you, there’s a link at the bottom of the page to leave a tip. That’s completely optional.</p>':''}`],
@@ -2261,7 +2466,19 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
     <li>Tap <b>Finish test</b> when you’re done. You see your score by area, can review what you missed, and can build a study plan from it. Every finished test is added to <b>My past tests</b>.</li>
     <li>Short on time? Tap <b>Stop test</b> to be scored on the questions you answered. The ones you didn’t reach are <b>skipped, not missed</b>: they don’t lower your score and never show up as questions to go over. You can also quit without scoring, and that test isn’t kept.</li></ul>
     <p>Under <b>My past tests</b> you can open any test to review the questions you missed, and <b>Questions I keep missing</b> gathers the ones you miss again and again so you can practise them. Tests from before 26 October 2026 kept only their score.</p>
-    <button class="lnk" data-help-go="test">Go to Practice test</button>`]]],
+    <button class="lnk" data-help-go="test">Go to Practice test</button>`],
+   ['What does the readiness score mean?',`<p>It’s at the top of the Learn page: one number from 0 to 100 for how close you are to booking your test. It adds up three things you can see in the app:</p>
+    <ul><li><b>Practice tests</b> (50 points): your last three full-length practice tests on your track, with the newest counting most.</li>
+    <li><b>Topics you know</b> (30 points): how many topics are at Proficient or Mastered on your topic map.</li>
+    <li><b>Reviews kept up</b> (20 points): one point comes off for each missed question that’s due for review.</li></ul>
+    <p>It says <b>Ready to book</b> only at 80 or more, with at least 2 full-length practice tests, your last two at 80% or more, and every area at ${PASS}% or more on your last test. Until all of that is true, it stops at 79. A full-length test is one you finish with every question answered; a test you stop early doesn’t count.</p>
+    <p>Tap <b>How is this worked out?</b> to see your own numbers. It’s the app’s own guide, not an FAA prediction: the FAA pass mark is ${PASS}%, and asking for 80% leaves room for test-day nerves.</p>`],
+   ['What is the knowledge check?',`<p>A chart of every area on your test (8 for Private, 9 for Commercial), with a dashed line at ${PASS}%, and a list with your weakest area first. Each area’s percentage uses your latest answer to every test-style question you’ve tried there, from Study, Learn, drills and practice tests. Tap an area to see its topics, drill it, or open its lessons.</p>`],
+   ['How does “Drill my weakest areas” work?',`<p>It’s a short round of 10 or 20 test-style questions from the areas you score lowest in. You can add or remove areas before you start. Questions due for review come first, then ones you’ve missed before, then ones you haven’t seen.</p>
+    <p>You see the answer after each one. There’s no timer, and you can stop any time. Drill answers count just like Study: they update your topic levels, your review list and your readiness.</p>`],
+   ['How does “Talk to the tower” work? Does it use my microphone?',`<p>It’s radio practice for balloon pilots, on the Learn page: five made-up situations (a tower’s Class D airspace, launching inside one, a field with no tower, landing beside an airport, and surprise instructions). Hold the talk button and say your call, or type it. A practice controller answers with scripted replies, and each part of your call is checked against the AIM, with a link to the paragraph.</p>
+    <p>Speaking uses your browser’s own speech-to-text, and the browser asks for the microphone the first time. Some browsers do that on their maker’s servers: Chrome sends the recording to Google to turn it into words. The app keeps only the words, on your device, while you practise, and saves just which situations you’ve done. Typing works everywhere and sends nothing.</p>
+    <p>Never use these airports, call signs or frequencies on a real radio.</p>`]]],
   ['Your progress',[
    ['Where is my progress saved?',`<p>Your answers, flags, review schedule and test scores are saved <b>in this browser on this device</b>. If you sign in, they’re also saved to your account.</p>
     <p>Clearing your browser’s history and website data erases the copy on the device, so sign in, or export a copy now and then.</p><button class="lnk" data-info="save">How saving works</button>`],
@@ -2299,7 +2516,8 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
    ['I think a question is wrong. How do I tell you?',`<p>Under any answered question, lesson or reference card, tap <b>Something wrong with this …? Tell us</b>, pick what’s wrong, add a note if you like, and tap Send. Reports don’t carry your name. They go to the app’s author, not to your instructor, and every one gets read.</p>`]]],
   ['Privacy',[
    ['What do you keep about me?',`<p>Without an account, your studying stays on your device. Only what you choose to send leaves it: questions to your instructor, a practice-test score you send, and problem reports.</p>
-    <p>If you sign in, we keep your study progress and how you sign in, never your email address itself. There are no ads, trackers or analytics.</p><a class="lnk" href="privacy.html">Read the privacy page</a>`]]]];}
+    <p>If you sign in, we keep your study progress and how you sign in, never your email address itself. There are no ads, trackers or analytics.</p>
+    <p>If you speak your calls in Talk to the tower, your browser may send the recording to its own speech service to turn it into words (Chrome sends it to Google). Typing your calls avoids that.</p><a class="lnk" href="privacy.html">Read the privacy page</a>`]]]];}
 function renderHelp(){const el=$('help');if(el.dataset.n==='1')return;if(ALLQ.length)el.dataset.n='1';  // built once (after the bank loads), so open answers stay open while the app re-renders
   el.innerHTML=`<button class="back" data-help-back>${ICON.back}Back</button><div><div class="eyebrow">Balloon Written Prep</div><h2 class="lt big" id="hlpH" tabindex="-1">Help &amp; FAQ</h2><p class="mut" style="margin-top:6px">Short answers to common questions. Tap a question to open it.</p></div>
 ${helpQs().map(([g,qs])=>`<section class="hlpg"><h3>${g}</h3>${qs.map(([q,a])=>`<details><summary>${q}</summary><div class="hlpa">${a}</div></details>`).join('')}</section>`).join('')}`;}
@@ -2308,6 +2526,584 @@ document.addEventListener('click',e=>{const t=e.target.closest('[data-help]');if
 $('help').addEventListener('click',e=>{const t=e.target.closest('[data-help-back],[data-help-go]');if(!t)return;
   if(t.dataset.helpBack!==undefined){const st=history.state||{};if(st.prev!==undefined&&normH(st.prev)!=='#help')history.back();else $('mStudy').click();return;}  // opened straight from a link: Back goes to Study
   const g=t.dataset.helpGo;if(g==='trk')$('trkBtn').click();else if(g==='test')$('mTest').click();else if(g==='learn')goLearn('home');});
+// ---------- round 4 (Brian approved the board 2026-11-04, "looks great build it please": https://claude.ai/artifact/E9GH1qTHLvYKuqbdEtubjY) ----------
+// Readiness score, knowledge check, drill my weakest areas, talk to the tower. Inspired by the FlyCowboys app's "checkride readiness" and "Talk-to-Tower".
+Object.assign(ICON,{radio:sv('<rect x="7" y="7" width="10" height="15" rx="2"/><path d="M10 7V2"/><path d="M10 12h4M10 16h4"/>'),
+  target:sv('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>'),
+  mic:sv('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/>'),
+  spk:sv('<path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6"/>'),info:sv('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/>')});
+const andList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+
+// ---------- the latest answer to every question ----------
+// S.la[id] = [answer 0-2, ms]: the LATEST answer from any mode (Study, Learn check questions, review, both drills, practice tests). The knowledge check reads it.
+// Answers given before S.la existed fall back to the study answer (timed by S.at) or the last finished test, whichever is newer.
+function laSet(id,a,t){(S.la||(S.la={}))[id]=[a,t||Date.now()];}
+function latest(id){const x=S.la&&S.la[id];let b=Array.isArray(x)?{a:x[0],t:x[1]||0}:null;
+  if(S.study[id]!==undefined){const t=(S.at||{})[id]||0;if(!b||t>b.t)b={a:S.study[id],t};}
+  const T=S.test;if(T&&T.done&&T.answers&&T.answers[id]!==undefined){const t=T.end||0;if(!b||t>b.t)b={a:T.answers[id],t};}
+  return b;}
+
+// ---------- readiness: practice tests 50 + topics you know 30 + reviews kept up 20 ----------
+// Practice tests: the last three FULL-LENGTH tests on this track, newest counted three times, then twice, then once. Topics: the share of this track's
+// topics at Proficient or better, of 30. Reviews: 20 minus one for each review that is due (never below 0).
+// "Ready to book" needs 80+, at least 2 full tests, the last two both 80%+, and every area 70%+ on the last test; until then the score stops at 79.
+// It is the app's own guide, not an FAA prediction (the FAA pass mark is 70%, Airman Knowledge Testing Matrix).
+function rdyFull(e,t){if(!e||hTr(e)!==t||e.stop)return false;const of=e.of!=null?e.of:e.n,need=t===trk()?Math.min(TRACKS[t].n,tsN()):TRACKS[t].n;return of>=need&&e.n>=of;}
+const RDY_W=[3,2,1];
+function rdyTw(L){const w=RDY_W.slice(0,L.length);return L.reduce((s,e,i)=>s+e.pct*w[i],0)/w.reduce((a,b)=>a+b,0);}
+// skipEnd leaves one test out (the results page shows the score before and after that test)
+function rdy(skipEnd){const t=trk(),H=tHist().filter(e=>e.end!==skipEnd&&rdyFull(e,t)),last=H.slice(-3).reverse(),keys=Object.keys(LES.topics);
+  const prof=keys.filter(k=>level(k)>=2).length,due=dueIds().length;
+  const R={t,full:H.length,last,keys:keys.length,prof,due,pK:keys.length?Math.round(prof/keys.length*30):0,pR:Math.max(0,20-due),weak:[],gate:{}};
+  if(!H.length){R.state='none';return R;}
+  R.tw=rdyTw(last);R.pT=Math.round(R.tw/100*50);R.raw=R.pT+R.pK+R.pR;
+  R.two=H.slice(-2);R.twoOK=H.length>=2&&R.two.every(e=>e.pct>=80);
+  const lt=H[H.length-1];R.lt=lt;
+  R.weak=Object.entries(lt.ar||{}).filter(([k,x])=>Array.isArray(x)&&x[1]&&x[0]/x[1]<PASS/100).map(([k,x])=>({k,r:x[0],n:x[1],pct:Math.round(x[0]/x[1]*100)})).sort((a,b)=>a.pct-b.pct);
+  R.gate={full:H.length>=2,two:R.twoOK,areas:!R.weak.length};
+  R.ready=R.raw>=80&&R.gate.full&&R.gate.two&&R.gate.areas;R.shown=R.ready?R.raw:Math.min(R.raw,79);
+  R.state=R.ready?'ready':R.shown>=60?'close':'notyet';return R;}
+const RDY_LAB={none:'Not enough to go on yet',notyet:'Not yet',close:'Getting close',ready:'Ready to book'};
+// what holds a "Getting close" score back, in plain words
+function rdyWhy(R){const it=[];
+  if(R.weak.length>2)it.push(`<b>${R.weak.length} areas</b> under ${PASS}% on your last test`);else R.weak.forEach(a=>it.push(`<b>${esc(AREA[a.k]||a.k)}</b> (${a.pct}% on your last test)`));
+  if(R.due)it.push(`<b>${R.due} overdue review${R.due===1?'':'s'}</b>`);
+  if(!R.gate.full)it.push('only one full practice test so far');
+  else if(!R.gate.two)it.push(`your last two tests (${R.two.slice().reverse().map(e=>e.pct+'%').join(' and ')}) aren’t both 80% yet`);
+  if(!it.length&&R.raw<80)it.push(`<b>${R.keys-R.prof} topic${R.keys-R.prof===1?'':'s'}</b> still below Proficient`);
+  const open=R.tw>=80?'Your practice tests are strong.':R.tw>=PASS?'Your practice tests are passing.':`Your practice tests are under the ${PASS}% pass mark so far.`;
+  if(!it.length)return open;
+  return `${open} ${['One thing holds','Two things hold','Three things hold','Four things hold'][Math.min(it.length,4)-1]} it back: ${andList(it)}.`;}
+// the gauge: a half circle from 0 (left) to 100 (right), ticks at 60 and 80
+function rdyArc(v){const th=Math.PI*(1-Math.max(0,Math.min(100,v))/100),r=x=>Math.round(x*10)/10;return [r(130+96*Math.cos(th)),r(120-96*Math.sin(th))];}
+function rdyGauge(R,big){const v=R.shown,[x,y]=rdyArc(v),col=R.state==='ready'?'var(--good)':'var(--pa)',lab=RDY_LAB[R.state].toLowerCase(),sw=big?18:20;
+  const track=`<path d="M34 120 A96 96 0 0 1 226 120" fill="none" stroke="var(--chip)" stroke-width="${sw}" stroke-linecap="round"/>`;
+  const arc=v>0?`<path d="M34 120 A96 96 0 0 1 ${x} ${y}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round"/>`:'';
+  if(!big)return `<svg class="rdy-svg sm" viewBox="0 0 260 140" width="120" height="65" role="img" aria-label="Readiness ${v} of 100: ${lab}">${track}${arc}<text class="rdy-n" x="130" y="116" text-anchor="middle">${v}</text></svg>`;
+  const r1=n=>Math.round(n*10)/10,tk=[60,80].map(p=>{const th=Math.PI*(1-p/100),c=Math.cos(th),s=Math.sin(th),ox=r1(130+110*c),oy=r1(120-110*s);
+    return `<line x1="${r1(130+82*c)}" y1="${r1(120-82*s)}" x2="${ox}" y2="${oy}" stroke="var(--muted)" stroke-width="2"/><text x="${r1(ox+3)}" y="${r1(oy-4)}">${p}</text>`;}).join('');
+  return `<svg class="rdy-svg" viewBox="0 0 260 148" width="260" height="148" role="img" aria-label="Readiness ${v} of 100: ${lab}. Scale 0 to 100; 60 starts getting close, 80 is ready"><text x="34" y="146" text-anchor="middle">0</text><text x="226" y="146" text-anchor="middle">100</text>${track}${arc}${tk}<text class="rdy-n" x="130" y="106" text-anchor="middle">${v}</text><text class="rdy-of" x="130" y="128" text-anchor="middle">of 100</text></svg>`;}
+// the card at the top of Learn: four states (no full test yet · not yet 0-59 · getting close 60-79 · ready to book 80+ with every check met)
+function rdyCard(){const R=rdy(),T=TRK(),ey=`<div class="eyebrow">Ready to book the ${esc(T.name)} test?</div>`,how='<button class="linkb" data-go="rdy">How is this worked out?</button>';
+  if(R.state==='none'){const live=S.test&&!S.test.done;
+    return `<section class="card lc rdy-card" aria-label="Readiness">${ey}<h2 class="lt">Not enough to go on yet</h2><p>Finish one full practice test (${T.n} questions) and your readiness score appears here. It grows with every lesson and review after that.</p><button class="btn primary big" data-go="test">${live?'Resume your practice test':'Start a practice test'}</button>${how}</section>`;}
+  if(R.state==='ready')return `<section class="card lc rdy-card ok" aria-label="Readiness">${ey}<div class="rdy-row">${rdyGauge(R,false)}<div><b class="rdy-lab ready">${ICON.check}Ready to book</b><span>Last two tests ${R.two.slice().reverse().map(e=>e.pct+'%').join(' and ')}. Every area ${PASS}% or more.</span></div></div>
+    <div class="rdy-next"><b>Next</b><span>Talk to your instructor about your endorsement and a test date.</span><span>Until then, keep it warm: a 10-question drill every few days.</span></div><button class="btn big" data-go="wk:10">Drill 10 questions</button>${how}</section>`;
+  const txt=R.state==='notyet'?`Last test ${R.lt.pct}%. ${R.prof} of ${R.keys} topics at Proficient. Keep going: lessons first.`:rdyWhy(R);
+  return `<section class="card lc rdy-card" aria-label="Readiness">${ey}<div class="rdy-g">${rdyGauge(R,true)}<span class="rdy-lab ${R.state}">${RDY_LAB[R.state]}</span></div><p>${txt}</p><button class="btn primary big" data-go="wk">${ICON.target}Drill my weakest areas</button>${how}</section>`;}
+// one line on the practice-test results: the score before and after this test
+function rdyResLine(T,me){if(!T||!T.done||!me||hTr(T)!==trk())return '';
+  if(!rdyFull(me,trk()))return `<div class="rdy-res"><span>Readiness counts full-length tests only, so this one doesn’t move it.</span><button class="lnk" data-go="rdy">Why?</button></div>`;
+  const a=rdy(T.end),b=rdy();if(b.state==='none')return '';
+  return `<div class="rdy-res"><span>Readiness <b>${a.state==='none'?b.shown:a.shown+' → '+b.shown}</b> · ${RDY_LAB[b.state]}</span><button class="lnk" data-go="rdy">Why?</button></div>`;}
+// "How is this worked out?": the three parts with the student's own numbers, the three checks, and what moves it
+function rdyOpen(){const d=$('rdyD'),R=rdy(),T=TRK(),nm=esc(T.name),L=R.last,tw=R.tw!=null?Math.round(R.tw):null,per=R.keys?30/R.keys:0;
+  let h=`<i class="trkgrip" aria-hidden="true"></i><h2 id="rdyH" tabindex="-1">How your readiness is worked out</h2><p class="mut">Three things you can see in the app, added up to 100. Only test-style questions on the ${nm} test count.</p>`;
+  h+=R.state==='none'?`<div class="rdy-sum"><span class="rdy-lab notyet">Not enough to go on yet</span></div>`:`<div class="rdy-sum"><span class="rdy-big">${R.shown}</span><span class="mut">of 100 ·</span><span class="rdy-lab ${R.state}">${RDY_LAB[R.state]}</span></div>`;
+  const part=(t,p,of,txt)=>`<div class="rdy-part"><div class="rdy-ph"><b>${t}</b><span>${p===null?'–':p} / ${of}</span></div><div class="rdy-bar"><i style="width:${p===null?0:Math.round(p/of*100)}%"></i></div><p>${txt}</p></div>`;
+  const tTxt=!L.length?`No full-length ${nm} practice test yet. Finish one (${T.n} questions, every one answered) and this part fills in.`:
+    L.length===1?`Your one full-length ${nm} test so far: <b>${L[0].pct}%</b>. ${L[0].pct}% of 50 points is about ${R.pT}.`:
+    `Your last ${L.length===2?'two':'three'} ${nm} tests: <b>${L.map(e=>e.pct+'%').join(', ')}</b>. The newest counts most (${L.length===2?'three times, then twice':'three times, twice, once'}), which makes ${tw}%. ${tw}% of 50 points is about ${R.pT}.`;
+  h+=part('Practice tests',L.length?R.pT:null,50,tTxt);
+  h+=part('Topics you know',R.pK,30,`<b>${R.prof} of ${R.keys}</b> ${nm} topics are at Proficient or Mastered on your topic map. Each topic is worth ${Math.round(per)===1?'about 1 point':'about '+per.toFixed(1)+' points'}.`);
+  h+=part('Reviews kept up',R.pR,20,R.due?`<b>${R.due} missed question${R.due===1?' is':'s are'}</b> overdue for review. Each overdue one takes off 1 point.`:'No reviews are overdue. Each overdue one would take off 1 point.');
+  const ck=(ok,t)=>`<li>${ok?'<svg viewBox="0 0 24 24" class="ok" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Met"><path d="M5 12l5 5L20 7"/></svg>':'<svg viewBox="0 0 24 24" class="no" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" role="img" aria-label="Not met"><path d="M6 6l12 12M18 6L6 18"/></svg>'}<span>${t}</span></li>`;
+  const two=R.two?R.two.slice().reverse():[],wk=R.weak.slice(0,2).map(a=>`<b>${esc(AREA[a.k]||a.k)}: ${a.r} of ${a.n} (${a.pct}%)</b>`);
+  h+=`<h3>To show “Ready to book”</h3><p class="mut sm">You need 80 or more, and all three of these. Until then the score stops at 79.</p><ul class="rdy-ck">
+    ${ck(R.full>=2,`At least 2 full-length ${nm} practice tests <span class="mut">(you have ${R.full})</span>`)}
+    ${ck(!!R.twoOK,`Your last two tests both 80% or more${two.length===2?` <span class="mut">(${two.map(e=>e.pct+'%').join(', ')})</span>`:''}`)}
+    ${ck(R.state!=='none'&&!R.weak.length,`Every area ${PASS}% or more on your last test.${wk.length?' '+wk.join(', ')+(R.weak.length>2?` and ${R.weak.length-2} more`:''):''}`)}</ul>`;
+  let mv='';
+  if(R.due)mv+=`<div><span class="rdy-pt">+${Math.min(R.due,20)}</span><span>Clear the ${R.due} overdue review${R.due===1?'':'s'}</span><button class="btn" data-go="due">Review</button></div>`;
+  const near=Object.keys(LES.topics).filter(t=>level(t)<2).map(t=>{const s=topicStats(t);return {t,l:level(t),a:s.tried?s.right/s.tried:0,n:s.tried};}).sort((a,b)=>b.l-a.l||b.a-a.a||b.n-a.n).slice(0,2);
+  if(near.length)mv+=`<div><span class="rdy-pt">+${Math.max(1,Math.round(per))}</span><span>Each topic you bring to Proficient. Closest: ${near.map(x=>`<b>${esc(LES.topics[x.t].title)}</b>`).join(', ')}</span></div>`;
+  if(L.length){const hy=R.tw>=85?95:85,d2=Math.round(rdyTw([{pct:hy},...L.slice(0,2)])/100*50)-R.pT;
+    if(d2>0)mv+=`<div><span class="rdy-pt">+${d2}</span><span>A new full test at ${hy}%.${L.length===3?` Your oldest of the three (${L[2].pct}%) drops out.`:''}</span></div>`;}
+  else mv+=`<div><span class="rdy-pt">+</span><span>Finish a full-length ${nm} practice test (${T.n} questions). That starts the practice-test part.</span><button class="btn" data-go="test">Start</button></div>`;
+  mv+=`<div><span class="rdy-pt dn">−</span><span>It goes down when reviews go overdue, a test comes in below your average, or you miss a topic’s questions again.</span></div>`;
+  h+=`<h3>What moves it</h3><div class="rdy-mv">${mv}</div><p class="mut sm">This is the app’s own guide, not an FAA prediction. The FAA pass mark is ${PASS}% (Airman Knowledge Testing Matrix). Asking for 80% leaves room for test-day nerves and questions you haven’t seen.</p><button class="btn big" data-close>Close</button>`;
+  d.innerHTML=h;if(!d.open)d.showModal();d.scrollTop=0;$('rdyH').focus({preventScroll:true});}
+
+// ---------- knowledge check: every area of this track (8 Private, 9 Commercial with Teaching), from the latest answer to each test-style question ----------
+const KC_MID={REG:'Regulations',AIR:'Airspace & navigation',WXS:'Weather services',WXT:'Weather theory',THY:'Balloon theory',OPS:'Operations',ADM:'Decision making',DAC:'Density altitude chart',FOI:'Teaching'};
+const kcKeys=()=>AREAS.map(([k])=>k).filter(k=>TRK().bp[k]!==undefined);
+function kcStats(){const ks=kcKeys(),o={};ks.forEach(k=>o[k]={k,n:0,r:0,pct:null});
+  BANK.forEach(q=>{const a=o[q.area];if(!a||kindOf(q.id)!=='test')return;const L2=latest(q.id);if(!L2)return;a.n++;if(L2.a===q.answer)a.r++;});
+  return ks.map(k=>{const a=o[k];if(a.n)a.pct=Math.round(a.r/a.n*100);return a;});}
+const kcWeak=rows=>rows.reduce((w,a)=>a.n&&(!w||a.pct<=w.pct)?a:w,null);  // on a tie, the later area, so strongest and weakest differ
+const kcStrong=rows=>rows.reduce((w,a)=>a.n&&(!w||a.pct>w.pct)?a:w,null);
+// S.kcs = [{d: day, t: track, p: {AREA: %}}]: the first knowledge check drawn each day keeps a snapshot, so the list can show the change "since" about a week ago.
+// Per track it keeps the last 15 days plus the newest older one. The baseline is the newest snapshot at least 7 days old, else the oldest from before today.
+function kcBase(rows){const d=dayNum(),t=trk();let L2=Array.isArray(S.kcs)?S.kcs.filter(x=>x&&isFinite(x.d)&&x.p&&typeof x.p==='object'):[];
+  if(rows.some(a=>a.n)&&!L2.some(x=>x.d===d&&x.t===t)){const p={};rows.forEach(a=>{if(a.n)p[a.k]=a.pct;});L2.push({d,t,p});
+    const keep=[];['P','C'].forEach(tr=>{const M=L2.filter(x=>x.t===tr).sort((a,b)=>a.d-b.d),old=M.filter(x=>x.d<d-14);if(old.length)keep.push(old[old.length-1]);keep.push(...M.filter(x=>x.d>=d-14));});
+    S.kcs=keep;save();}
+  const M=(S.kcs||[]).filter(x=>x&&x.t===t&&x.d<d).sort((a,b)=>a.d-b.d),wk=M.filter(x=>x.d<=d-7);
+  return wk.length?wk[wk.length-1]:M[0]||null;}
+const kcDay=d=>new Date(d*864e5+new Date().getTimezoneOffset()*6e4+432e5).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+function kcLab(k,n){return k==='WXS'?['Weather','services']:k==='WXT'?['Weather','theory']:k==='THY'?(n>8?['Balloon','theory']:['Balloon theory']):[{REG:'Regulations',AIR:'Airspace',OPS:'Operations',ADM:'Decisions',DAC:'DA chart',FOI:'Teaching'}[k]||k];}
+// the radar: one series (you now), a dashed 70% ring, axes clockwise from the top in the AREAS order. Hollow points = under 10 answers. o.hl = the tapped area.
+function kcRadar(rows,o){o=o||{};const n=rows.length,cx=180,cy=165,R=100,an=i=>-Math.PI/2+i*2*Math.PI/n,P=(i,r)=>[cx+r*Math.cos(an(i)),cy+r*Math.sin(an(i))],f=v=>Math.round(v*10)/10;
+  const poly=g=>rows.map((a,i)=>P(i,g(a)).map(f).join(',')).join(' '),w=kcWeak(rows),hl=o.hl||(w?w.k:null);
+  let s='';
+  if(!o.mini)s+=`<g stroke="var(--line)" stroke-width="1">${rows.map((a,i)=>{const [x,y]=P(i,R);return `<line x1="${cx}" y1="${cy}" x2="${f(x)}" y2="${f(y)}"/>`;}).join('')}</g><polygon points="${poly(()=>50)}" fill="none" stroke="var(--line)" stroke-width="1"/>`;
+  s+=`<polygon points="${poly(()=>R)}" fill="none" stroke="${o.mini?'var(--line)':'var(--kc-rim)'}" stroke-width="1.5"/><polygon points="${poly(()=>70)}" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="${o.mini?'4 4':'5 4'}"/>`;
+  if(rows.some(a=>a.n))s+=`<polygon points="${poly(a=>a.pct||0)}" fill="var(--pa)" fill-opacity="${o.mini?.18:.16}" stroke="var(--pa)" stroke-width="3" stroke-linejoin="round"/>`;
+  if(!o.mini)rows.forEach((a,i)=>{if(a.k===hl)return;const [x,y]=P(i,a.pct||0);s+=a.n>=10?`<circle cx="${f(x)}" cy="${f(y)}" r="5" fill="var(--pa)" stroke="var(--surface)" stroke-width="2"/>`:`<circle cx="${f(x)}" cy="${f(y)}" r="5" fill="var(--surface)" stroke="var(--pa)" stroke-width="2.5"/>`;});
+  if(hl){const i=rows.findIndex(a=>a.k===hl),a=rows[i];if(a){const [x,y]=P(i,a.pct||0);s+=o.hl?`<circle cx="${f(x)}" cy="${f(y)}" r="8" fill="var(--hl)" stroke="var(--ink)" stroke-width="2"/>`:`<circle cx="${f(x)}" cy="${f(y)}" r="7" fill="var(--hl)" stroke="var(--surface)" stroke-width="2"/>`;}}
+  if(!o.mini){rows.forEach((a,i)=>{const [x,y]=P(i,R+12),sn=Math.sin(an(i)),L2=kcLab(a.k,n),anc=x>cx+8?'start':x<cx-8?'end':'middle';
+      let y0=y+5+sn*6;if(L2.length>1)y0-=sn<=-.5?16:sn<.5?8:0;
+      const tw=Math.max(...L2.map(t=>t.length))*7.6,hw=Math.max(56,tw+14),hh=Math.max(54,16*L2.length+16),hx=anc==='start'?x-5:anc==='end'?x-hw+5:x-hw/2,hy=y0-15+(16*L2.length-hh)/2;
+      s+=`<g class="kc-ax" data-go="kc:${a.k}" role="button" tabindex="0" aria-label="${esc(AREA[a.k])}: ${a.n?a.pct+'% right':'not tried yet'}. Show its topics"><rect class="kc-hit" x="${f(hx)}" y="${f(hy)}" width="${f(hw)}" height="${hh}" rx="8"/>${L2.map((t,j)=>`<text x="${f(x)}" y="${f(y0+j*16)}" text-anchor="${anc}"${a.k===hl&&(o.hl||a.pct<PASS)?' class="kc-lw"':''}>${esc(t)}</text>`).join('')}</g>`;});
+    {const [lx,ly]=P(.5,70);s+=`<text class="kc-70" x="${f(lx+4)}" y="${f(ly-4)}">70%</text>`;}}  // on the dashed ring, between the first two axes, clear of the points
+  return o.mini?`<svg class="kc-svg" viewBox="70 55 220 220" role="img" aria-label="Small radar chart of your ${n} areas">${s}</svg>`:`<svg class="kc-svg" viewBox="0 30 360 ${n>8?272:270}" role="group" aria-label="Radar chart of ${n} areas. The list below gives every value. Tap an area for its topics.">${s}</svg>`;}
+// the card on Learn home
+function kcCard(){const rows=kcStats(),n=rows.length,w=kcWeak(rows),s=kcStrong(rows),one=rows.filter(a=>a.n).length===1;
+  const nm=a=>`<b class="${a.pct<PASS?'kc-w':''}">${esc(KC_MID[a.k])}</b> ${a.pct}%`;
+  const body=w?`<div class="kc-mini">${kcRadar(rows,{mini:true})}<div class="kc-sw">${one?`<span><span class="mut">So far</span><br>${nm(w)}</span>`:`<span><span class="mut">Strongest</span><br><b>${esc(KC_MID[s.k])}</b> ${s.pct}%</span><span><span class="mut">Weakest</span><br>${nm(w)}</span>`}</div></div>`:
+    `<p class="mut">Answer questions in Study, Learn or a practice test, and your strong and weak areas show up here.</p>`;
+  return `<section class="card lc" aria-label="Knowledge check"><div class="eyebrow">Knowledge check</div>${body}<button class="linkb kc-all" data-go="check">See all ${n} areas</button></section>`;}
+function kcRow(a,base){const w=a.n&&a.pct<PASS,few=a.n>0&&a.n<10;let d='';
+  if(base&&a.n){const b=base.p[a.k];d=b===undefined?'<span class="kc-d nw">new</span>':a.pct>b?`<span class="kc-d up">+${a.pct-b}</span>`:a.pct<b?`<span class="kc-d dn">−${b-a.pct}</span>`:'<span class="kc-d eq">=</span>';}
+  return `<button class="kc-row" data-go="kc:${a.k}" aria-label="${esc(AREA[a.k])}: ${a.n?`${a.pct}% right, ${a.n} answered`:'not tried yet'}. Show its topics"><span class="kc-nm${w?' w':''}">${esc(AREA[a.k])}</span><span class="kc-pc">${a.n?a.pct+'%':'–'} ${d}</span><span class="kc-bar"><i class="${w?'w':''}${few?' few':''}" style="width:${a.n?a.pct:0}%"></i><s></s></span><span class="kc-ct">${a.n?`${a.n} answered${few?' · few':''}`:'Not tried yet'}</span></button>`;}
+// #learn/check
+function vCheck(){const rows=kcStats(),n=rows.length,w=kcWeak(rows),T=TRK(),base=kcBase(rows);
+  const title=!w?'Answer a few questions to see your strengths':w.pct<PASS?`${KC_MID[w.k]} is your weak spot`:`Every area you’ve tried is at ${PASS}% or more`;
+  let h=`<button class="back" data-go="home">${ICON.back}Learn</button><div><div class="eyebrow">Knowledge check · ${esc(T.name)} test, ${n} areas</div><h2 class="lt big">${esc(title)}</h2>${n>8?'<p class="mut sm" style="margin-top:4px">The Commercial test adds a ninth area, Teaching &amp; the learning process. It isn’t shown on Private.</p>':''}</div>`;
+  h+=`<section class="card kc-chart">${kcRadar(rows)}<div class="kc-leg"><span><svg width="22" height="10" aria-hidden="true"><line x1="0" y1="5" x2="22" y2="5" stroke="var(--pa)" stroke-width="3"/></svg>You now</span><span><svg width="22" height="10" aria-hidden="true"><line x1="0" y1="5" x2="22" y2="5" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/></svg>${PASS}% pass mark</span><span><svg width="12" height="12" aria-hidden="true"><circle cx="6" cy="6" r="4.5" fill="var(--surface)" stroke="var(--pa)" stroke-width="2"/></svg>Under 10 answers</span></div></section>`;
+  const R2=rows.slice().sort((a,b)=>(a.n?0:1)-(b.n?0:1)||(a.pct||0)-(b.pct||0));
+  h+=`<section class="card kc-list" aria-label="Every area, weakest first"><div class="kc-lh"><span>Weakest first</span><span>${base?'since '+esc(kcDay(base.d)):''}</span></div>${R2.map(a=>kcRow(a,base)).join('')}</section>`;
+  h+=`<button class="btn primary big" data-go="wk">${ICON.target}Drill my weakest areas</button><p class="mut sm">How it’s measured: your latest answer to each test-style question you’ve tried in that area, from Study, Learn, drills and practice tests. Tap an area for its topics.</p>`;
+  return h;}
+// the topics that hold an area's questions, least known first
+function kcTopics(k){return Object.keys(LES.topics).filter(t=>(TQ[t]||[]).some(id=>byId[id]&&byId[id].area===k)).sort((x,y)=>level(x)-level(y));}
+let KCO={k:null,all:false};
+function kcOpen(k,all){if(!AREA[k])return;KCO={k,all:!!all};const d=$('kcD'),a=kcStats().find(x=>x.k===k)||{n:0,pct:null},ts=kcTopics(k),show=all?ts:ts.slice(0,3),bp=TRK().bp[k]||0,lw=a.n&&a.pct<PASS,more=ts.length-show.length;
+  d.innerHTML=`<i class="trkgrip" aria-hidden="true"></i><div class="eyebrow">You tapped an area</div><h2 id="kcH" tabindex="-1">${esc(AREA[k])}</h2>
+    <div class="kc-st"><div><b class="${lw?'w':''}">${a.n?a.pct+'%':'–'}</b>right</div><div><b>${a.n}</b>answered</div><div><b>~${bp}</b>on the test</div></div>
+    ${ts.length?`<div class="kc-tl">${show.map(t=>{const l=level(t);return `<button class="kc-tr" data-go="topic:${t}">${pips(l)}<span>${esc(LES.topics[t].title)}</span><span class="kc-lv">${LEVELS[l]}</span></button>`;}).join('')}${more?`<button class="kc-tr more" data-kc="all">+ ${more} more topic${more===1?'':'s'}</button>`:''}</div>`:''}
+    <button class="btn primary big" data-go="wkarea:${k}">Drill this area · 10 questions</button>${ts.length?`<button class="btn big" data-go="kcles:${k}">Open its lessons</button>`:''}
+    <p class="mut sm">“About ${bp} on the test” is the app’s own estimate; the FAA publishes no per-area mix.</p>`;
+  if(!d.open)d.showModal();if(!all){d.scrollTop=0;$('kcH').focus({preventScroll:true});}}
+
+// ---------- drill my weakest areas (mode 'wk') ----------
+// A round of 10 or 20 test-style questions from the chosen areas: due reviews first, then ones missed before (latest answer wrong), then never seen,
+// then the rest, longest ago first. Answers count like Study (answer() writes S.study and the review ladder). No timer, streak or points.
+// WK lives in memory only: {areas, n, ask, lab ('weak' or an area), list, why{id:'due'|'miss'|''}, ans{}, lv{topic: level at start}, r0 (readiness at start), look, done, pos}
+let WK=null,WKS=null;
+function wkWeakest(){return kcStats().slice().sort((a,b)=>(a.n?a.pct:-1)-(b.n?b.pct:-1)).slice(0,3).map(a=>a.k);}
+function wkOpen(o){o=o||{};const keys=kcKeys(),pre=(o.areas||[]).filter(k=>keys.includes(k)),top=pre.length?pre:wkWeakest();
+  WKS={sel:new Set(top),n:o.n===20?20:10,more:false,top};wkPaintD();const d=$('wkD');if(!d.open)d.showModal();d.scrollTop=0;$('wkH').focus({preventScroll:true});}
+function wkPaintD(){const d=$('wkD'),by=Object.fromEntries(kcStats().map(a=>[a.k,a])),day=dayNum(),keys=kcKeys(),T=TRK();
+  const due=BANK.filter(q=>WKS.sel.has(q.area)&&kindOf(q.id)==='test'&&S.review[q.id]&&S.review[q.id].due<=day).length;
+  const shown=WKS.more?[...WKS.top,...keys.filter(k=>!WKS.top.includes(k))]:[...WKS.top,...keys.filter(k=>WKS.sel.has(k)&&!WKS.top.includes(k))];
+  const chip=k=>{const a=by[k];return `<button class="wk-chip" data-wk="t:${k}" aria-pressed="${WKS.sel.has(k)}">${esc(AREA[k])} <span>${a&&a.n?a.pct+'%':'new'}</span></button>`;};
+  d.innerHTML=`<i class="trkgrip" aria-hidden="true"></i><h2 id="wkH" tabindex="-1">Drill my weakest areas</h2><p class="mut">A quick round from the areas you score lowest in. You see the answer after each one. No timer.</p>
+    <div class="wk-g"><b class="wk-h">From these areas</b><div class="wk-chips" role="group" aria-label="Areas to drill">${shown.map(chip).join('')}${WKS.more?'':'<button class="wk-chip add" data-wk="more">+ Another area</button>'}</div></div>
+    <div class="wk-g"><b class="wk-h">How many?</b><div class="wk-n" role="group" aria-label="How many questions">${[10,20].map(n=>`<button class="mode" data-wk="n:${n}" aria-pressed="${WKS.n===n}">${n} questions</button>`).join('')}</div></div>
+    <div class="wk-box"><b>What comes first</b><ol><li>${due?`<b>${due} due for review</b> in these areas`:'Any due for review in these areas <span class="mut">(none today)</span>'}</li><li>Questions you’ve missed before</li><li>Ones you haven’t seen yet</li></ol><span class="mut sm">Test-style questions from the ${esc(T.name)} test only. Stop any time: what you answered still counts.</span></div>
+    <button class="btn primary big" data-wk="go"${WKS.sel.size?'':' disabled'}>${WKS.sel.size?`Start ${WKS.n} questions`:'Pick at least one area'}</button><button class="linkb" data-wk="close">Not now</button>`;}
+function wkAct(a){const d=$('wkD');
+  if(a==='close'){d.close();return;}
+  if(a==='go'){const s=kcKeys().filter(k=>WKS.sel.has(k));if(!s.length)return;d.close();wkStart(s,WKS.n,s.length===1?s[0]:'weak');return;}
+  let f=a;if(a==='more'){WKS.more=true;f='t:'+(kcKeys().find(k=>!WKS.top.includes(k))||'');}
+  else if(a.startsWith('t:')){const k=a.slice(2);if(WKS.sel.has(k))WKS.sel.delete(k);else WKS.sel.add(k);}
+  else if(a.startsWith('n:'))WKS.n=+a.slice(2)===20?20:10;
+  const y=d.scrollTop;wkPaintD();d.scrollTop=y;const b=d.querySelector(`[data-wk="${f}"]`);if(b)b.focus({preventScroll:true});}
+function wkStart(areas,n,lab){const day=dayNum(),B={due:[],miss:[],fresh:[],rest:[]};
+  BANK.forEach(q=>{if(!areas.includes(q.area)||kindOf(q.id)!=='test')return;const r=S.review[q.id],L2=latest(q.id);
+    if(r&&r.due<=day)B.due.push(q.id);else if(L2&&L2.a!==q.answer)B.miss.push(q.id);else if(!L2)B.fresh.push(q.id);else B.rest.push([q.id,L2.t]);});
+  B.rest.sort((a,b)=>a[1]-b[1]);
+  const ids=[...shuffle(B.due),...shuffle(B.miss),...shuffle(B.fresh),...B.rest.map(x=>x[0])].slice(0,n);if(!ids.length)return;
+  const why={},lv={};ids.forEach(id=>{why[id]=B.due.includes(id)?'due':B.miss.includes(id)?'miss':'';const t=MAP[id];if(t&&LES.topics[t]&&lv[t]===undefined)lv[t]=level(t);});
+  const r0=rdy();WK={areas:areas.slice(),n:ids.length,ask:n,lab,list:ids,why,ans:{},lv,r0:r0.state==='none'?null:r0.shown,look:false,done:false,pos:0};
+  mode='wk';list=ids.slice();pos=0;renderAll();window.scrollTo(0,0);}
+// the bar above the question: Stop · Drill · 4 of 10 · 3 right, and one segment per question (green right, amber missed, grey to come)
+function wkPaint(){if(!WK)return;const n=list.length,pr=$('wkProg');let r=0;
+  pr.style.setProperty('--n',n);pr.innerHTML=list.map((id,i)=>{const a=WK.ans[id],c=a===undefined?'':a===byId[id].answer?'ok':'no';if(c==='ok')r++;return `<i class="${c}${i===pos?' cur':''}"></i>`;}).join('');
+  pr.setAttribute('aria-valuemax',n);pr.setAttribute('aria-valuenow',pos+1);pr.setAttribute('aria-label',`Question ${pos+1} of ${n}`);
+  $('wkPos').textContent=`${WK.look?'Going over':'Drill'} · ${pos+1} of ${n}`;$('wkRight').textContent=WK.look?'':`${r} right`;$('wkStop').lastChild.textContent=WK.look?'Done':'Stop';}
+function wkVerdict(q,p){if(p===undefined)return `The answer is ${L[q.answer]}.`;
+  if(WK.look)return p===q.answer?'You got this one right.':`You picked ${L[p]}. The answer is ${L[q.answer]}.`;
+  if(p!==q.answer)return `Not this time. The answer is ${L[q.answer]}. It comes back tomorrow.`;
+  const r=S.review[q.id],n=r?r.due-dayNum():null;
+  if(!r)return WK.why[q.id]==='due'?'Right. That clears it from your review list.':'Right.';
+  return n<=0?'Right. It stays on today’s review list.':n===1?'Right. It comes back tomorrow to make sure it sticks.':`Right. It comes back in ${n} days to make sure it sticks.`;}
+function wkNext(){if(!WK)return;if(pos>=list.length-1){wkFinish();return;}go(pos+1);WK.pos=pos;}
+// the summary replaces the drill in history (Back from it goes to where the drill started); going over the missed ones steps back to it
+function wkFinish(){if(!WK)return;const look=WK.look;WK.look=false;WK.done=true;mode='learn';LV={v:'wkdone'};
+  if(look){viaBack=true;renderAll();}else{routing=true;renderAll();routing=false;}window.scrollTo(0,0);}
+$('wkStop').onclick=()=>{if(!WK)return;if(WK.look||Object.keys(WK.ans).length)wkFinish();else{WK=null;goLearn('home');}};
+function vWkDone(){const W=WK,ids=W.list,ans=ids.filter(id=>W.ans[id]!==undefined),ok=ans.filter(id=>W.ans[id]===byId[id].answer),miss=ans.filter(id=>W.ans[id]!==byId[id].answer);
+  const lab=W.lab==='weak'?'Your weakest areas':esc(AREA[W.lab]||'Drill'),by={};
+  ans.forEach(id=>{const k=byId[id].area,x=by[k]=by[k]||[0,0];x[1]++;if(W.ans[id]===byId[id].answer)x[0]++;});
+  const r1=rdy(),ups=Object.keys(W.lv).filter(t=>LES.topics[t]&&level(t)>W.lv[t]&&level(t)>=2).map(t=>`${esc(LES.topics[t].title)} reached ${LEVELS[level(t)]}`);
+  const rd=r1.state==='none'?'':W.r0===null?`Readiness <b>${r1.shown}</b>.`:W.r0===r1.shown?`Readiness stays at <b>${r1.shown}</b>.`:`Readiness <b>${W.r0} → ${r1.shown}</b>.`;
+  const up=ups.length?(rd?' ':'')+andList(ups)+'.':'';
+  let h=`<div class="wk-dh">Drill · done</div><section class="card lc"><div class="eyebrow">${lab} · ${W.n} question${W.n===1?'':'s'}</div><div class="wk-sc"><b>${ok.length}</b><span>of ${ans.length} right</span></div>${ans.length<ids.length?`<p class="mut sm">Stopped after ${ans.length} of ${ids.length}. What you answered still counts.</p>`:''}
+    <div class="wk-prog" style="--n:${ids.length}" role="img" aria-label="${ids.map(id=>W.ans[id]===undefined?'not answered':W.ans[id]===byId[id].answer?'right':'missed').join(', ')}">${ids.map(id=>`<i class="${W.ans[id]===undefined?'':W.ans[id]===byId[id].answer?'ok':'no'}"></i>`).join('')}</div>
+    ${ans.length?`<div class="wk-ar">${AREAS.filter(([k])=>by[k]).map(([k,nm])=>`<div><span>${esc(nm)}</span><span>${by[k][0]} of ${by[k][1]}</span></div>`).join('')}</div>`:''}${rd||up?`<div class="wk-rd">${rd}${up}</div>`:''}</section>`;
+  h+=miss.length?`<section class="card lc"><h2 class="lt">${miss.length} to try again</h2><p class="mut sm">They’re on your review list and come back tomorrow.</p>${miss.map(id=>{const q=byId[id];return `<button class="wk-mq" data-go="q:${id}"><span>${esc(id)} · ${esc(AREA[q.area]||q.area)}</span><span>${esc(q.stem)}</span></button>`;}).join('')}</section>`:
+    ans.length?`<section class="card lc"><h2 class="lt">Nothing to try again</h2><p class="mut sm">All ${ans.length} right.</p></section>`:'';
+  h+=`<button class="btn primary big" data-go="wkagain">Another ${W.ask}</button>${miss.length?`<button class="btn big" data-go="wklook">Go over the ${miss.length} I missed</button>`:''}<button class="linkb" data-go="home">Back to Learn</button>`;
+  return h;}
+// the three sheets: a backdrop tap or Close shuts them; their links go through goLearn
+['rdyD','kcD','wkD'].forEach(id=>{const d=$(id);d.addEventListener('click',e=>{if(e.target===d){d.close();return;}const t=e.target.closest('[data-go],[data-close],[data-kc],[data-wk]');if(!t||t.disabled)return;
+  if(t.dataset.close!==undefined){d.close();return;}
+  if(t.dataset.kc==='all'){kcOpen(KCO.k,true);return;}
+  if(t.dataset.wk){wkAct(t.dataset.wk);return;}
+  d.close();goLearn(t.dataset.go);});});
+
+// ---------- talk to the tower ----------
+// Radio-call practice for balloon pilots: five made-up situations, a SCRIPTED practice controller, and rule-based checks of the student's call against the AIM.
+// The student holds a push-to-talk button (the browser's own speech-to-text) or types; typing is always offered.
+// Privacy: some browsers send the recording to their own speech service (Chrome does: MDN, Web Speech API, "Speech recognition" —
+// https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API/Using_the_Web_Speech_API). The app keeps only the words, in memory, and saves only S.tw counts.
+// Phraseology checked on faa.gov 2026-11-04 (board, green note): AIM 4-2-2/3/4/7/8/9, 3-2-5, 4-1-9, 4-4-1, 4-4-7; P/CG ROGER, WILCO, UNABLE, STAND BY,
+// SAY ALTITUDE, SAY AGAIN, EXPEDITE; 14 CFR 91.123(b), 91.125, 91.129(c); BFH FAA-H-8083-11B p. 5-4.
+const AIMU='https://www.faa.gov/air_traffic/publications/atpubs/aim_html/',PCGU='https://www.faa.gov/air_traffic/publications/atpubs/pcg_html/glossary-';
+const TWC={'4-2-2':['AIM 4-2-2',AIMU+'chap4_section_2.html#4-2-2'],'4-2-3':['AIM 4-2-3',AIMU+'chap4_section_2.html#4-2-3'],'4-2-4':['AIM 4-2-4',AIMU+'chap4_section_2.html#4-2-4'],
+  '4-2-7':['TBL 4-2-7',AIMU+'chap4_section_2.html#4-2-7'],'4-2-8':['AIM 4-2-8',AIMU+'chap4_section_2.html#4-2-8'],'4-2-9':['AIM 4-2-9',AIMU+'chap4_section_2.html#4-2-9'],
+  '3-2-5':['AIM 3-2-5',AIMU+'chap3_section_2.html#3-2-5'],'4-1-9':['AIM 4-1-9',AIMU+'chap4_section_1.html#4-1-9'],'4-4-1':['AIM 4-4-1',AIMU+'chap4_section_4.html#4-4-1'],'4-4-7':['AIM 4-4-7',AIMU+'chap4_section_4.html#4-4-7'],
+  ROGER:['P/CG ROGER',PCGU+'r.html#ROGER'],WILCO:['P/CG WILCO',PCGU+'w.html#WILCO'],UNABLE:['P/CG UNABLE',PCGU+'u.html#UNABLE'],STANDBY:['P/CG STAND BY',PCGU+'s.html#STAND_BY'],
+  SAYALT:['P/CG SAY ALTITUDE',PCGU+'s.html#SAY_ALTITUDE'],SAYAGAIN:['P/CG SAY AGAIN',PCGU+'s.html#SAY_AGAIN'],EXPEDITE:['P/CG EXPEDITE',PCGU+'e.html#EXPEDITE'],
+  '91.123':['14 CFR 91.123(b)','https://www.ecfr.gov/current/title-14/section-91.123#p-91.123(b)'],'91.125':['14 CFR 91.125','https://www.ecfr.gov/current/title-14/section-91.125'],
+  '91.129':['14 CFR 91.129(c)','https://www.ecfr.gov/current/title-14/section-91.129#p-91.129(c)'],
+  BFH5:['BFH ch. 5','https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/Balloon_Flying_Handbook_FAA-H-8083-11B/bfh_chapter_5.pdf']};
+// a key, or [key, label] to name it differently
+const twCite=(...ks)=>ks.map(k=>{const c=Array.isArray(k)?[k[1],(TWC[k[0]]||[])[1]]:TWC[k];return c&&c[1]?`<a href="${c[1]}" target="_blank" rel="noopener">${c[0]}</a>`:'';}).filter(Boolean).join(' · ');
+const SRC=window.SpeechRecognition||window.webkitSpeechRecognition||null;
+const twMode=()=>S.twm==='type'||!SRC?'type':'speak';
+
+// ---- reading a call: words, a call-sign symbol stream, altitudes ----
+const TW_NUM={zero:'0',one:'1',two:'2',too:'2',three:'3',tree:'3',four:'4',five:'5',fife:'5',six:'6',seven:'7',eight:'8',nine:'9',niner:'9'};
+const TW_LET={alfa:'a',alpha:'a',bravo:'b',charlie:'c',delta:'d',echo:'e',foxtrot:'f',golf:'g',hotel:'h',india:'i',juliett:'j',juliet:'j',kilo:'k',lima:'l',mike:'m',november:'n',oscar:'o',papa:'p',quebec:'q',romeo:'r',sierra:'s',tango:'t',uniform:'u',victor:'v',whiskey:'w',whisky:'w',xray:'x',yankee:'y',zulu:'z'};
+const TW_TYPE=new Set(['balloon','cameron','lindstrand','kubicek','ultramagic','aerostar','firefly','head','thunder','colt']);
+const TW_U={one:1,two:2,three:3,tree:3,four:4,five:5,fife:5,six:6,seven:7,eight:8,nine:9,niner:9},TW_TEEN={ten:10,eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,seventeen:17,eighteen:18,nineteen:19},
+  TW_TENS={twenty:20,thirty:30,forty:40,fifty:50,sixty:60,seventy:70,eighty:80,ninety:90};
+// altitudes in a call: s = 'aim' ("two thousand five hundred", AIM 4-2-9), 'hund' ("twenty-five hundred"), 'dig' (digits, as speech-to-text writes them), 'dw' (digit by digit)
+function twAlts(w){const out=[],du=x=>x==='zero'?0:TW_U[x];
+  for(let i=0;i<w.length;i++){let j=i;const dg=[];while(j<w.length&&du(w[j])!==undefined){dg.push(du(w[j]));j++;}
+    if(dg.length&&w[j]==='thousand'){let v=+dg.join('')*1000;j++;if(TW_U[w[j]]!==undefined&&w[j+1]==='hundred'){v+=TW_U[w[j]]*100;j+=2;if(TW_TENS[w[j]]!==undefined){v+=TW_TENS[w[j]];j++;if(TW_U[w[j]]!==undefined){v+=TW_U[w[j]];j++;}}else if(TW_TEEN[w[j]]!==undefined){v+=TW_TEEN[w[j]];j++;}}
+      out.push({v,s:'aim'});i=j-1;continue;}
+    if(dg.length===1&&w[j]==='hundred'){out.push({v:dg[0]*100,s:'aim'});i=j;continue;}
+    if(dg.length>=3){const v=+dg.join('');if(v>=300&&v<=18000)out.push({v,s:'dw'});i=j-1;continue;}
+    let n=null,k=i;if(TW_TEEN[w[k]]!==undefined){n=TW_TEEN[w[k]];k++;}else if(TW_TENS[w[k]]!==undefined){n=TW_TENS[w[k]];k++;if(TW_U[w[k]]!==undefined){n+=TW_U[w[k]];k++;}}
+    if(n!==null&&w[k]==='hundred'){out.push({v:n*100,s:'hund'});i=k;continue;}
+    const m=/^(\d{3,5})(ft|feet)?$/.exec(w[i]);if(m&&!/^(miles?|mi|knots?|kts?)$/.test(w[i+1]||'')){const v=+m[1];if(v>=300&&v<=18000)out.push({v,s:'dig'});}}
+  return out;}
+function twParse(raw,how){const t=String(raw||'').toLowerCase().replace(/[’‘`']/g,'').replace(/(\d),(?=\d{3}(\D|$))/g,'$1').replace(/x-ray/g,'xray').replace(/[^a-z0-9.]+/g,' ').replace(/\.(?!\d)/g,' ').replace(/\s+/g,' ').trim();
+  const w=t?t.split(' '):[];let sym='';const at=[];
+  w.forEach((x,i)=>{const s=TW_NUM[x]!==undefined?TW_NUM[x]:TW_LET[x]?TW_LET[x]:/^[a-z]?\d+[a-z]{0,3}$/.test(x)?x:'|';sym+=s;for(let j=0;j<s.length;j++)at.push(i);});
+  const P={raw,how:how||'type',t,w,cs:null,alts:twAlts(w),has:re=>re.test(t)};
+  // call sign N123AB: full = "123ab"; short = "3ab" (the type and the last three characters, AIM 4-2-4); part = the letters alone
+  let i=sym.indexOf('123ab'),len=5;if(i>=0)P.cs='full';
+  if(i<0){const m=/(^|[^\d])3ab/.exec(sym);if(m){i=m.index+m[1].length;len=3;P.cs='short';}}
+  if(i<0){const m=/(^|[^\da-z])ab/.exec(sym);if(m){i=m.index+m[1].length;len=2;P.cs='part';}}
+  if(P.cs){P.csW=at[i];const e=at[i+len-1],span=w.slice(P.csW,e+1);P.csType=w.slice(Math.max(0,P.csW-2),P.csW).some(x=>TW_TYPE.has(x));
+    P.csDigits=span.some(x=>/\d/.test(x));P.csThree=span.includes('three');}
+  return P;}
+const twDist=P=>/\b(\d+(\.\d+)?|a|one|two|three|tree|four|five|fife|six|seven|eight|nine|niner|ten) (statute |nautical )?(miles?|mi)\b/.test(P.t);
+const twDir=P=>/\b(north|south|east|west)(east|west)?\b/.test(P.t);
+const twAt=(P,a,b)=>{for(let i=0;i<P.w.length-1;i++)if(P.w[i]===a&&P.w[i+1]===b)return i;return -1;};
+const twHund=v=>{const n=v/100,te=Object.keys(TW_TEEN).find(k=>TW_TEEN[k]===n);if(te)return te+' hundred';const tn=Object.keys(TW_TENS).find(k=>TW_TENS[k]===Math.floor(n/10)*10),u=Object.keys(TW_U).find(k=>TW_U[k]===n%10);return (tn||'')+(u?'-'+u:'')+' hundred';};
+// ---- the checks: {ok, t (what), d (why, for a fix), c (sources)} ----
+const twOK=(t,...c)=>({ok:true,t,c}),twFix=(t,d,...c)=>({ok:false,t:`<b>${t}</b>`,d,c});
+const CK={
+  fac(P,a,b,word){const i=twAt(P,a,b),nm=`${a[0].toUpperCase()+a.slice(1)} ${b[0].toUpperCase()+b.slice(1)}`;
+    if(i<0)return twFix(`Name the ${word||'facility'} first.`,`Start with who you’re calling: “${nm}”, then your call sign.`,'4-2-3');
+    if(P.cs&&i>P.csW)return twFix('Facility first, then your call sign.','The AIM order is the name of the facility you’re calling, then your full call sign.','4-2-3');
+    return twOK('Called the facility first','4-2-3');},
+  csFirst(P){if(!P.cs)return [twFix('Say your full call sign.','After the facility, say who you are: “Balloon One Two Tree Alfa Bravo”.','4-2-3','4-2-4')];
+    if(P.cs!=='full')return [twFix('Use your full call sign on a first call.','“Balloon Three Alfa Bravo” is the short form. Use it only after the tower shortens it first.','4-2-4')];
+    const it=[];
+    if(!P.csType)it.push(twFix('Say the type first.','Civil pilots say the aircraft type, then the registration, and drop the N: “Balloon One Two Tree Alfa Bravo”.','4-2-4'));
+    if(P.how==='type'&&P.csDigits)it.push(twFix('Write it the way you’d say it.','On the radio it’s words: “One Two Tree Alfa Bravo”, not “123AB”.','4-2-7'));
+    else if(P.how==='type'&&P.csThree)it.push(twFix('Say “tree” for 3.','The AIM’s pronunciation table gives 3 as “tree”: “One Two Tree Alfa Bravo”.','4-2-7'));
+    it.unshift(it.length?twOK('Full call sign, not shortened','4-2-4'):twOK('Full call sign, in phonetics, not shortened','4-2-4',['4-2-7','ALFA and TREE from the AIM’s pronunciation table, TBL 4-2-7']));
+    return it;},
+  // later calls. m = 'short' (the tower has shortened it), 'full' (it hasn't), 'ctaf' (no controller to shorten it)
+  cs(P,m){if(!P.cs)return twFix('Include your call sign.','Every readback and acknowledgment carries your call sign, so the tower knows the right aircraft got it.','4-4-7');
+    if(P.cs==='part')return twFix(m==='short'?'Shorten the call sign the AIM way.':'Say your call sign in full.',m==='short'?'Waiting until the tower shortened it was right, but the short form keeps the type and the last three characters: “Balloon Three Alfa Bravo”, not “Alfa Bravo”.':'“Alfa Bravo” alone could be anyone. Say “Balloon One Two Tree Alfa Bravo”.','4-2-4');
+    if(P.cs==='short'&&m!=='short')return twFix('Keep your full call sign.',m==='ctaf'?'With no controller on a CTAF, nobody shortens it, so keep it in full.':'The tower hasn’t shortened it yet, so neither do you.','4-2-4');
+    return twOK(m==='short'&&P.cs==='short'?'Short call sign, used after the tower shortened it first':'Your call sign, in full','4-2-4');},
+  alt(P,v,say){const a=P.alts.filter(x=>x.v===v);if(!a.length)return null;
+    if(a.some(x=>x.s==='aim'))return twOK(`Altitude said the AIM way: “${say}”`,'4-2-9');
+    if(a.some(x=>x.s==='hund'))return twFix('Say altitudes the AIM way.',`“${twHund(v)[0].toUpperCase()+twHund(v).slice(1)}” becomes “${say}”.`,'4-2-9');
+    if(a.some(x=>x.s==='dw'))return twFix('Say altitudes the AIM way.',`Digit by digit is for other numbers. Altitudes are “${say}”.`,'4-2-9','4-2-8');
+    return P.how==='speak'?twOK('Altitude given','4-2-9'):twFix('Write the altitude the way you’d say it.',`On the radio it’s “${say}”.`,'4-2-9');},
+  posAlt(P,v,say){const pos=twDist(P)&&twDir(P),alt=P.alts.some(x=>x.v===v);if(pos&&alt)return twOK('Position and altitude','3-2-5');
+    return twFix(!pos&&!alt?'Say where you are and your altitude.':!pos?'Say where you are.':'Say your altitude.',!pos?'Give your position from the airport, like “six miles west”, and your altitude.':`You’re at ${fmt(v)} feet: “${say}”.`,'3-2-5');},
+  req(P){const rq=/\b(request|requesting|transition|through|cross|crossing|enter|entering|inbound)\b/.test(P.t),ld=/\b(land|landing)\b/.test(P.t);
+    if(rq||ld)return twOK(rq&&ld?'Said what you want, and where you’ll land':rq?'Said what you want':'Said where you’ll land','3-2-5');
+    return twFix('Say what you want.','For example: “request transition through the Class Delta, landing north of the airport”.','3-2-5');},
+  // reading back an altitude limit ("maintain at or below …")
+  readBelow(P,v,say){const has=P.alts.some(x=>x.v===v),below=/\b(below|or below)\b/.test(P.t),ro=/\broger\b/.test(P.t),wi=/\bwilco\b/.test(P.t);
+    if(has&&below)return twOK(`Read back the altitude limit: “at or below ${say}”`,'4-4-7');
+    if(ro&&!wi)return twFix('Read back the altitude.','“Roger” only means you received the message; it doesn’t say you’ll comply. Read back altitude assignments, with your call sign.','4-4-7','ROGER');
+    if(has)return twFix('Read back the whole limit.',`The tower said “at or below”. Read that back with the altitude: “at or below ${say}”.`,'4-4-7');
+    return twFix('Read back the altitude.',`Read back altitude assignments, with your call sign: “at or below ${say}”.`,'4-4-7');},
+  wilco(P){return /\bwilco\b/.test(P.t)?twOK('“Wilco”: you received it, understand it and will comply','WILCO'):null;},
+  ack(P){const wi=/\bwilco\b/.test(P.t),ro=/\broger\b/.test(P.t);if(wi)return twOK('“Wilco”: you received it and will do it','WILCO');
+    if(ro)return twFix('Say “wilco” for an instruction.','“Roger” only says you received it. “Wilco” says you received it, understand it and will comply.','ROGER','WILCO');
+    return twFix('Answer the instruction.','“Wilco” tells the tower you received it, understand it and will comply.','WILCO');},
+  unable(P){if(/\bunable\b/.test(P.t))return twOK('“Unable”: the word for “I can’t comply with that instruction”','UNABLE');
+    return twFix('Say “unable”.',/\bwilco\b/.test(P.t)?'“Wilco” promises something a balloon can’t do. “Unable” tells the tower you can’t comply.':'“Unable” is the word that tells the tower you can’t comply with an instruction.','UNABLE');},
+  instead(P){return /\b(land|landing|climb|climbing|descend|descending|drift|drifting|wind)\b/.test(P.t)?twOK('Told the tower what you will do instead','4-4-1'):twFix('Say what you’ll do instead.','After “unable”, tell the tower your plan, like “landing in a field two miles west”.','4-4-1');},
+  ctafStart(P){return P.w[0]==='millbrook'&&P.w[1]==='traffic'?twOK('Started with the airport name and “traffic”','4-1-9'):twFix('Start with “Millbrook traffic”.','On a CTAF, say the airport name first, so pilots at nearby airports on the same frequency know which field you mean.','4-1-9');},
+  ctafEnd(P){const l=P.w.filter(x=>x!=='over');return l[l.length-1]==='millbrook'?twOK('Ended with the airport name','4-1-9'):twFix('End with the airport name too.','Finish the call with “Millbrook”. The AIM asks for the airport name at the start and the end of each self-announce call.','4-1-9');},
+  advise(P){return /please advise|traffic in the area/.test(P.t)?twFix('Drop “traffic in the area, please advise”.','The AIM says it isn’t a recognized self-announce phrase and should not be used under any condition.','4-1-9'):null;}};
+
+// ---- the scenarios. steps[].grade(P) → checks; steps[].reply(P, checks) → {lines, retry}. Everything here is made up: never transmit it. ----
+const TW_SAYAGAIN={who:'Tower',text:'Aircraft calling Springfield Tower, say again your call sign.'};
+const TW_NOTEST=()=>({note:'bad',html:`<b>Not established yet.</b> The tower didn’t say your call sign, so two-way communication isn’t set up and you may not enter. Call again with your full call sign. <span class="tw-cite">· ${twCite('3-2-5','SAYAGAIN')}</span>`});
+const TWS=[
+ {id:'classd',tag:'Class D · towered airport',title:'The wind is carrying you into a tower’s airspace',blurb:'Make first contact and get two-way radio communication before you cross the line.',freq:'Springfield Tower · 118.3',
+  facts:[['You are','<b>Balloon N123AB</b><br><span class="mut">said “Balloon One Two Tree Alfa Bravo”</span>'],['Where','6 miles west of Springfield, drifting east at about 8 knots'],['Altitude','2,500 feet MSL. The Class D goes up to 3,000 MSL here.'],['Radio','Springfield Tower, 118.3 <span class="mut">(made up)</span>'],['Your goal','<b>Get two-way radio contact before you cross the line</b>, and plan to land in a field north of the airport.']],
+  tips:[['Listen first, so you don’t talk over anyone.','4-2-2'],['Name the facility, then your full call sign, never shortened on a first call.','4-2-3','4-2-4'],['For Class D, say where you are, your altitude and what you want.','3-2-5'],['Call while there’s still a field to land short in if they can’t take you.','BFH5']],
+  steps:[{name:'first call',title:'First call',grade:P=>[CK.fac(P,'springfield','tower'),...CK.csFirst(P),CK.posAlt(P,2500,'two thousand five hundred'),CK.alt(P,2500,'two thousand five hundred'),CK.req(P)],
+     reply:P=>!P.cs?{retry:true,lines:[TW_SAYAGAIN,TW_NOTEST()]}:{lines:[{who:'Tower',text:'Balloon One Two Tree Alfa Bravo, Springfield Tower, stand by.'},
+       {note:'ok',html:`<b>Contact established.</b> “Stand by” isn’t an approval or a denial, but the tower said your call sign, so two-way communication is set up. <span class="tw-cite">· ${twCite('3-2-5','STANDBY')}</span>`},
+       {who:'Tower',later:'20 seconds later',text:'Balloon Three Alfa Bravo, proceed as requested, maintain at or below two thousand five hundred, report on the ground.'}]},
+     good:'Springfield Tower, Balloon One Two Tree Alfa Bravo, six miles west, two thousand five hundred, drifting east, request transition through the Class Delta, landing north of the airport.',goodNote:`Facility, full call sign, position, altitude and request. <span class="tw-cite">${twCite('4-2-3','3-2-5')}</span>`},
+   {name:'your answer',title:'Your answer to the altitude limit',prompt:'The tower gave you an altitude limit. Answer it.',hint:'what parts of an instruction get read back?',hintC:'4-4-7',
+     grade:P=>[CK.readBelow(P,2500,'two thousand five hundred'),CK.cs(P,'short'),CK.alt(P,2500,'two thousand five hundred'),CK.wilco(P)],reply:()=>({lines:[]}),
+     good:'Wilco, at or below two thousand five hundred, Balloon Three Alfa Bravo.',goodNote:`“Wilco” means you received it, understand it and will comply <span class="tw-cite">(${twCite('WILCO')})</span>. Readback and call sign: ${twCite('4-4-7')}. The word order is common use, not an AIM rule.`}]},
+ {id:'launch',tag:'Class D · launch site inside',title:'Your launch field sits under the tower’s airspace',blurb:'Reach the tower on the radio before you lift off into its airspace.',freq:'Springfield Tower · 118.3',
+  facts:[['You are','<b>Balloon N123AB</b><br><span class="mut">said “Balloon One Two Tree Alfa Bravo”</span>'],['Where','On the ground at Lincoln Park, 2 miles south of Springfield. The park is inside the Class D, which starts at the surface.'],['Wind','From the southwest at about 5 knots: you’ll drift northeast, passing east of the airport.'],['Radio','Springfield Tower, 118.3 <span class="mut">(made up)</span>'],['Your goal','<b>Get two-way radio contact before you lift off</b>, and tell the tower where you are and which way you’ll drift.']],
+  tips:[['Listen first, so you don’t talk over anyone.','4-2-2'],['Name the facility, then your full call sign.','4-2-3','4-2-4'],['Say where you are on the ground and what you want to do.','4-2-3'],['The Class D rule, 14 CFR 91.129(c), is written for arrivals, through flights and airport departures, not for a launch from a field inside. Calling before you lift off is the careful choice; ask your instructor how they handle it.','91.129']],
+  notes:[`14 CFR 91.129(c) covers arrivals, through flights and departures from airports, not a balloon launching from a field inside the Class D. Calling before you lift off is the careful choice; ask your instructor how they handle it. <span class="tw-cite">· ${twCite('91.129','3-2-5')}</span>`],
+  steps:[{name:'first call',title:'First call',grade:P=>[CK.fac(P,'springfield','tower'),...CK.csFirst(P),
+       (twDist(P)&&twDir(P))||/\b(ground|park|field|launch site)\b/.test(P.t)?twOK('Said where you are','4-2-3'):twFix('Say where you are.','Tell the tower where you’re launching from: “on the ground at Lincoln Park, two miles south”.','4-2-3'),
+       /\b(launch|launching|lift|lifting|depart|departure|departing|request|ready|take off|takeoff)\b/.test(P.t)?twOK('Said what you want to do','4-2-3'):twFix('Say what you want to do.','For example: “ready to launch, will drift northeast”.','4-2-3'),
+       P.alts.length?CK.alt(P,P.alts[0].v,twAimWords(P.alts[0].v)):null],
+     reply:P=>!P.cs?{retry:true,lines:[TW_SAYAGAIN,TW_NOTEST()]}:{lines:[{who:'Tower',text:'Balloon One Two Tree Alfa Bravo, Springfield Tower, proceed as requested, maintain at or below two thousand, report leaving the Class Delta.'},
+       {note:'ok',html:`<b>Contact established.</b> The tower said your call sign, and in full, so keep using yours in full. <span class="tw-cite">· ${twCite('4-2-4')}</span>`}]},
+     good:'Springfield Tower, Balloon One Two Tree Alfa Bravo, on the ground at Lincoln Park, two miles south, ready to launch, will drift northeast.',goodNote:`Facility, full call sign, where you are and what you want to do. <span class="tw-cite">${twCite('4-2-3')}</span>`},
+   {name:'your answer',title:'Your answer before you lift off',prompt:'The tower gave you an altitude limit and something to report. Answer it before you lift off.',hint:'read back the altitude, with your call sign.',hintC:'4-4-7',
+     grade:P=>[CK.readBelow(P,2000,'two thousand'),CK.cs(P,'full'),CK.alt(P,2000,'two thousand'),CK.wilco(P)],reply:()=>({lines:[{sys:'You lift off and drift northeast, east of the airport.'}]}),
+     good:'Wilco, at or below two thousand, Balloon One Two Tree Alfa Bravo.',goodNote:`Read back the altitude limit with your call sign, in full until the tower shortens it. <span class="tw-cite">${twCite('4-4-7','4-2-4')}</span> The word order is common use, not an AIM rule.`}]},
+ {id:'ctaf',tag:'CTAF · no tower',title:'Drifting past a field with no tower',blurb:`Self-announce on the CTAF so the airplanes in the pattern know where you are. · AIM 4-1-9`,freq:'Millbrook traffic · CTAF 122.8',quiet:'No tower here. The frequency is quiet. Your turn.',
+  facts:[['You are','<b>Balloon N123AB</b><br><span class="mut">said “Balloon One Two Tree Alfa Bravo”</span>'],['Where','3 miles south of Millbrook airport, drifting north at about 6 knots. You’ll pass about a mile east of the field.'],['Altitude','1,500 feet MSL'],['Radio','Millbrook CTAF, 122.8 <span class="mut">(made up)</span>. No tower: you talk to the other pilots.'],['Your goal','<b>Tell the traffic where you are and what you’re doing.</b> Say the airport name at the start and the end.']],
+  tips:[['Listen first, so you don’t talk over anyone.','4-2-2'],['Start and end with the airport name: “Millbrook traffic … Millbrook”.','4-1-9'],['Then your full call sign, where you are, your altitude and what you’re doing.','4-1-9'],['Never “traffic in the area, please advise”.','4-1-9']],
+  notes:[`The AIM asks traffic within 10 miles of a field with no tower to monitor and talk on its CTAF when entering the traffic pattern. <span class="tw-cite">· ${twCite('4-1-9')}</span>`],
+  steps:[{name:'first call',title:'First call',grade:P=>[CK.ctafStart(P),CK.cs(P,'ctaf'),twDist(P)&&twDir(P)?twOK('Your position','4-1-9'):twFix('Say where you are.','Give your position from the airport, like “three miles south”.','4-1-9'),
+       P.alts.some(x=>x.v===1500)?twOK('Your altitude','4-1-9'):twFix('Say your altitude.','You’re at 1,500 feet: “one thousand five hundred”.','4-1-9'),CK.alt(P,1500,'one thousand five hundred'),
+       /\b(drift|drifting|pass|passing|landing|land|climbing|descending|will)\b/.test(P.t)?twOK('What you’re doing','4-1-9'):twFix('Say what you’re doing.','For example: “drifting north, will pass a mile east of the field”.','4-1-9'),CK.advise(P),CK.ctafEnd(P)],
+     reply:P=>!P.cs?{retry:true,lines:[{note:'bad',html:`<b>Nobody can tell who’s calling.</b> Say your full call sign, then try again. <span class="tw-cite">· ${twCite('4-1-9')}</span>`}]}:
+       {lines:[{who:'Cessna 4567P',text:'Millbrook traffic, Cessna Four Five Six Seven Papa, left downwind runway three six, looking for the balloon, Millbrook.'},{note:'info',html:'No tower here, so nobody answers for the airport. The other pilots announce themselves the same way.'}]},
+     good:'Millbrook traffic, Balloon One Two Tree Alfa Bravo, three miles south, one thousand five hundred, drifting north, will pass a mile east of the field, Millbrook.',goodNote:`Airport name at the start and the end, then who you are, where, how high and what you’re doing. <span class="tw-cite">${twCite('4-1-9')}</span>`},
+   {name:'second call',title:'Second call',prompt:'Two minutes later you’re a mile east of the field, still at 1,500 feet. Announce again.',hint:'the airport name goes at both ends.',hintC:'4-1-9',
+     grade:P=>[CK.ctafStart(P),CK.cs(P,'ctaf'),(twDist(P)&&twDir(P))||/\b(east|abeam)\b/.test(P.t)?twOK('Your position','4-1-9'):twFix('Say where you are.','You’re a mile east of the field: “one mile east of the field”.','4-1-9'),
+       P.alts.some(x=>x.v===1500)?twOK('Your altitude','4-1-9'):twFix('Say your altitude.','Still 1,500 feet: “one thousand five hundred”.','4-1-9'),CK.alt(P,1500,'one thousand five hundred'),CK.advise(P),CK.ctafEnd(P)],
+     reply:()=>({lines:[{who:'Cessna 4567P',text:'Millbrook traffic, Cessna Four Five Six Seven Papa, balloon in sight, turning base runway three six, Millbrook.'}]}),
+     good:'Millbrook traffic, Balloon One Two Tree Alfa Bravo, one mile east of the field, one thousand five hundred, drifting north, Millbrook.'}]},
+ {id:'landing',tag:'Landing near an airport',title:'You’re about to land in a field beside the airport',blurb:'Tell the tower where you’ll be on the ground, then tell them when you’re down.',freq:'Springfield Tower · 118.3',
+  facts:[['You are','<b>Balloon N123AB</b><br><span class="mut">The tower already calls you “Balloon Three Alfa Bravo”.</span>'],['Where','Inside Springfield’s Class D, 1 mile north of the airport, coming down into a hay field east of the highway.'],['Altitude','1,200 feet MSL and descending'],['Radio','Springfield Tower, 118.3 <span class="mut">(made up)</span>'],['Your goal','<b>Tell the tower where you’ll land</b>, then call again once you’re on the ground.']],
+  tips:[['The tower has shortened your call sign, so you may use the short form too.','4-2-4'],['Say where you’ll land, so the tower can tell other traffic.','4-2-3'],['Acknowledge instructions with your call sign.','4-4-1'],['When you can, land well short of the airport: it causes less disruption.','BFH5']],
+  notes:[`When you can, land well short of the airport: the Balloon Flying Handbook points out it causes less disruption. <span class="tw-cite">· ${twCite('BFH5')}</span>`],
+  steps:[{name:'landing call',title:'Landing call',grade:P=>[twAt(P,'springfield','tower')>=0?twOK('Named the facility','4-2-3'):null,CK.cs(P,'short'),
+       /\b(land|landing)\b/.test(P.t)&&(twDist(P)||twDir(P)||/\b(field|highway|hay)\b/.test(P.t))?twOK('Said where you’ll land','4-2-3'):twFix('Say where you’ll land.','For example: “landing in the hay field one mile north of the airport, east of the highway”.','4-2-3')],
+     reply:P=>!P.cs?{retry:true,lines:[TW_SAYAGAIN]}:{lines:[{who:'Tower',text:'Balloon Three Alfa Bravo, roger, report on the ground.'}]},
+     good:'Springfield Tower, Balloon Three Alfa Bravo, landing in the hay field one mile north of the airport, east of the highway.'},
+   {name:'your answer',title:'Your answer',prompt:'The tower asked you to report on the ground. Answer it.',hint:'which word says you’ll do it?',hintC:'WILCO',
+     grade:P=>[CK.ack(P),CK.cs(P,'short')],reply:()=>({lines:[{sys:'You land in the hay field. The crew pulls in beside you.'}]}),good:'Wilco, Balloon Three Alfa Bravo.',goodNote:`Acknowledge with your call sign. <span class="tw-cite">${twCite('4-4-1','WILCO')}</span>`},
+   {name:'on the ground',title:'On the ground',prompt:'You’re down, with the crew beside you. Tell the tower.',
+     grade:P=>[twAt(P,'springfield','tower')>=0?twOK('Named the facility','4-2-3'):null,CK.cs(P,'short'),/\b(on the ground|landed|down|safe|safely)\b/.test(P.t)?twOK('Reported on the ground, as the tower asked'):twFix('Say you’re on the ground.','The tower asked you to report on the ground: “on the ground one mile north of the airport”.')],
+     reply:()=>({lines:[{who:'Tower',text:'Balloon Three Alfa Bravo, roger.'}]}),good:'Springfield Tower, Balloon Three Alfa Bravo, on the ground one mile north of the airport.'}]},
+ {id:'surprise',tag:'Surprise',title:'The tower asks for something a balloon can’t do',blurb:'A turn, a heading, “expedite”. Say what you can do instead, in the right words.',freq:'Springfield Tower · 118.3',
+  set:[
+   {id:'outside',name:'Remain outside and stand by',sit:'You’re 3 miles west of Springfield at 2,000 feet, drifting east at 10 knots. You’ve made first contact. The tower is busy with departures.',
+    twr:'Balloon Three Alfa Bravo, remain outside the Class Delta airspace and stand by.',think:'<b>Think first.</b> A balloon can’t stop and wait outside, and at 10 knots the line is about 4 minutes away. What can you do instead?',
+    grade:P=>{const ld=/\b(land|landing)\b/.test(P.t),it=[CK.unable(P),CK.instead(P),CK.cs(P,'short')];
+      if(ld)it.push(/\b(at|on) the airport\b/.test(P.t)?twFix('Pick a field outside the airspace.','The tower told you to stay outside. Landing at the airport takes you in, against the instruction.','91.123'):twOK('Chose a landing that keeps you outside, so you aren’t flying against the instruction','91.123'));
+      if(/\b(wind|drift|drifting)\b/.test(P.t))it.push(twOK('Gave the reason (wind drift). Helpful, though no rule requires it.'));return it;},
+    reply:P=>({lines:[{who:'Tower',text:/\bunable\b/.test(P.t)&&/\b(land|landing)\b/.test(P.t)?'Balloon Three Alfa Bravo, roger, report on the ground.':'Balloon Three Alfa Bravo, roger.'}]}),
+    notes:[`The real lesson is earlier: call while a field to land short is still ahead of you, so “stay out” is never a problem. <span class="tw-cite">· ${twCite('BFH5')}</span>`],
+    good:'Balloon Three Alfa Bravo, unable, wind drift will carry us inside in about four minutes. Landing in a field two miles west.'},
+   {id:'heading',name:'Turn right heading three six zero',sit:'You’re 4 miles southwest of Springfield at 2,000 feet, in contact with the tower, drifting northeast.',
+    twr:'Balloon Three Alfa Bravo, turn right heading three six zero.',think:'<b>Think first.</b> A balloon goes where the wind takes it. You can climb or descend, not turn.',
+    grade:P=>[CK.unable(P),/\b(climb|climbing|descend|descending|drift|drifting|land|landing|wind|balloon)\b/.test(P.t)?twOK('Told the tower what you can do instead','4-4-1'):twFix('Say what you can do instead.','For example: “unable, we’re a balloon drifting northeast; we can climb or descend”.','4-4-1'),CK.cs(P,'short')],
+    reply:()=>({lines:[{who:'Tower',text:'Balloon Three Alfa Bravo, roger.'}]}),good:'Balloon Three Alfa Bravo, unable, we’re a balloon drifting northeast. We can climb or descend.'},
+   {id:'sayalt',name:'Say altitude',sit:'You’re 3 miles north of Springfield, in contact with the tower, climbing slowly. Your altimeter reads 2,340 feet.',
+    twr:'Balloon Three Alfa Bravo, say altitude.',think:'<b>Think first.</b> You’re climbing. How exactly should you give the number?',
+    grade:P=>{const a=P.alts.map(x=>x.v),it=[CK.cs(P,'short')];
+      it.push(a.includes(2300)?twOK('Altitude rounded to the nearest 100 feet while climbing','SAYALT'):a.includes(2340)?twFix('Round to the nearest 100 feet.','While you’re climbing or descending, give the altitude rounded to the nearest 100 feet: “two thousand three hundred”.','SAYALT'):twFix('Say your altitude.','Your altimeter reads 2,340 feet and you’re climbing: “two thousand three hundred”.','SAYALT'));
+      it.push(CK.alt(P,2300,'two thousand three hundred'));if(/\bclimbing\b/.test(P.t))it.push(twOK('Said you’re climbing. Helpful, though no rule requires it.'));return it;},
+    reply:()=>({lines:[{who:'Tower',text:'Balloon Three Alfa Bravo, roger.'}]}),good:'Balloon Three Alfa Bravo, two thousand three hundred, climbing.'},
+   {id:'expedite',name:'Expedite climb',sit:'You’re 2 miles east of Springfield at 2,000 feet, climbing, in contact with the tower. You have plenty of propane and room above you.',
+    twr:'Balloon Three Alfa Bravo, expedite climb to three thousand five hundred.',think:'<b>Think first.</b> Can you do it? If you can, read back the altitude. If you can’t, say so.',
+    grade:P=>{if(/\bunable\b/.test(P.t))return [CK.unable(P),CK.instead(P),CK.cs(P,'short')];
+      return [P.alts.some(x=>x.v===3500)?twOK('Read back the altitude','4-4-7'):twFix('Read back the altitude.','Read back altitude assignments, with your call sign: “three thousand five hundred”.','4-4-7'),CK.cs(P,'short'),CK.alt(P,3500,'three thousand five hundred'),CK.wilco(P)];},
+    reply:()=>({lines:[]}),notes:[`“Expedite” means prompt compliance is needed: use about your best rate of climb, without an exceptional change in how you handle the aircraft. If you can’t, say “unable”. <span class="tw-cite">· ${twCite('EXPEDITE','UNABLE')}</span>`],
+    good:'Wilco, climbing to three thousand five hundred, Balloon Three Alfa Bravo.'},
+   {id:'light',name:'A light-gun signal after your radio fails',sit:'Your radio has failed. You’re 1 mile west of Springfield at 1,000 feet, planning to land in a field just past the airport. The tower points a light gun at you.',
+    light:'Flashing red light from the tower',think:'<b>No radio to answer with.</b> Say or type what a flashing red light means for an aircraft in flight, and what you’ll do.',
+    grade:P=>{const it=[];
+      if(/\bunsafe\b/.test(P.t)||/\b(do not|dont|not|no|never)( to)? land\b/.test(P.t))it.push(twOK('Flashing red in flight: airport unsafe, do not land','91.125'));
+      else if(/\b(give way|circling|circle)\b/.test(P.t))it.push(twFix('That’s steady red.','Steady red in flight means give way to other aircraft and continue circling. Flashing red means the airport is unsafe: do not land.','91.125'));
+      else it.push(twFix('Say what it means.','Flashing red, to an aircraft in flight: airport unsafe, do not land.','91.125'));
+      it.push(/\b(land|landing)\b/.test(P.t)&&/\b(short|before|west|away|another|other|elsewhere|instead)\b/.test(P.t)?twOK('Planned a landing away from the airport','BFH5'):twFix('Plan a landing well short of the airport.','Pick a field before you reach it. The Balloon Flying Handbook points out that landing well short of an airport causes less disruption.','BFH5'));
+      return it;},
+    reply:()=>({lines:[{sys:'No reply: your radio is out.'}]}),good:'Flashing red means the airport is unsafe: do not land. I’ll land in a field short of the airport instead.'}]}];
+const twAimWords=v=>{const W=['zero','one','two','tree','four','five','six','seven','eight','nine'],th=Math.floor(v/1000),h=Math.floor(v%1000/100);return (th?String(th).split('').map(d=>W[+d].replace('tree','three')).join(' ')+' thousand':'')+(h?(th?' ':'')+W[h].replace('tree','three')+' hundred':'');};
+const twSc=id=>TWS.find(s=>s.id===id);
+const twKey=(id,sx)=>id==='surprise'?'surprise:'+sx:id;
+const twDoneN=k=>(S.tw&&S.tw[k]&&S.tw[k].n)||0;
+function twNextSx(cur){const L2=twSc('surprise').set,i=L2.findIndex(x=>x.id===cur);for(let k=1;k<=L2.length;k++){const x=L2[(i+k+L2.length)%L2.length];if(!twDoneN(twKey('surprise',x.id)))return x.id;}return L2[(i+1)%L2.length].id;}
+function twLV(id,sx){return id==='surprise'?{v:'twr',id,sx:sx||twNextSx(null),ph:'talk'}:{v:'twr',id,ph:'brief'};}
+
+// ---- the conversation. TW = {id, sx, step, log:[{who:'you',text,how,step}|{who,text,later}|{note,html}|{sys}], calls[step]={text,how,items}, snap[], tries, fixing, counted} ----
+let TW=null;
+const twNew=(id,sx)=>({id,sx:sx||null,step:0,log:[],calls:[],snap:[],tries:0,fixing:false,counted:null,busy:false});
+function twEnsure(){if(!TW||TW.id!==LV.id||TW.sx!==(LV.sx||null))TW=twNew(LV.id,LV.sx);return TW;}
+const twSteps=()=>{const sc=twSc(TW.id);return sc.set?[sc.set.find(x=>x.id===TW.sx)||sc.set[0]]:sc.steps;};
+// THE ONE SEAM for a live AI controller. Today every reply is scripted (twScripted). Who would pay for a live controller is Brian's open decision
+// (board, 2026-11-04): the student's own Claude, his Worker with a daily cap, or keep it scripted. To plug one in, set TOWER_LIVE to an async function
+// that takes this same context ({scenario, step, index, said, how, parsed, items}) and resolves to {lines:[…same shapes as the log…], retry?};
+// if it fails or returns nothing usable, the scripted reply is used. Grading stays rule-based either way.
+let TOWER_LIVE=null;
+function twScripted(ctx){return (ctx.step&&ctx.step.reply&&ctx.step.reply(ctx.parsed,ctx.items))||{lines:[]};}
+function towerReply(ctx){if(!TOWER_LIVE)return Promise.resolve(twScripted(ctx));
+  return Promise.resolve().then(()=>TOWER_LIVE(ctx)).then(r=>r&&Array.isArray(r.lines)?r:twScripted(ctx),()=>twScripted(ctx));}
+async function twSubmit(text,how){text=String(text||'').replace(/\s+/g,' ').trim();if(!TW||TW.busy||!text)return;const sc=twSc(TW.id),st=twSteps()[TW.step];if(!st)return;
+  TW.busy=true;TW.fixing=false;TW.snap.push({n:TW.log.length,step:TW.step,calls:TW.calls.slice(),tries:TW.tries});
+  const P=twParse(text,how),items=st.grade(P).filter(Boolean);TW.log.push({who:'you',text,how,step:TW.step});
+  const R=await towerReply({scenario:sc,step:st,index:TW.step,said:text,how,parsed:P,items});
+  (R.lines||[]).forEach(l=>TW.log.push(l));
+  if(R.retry)TW.tries++;else{TW.calls[TW.step]={text,how,items};TW.step++;}
+  TW.busy=false;const fin=TW.step>=twSteps().length;
+  if(fin){const k=twKey(TW.id,TW.sx),o=(S.tw||(S.tw={}))[k]||{n:0};S.tw[k]={n:(o.n||0)+1,t:Date.now()};TW.counted=k;save();if(!sc.set)LV.ph='done';}
+  else if(LV.ph==='brief')LV.ph='talk';
+  if(mode!=='learn'||LV.v!=='twr')return;
+  renderLearn();
+  const said=(R.lines||[]).filter(l=>l.text).map(l=>l.text);$('srsay').textContent='';if(said.length)setTimeout(()=>{$('srsay').textContent=said.join(' ');},60);
+  if(LV.ph==='done'){window.scrollTo(0,0);const h=$('learn').querySelector('.tw-hd b');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}}
+  else{const tu=$('learn').querySelectorAll('.tw-turn'),tgt=tu[tu.length-1]||$('learn').querySelector('.tw-call')||$('twIn');if(tgt)tgt.scrollIntoView({block:'center'});if(how==='type'){const ta=$('twText');if(ta&&!fin)ta.focus({preventScroll:true});}}
+  if(twMode()==='speak')said.forEach(twSpeak);}
+// "Not what I said? Fix the words": undo the last call (and its count, if it finished the scenario), then send the corrected words as if spoken
+function twRevert(){const s=TW.snap.pop();if(!s)return;if(TW.counted&&S.tw&&S.tw[TW.counted]){const o=S.tw[TW.counted];o.n=(o.n||1)-1;if(o.n<=0)delete S.tw[TW.counted];TW.counted=null;save();}
+  TW.log.length=s.n;TW.step=s.step;TW.calls=s.calls;TW.tries=s.tries;if(LV.ph==='done')LV.ph='talk';}
+// the last call that needs a fix (Try that answer again goes back to it)
+const twFixStep=()=>{for(let i=TW.calls.length-1;i>=0;i--)if(TW.calls[i]&&TW.calls[i].items.some(x=>!x.ok))return i;return -1;};
+function twRetry(){const k=twFixStep();if(k<0)return;const i=TW.log.findIndex(x=>x.who==='you'&&x.step===k);if(i>=0)TW.log=TW.log.slice(0,i);TW.step=k;TW.calls.length=k;TW.snap=[];TW.counted=null;
+  LV.ph=TW.log.length?'talk':'brief';renderLearn();window.scrollTo(0,0);const tgt=$('twIn');if(tgt)tgt.scrollIntoView({block:'center'});}
+
+// ---- speech: the browser's own speech-to-text, push to talk (hold, or tap once to start and again to send) ----
+const TWR={rec:null,on:false,tap:false,txt:'',t0:0,pd:0,ptr:false,stopUp:false,skip:false,err:null,timer:null};
+const twMsg=s=>{const m=$('twMsg');if(m)m.textContent=s;};
+function twPanel(){const b=$('twPtt');if(!b)return;const on=TWR.on,lab=on?(TWR.tap?'Tap to send':'Release to send'):'Hold to talk';
+  b.classList.toggle('on',on);$('twPttL').textContent=lab;b.setAttribute('aria-label',lab);$('twIn').classList.toggle('on',on);$('twTx').classList.toggle('tw-off',!on);$('twWave').classList.toggle('tw-off',!on);$('twTx').setAttribute('aria-hidden',String(!on));
+  $('twHint').textContent=on?(TWR.tap?'Tap the button again when you’ve finished your call.':'Like a real push-to-talk: hold while you speak.'):'Hold while you speak, like a real push-to-talk. Or tap once to start and again to send.';
+  const d=$('twDot'),q=$('twQuiet');if(d)d.classList.toggle('on',on);if(q)q.textContent=on?'You’re on the frequency.':(twSc(TW.id).quiet||'Frequency is quiet. Your turn.');
+  if(on){const s=Math.floor((Date.now()-TWR.t0)/1000);$('twClock').textContent=`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
+  $('twLive').textContent=on?TWR.txt:'';}
+function twMicStart(){if(TWR.on||!SRC||!TW||TW.busy)return;let r;try{r=new SRC();}catch(e){twMsg('Speech-to-text isn’t available here. Type your call instead.');return;}
+  r.lang='en-US';r.interimResults=true;r.continuous=true;r.maxAlternatives=1;TWR.txt='';TWR.err=null;
+  r.onresult=e=>{let s='';for(let k=0;k<e.results.length;k++)s+=e.results[k][0].transcript+' ';TWR.txt=s.replace(/\s+/g,' ').trim();const l=$('twLive');if(l)l.textContent=TWR.txt;};
+  r.onerror=e=>{TWR.err=e.error||'error';};
+  r.onend=()=>{clearInterval(TWR.timer);TWR.on=false;TWR.tap=false;TWR.rec=null;const t=TWR.txt.trim(),er=TWR.err;twPanel();
+    if(er==='not-allowed'||er==='service-not-allowed'){twMsg('The microphone is blocked for this page. Allow it in your browser’s settings, or type your call.');return;}
+    if(t){twSubmit(t,'speak');return;}
+    twMsg(er==='network'?'Speech-to-text needs a connection. Type your call, or try again online.':er==='audio-capture'?'No microphone was found. Type your call instead.':'I didn’t catch that. Hold the button while you speak, or type it.');};
+  try{r.start();}catch(e){twMsg('Speech-to-text couldn’t start. Type your call instead.');return;}
+  TWR.rec=r;TWR.on=true;TWR.t0=Date.now();twMsg('');try{if('speechSynthesis' in window)speechSynthesis.cancel();}catch(e){}twPanel();TWR.timer=setInterval(twPanel,250);}
+function twMicStop(){if(TWR.rec){try{TWR.rec.stop();}catch(e){}}}
+// leaving the tower: stop listening (without sending what was heard) and stop talking
+function twIdle(){if(TWR.rec){const r=TWR.rec;r.onend=r.onresult=r.onerror=null;try{r.abort();}catch(e){}TWR.rec=null;}TWR.on=false;TWR.tap=false;clearInterval(TWR.timer);
+  try{if('speechSynthesis' in window&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel();}catch(e){}}
+function twSpeak(text){if(!text||!('speechSynthesis' in window))return;try{const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=1.05;speechSynthesis.speak(u);}catch(e){}}
+document.addEventListener('pointerdown',e=>{const b=e.target.closest&&e.target.closest('#twPtt');if(!b||e.button>0)return;e.preventDefault();TWR.ptr=true;TWR.pd=Date.now();
+  if(TWR.on)TWR.stopUp=true;else{TWR.stopUp=false;twMicStart();}try{b.setPointerCapture(e.pointerId);}catch(_){}});
+{const up=()=>{if(!TWR.ptr)return;TWR.ptr=false;TWR.skip=true;setTimeout(()=>{TWR.skip=false;},500);if(!TWR.on)return;if(TWR.stopUp||Date.now()-TWR.pd>450)twMicStop();else{TWR.tap=true;twPanel();}};
+ document.addEventListener('pointerup',up);document.addEventListener('pointercancel',up);}
+document.addEventListener('contextmenu',e=>{if(e.target.closest&&e.target.closest('#twPtt'))e.preventDefault();});
+
+// ---- the views ----
+function twCiteSpan(c){return c&&c.length?` <span class="tw-cite">· ${twCite(...c)}</span>`:'';}
+function twItems(items){const ok=items.filter(x=>x.ok),bad=items.filter(x=>!x.ok);
+  return `${ok.length?`<ul class="tw-ok">${ok.map(x=>`<li><span class="m" aria-label="Good">✓</span><span>${x.t}${twCiteSpan(x.c)}</span></li>`).join('')}</ul>`:''}${bad.map(x=>`<div class="tw-fx"><span class="m" aria-label="To fix">!</span><span>${x.t}${x.d?' '+x.d:''}${twCiteSpan(x.c)}</span></div>`).join('')}`;}
+function twGood(s,i){return `<section class="tw-good"><span class="eyebrow">A good answer</span><p>“${esc(s.good)}”</p>${s.goodNote?`<span>${s.goodNote}</span>`:''}<button class="tw-mini" data-tw="hear:${i}">${ICON.spk}Hear it</button></section>`;}
+function twLogHTML(){const lastYou=TW.log.map(x=>x.who).lastIndexOf('you');
+  return TW.log.map((x,i)=>{
+    if(x.who==='you')return `<div class="tw-b tw-you"><span class="tw-who">You${x.how==='speak'?' · heard as':''}</span><p>${esc(x.text)}</p>${i===lastYou&&x.how==='speak'&&!TW.fixing?'<button class="tw-mini u" data-tw="fix">Not what I said? Fix the words</button>':''}</div>`;
+    if(x.note)return `<div class="tw-note ${x.note}">${x.note==='ok'?ICON.check:x.note==='bad'?ICON.x:ICON.info}<span>${x.html}</span></div>`;
+    if(x.sys)return `<p class="tw-sys">${esc(x.sys)}</p>`;
+    return `<div class="tw-b tw-twr"><span class="tw-who">${esc(x.who)}${x.later?' · '+esc(x.later):''}</span><p>${esc(x.text)}</p><button class="tw-mini" data-tw="play:${i}">${ICON.spk}Play again</button></div>`;}).join('');}
+function twInput(){const last=TW.fixing?(TW.log.filter(x=>x.who==='you').pop()||{}).text||'':'';
+  if(TW.fixing)return `<div class="tw-in" id="twIn"><label class="fld">Fix the words<textarea id="twText" rows="3" autocomplete="off" spellcheck="false">${esc(last)}</textarea></label><button class="btn primary big" data-tw="send">Send the fixed words</button><button class="tw-mini u" data-tw="unfix">Cancel</button><p class="tw-msg" id="twMsg" role="status"></p></div>`;
+  if(twMode()==='speak')return `<div class="tw-in" id="twIn"><div class="tw-tx tw-off" id="twTx" aria-hidden="true"><span class="tw-dot on"></span><b>Transmitting</b><span class="num" id="twClock">0:00</span></div><div class="tw-wave tw-off" id="twWave" aria-hidden="true">${'<i></i>'.repeat(13)}</div>
+    <div class="tw-pw"><button class="tw-ptt" id="twPtt" aria-label="Hold to talk">${ICON.mic}<span id="twPttL">Hold to talk</span></button></div><p class="tw-live" id="twLive" aria-live="polite"></p><p class="tw-hint" id="twHint">Hold while you speak, like a real push-to-talk. Or tap once to start and again to send.</p><p class="tw-msg" id="twMsg" role="status"></p><button class="tw-mini u" data-tw="m:type">Type it instead</button></div>`;
+  return `<div class="tw-in" id="twIn"><label class="fld">Your call<textarea id="twText" rows="3" autocomplete="off" spellcheck="false" placeholder="Type it the way you’d say it on the radio"></textarea></label><button class="btn primary big" data-tw="send">Send</button><p class="tw-msg" id="twMsg" role="status"></p>${SRC?'<button class="tw-mini u" data-tw="m:speak">Speak it instead</button>':''}</div>`;}
+const TW_MAP={
+ classd:()=>`<svg viewBox="0 0 358 190" role="img" aria-label="Map: your balloon is 6 miles west of Springfield airport, drifting east toward its Class D circle"><rect width="358" height="190" fill="var(--paper)"/><circle cx="240" cy="95" r="78" fill="var(--user)" fill-opacity=".06" stroke="var(--user)" stroke-width="2" stroke-dasharray="8 6"/><text x="240" y="30" text-anchor="middle" font-weight="700" font-size="15" fill="var(--user)">D 30</text><rect x="222" y="91" width="36" height="8" rx="2" fill="var(--muted)" transform="rotate(-20 240 95)"/><text x="240" y="124" text-anchor="middle" font-size="14" fill="var(--ink)">Springfield</text>${twBal(60,70)}<path d="M84 95h44" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/><path d="M120 88l9 7-9 7" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="106" y="83" text-anchor="middle" font-size="13" fill="var(--ink)">wind 8 kt</text><text x="60" y="138" text-anchor="middle" font-weight="700" font-size="14" fill="var(--ink)">You</text><text class="mono" x="60" y="154" text-anchor="middle" font-size="13" fill="var(--muted)">2,500 MSL</text><path d="M60 165h102M60 160v10M162 160v10" stroke="var(--muted)" stroke-width="1.5"/><text class="mono" x="111" y="185" text-anchor="middle" font-size="13" fill="var(--muted)">6 mi to the field</text><path d="M24 44c7-7 17-7 24 0" fill="none" stroke="var(--good)" stroke-width="2"/><text x="10" y="30" font-size="13" fill="var(--good)">field to land short</text></svg>`,
+ launch:()=>`<svg viewBox="0 0 358 190" role="img" aria-label="Map: you are on the ground at a park 2 miles south of Springfield airport, inside its Class D circle; the wind will carry you northeast"><rect width="358" height="190" fill="var(--paper)"/><circle cx="180" cy="88" r="80" fill="var(--user)" fill-opacity=".06" stroke="var(--user)" stroke-width="2" stroke-dasharray="8 6"/><text x="180" y="44" text-anchor="middle" font-weight="700" font-size="15" fill="var(--user)">D 30, surface up</text><rect x="162" y="68" width="36" height="8" rx="2" fill="var(--muted)" transform="rotate(-20 180 72)"/><text x="180" y="98" text-anchor="middle" font-size="14" fill="var(--ink)">Springfield</text><rect x="150" y="136" width="56" height="30" rx="4" fill="var(--good-bg)" stroke="var(--good)" stroke-width="1.5"/>${twBal(178,120,.8)}<text x="178" y="182" text-anchor="middle" font-size="13" fill="var(--ink)">You, Lincoln Park</text><path d="M222 150l38-34" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/><path d="M250 114l11 1-2 11" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="300" y="150" text-anchor="middle" font-size="13" fill="var(--ink)">wind 5 kt</text></svg>`,
+ ctaf:()=>`<svg viewBox="0 0 358 190" role="img" aria-label="Map: you are 3 miles south of Millbrook, a field with no tower, drifting north to pass about a mile east of it"><rect width="358" height="190" fill="var(--paper)"/><rect x="146" y="40" width="10" height="64" rx="2" fill="var(--muted)"/><text x="151" y="28" text-anchor="middle" font-size="14" fill="var(--ink)">Millbrook · no tower</text><text class="mono" x="151" y="122" text-anchor="middle" font-size="13" fill="var(--muted)">CTAF 122.8</text><path d="M146 40H104V104H146" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 4"/><text x="96" y="76" text-anchor="end" font-size="13" fill="var(--muted)">pattern</text><path d="M236 150V64" stroke="var(--ink)" stroke-width="2" stroke-dasharray="3 6"/><path d="M229 74l7-11 7 11" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>${twBal(236,150,.8)}<text x="262" y="160" font-weight="700" font-size="14" fill="var(--ink)">You</text><text class="mono" x="262" y="176" font-size="13" fill="var(--muted)">1,500 MSL</text><text x="250" y="96" font-size="13" fill="var(--ink)">pass 1 mi east</text></svg>`,
+ landing:()=>`<svg viewBox="0 0 358 190" role="img" aria-label="Map: you are 1 mile north of Springfield airport, coming down into a hay field east of the highway"><rect width="358" height="190" fill="var(--paper)"/><circle cx="170" cy="128" r="134" fill="var(--user)" fill-opacity=".05" stroke="var(--user)" stroke-width="2" stroke-dasharray="8 6"/><rect x="146" y="140" width="48" height="9" rx="2" fill="var(--muted)" transform="rotate(-10 170 144)"/><text x="170" y="172" text-anchor="middle" font-size="14" fill="var(--ink)">Springfield</text><path d="M232 0v190" stroke="var(--muted)" stroke-width="3"/><text x="226" y="186" text-anchor="end" font-size="13" fill="var(--muted)">highway</text><rect x="246" y="40" width="86" height="44" rx="4" fill="var(--good-bg)" stroke="var(--good)" stroke-width="1.5"/><text x="289" y="100" text-anchor="middle" font-size="13" fill="var(--ink)">hay field</text>${twBal(276,24,.7)}<text x="304" y="22" font-weight="700" font-size="14" fill="var(--ink)">You</text><text class="mono" x="304" y="36" font-size="13" fill="var(--muted)">1,200 ↓</text></svg>`};
+// a little balloon for the maps: envelope + basket, its top left at x-17,y
+const twBal=(x,y,s)=>{s=s||1;return `<g transform="translate(${x} ${y}) scale(${s}) translate(-60 -70)"><path d="M60 70c-10 0-17 8-17 17 0 8 8 15 13 20h8c5-5 13-12 13-20 0-9-7-17-17-17z" fill="var(--isa)"/><rect x="56" y="110" width="8" height="6" rx="1" fill="var(--pa)"/></g>`;};
+function vTower(){const sp=twMode(),any=TWS.some(s=>s.set?s.set.some(x=>twDoneN(twKey('surprise',x.id))):twDoneN(s.id));
+  let h=`<button class="back" data-go="home">${ICON.back}Learn</button><div><div class="eyebrow">Radio practice</div><h2 class="lt big">Talk to the tower</h2><p style="margin-top:6px">Balloon pilots don’t use the radio much, which is the best reason to practise. Read the situation, say your call out loud or type it, and a practice controller answers. Then see how your call compares with the AIM.</p></div>
+    <div class="tw-how" role="group" aria-label="How you’ll answer"><button class="mode" data-tw="m:speak" aria-pressed="${sp==='speak'}"${SRC?'':' disabled'}>Speak</button><button class="mode" data-tw="m:type" aria-pressed="${sp==='type'}">Type</button></div>${SRC?'':'<p class="mut sm">This browser can’t turn speech into text, so type your calls here. Chrome, Edge and Safari can.</p>'}`;
+  TWS.forEach((s,i)=>{let st,ok=false;
+    if(s.set){const n=s.set.filter(x=>twDoneN(twKey('surprise',x.id))).length;st=n?`✓ ${n} of ${s.set.length} done`:'New';ok=n>0;}
+    else{const n=twDoneN(s.id);st=n?`✓ Done · ${n} ${n===1?'try':'tries'}`:(!any&&i===0?'Start here':'New');ok=n>0;}
+    h+=`<button class="tw-sc${!any&&i===0?' tw-first':''}" data-go="twr:${s.id}"><span class="tw-r1"><span class="tw-tag">${esc(s.tag)}</span><span class="tw-st${ok?' ok':''}">${st}</span></span><b>${esc(s.title)}</b><span class="mut">${esc(s.blurb)}</span></button>`;});
+  const R=LES.topics['air-radio'];if(R)h+=`<button class="tw-les" data-go="topic:air-radio"><span>Lesson first: <b>${esc(R.title)}</b></span><span class="num">${R.minutes} min</span></button>`;
+  return h+`<p class="mut sm">Practice only. Airports, call signs and frequencies here are made up; never transmit them on a real radio. The practice controller’s replies are scripted, and your calls are checked by simple word rules, so either can be wrong. The AIM is the authority, and every feedback line links to it.</p>`;}
+function vTwr(){const sc=twSc(LV.id);twEnsure();if(sc.set)return vTwrSet(sc);
+  if(LV.ph==='done'&&TW.step>=sc.steps.length)return vTwrDone(sc);
+  if(LV.ph==='talk'&&TW.log.length)return vTwrTalk(sc);
+  LV.ph='brief';return vTwrBrief(sc);}
+function vTwrBrief(sc){let h=`<div class="tw-hd"><button class="back" data-go="tower">${ICON.back}Scenarios</button><span class="tw-tag">${esc(sc.tag)}</span></div><h2 class="lt big">${esc(sc.title)}</h2>
+  <section class="card tw-map">${TW_MAP[sc.id]()}</section><section class="card tw-facts">${sc.facts.map(([a,b])=>`<div class="tw-fr"><span>${a}</span><span>${b}</span></div>`).join('')}</section>
+  <details open class="tw-tips"><summary>Before you key the mic</summary><ul>${sc.tips.map(([t,...c])=>`<li>${t} <span class="tw-cite">${twCite(...c)}</span></li>`).join('')}</ul></details>`;
+  if(TW.log.length)return h+`<button class="btn primary big" data-tw="talk">Back to the conversation</button><button class="linkb" data-tw="restart">Start over</button>`;
+  return h+`<div class="tw-quiet"><span class="tw-dot" id="twDot"></span><span id="twQuiet">${sc.quiet||'Frequency is quiet. Your turn.'}</span></div>${twInput()}`;}
+function vTwrTalk(sc){const st=twSteps()[TW.step],again=TW.log.length&&TW.log[TW.log.length-1].who!=='you'&&TW.calls.length===TW.step&&TW.log.some(x=>x.who==='you'&&x.step===TW.step);
+  let h=`<div class="tw-hd"><button class="back" data-tw="brief">${ICON.back}Scenario</button><span class="tw-fq">${esc(sc.freq)}</span></div><div class="tw-log">${twLogHTML()}`;
+  if(st&&(st.prompt||again))h+=`<div class="tw-turn"><b>Your turn.</b><span>${again?'Call again.':st.prompt}</span>${st.hint&&!again?`<span class="mut">Hint: ${st.hint} <a href="${TWC[st.hintC][1]}" target="_blank" rel="noopener">Tap for the ${TWC[st.hintC][0].startsWith('P/CG')?'glossary':'AIM'}.</a></span>`:''}</div>`;
+  h+='</div>';if(st)h+=twInput();
+  return h+`<p class="mut sm">The practice controller’s words follow the AIM where it gives them; wording like “proceed as requested” and “report on the ground” is common use, not quoted from the AIM.</p>`;}
+function vTwrDone(sc){const steps=sc.steps,fx=twFixStep();
+  let h=`<div class="tw-hd"><button class="back" data-go="tower">${ICON.back}Scenarios</button><b>How your calls went</b></div><div class="tw-sum" style="--n:${Math.min(3,steps.length)}">${steps.map((s,i)=>{const it=(TW.calls[i]||{items:[]}).items,bad=it.filter(x=>!x.ok).length;return `<div><b class="${bad?'w':'ok'}">${bad?bad+' to fix':it.length+' of '+it.length}</b>${esc(s.name)}</div>`;}).join('')}</div>`;
+  steps.forEach((s,i)=>{const c=TW.calls[i];if(!c)return;const bad=c.items.some(x=>!x.ok);
+    h+=`<section class="card lc tw-call${bad?' fix':''}"><h3>${esc(s.title)}</h3><p class="mut">${i?'You said: ':''}“${esc(c.text)}”</p>${twItems(c.items)}</section>${bad&&s.good?twGood(s,i):''}`;});
+  (sc.notes||[]).forEach(n=>{h+=`<div class="tw-note info">${ICON.info}<span>${n}</span></div>`;});
+  h+=`${fx>=0?`<button class="btn primary big" data-tw="retry">Try that ${fx===0?'call':'answer'} again</button>`:''}<button class="btn ${fx>=0?'':'primary '}big" data-tw="next">Next scenario</button>
+    <p class="mut sm">Call signs and numbers are checked word for word; everything else is checked for key words, so a good call said another way can be marked to fix. The practice controller’s replies are scripted, not a live controller. Every line links to its source, and “Report a problem” is on this page too.</p>${reportHTML('tower:'+sc.id,'scenario')}`;
+  return h;}
+function vTwrSet(sc){const it=sc.set.find(x=>x.id===TW.sx)||sc.set[0],c=TW.calls[0];
+  let h=`<div class="tw-hd"><button class="back" data-go="tower">${ICON.back}Scenarios</button><span class="tw-tag">${esc(sc.tag)}</span></div><h2 class="lt big">${esc(sc.title)}</h2><p class="tw-sit">${esc(it.sit)}</p><div class="tw-log">`;
+  h+=it.light?`<div class="tw-b tw-twr"><span class="tw-who">Tower</span><p class="tw-lt"><span class="tw-light" aria-hidden="true"></span>${esc(it.light)}</p></div>`:`<div class="tw-b tw-twr"><span class="tw-who">Tower</span><p>${esc(it.twr)}</p><button class="tw-mini" data-tw="sayit">${ICON.spk}Play again</button></div>`;
+  h+=`<div class="tw-turn"><span>${it.think}</span></div>${twLogHTML()}</div>`;
+  if(!c||TW.fixing)h+=twInput();
+  if(c&&!TW.fixing){const bad=c.items.some(x=>!x.ok);h+=`<section class="card lc tw-call${bad?' fix':''}"><h3>Feedback</h3>${twItems(c.items)}${(it.notes||[]).map(n=>`<div class="tw-note info">${ICON.info}<span>${n}</span></div>`).join('')}</section>${bad?twGood(it,0)+'<button class="btn big" data-tw="again">Try this one again</button>':''}`;}
+  h+=`<section class="card lc"><h3 class="tw-mh">More surprises in this set</h3><div class="tw-set">${sc.set.map(x=>`<button data-tw="sx:${x.id}" aria-current="${x.id===it.id}"><span class="m" aria-label="${twDoneN(twKey('surprise',x.id))?'Done':''}">${twDoneN(twKey('surprise',x.id))?'✓':''}</span><span>${esc(x.name)}</span></button>`).join('')}</div><span class="mut sm">Light-gun meanings from 14 CFR 91.125: flashing red in flight = airport unsafe, do not land; steady red in flight = give way and keep circling.</span></section>`;
+  h+=`<button class="btn primary big" data-tw="nextsx">Next surprise</button>${c?reportHTML('tower:surprise:'+it.id,'scenario'):''}`;
+  return h;}
+function twAct(a){const i=a.indexOf(':'),k=i<0?a:a.slice(0,i),v=i<0?'':a.slice(i+1);if(!TW&&k!=='m')return;
+  const re=(top)=>{const y=window.scrollY;renderLearn();window.scrollTo(0,top?0:y);};
+  if(k==='m'){S.twm=v==='type'?'type':'speak';save();twIdle();re();return;}
+  if(k==='send'){const el=$('twText'),t=el?el.value.trim():'';if(!t){twMsg('Type your call first.');if(el)el.focus();return;}const fx=TW.fixing;if(fx)twRevert();twSubmit(t,fx?'speak':'type');return;}
+  if(k==='fix'){TW.fixing=true;re();const el=$('twText');if(el){el.focus({preventScroll:true});el.scrollIntoView({block:'center'});}return;}
+  if(k==='unfix'){TW.fixing=false;re();return;}
+  if(k==='play'){const x=TW.log[+v];if(x&&x.text)twSpeak(x.text);return;}
+  if(k==='sayit'){const it=twSteps()[0];if(it&&it.twr)twSpeak(it.twr);return;}
+  if(k==='hear'){const s=twSteps()[+v];if(s&&s.good)twSpeak(s.good);return;}
+  if(k==='brief'){twIdle();LV.ph='brief';re(true);return;}
+  if(k==='talk'){LV.ph='talk';re();const t=$('twIn');if(t)t.scrollIntoView({block:'center'});return;}
+  if(k==='restart'){TW=twNew(TW.id,TW.sx);LV.ph='brief';re(true);return;}
+  if(k==='retry'){twRetry();return;}
+  if(k==='again'){TW=twNew(TW.id,TW.sx);re(true);return;}
+  if(k==='next'){const j=TWS.findIndex(s=>s.id===TW.id);goLearn('twr:'+TWS[(j+1)%TWS.length].id);return;}
+  if(k==='sx'||k==='nextsx'){const sx=k==='sx'?v:twNextSx(TW.sx);twIdle();LV={v:'twr',id:'surprise',sx,ph:'talk'};TW=null;re(true);if(twMode()==='speak'){const it=twSteps()[0];if(it&&it.twr)twSpeak(it.twr);}return;}}
+$('learn').addEventListener('click',e=>{if(mode!=='learn'||LV.v!=='twr'&&LV.v!=='tower')return;
+  if(e.target.closest('#twPtt')){if(TWR.skip){TWR.skip=false;return;}if(TWR.on)twMicStop();else{twMicStart();if(TWR.on){TWR.tap=true;twPanel();}}return;}
+  const t=e.target.closest('[data-tw]');if(!t||t.disabled)return;twAct(t.dataset.tw);});
+$('learn').addEventListener('keydown',e=>{
+  if(e.target.id==='twText'&&e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();twAct('send');return;}
+  const g=e.target.closest&&e.target.closest('.kc-ax');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();goLearn(g.dataset.go);}});
 // ---------- history: each view has its own hash, so phone Back steps back through the app and views are linkable ----------
 // #help (Help & FAQ) · #study · #test · #test/review · #test/past (My past tests) · #test/past=<end> (one past test; <end> = when it finished, ms) · #test/past=<end>/review (its missed questions)
 // · #test/missed (Questions I keep missing) · #test/missed/practice (practise them) · #review · #learn · #learn/questions (opened from a notification; becomes #learn) · #learn/plan · #learn/<topic> · #learn/<topic>/basics · #ask · #learn/newclass · #join[=CODE] · #hub=CODE (never the key) · #ref · #ref=<id>
@@ -2321,10 +3117,14 @@ function hashFor(){
   if(mode==='review')return RVS?'#test/past='+RVS.end+'/review':'#test/review';
   if(mode==='past')return PV.v==='one'?'#test/past='+PV.end:PV.v==='missed'?'#test/missed':'#test/past';
   if(mode==='drill')return '#test/missed/practice';
+  if(mode==='wk')return '#learn/drill';
   if(mode==='test'||mode==='teststart'||mode==='results')return '#test';
   if(mode==='ref')return RV.v==='card'?'#ref='+RV.id:'#ref';
   if(mode==='help')return '#help';
   const v=LV.v;
+  if(v==='check'||v==='tower')return '#learn/'+v;
+  if(v==='twr')return '#learn/tower/'+encodeURIComponent(LV.id);
+  if(v==='wkdone')return '#learn/drill/done';
   if(v==='topic')return '#learn/'+encodeURIComponent(LV.t);
   if(v==='basics')return '#learn/'+encodeURIComponent(LV.t)+'/basics';
   if(v==='plan'||v==='newclass')return '#learn/'+v;
@@ -2332,12 +3132,14 @@ function hashFor(){
   if(v==='hub')return '#hub='+LV.code;
   if(v==='join')return LV.joinCode?'#join='+LV.joinCode:'#join';
   return '#learn';}
-function viewNow(){return {m:mode,f:filter,p:pos,l:mode==='due'||mode==='review'||mode==='drill'?list.slice():null,lv:LV,rv:RV,pv:PV,rs:RVS,h:hashFor()};}
+function viewNow(){return {m:mode,f:filter,p:pos,l:mode==='due'||mode==='review'||mode==='drill'||mode==='wk'?list.slice():null,lv:LV,rv:RV,pv:PV,rs:RVS,h:hashFor()};}
 function restoreView(s){mode=s.m;filter=s.f||'ALL';LV=s.lv||{v:'home'};RV=s.rv||{v:'home'};PV=s.pv||{v:'list'};RVS=s.rs||null;
   // Study lands on its own saved position (S.spos is updated on every question; an entry's position is only as fresh as its last renderAll)
   if(mode==='study'){if(filter==='UNGRADED'&&!GRADE)filter='ALL';list=studyList();if(!list.length){filter='ALL';list=studyList();}pos=studyAt();}
   else if(mode==='due'||mode==='review'||mode==='drill'){list=(s.l||(mode==='due'?dueIds():[])).filter(id=>byId[id]);pos=Math.max(0,Math.min(s.p||0,list.length-1));}
   if(mode==='review'&&RVS&&!rvsAns()||mode==='drill'&&!list.length){RVS=null;mode='past';PV={v:'list'};}
+  // a drill lives only in memory (its answers are already saved as study answers): Back into one that is over lands on its summary, or on Learn
+  if(mode==='wk'){const L2=(s.l||[]).filter(id=>byId[id]);if(WK&&L2.length&&(WK.look||!WK.done)&&L2.every(id=>WK.list.includes(id))){list=L2;pos=Math.max(0,Math.min(s.p||0,list.length-1));}else{mode='learn';LV=WK&&WK.done?{v:'wkdone'}:{v:'home'};}}
   if(mode==='past'&&PV.v==='one'&&!tHist().some(h=>h.end===PV.end&&h.m))PV={v:'list'};
   if(mode==='review'&&!RVS&&!(S.test&&S.test.done)||mode==='test'||mode==='teststart'||mode==='results')route('#test');}
 // the view as it was just before a tap changes it, so the entry being left keeps the right question
@@ -2375,6 +3177,9 @@ function route(hs){
   else if(hs==='#help')mode='help';
   else if(hs==='#learn/plan'||hs==='#learn/newclass'){mode='learn';LV={v:hs.slice(7)};}
   else if(hs==='#learn/questions'){mode='learn';LV={v:'home'};PNGO=true;} // a tapped notification: Learn, scrolled to Your questions
+  else if(hs==='#learn/check'||hs==='#learn/tower'){mode='learn';LV={v:hs.slice(7)};}
+  else if(hs.startsWith('#learn/tower/')){const id=decodeURIComponent(hs.slice(13));mode='learn';LV=twSc(id)?twLV(id):{v:'tower'};}
+  else if(hs==='#learn/drill'||hs==='#learn/drill/done'){mode='learn';LV=WK&&WK.done?{v:'wkdone'}:{v:'home'};if(WK&&!WK.done&&hs==='#learn/drill'){mode='wk';list=WK.list.slice();pos=Math.min(WK.pos||0,list.length-1);}}  // a drill can't come from a link: it opens Learn
   else if(hs.startsWith('#learn/')){const [t,b]=decodeURIComponent(hs.slice(7)).split('/');mode='learn';LV=b==='basics'?{v:'basics',t,at:0,alt:{}}:{v:'topic',t,checks:pickChecks(t)};}
   else if(hs==='#ask'||hs==='#join'){mode='learn';LV={v:hs==='#join'?'join':'home'};}
   else if(hs==='#review'){Object.keys(dueAns).forEach(i=>delete dueAns[i]);mode='due';list=dueIds();pos=0;}
