@@ -439,6 +439,12 @@ b.tdue{color:var(--flag-ink)} .tile .rsoon{font-size:.85rem;font-weight:600;colo
 .seg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))} .seg3 .mode{min-height:44px}
 .seg4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))} .seg4 .mode{min-height:44px}
 @media (max-width:520px){.seg4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.seg5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))} .seg5 .mode{min-height:44px}
+@media (max-width:520px){.seg5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* Share my progress (student switch .shr, hub Progress tab .shr-*) */
+.shr{border-top:1px solid var(--line);padding:10px 14px;display:flex;flex-direction:column;gap:4px}.shr p{margin:0}
+.shr-pk{font-size:.88rem;color:var(--muted)}.shr-pk b{color:var(--bad)}.shr-pk i{font-style:normal;color:var(--good);font-weight:700}
+.shr-st{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:.9rem}
 /* scores to the instructor: student card on results (.tsc) and the hub's Scores tab (.tsc-*) */
 .tsc{display:flex;flex-direction:column;gap:10px;margin-top:16px;border-radius:12px}
 .tsc p{margin:0;line-height:1.4}
@@ -969,6 +975,8 @@ const AREA=Object.fromEntries(AREAS);
 // Anyone who used the app before (any progress, or S.newsSeen set) sees the newest entry once, on their next visit; a new student never does.
 // S.newsSeen = the newest v seen; it syncs with the account like the rest of S. The footer's What's new link shows the last few entries.
 const NEWS=[
+ {v:'2026-11-22',items:[
+  'Share my progress: on the Learn page, under Your questions, you can let your instructor see the questions you flagged, the ones due for review and your readiness score, so you can go over them together. It stays off until you turn it on.']},
  {v:'2026-11-04',items:[
   'Readiness: one score on the Learn page that shows how close you are to booking your test, and what would move it.',
   'Knowledge check: every area of the test on one chart, weakest first. Tap an area to see its topics.',
@@ -1018,7 +1026,7 @@ const HELD={for:null,test:null};
 const saveData=()=>HELD.for===S&&!S.test?Object.assign({},S,{test:HELD.test}):S;
 const testHeld=()=>HELD.for===S&&!S.test&&!!HELD.test;  // while held, the Practice test tab must not start a new test over it
 // quiet: write this device's copy only (used when sync itself changes S); otherwise a signed-in account also gets the change
-function save(quiet){if(!quiet&&typeof syncSoon==='function')syncSoon();try{localStorage.setItem(KEY,JSON.stringify(saveData()));return true;}catch(e){const n=document.getElementById('ntSave');if(n)n.hidden=false;return false;}}
+function save(quiet){if(!quiet&&typeof syncSoon==='function')syncSoon();if(typeof shareSoon==='function')shareSoon();try{localStorage.setItem(KEY,JSON.stringify(saveData()));return true;}catch(e){const n=document.getElementById('ntSave');if(n)n.hidden=false;return false;}}
 const stamp=id=>{(S.at||(S.at={}))[id]=Date.now();};  // S.at[id]: when a study answer was given
 
 // ---------- view state ----------
@@ -1859,8 +1867,9 @@ function vHub(code){const H=S.hubs[code];
   <details id="hubStu"><summary>Students</summary><div class="stul" id="stuList"></div></details>
   <details><summary>Your private hub link</summary><p class="mut sm" style="padding-bottom:12px">This link opens your hub on any device. Anyone who has it can answer as you, so keep it to yourself.</p><button class="btn" data-act="copy" data-text="${esc(appURL()+'#hub='+code+'.'+(H?H.key:''))}" style="margin-bottom:14px">Copy my hub link</button></details>`;}
 function hubTabs(code){const d=HUBD[code],tab=LV.tab||'wait',b=(k,l,id)=>`<button class="mode" data-act="tab" data-tab="${k}" aria-pressed="${tab===k}" id="${id}">${l}</button>`;
-  return b('wait','Waiting','tWait')+b('done','Answered','tDone')+(d&&d.scores?b('sc',scoTab(d),'tSc'):'')+(d&&d.owner?b('rep','Reports','tRep'):'');}
-const hubSeg=code=>{const d=HUBD[code],n=2+(d&&d.scores?1:0)+(d&&d.owner?1:0);return 'seg'+n;};
+  return b('wait','Waiting','tWait')+b('done','Answered','tDone')+(d&&d.scores?b('sc',scoTab(d),'tSc'):'')+(shTabOn(d)?b('pr','Progress','tPr'):'')+(d&&d.owner?b('rep','Reports','tRep'):'');}
+const shTabOn=d=>!!(d&&d.shares&&d.shares.n);
+const hubSeg=code=>{const d=HUBD[code],n=2+(d&&d.scores?1:0)+(shTabOn(d)?1:0)+(d&&d.owner?1:0);return 'seg'+n;};
 const scoTab=d=>{const f=d&&d.scores&&d.scores.fresh;return f?`Scores · ${f} new`:'Scores';};
 let REPS=null;const RKN=Object.fromEntries(RKINDS);
 function repLink(ref){const [k,id]=String(ref).split(/:(.*)/);
@@ -1931,21 +1940,47 @@ async function loadScores(code){const H=S.hubs[code];if(!H)return;
       api(`/classes/${code}/scores/seen`,{method:'POST',hub:H.key,body:{t:top}}).catch(()=>{});if(hd&&hd.scores)hd.scores.fresh=0;}}
   catch(e){SCD={code,err:qaMsg(e)};}
   if(LV.v==='hub'&&LV.code===code&&LV.tab==='sc')paintHub(code);}
+// Progress tab: only students who turned on Share my progress. SHD = {code, shares, u: newest update} or {code, err}; SHX = lists shown in full.
+let SHD=null;const SHX=new Set();
+function shQ(list,key,label,empty){if(!list.length)return `<div class="tsc-ah">${label} (0)</div><p class="mut sm" style="margin:0">${empty}</p>`;
+  const open=SHX.has(key),M=open?list:list.slice(0,5);
+  return `<div class="tsc-ah">${label} (${list.length})</div><ol class="tsc-mq">${M.map(([id,pick])=>{const q=byId[id];
+    const pk=!q?'':pick<0?' · Not answered yet':pick===q.answer?` · Last picked: <i>${L[pick]}, right</i>`:` · Last picked: <b>${L[pick]}</b> · Correct: ${L[q.answer]}`;
+    return `<li><span>${q?esc(q.stem):`Question ${esc(id)} (not in this version of the question bank)`}</span><span class="shr-pk">${esc(id)}${pk}</span>${q?`<button class="linkb sm rptb" data-go="q:${esc(id)}">Open in Study</button>`:''}</li>`;}).join('')}</ol>
+    ${list.length>5?`<button class="btn tsc-mb" data-act="shmore" data-k="${esc(key)}" aria-expanded="${open}">${open?'Show fewer':`Show all ${list.length}`}</button>`:''}`;}
+function shStu(x,name){const r=x.rdy||{},st=[];
+  if(r.last&&r.last.length)st.push(`Last ${r.last.length===1?'test':r.last.length+' tests'}, newest first: ${r.last.map(p=>p+'%').join(', ')}`);
+  if(r.keys)st.push(`${r.prof||0} of ${r.keys} topics Proficient or better`);if(r.answered!=null)st.push(`${r.answered} questions answered`);
+  return `<section class="card lc tsc-stu"><div class="qmeta"><span><b>${esc(name)}</b></span><span>updated ${ago(x.updated)}</span></div>
+    <div class="tsc-top">${r.state&&r.state!=='none'?`<div class="tsc-pct ${r.state==='ready'?'pass':''}">${r.shown}</div><div>of 100 · ${esc(RDY_LAB[r.state]||'')} · ${esc(scoTr(x.track))} test</div>`:`<div>${esc(scoTr(x.track))} test · no full practice test yet, so no readiness score</div>`}</div>
+    ${st.length?`<div class="shr-st">${st.map(s=>`<span>${esc(s)}</span>`).join('')}</div>`:''}
+    ${shQ(x.flags||[],x.sid+':f','Flagged','Nothing flagged.')}${shQ(x.due||[],x.sid+':d','Due for review','Nothing due for review.')}</section>`;}
+function paintShares(el,code){const d=HUBD[code];if(!SHD||SHD.code!==code){el.innerHTML='<section class="card lc"><p class="mut">Loading progress…</p></section>';return;}
+  if(SHD.err){el.innerHTML=`<section class="card lc"><p class="mut">${esc(SHD.err)}</p><button class="btn primary big" data-act="shretry">Try again</button></section>`;return;}
+  const names=Object.fromEntries(d.students.map(s=>[s.sid,s.name]));
+  el.innerHTML=(SHD.shares.length?SHD.shares.map(x=>shStu(x,names[x.sid]||'A student')).join(''):'<section class="card lc"><p class="mut">No student is sharing their progress right now.</p></section>')
+    +'<p class="mut sm tsc-foot">You see this only for students who turned on Share my progress. They can turn it off any time, and this copy is deleted.</p>';}
+async function loadShares(code){const H=S.hubs[code];if(!H)return;
+  try{const d=await api(`/classes/${code}/share`,{hub:H.key});if(!Array.isArray(d.shares))throw qaErr(NETERR);SHD={code,shares:d.shares,u:d.shares.reduce((m,x)=>Math.max(m,x.updated||0),0)};}
+  catch(e){SHD={code,err:qaMsg(e)};}
+  if(LV.v==='hub'&&LV.code===code&&LV.tab==='pr')paintHub(code);}
 function paintHub(code){const d=HUBD[code],el=$('hubBody');if(!el||!d)return;const names=Object.fromEntries(d.students.map(s=>[s.sid,s.name]));
   const wait=d.questions.filter(q=>!q.answered),done=d.questions.filter(q=>q.answered),show=LV.tab==='done'?done:wait;
-  const tb=$('hubTabs');if(tb&&(!!d.owner!==!!$('tRep')||!!d.scores!==!!$('tSc'))){tb.className='modes '+hubSeg(code);tb.innerHTML=hubTabs(code);}
-  if(LV.tab==='rep'&&!d.owner||LV.tab==='sc'&&!d.scores)LV.tab='wait';if($('tSc'))$('tSc').textContent=scoTab(d);
+  const tb=$('hubTabs');if(tb&&(!!d.owner!==!!$('tRep')||!!d.scores!==!!$('tSc')||shTabOn(d)!==!!$('tPr'))){tb.className='modes '+hubSeg(code);tb.innerHTML=hubTabs(code);}
+  if(LV.tab==='rep'&&!d.owner||LV.tab==='sc'&&!d.scores||LV.tab==='pr'&&!shTabOn(d))LV.tab='wait';if($('tSc'))$('tSc').textContent=scoTab(d);
   $('hubSub').textContent=`${d.students.length} student${d.students.length===1?'':'s'} · ${wait.length} waiting`;$('tWait').textContent=`Waiting (${wait.length})`;$('tDone').textContent=`Answered (${done.length})`;
   const sl=$('stuList');if(sl){const sm=$('hubStu').querySelector('summary');sm.textContent=`Students (${d.students.length})`;
-    sl.innerHTML=d.students.length?d.students.map(s=>`<div class="srm"><span>${esc(s.name)} <span class="mut sm">· joined ${ago(s.created)}</span></span><button class="linkb sm" data-act="rmstu" data-sid="${esc(s.sid)}" data-name="${esc(s.name)}">Remove</button></div>`).join('')+'<p class="mut sm">Removing a student deletes their name, every question they asked and every score they sent. Their device can no longer ask.</p>':'<p class="mut sm">No students yet.</p>';}
+    sl.innerHTML=d.students.length?d.students.map(s=>`<div class="srm"><span>${esc(s.name)} <span class="mut sm">· joined ${ago(s.created)}</span></span><button class="linkb sm" data-act="rmstu" data-sid="${esc(s.sid)}" data-name="${esc(s.name)}">Remove</button></div>`).join('')+'<p class="mut sm">Removing a student deletes their name, every question they asked, every score they sent and any progress they shared. Their device can no longer ask.</p>':'<p class="mut sm">No students yet.</p>';}
   if(LV.tab==='rep'){paintReports(el);return;}
   if(LV.tab==='sc'){paintScores(el,code);return;}
+  if(LV.tab==='pr'){paintShares(el,code);return;}
   const drafts={};el.querySelectorAll('textarea[data-id]').forEach(t=>drafts[t.dataset.id]={v:t.value,dr:t.dataset.dr==='1'});
   el.innerHTML=show.length?show.map(q=>{const who=esc(names[q.sid]||'A student'),d0=drafts[q.id],useDr=!!q.draft&&(!d0||(!d0.v&&!d0.dr)),val=useDr?q.draft:d0?d0.v:'',dr=useDr||!!(d0&&d0.dr); // a draft fills an untouched box; one the instructor cleared stays cleared
     return `<section class="card lc"><div class="qmeta"><span><b>${who}</b> · ${ago(q.created)}</span><span>${esc(topicName(q.topic))}</span></div><p class="qt">${esc(q.text)}</p>${practiceQ(q.qid,q.picked,who)}
     ${q.answered?`<div class="ans"><b>You:</b> ${esc(q.answer)}</div><div class="mut sm">Answered ${ago(q.answered)}</div>`:`<label class="fld">${q.draft?'Draft by Claude: edit, then send':'Your answer'}<textarea rows="${q.draft?5:3}" maxlength="2000" data-id="${esc(q.id)}" data-dr="${dr?1:0}" placeholder="Answer in your own words">${esc(val)}</textarea></label><button class="btn primary big" data-act="answer" data-id="${esc(q.id)}">Send answer</button><div class="mut sm" id="am-${esc(q.id)}"></div>`}</section>`;}).join('')
     :`<section class="card lc"><p class="mut">${LV.tab==='done'?'No answered questions yet.':d.students.length?'Nothing waiting. New questions show up here on their own.':'No students yet. Send them your invite link.'}</p></section>`;}
 async function loadHub(code){const H=S.hubs[code];if(!H)return;try{const d=await api(`/classes/${code}/hub`,{hub:H.key});if(!d.class||!Array.isArray(d.students)||!Array.isArray(d.questions))throw qaErr(NETERR);HUBD[code]=d;if(H.name!==HUBD[code].class.name){H.name=HUBD[code].class.name;save();}if(LV.v==='hub'&&LV.code===code)paintHub(code);
+    if(shTabOn(d)&&LV.v==='hub'&&LV.code===code&&LV.tab==='pr'&&(!SHD||SHD.code!==code||SHD.u!==d.shares.updated))loadShares(code);
     if(d.scores&&LV.v==='hub'&&LV.code===code&&LV.tab==='sc'&&(d.scores.fresh||!SCD||SCD.code!==code||SCD.total!==d.scores.total||SCD.view!==d.scores.view))loadScores(code);}
   catch(e){const s=$('hubSub'),b=$('hubBody');if(!s||LV.v!=='hub'||LV.code!==code)return;
     if(HUBD[code]){s.innerHTML=esc(qaMsg(e))+' <button class="linkb sm" data-act="hubretry">Try again</button>';return;} // keep the questions already shown
@@ -1962,7 +1997,26 @@ function joinQsHTML(){const first=pnIOS&&pnApp(),mv=`<div class="mvb${first?' to
 function myQsHTML(){if(!S.cls)return joinQsHTML();if(!MYQ)return `<section class="card lc" id="myQs"><h2 class="lt">Your questions</h2><p class="mut sm">Loading…</p></section>`;
   const qs=MYQ.questions||[],fresh=qs.filter(q=>q.answered&&!q.seen).length;
   return `<section class="card grp" id="myQs"><div class="gh"><h3>Your questions</h3><span class="sm" style="font-weight:700;color:var(--good)">${fresh?fresh+' new answer'+(fresh===1?'':'s'):''}</span></div>${qs.length?qs.slice(0,8).map(q=>`<article class="myq"><div class="qmeta"><span>${esc(topicName(q.topic))}${q.qid?' · '+esc(q.qid):''} · ${ago(q.created)}</span>${q.answered?`<span class="okc">${ICON.check}${!q.seen?'New answer':'Answered'}</span>`:`<span class="waitc">Waiting for ${esc(S.cls.instructor.split(' ')[0])}</span>`}</div><p>${esc(q.text)}</p>${q.answered?`<div class="ans"><b>${esc(S.cls.instructor.split(' ')[0])}:</b> ${esc(q.answer)}</div>`:''}${q.topic&&LES.topics[q.topic]?`<button class="linkb sm" style="align-self:flex-start;padding-left:0" data-go="${q.qid&&byId[q.qid]?'ask:'+esc(q.qid):'topic:'+esc(q.topic)}">${q.qid&&byId[q.qid]?'See the question':'Open the lesson'}</button>`:''}</article>`).join(''):`<p class="mut sm" style="padding:0 14px 14px">Nothing asked yet. Use “Ask ${esc(S.cls.instructor.split(' ')[0])}” on any lesson or question.</p>`}
-  ${pnBox(false)}${mvHTML()}<div class="mut sm" style="padding:8px 14px 12px">${clsFoot()}</div></section>`;}
+  ${pnBox(false)}${shareHTML()}${mvHTML()}<div class="mut sm" style="padding:8px 14px 12px">${clsFoot()}</div></section>`;}
+// Share my progress (2026-11-22): the student's own choice, off until they turn it on. When on, their class gets the questions they flagged and the
+// questions due for review (ids + the answer last picked, never question text) and the readiness summary, sent a few seconds after any change.
+// S.share = the class code it is on for (synced with the account). Off deletes the shared copy on the server; leaving the class does too.
+var SHR={t:null,last:'',msg:''};
+const shareOn=()=>!!S.cls&&S.share===S.cls.code;
+function shPick(id){const la=S.la&&S.la[id];const p=Array.isArray(la)?la[0]:lastAns(id);return Number.isInteger(p)&&p>=0&&p<=2?p:-1;}
+function shareSnap(){const R=rdy(),fl=Object.keys(S.flags||{}).filter(id=>S.flags[id]&&byId[id]);
+  return {track:trk(),flags:fl.slice(0,1500).map(id=>[id,shPick(id)]),due:dueIds().slice(0,1500).map(id=>[id,shPick(id)]),
+    rdy:{state:R.state,shown:R.state==='none'?0:R.shown,prof:R.prof,keys:R.keys,full:R.full,last:(R.last||[]).map(e=>Math.round(e.pct)),answered:Object.keys(S.study||{}).length}};}
+function shareSoon(){if(!SHR||!shareOn()||!BANK.length)return;clearTimeout(SHR.t);SHR.t=setTimeout(shareNow,6000);}
+async function shareNow(){clearTimeout(SHR.t);if(!shareOn()||!BANK.length)return;const C=S.cls,b=shareSnap(),j=JSON.stringify(b);if(j===SHR.last)return;
+  try{await api(`/classes/${C.code}/share`,{method:'POST',stu:C,body:b});SHR.last=j;SHR.msg='';}catch(e){SHR.msg='Could not share just now: '+qaMsg(e);}shPaint();}
+function shareHTML(){const f=esc(S.cls.instructor.split(' ')[0]),on=shareOn();
+  return `<div class="shr" id="shrBox"><label class="tsc-chk"><input type="checkbox" id="shrChk"${on?' checked':''}> Share my progress with ${f}</label><p class="mut sm">${on?`${f} sees the questions you flagged and the questions due for review, each with the answer you last picked, and your readiness score. It updates as you study. Turn this off and ${f}’s copy is deleted.`:`Lets ${f} see the questions you flagged, the questions due for review and your readiness score, so you can go over them together. Off until you turn it on.`}</p><div class="mut sm" id="shrMsg" role="status">${esc(SHR.msg)}</div></div>`;}
+function shPaint(){const el=$('shrBox');if(el&&S.cls)el.outerHTML=shareHTML();}
+document.addEventListener('change',async e=>{const c=e.target;if(!c||c.id!=='shrChk'||!S.cls)return;const C=S.cls;c.disabled=true;
+  if(c.checked){S.share=C.code;SHR.last='';SHR.msg='';save();await shareNow();}
+  else{try{await api(`/classes/${C.code}/share`,{method:'DELETE',stu:C});S.share=null;SHR.last='';SHR.msg='';save();}catch(er){SHR.msg='Could not turn it off just now: '+qaMsg(er);}}
+  shPaint();const n=$('shrChk');if(n)n.focus();});
 function clsFoot(){return `<div class="clsf"><div>${esc(S.cls.name)}${S.cls.verified?' · '+VMARK:''}</div><div class="acts"><button class="linkb sm" data-act="leave">Leave class</button><button class="linkb sm" data-act="leavedel">Leave this class and delete my questions</button></div><span id="ldMsg" role="status"></span></div>`;}
 async function loadMine(){if(!S.cls)return;try{const d=await api(`/classes/${S.cls.code}/questions/mine`,{stu:S.cls});if(!Array.isArray(d.questions))throw qaErr(NETERR);MYQ=d;if(d.class&&!!d.class.verified!==!!S.cls.verified){S.cls.verified=d.class.verified?1:0;save();}const el=$('myQs');if(el){el.outerHTML=myQsHTML();pnPaint();pnToQs();}
   (MYQ.questions||[]).filter(q=>q.answered&&!q.seen).forEach(q=>api(`/classes/${S.cls.code}/questions/${q.id}/seen`,{method:'POST',stu:S.cls}).catch(()=>{}));}
@@ -1970,7 +2024,7 @@ async function loadMine(){if(!S.cls)return;try{const d=await api(`/classes/${S.c
     el.outerHTML=`<section class="card lc" id="myQs"><h2 class="lt">Your questions</h2><p class="mut sm">${e.qa&&e.message!==NETERR?esc(e.message):'Your questions and answers could not load. Check your connection.'}</p><button class="btn" data-act="mineretry">Try again</button><div class="mut sm">${clsFoot()}</div></section>`;}}
 function afterLearn(){clearInterval(hubTimer);
   if(LV.v==='hub'){paintHub(LV.code);loadHub(LV.code);hubTimer=setInterval(()=>{if(mode==='learn'&&LV.v==='hub'&&!document.hidden)loadHub(LV.code);},30000);}
-  if(LV.v==='home'){PN.msg='';loadMine();}
+  if(LV.v==='home'){PN.msg='';loadMine();if(shareOn())shareSoon();}
   if(LV.v==='join'&&!S.cls)joinPreview();}
 
 // ---------- phone notifications when the instructor answers (Web Push through the class Worker; sw.js shows them) ----------
@@ -2044,7 +2098,9 @@ async function qaAct(t){const a=t.dataset.act,btn=t;
     S.push=null;save();PN.msg='Notifications are off for this device.';await pnPaint();})();
   if(a==='hubretry')return busy(async()=>{$('hubSub').textContent='Loading…';await loadHub(LV.code);})();
   if(a==='mineretry')return busy(async()=>{const el=$('myQs');if(el)el.outerHTML=myQsHTML();await loadMine();})();
-  if(a==='tab'){LV.tab=t.dataset.tab;document.querySelectorAll('#hubTabs .mode').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===LV.tab)));if(LV.tab==='rep'){REPS=null;loadReports(LV.code);}if(LV.tab==='sc'){SCD=null;loadScores(LV.code);}paintHub(LV.code);return;}
+  if(a==='tab'){LV.tab=t.dataset.tab;document.querySelectorAll('#hubTabs .mode').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.tab===LV.tab)));if(LV.tab==='rep'){REPS=null;loadReports(LV.code);}if(LV.tab==='sc'){SCD=null;loadScores(LV.code);}if(LV.tab==='pr'){SHD=null;loadShares(LV.code);}paintHub(LV.code);return;}
+  if(a==='shmore'){const k=t.dataset.k;if(SHX.has(k))SHX.delete(k);else SHX.add(k);paintHub(LV.code);const b=document.querySelector(`#hubBody [data-act="shmore"][data-k="${CSS.escape(k)}"]`);if(b)b.focus({preventScroll:true});return;}
+  if(a==='shretry')return busy(async()=>{SHD=null;paintHub(LV.code);await loadShares(LV.code);})();
   if(a==='repretry'){REPS=null;paintHub(LV.code);return loadReports(LV.code);}
   if(a==='scretry'){SCD=null;paintHub(LV.code);return loadScores(LV.code);}
   if(a==='scmore'){const id=t.dataset.id;if(SCX.has(id))SCX.delete(id);else SCX.add(id);paintHub(LV.code);const b=document.querySelector(`#hubBody [data-act="scmore"][data-id="${CSS.escape(id)}"]`);if(b)b.focus({preventScroll:true});return;}
@@ -2065,7 +2121,7 @@ async function qaAct(t){const a=t.dataset.act,btn=t;
   if(a==='leavedel'){if(t.dataset.armed!=='1'){t.dataset.armed='1';t.textContent='Tap again to leave and delete every question you asked';return;}
     return busy(async()=>{const m=$('ldMsg');try{await api(`/classes/${S.cls.code}/students/me`,{method:'DELETE',stu:S.cls});}
       catch(e){if(!(e.qa&&e.message==='Not in this class')){t.dataset.armed='';t.textContent='Leave this class and delete my questions';if(m)m.textContent=' '+qaMsg(e);return;}} // already removed on the server: just forget it here
-      pnLeave(S.cls);S.cls=null;S.sendScores=null;MYQ=null;save();renderLearn();})();}
+      pnLeave(S.cls);S.cls=null;S.sendScores=null;S.share=null;MYQ=null;save();renderLearn();})();}
   if(a==='mvcopy'){const C=S.cls;if(!C)return;const v=mvCode(C),sh=$('mvShow'),m=$('mvMsg');m.textContent='';sh.value=v;$('mvShowL').hidden=false;
     const ok=()=>{m.textContent='Copied. Now open the Home Screen app (or the other device) and paste it on the Learn page.';},no=()=>{sh.select();m.textContent='Copy the code above (press and hold it, then Copy).';};
     if(navigator.clipboard)navigator.clipboard.writeText(v).then(ok,()=>fallbackCopy(v,ok));else fallbackCopy(v,ok);setTimeout(()=>{if(!m.textContent)no();},800);return;}
@@ -2079,7 +2135,8 @@ async function qaAct(t){const a=t.dataset.act,btn=t;
     return busy(async()=>{const C=S.cls,m=$('ldMsg'),sent=Object.keys(scoSent()).some(k=>k.startsWith(C.code+':'));
       try{await api(`/classes/${C.code}/scores/mine`,{method:'DELETE',stu:C});} // leaving deletes the practice-test scores you sent
       catch(e){if(sent&&!(e.qa&&e.message==='Not in this class')){t.dataset.armed='';t.textContent='Leave class';if(m)m.textContent=' Could not delete the scores you sent, so you are still in the class. '+qaMsg(e);return;}}
-      pnLeave(C);S.cls=null;S.sendScores=null;MYQ=null;save();renderLearn();})();}}
+      api(`/classes/${C.code}/share`,{method:'DELETE',stu:C}).catch(()=>{});  // leaving also deletes any shared progress
+      pnLeave(C);S.cls=null;S.sendScores=null;S.share=null;MYQ=null;save();renderLearn();})();}}
 
 // ---------- boot ----------
 readColors();
@@ -2131,7 +2188,7 @@ function mergeProg(B,L,R){L=L||{};R=R||{};const out=Object.assign({},R,L);
   if(B&&jeq(lh,bh))out.hist=rh;else if(B&&jeq(rh,bh))out.hist=lh;
   else{const m=new Map();[...rh,...lh].forEach(h=>{if(!h)return;const k=h.end+':'+h.pct,o=m.get(k);m.set(k,o&&o.m&&!h.m?o:h);});/* the copy that kept its questions wins */out.hist=[...m.values()].sort((a,b)=>a.end-b.end).slice(-50);}
   if(L.newsSeen||R.newsSeen)out.newsSeen=[L.newsSeen,R.newsSeen].filter(x=>typeof x==='string').sort().pop();  // What's new seen on any device counts everywhere
-  for(const k of ['test','exam','spos','cls','track','sendScores','twm']){const lv=L[k],rv=R[k];out[k]=!B?(lv==null?rv:lv):!jeq(lv,B[k])?lv:rv;if(out[k]===undefined)delete out[k];}
+  for(const k of ['test','exam','spos','cls','track','sendScores','share','twm']){const lv=L[k],rv=R[k];out[k]=!B?(lv==null?rv:lv):!jeq(lv,B[k])?lv:rv;if(out[k]===undefined)delete out[k];}
   return out;}
 
 // put progress from the account onto this device (hub keys and push stay as they are)
@@ -2208,7 +2265,7 @@ function acctPaint(){if(AV.v==='acct'&&!ACCT)AV.v='start';const d=$('acctD'),c=A
   else if(AV.v==='acct'&&ACCT){const me=AV.me||{},st=SY.busy?'Saving…':SY.err?esc(SY.err):SY.last?'Progress saved · '+ago(SY.last):'Progress saved';
     h=`<h2 id="acctH">Your account</h2>${m}<div class="acctbox"><div class="mut sm">Signed in with</div><div class="acctwho">${acctWho()}</div><div class="acctok${SY.err?' bad':''}">${SY.err?ICON.x:ICON.check}${st}</div>
       <p class="sm">Sign in the same way on any phone, tablet or computer, or in the Home Screen app, and pick up right here.</p></div>
-      ${S.cls?`<div class="acctbox"><div class="mut sm">Class</div><div>${esc(S.cls.name)}</div><p class="mut sm">Your class comes with you when you sign in. Your instructor sees your questions, and a practice test score only when you send it (or turn on Always send). Never your answers or study history.</p></div>`:''}
+      ${S.cls?`<div class="acctbox"><div class="mut sm">Class</div><div>${esc(S.cls.name)}</div><p class="mut sm">Your class comes with you when you sign in. Your instructor sees your questions, and a practice test score only when you send it (or turn on Always send). Your flagged questions, review list and readiness score only if you turn on Share my progress. Never the rest of your answers or study history.</p></div>`:''}
       ${pkOK()&&ACCT.how!=='passkey'&&me.passkeys===0?`<div class="acctbox"><b>Sign in faster next time</b><p class="sm">Add ${BIOA} to this account. Next time it's one tap, no email or Google.</p><button class="btn big" data-ac="pkadd"${busy}>${ICON.key}Add ${BIOA}${BIO==='passkey'?'':' (passkey)'}</button></div>`:''}
       <button class="btn big" data-ac="signout"${busy}>Sign out on this device</button><p class="mut sm">Signing out keeps a copy of your progress on this device. Your account keeps it too.</p>
       <button class="lnk acctdel" data-ac="del">${AV.delArmed?'Tap again to delete your account and the progress saved in it':'Delete my account and saved progress'}</button>
@@ -2505,8 +2562,9 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
     <ul><li>Your name, as you typed it when you joined.</li>
     <li>The questions you ask. When you ask about a practice question, they also see that question and the answer you picked, so they can help.</li>
     <li>A practice-test score, only if you send it (or turn on Always send): the score, time, results by area, how many you skipped and how many questions you flagged in each area.</li>
-    <li>The questions you missed on that test and the answer you picked, only if you tick <b>Include the questions I missed</b> when you send it.</li></ul>
-    <p>Nothing else. Your instructor doesn’t see your study answers, which questions you flagged, your review list or any score you didn’t send.</p>`]]],
+    <li>The questions you missed on that test and the answer you picked, only if you tick <b>Include the questions I missed</b> when you send it.</li>
+    <li>If you turn on <b>Share my progress</b> (Learn page, under Your questions): the questions you flagged and the questions due for review, each with the answer you last picked, and your readiness score. It updates as you study. Turn it off and your instructor’s copy is deleted.</li></ul>
+    <p>Nothing else. Unless you turn on Share my progress, your instructor doesn’t see which questions you flagged or your review list. They never see the rest of your study answers or any score you didn’t send.</p>`]]],
   ['The questions',[
    ['Where do the questions come from? Are they real FAA test questions?',`<p>No, they aren’t real FAA test questions, and they aren’t copied from other study apps or books. ${ALLQ.length?'All '+ALLQ.length:'They all'} were written for this app from free FAA sources: the Balloon Flying Handbook, the Pilot’s Handbook of Aeronautical Knowledge, the Aeronautical Information Manual, the Aviation Instructor’s Handbook and the regulations (such as 14 CFR parts 61 and 91). Each one was then fact-checked against those sources separately, and every explanation names its reference.</p>
     <p>They cover the same knowledge as the real test, so they’re good practice, but they’re not a preview of the exact questions you’ll see.</p>`],

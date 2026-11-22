@@ -13,6 +13,7 @@ const RATE = {
   join: [[HOUR, 60], [DAY, 300]],
   report: [[HOUR, 12], [DAY, 50]],
   score: [[HOUR, 30], [DAY, 200]],
+  share: [[HOUR, 120], [DAY, 600]],
   ...AUTH_RATE,
 };
 const JOINS_PER_CLASS_DAY = 150;   // new students one class can take in 24 h
@@ -29,6 +30,25 @@ const SC = {
   perDay: 20, keep: 200, list: 500,           // per student per 24 h, kept per student, rows the hub gets
   views: ['all', 'weekly'], week: 7 * 864e5,
 };
+// Shared study progress (added 2026-11-22): only when the student turns on "Share my progress with <instructor>".
+// Question ids with the student's latest pick, never question text; the hub looks the questions up in its own bank.
+const SH = { body: 40000, max: 1500, states: ['none', 'notyet', 'close', 'ready'] };
+function shareIn(b, now) {
+  const int = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
+  if (!SC.tracks.includes(b.track)) return 'Unknown test';
+  const list = v => {
+    if (!Array.isArray(v) || v.length > SH.max) return null;
+    const out = [];
+    for (const x of v) { if (!Array.isArray(x) || x.length !== 2 || typeof x[0] !== 'string' || !SC.qid.test(x[0]) || !int(x[1], -1, 2)) return null; out.push([x[0], x[1]]); }
+    return out;
+  };
+  const flags = list(b.flags), due = list(b.due);
+  if (!flags || !due) return 'That progress does not add up';
+  const r = b.rdy || {}, rdy = { state: SH.states.includes(r.state) ? r.state : 'none' };
+  for (const k of ['shown', 'prof', 'keys', 'full', 'answered']) if (r[k] != null) { if (!int(r[k], 0, 100000)) return 'That progress does not add up'; rdy[k] = r[k]; }
+  if (r.last != null) { if (!Array.isArray(r.last) || r.last.length > 3 || !r.last.every(x => int(x, 0, 100))) return 'That progress does not add up'; rdy.last = r.last; }
+  return JSON.stringify({ track: b.track, at: now, flags, due, rdy });
+}
 // a sent score -> the row to store, or a string saying what is wrong with it
 function scoreIn(b, now) {
   const int = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
@@ -145,6 +165,7 @@ async function student(env, req, code) {
 // a student's questions and scores go first (they reference the student row)
 const dropStudent = (env, code, sid) => env.DB.batch([
   dropSubs(env, sid, code),
+  env.DB.prepare('DELETE FROM shares WHERE sid=? AND code=?').bind(sid, code),
   env.DB.prepare('DELETE FROM scores WHERE sid=? AND code=?').bind(sid, code),
   env.DB.prepare('DELETE FROM questions WHERE sid=? AND code=?').bind(sid, code),
   env.DB.prepare('DELETE FROM students WHERE sid=? AND code=?').bind(sid, code),
@@ -345,6 +366,26 @@ export default {
           return json({ ok: true });
         }
       }
+      if (p[3] === 'share') {
+        // POST /api/classes/:code/share (student) {track, flags:[[qid,pick]], due:[[qid,pick]], rdy} -> {ok, at}: replaces this student's shared progress
+        // DELETE /api/classes/:code/share (student) -> sharing off, the shared copy is deleted
+        if (p.length === 4 && (req.method === 'POST' || req.method === 'DELETE')) {
+          const s = await student(env, req, code); if (!s) return err(401, 'Not in this class');
+          if (req.method === 'DELETE') { await env.DB.prepare('DELETE FROM shares WHERE sid=? AND code=?').bind(s.sid, code).run(); return json({ ok: true }); }
+          const b = await bodyMax(req, SH.body); if (!b) return err(413, 'That progress is too big to send');
+          const now = Date.now(), snap = shareIn(b, now);
+          if (!snap.startsWith('{')) return err(400, snap);
+          const slow = await limited(env, req, 'share'); if (slow) return err(429, slow);
+          await env.DB.prepare('INSERT INTO shares(sid,code,snap,updated) VALUES(?,?,?,?) ON CONFLICT(sid) DO UPDATE SET code=excluded.code, snap=excluded.snap, updated=excluded.updated').bind(s.sid, code, snap, now).run();
+          return json({ ok: true, at: now });
+        }
+        // GET /api/classes/:code/share (hub) -> {shares:[{sid, updated, ...snap}]}
+        if (p.length === 4 && req.method === 'GET') {
+          if (!await admin(env, req, code)) return err(401, 'Hub key not recognised');
+          const r = await env.DB.prepare('SELECT sid,snap,updated FROM shares WHERE code=? ORDER BY updated DESC').bind(code).all();
+          return json({ shares: r.results.map(x => ({ sid: x.sid, updated: x.updated, ...JSON.parse(x.snap) })) });
+        }
+      }
       // POST /api/classes/:code/settings (hub) {scoreView:'all'|'weekly'} -> how much of the sent scores the instructor sees
       if (p[3] === 'settings' && p.length === 4 && req.method === 'POST') {
         if (!await admin(env, req, code)) return err(401, 'Hub key not recognised');
@@ -359,7 +400,8 @@ export default {
         const st = await env.DB.prepare('SELECT sid,name,created FROM students WHERE code=? ORDER BY created').bind(code).all();
         const qs = await env.DB.prepare('SELECT id,sid,topic,qid,picked,text,created,answer,answered,draft FROM questions WHERE code=? ORDER BY created DESC LIMIT 500').bind(code).all();
         const sc = await env.DB.prepare('SELECT COUNT(*) n, COALESCE(SUM(created>?),0) f FROM scores WHERE code=?').bind(c.scores_seen || 0, code).first();
-        return json({ class: cls, students: st.results, questions: qs.results, owner: c.owner ? 1 : 0, scores: { total: sc.n, fresh: sc.f, view: c.score_view || 'all' } });
+        const sh = await env.DB.prepare('SELECT COUNT(*) n, MAX(updated) u FROM shares WHERE code=?').bind(code).first();
+        return json({ class: cls, students: st.results, questions: qs.results, owner: c.owner ? 1 : 0, scores: { total: sc.n, fresh: sc.f, view: c.score_view || 'all' }, shares: { n: sh.n, updated: sh.u || 0 } });
       }
       // GET /api/classes/:code/reports, DELETE /api/classes/:code/reports/:id -> the app owner's problem reports (hub key of an owner class)
       if (p[3] === 'reports') {
