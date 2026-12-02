@@ -198,6 +198,17 @@ body.nofig .grid{grid-template-columns:minmax(0,760px);justify-content:center}
 .choice.picked{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
 .choice.right{border-color:var(--good);background:var(--good-bg)}
 .choice.wrong{border-color:var(--bad);background:var(--bad-bg)}
+/* a short reason under each choice after answering (q.reasons; Kevin's idea, Brian's Option A, 2026-12-01) */
+.choice.hasw{flex-wrap:wrap;row-gap:6px}
+.choice.hasw>span:not(.cwhy){flex:1 1 0;min-width:0}
+.choice .wtag{margin-left:auto;font-style:normal;font-weight:700;font-size:.85rem;display:flex;align-items:center;gap:4px;flex:none;white-space:nowrap}
+.choice .wtag svg{width:15px;height:15px;flex:none}
+.choice .wtag.ok{color:var(--good)}.choice .wtag.no{color:var(--bad)}
+.choice .cwhy{flex:0 0 calc(100% - 1.26rem - 12px);margin-left:calc(1.26rem + 12px);padding-top:6px;border-top:1px solid var(--line);font-size:.94rem;line-height:1.45}
+.choice.right .cwhy{border-top-color:var(--good)}.choice.wrong .cwhy{border-top-color:var(--bad)}
+.cwhy strong.ok{color:var(--good)}.cwhy strong.no{color:var(--bad)}.cwhy strong.mut{color:var(--muted)}
+.idea{background:var(--chip);border-radius:8px;padding:10px 12px;display:grid;gap:4px}
+.idea b{font-family:var(--f-display);font-size:1.06rem;font-weight:700}
 .fb{margin:12px 0 0;display:grid;gap:6px}
 .fb .verdict{font-weight:700}
 .fb .verdict.ok{color:var(--good)} .fb .verdict.no{color:var(--bad)}
@@ -975,6 +986,9 @@ const AREA=Object.fromEntries(AREAS);
 // Anyone who used the app before (any progress, or S.newsSeen set) sees the newest entry once, on their next visit; a new student never does.
 // S.newsSeen = the newest v seen; it syncs with the account like the rest of S. The footer's What's new link shows the last few entries.
 const NEWS=[
+ {v:'2026-12-01',items:[
+  'After you answer, each choice now shows its own reason right under it: why the right one is right and what’s wrong with the others.',
+  'Below the choices, The idea sums up the main point to carry to other questions. Thanks to a student for the suggestion.']},
  {v:'2026-11-22',items:[
   'Share my progress: on the Learn page, under Your questions, you can let your instructor see the questions you flagged, the ones due for review and your readiness score, so you can go over them together. It stays off until you turn it on.']},
  {v:'2026-11-04',items:[
@@ -1007,10 +1021,10 @@ const hTr=h=>h&&h.track==='P'?'P':'C';  // a test or history entry without a tra
 let TRC=new Set();  // questions/tracks.json {"C":[ids]}: Commercial-only questions, hidden while studying for Private
 const vis=id=>trk()==='C'||!TRC.has(id);
 const BUILTIN=[
- {id:'DAC-S01',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) You are planning a launch from a field at 4,500 ft MSL. Altimeter 30.10, temperature 30°C (86°F). What is the approximate density altitude?',choices:['4,300 ft','6,100 ft','7,000 ft'],answer:2,explanation:'Pressure altitude is 4,500 − 165 = 4,335 ft. On the chart, go up from 30°C to the 4,335-foot pressure altitude line, then straight across: about 7,000 ft. Standard temperature at 4,335 ft is about 6°C, so the air is about 24° warmer than standard, which is why the density altitude is above the pressure altitude. 4,300 ft is the pressure altitude alone, with no temperature correction. 6,100 ft uses 15°C as standard instead of the standard temperature at that altitude (about 6°C).',ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:4500,alt:30.10,oat:30,difficulty:2,confidence:'high'},
- {id:'DAC-S02',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) Morning launch site near Temecula, elevation 1,200 ft MSL, altimeter 29.80, temperature 35°C (95°F). What is the approximate density altitude?',choices:['1,300 ft','3,900 ft','5,200 ft'],answer:1,explanation:'Pressure altitude is 1,200 + 112 = 1,312 ft. On the chart, go up from 35°C to the 1,312-foot pressure altitude line, then straight across: about 3,900 ft. Standard temperature at 1,312 ft is about 12°C, so the air is about 23° warmer than standard, which is why the density altitude is above the pressure altitude. 1,300 ft is the pressure altitude alone, with no temperature correction. 5,200 ft treats the whole 35°C as the amount above standard, instead of the 23° difference.',ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:1200,alt:29.80,oat:35,difficulty:2,confidence:'high'},
- {id:'DAC-S03',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) A mountain launch site at 6,000 ft MSL, altimeter 29.50, temperature 20°C (68°F). What is the approximate density altitude?',choices:['8,400 ft','6,400 ft','7,000 ft'],answer:0,explanation:'Pressure altitude is 6,000 + 392 = 6,392 ft. On the chart, go up from 20°C to the 6,392-foot pressure altitude line, then straight across: about 8,400 ft. Standard temperature at 6,392 ft is about 2°C, so the air is about 18° warmer than standard, which is why the density altitude is above the pressure altitude. 6,400 ft is the pressure altitude alone, with no temperature correction. 7,000 ft uses 15°C as standard instead of the standard temperature at that altitude (about 2°C).',ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:6000,alt:29.50,oat:20,difficulty:2,confidence:'high'},
- {id:'DAC-S04',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) A cold winter morning at a site 3,000 ft MSL, altimeter 30.40, temperature −5°C (23°F). What is the approximate density altitude?',choices:['4,400 ft','2,600 ft','700 ft'],answer:2,explanation:'Pressure altitude is 3,000 − 440 = 2,560 ft. On the chart, go up from −5°C to the 2,560-foot pressure altitude line, then straight across: about 700 ft. Standard temperature at 2,560 ft is about 10°C, so the air is about 15° colder than standard, which is why the density altitude is below the pressure altitude. 4,400 ft puts the correction on the wrong side: the air is colder than standard, so density altitude is below pressure altitude, not above it. 2,600 ft is the pressure altitude alone, with no temperature correction.',ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:3000,alt:30.40,oat:-5,difficulty:3,confidence:'high'},
+ {id:'DAC-S01',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) You are planning a launch from a field at 4,500 ft MSL. Altimeter 30.10, temperature 30°C (86°F). What is the approximate density altitude?',choices:['4,300 ft','6,100 ft','7,000 ft'],answer:2,explanation:'Pressure altitude is 4,500 − 165 = 4,335 ft. On the chart, go up from 30°C to the 4,335-foot pressure altitude line, then straight across: about 7,000 ft. Standard temperature at 4,335 ft is about 6°C, so the air is about 24° warmer than standard, which is why the density altitude is above the pressure altitude. 4,300 ft is the pressure altitude alone, with no temperature correction. 6,100 ft uses 15°C as standard instead of the standard temperature at that altitude (about 6°C).',reasons:["4,300 ft is the pressure altitude alone (4,500 − 165 = 4,335 ft), with no correction for the 30°C temperature.", "6,100 ft uses 15°C as standard. At 4,335 ft the standard temperature is about 6°C, so the air is about 24° warmer than standard.", "Pressure altitude is 4,335 ft. Go up from 30°C to that line, then straight across: about 7,000 ft."],idea:"Warmer than standard puts density altitude above pressure altitude, colder puts it below. Compare with the standard temperature at that altitude, not 15°C.",ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:4500,alt:30.10,oat:30,difficulty:2,confidence:'high'},
+ {id:'DAC-S02',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) Morning launch site near Temecula, elevation 1,200 ft MSL, altimeter 29.80, temperature 35°C (95°F). What is the approximate density altitude?',choices:['1,300 ft','3,900 ft','5,200 ft'],answer:1,explanation:'Pressure altitude is 1,200 + 112 = 1,312 ft. On the chart, go up from 35°C to the 1,312-foot pressure altitude line, then straight across: about 3,900 ft. Standard temperature at 1,312 ft is about 12°C, so the air is about 23° warmer than standard, which is why the density altitude is above the pressure altitude. 1,300 ft is the pressure altitude alone, with no temperature correction. 5,200 ft treats the whole 35°C as the amount above standard, instead of the 23° difference.',reasons:["1,300 ft is the pressure altitude alone (1,200 + 112 = 1,312 ft), with no temperature correction.", "Pressure altitude is 1,312 ft. Go up from 35°C to that line, then straight across: about 3,900 ft. The air is about 23° warmer than standard.", "5,200 ft treats the whole 35°C as the amount above standard. Standard at 1,312 ft is about 12°C, so the air is only about 23° warmer."],idea:"Warmer than standard puts density altitude above pressure altitude, colder puts it below. Compare with the standard temperature at that altitude, not 15°C.",ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:1200,alt:29.80,oat:35,difficulty:2,confidence:'high'},
+ {id:'DAC-S03',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) A mountain launch site at 6,000 ft MSL, altimeter 29.50, temperature 20°C (68°F). What is the approximate density altitude?',choices:['8,400 ft','6,400 ft','7,000 ft'],answer:0,explanation:'Pressure altitude is 6,000 + 392 = 6,392 ft. On the chart, go up from 20°C to the 6,392-foot pressure altitude line, then straight across: about 8,400 ft. Standard temperature at 6,392 ft is about 2°C, so the air is about 18° warmer than standard, which is why the density altitude is above the pressure altitude. 6,400 ft is the pressure altitude alone, with no temperature correction. 7,000 ft uses 15°C as standard instead of the standard temperature at that altitude (about 2°C).',reasons:["Pressure altitude is 6,000 + 392 = 6,392 ft. Go up from 20°C to that line, then straight across: about 8,400 ft. The air is about 18° warmer than standard.", "6,400 ft is the pressure altitude alone, with no correction for temperature.", "7,000 ft uses 15°C as standard. Standard at 6,392 ft is about 2°C, so the air is about 18° warmer than standard."],idea:"Warmer than standard puts density altitude above pressure altitude, colder puts it below. Compare with the standard temperature at that altitude, not 15°C.",ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:6000,alt:29.50,oat:20,difficulty:2,confidence:'high'},
+ {id:'DAC-S04',area:'DAC',topic:'Density altitude',stem:'(Refer to the density altitude chart.) A cold winter morning at a site 3,000 ft MSL, altimeter 30.40, temperature −5°C (23°F). What is the approximate density altitude?',choices:['4,400 ft','2,600 ft','700 ft'],answer:2,explanation:'Pressure altitude is 3,000 − 440 = 2,560 ft. On the chart, go up from −5°C to the 2,560-foot pressure altitude line, then straight across: about 700 ft. Standard temperature at 2,560 ft is about 10°C, so the air is about 15° colder than standard, which is why the density altitude is below the pressure altitude. 4,400 ft puts the correction on the wrong side: the air is colder than standard, so density altitude is below pressure altitude, not above it. 2,600 ft is the pressure altitude alone, with no temperature correction.',reasons:["4,400 ft puts the correction on the wrong side. The air is colder than standard, so density altitude is below pressure altitude, not above it.", "2,600 ft is the pressure altitude alone (3,000 − 440 = 2,560 ft), with no temperature correction.", "Pressure altitude is 2,560 ft. Go up from −5°C to that line, then straight across: about 700 ft. The air is about 15° colder than standard."],idea:"Warmer than standard puts density altitude above pressure altitude, colder puts it below. Compare with the standard temperature at that altitude, not 15°C.",ref:'FAA-H-8083-25 Ch. 11 (density altitude)',figure:'density-altitude',elev:3000,alt:30.40,oat:-5,difficulty:3,confidence:'high'},
 ];
 let BANK=[],ALLQ=[];  // ALLQ = every question; BANK = the ones shown for the current track (applyTrack)
 const byId={};
@@ -1038,6 +1052,12 @@ const $=id=>document.getElementById(id);
 const L='ABC';
 const cur=()=>byId[list[pos]];
 const cleanExp=t=>GRADE?t:String(t||'').replace(/\s*CHECK:.*$/s,'');
+// Per-choice reasons (q.reasons = 3 strings, q.idea = one sentence). Questions without them keep the one paragraph.
+const hasW=q=>!!(q&&Array.isArray(q.reasons)&&q.reasons.length===3&&q.reasons.every(r=>typeof r==='string'&&r.trim()));
+function whyH(q,i,p,who){const ok=i===q.answer,mine=p!=null&&i===p;
+  const tag=ok?`<em class="wtag ok">${ICON.check}${mine?(who?who+' picked, correct':'Your answer, correct'):'Correct answer'}</em>`:mine?`<em class="wtag no">${ICON.x}${who?who+' picked':'Your answer'}</em>`:'';
+  return tag+`<span class="cwhy"><strong class="${ok?'ok':mine?'no':'mut'}">${ok?'Right.':'Not this one.'}</strong> ${esc(q.reasons[i])}</span>`;}
+const expH=q=>hasW(q)?(q.idea?`<div class="idea"><b>The idea</b><span>${esc(q.idea)}</span></div>`:'')+(GRADE||!q.idea?`<div>${esc(cleanExp(q.explanation))}</div>`:''):`<div>${esc(cleanExp(q.explanation))}</div>`;
 
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function buildTest(){const t=TRK(),N=t.n,pool={},TB=BANK.filter(q=>kindOf(q.id)==='test');TB.forEach(q=>(pool[q.area]=pool[q.area]||[]).push(q.id));Object.values(pool).forEach(shuffle);
@@ -1101,14 +1121,15 @@ function renderQ(){
   $('mini').textContent=fig&&q.elev!==undefined?`${q.id} · elev ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · OAT ${q.oat}°C (${toF(q.oat).toFixed(0)}°F)`:q.id;
   const p=picked(q.id),rev=revealed(q.id),box=$('choices');box.innerHTML='';
   q.choices.forEach((t,i)=>{const b=document.createElement('button');b.className='choice';b.innerHTML=`<b>${L[i]}</b><span></span>`;b.lastChild.textContent=t;
-    if(rev){b.disabled=mode!=='test'||GRADE?true:false;if(i===q.answer)b.classList.add('right');else if(i===p)b.classList.add('wrong');}
+    if(rev){b.disabled=mode!=='test'||GRADE?true:false;if(i===q.answer)b.classList.add('right');else if(i===p)b.classList.add('wrong');
+      if(hasW(q)){b.classList.add('hasw');b.insertAdjacentHTML('beforeend',whyH(q,i,p));}}
     else if(i===p)b.classList.add('picked');
     if(mode==='review'||((mode==='study'||mode==='due'||mode==='drill'||mode==='wk')&&rev)||GRADE)b.disabled=true;
     b.onclick=e=>answer(i,!e.detail);box.appendChild(b);});
   const fb=$('fb');fb.innerHTML='';
   if(rev){const ok=p===q.answer;
     if(!GRADE){const v=document.createElement('div');v.className='verdict '+(p===undefined?'':ok?'ok':'no');v.textContent=mode==='wk'?wkVerdict(q,p):p===undefined?`Not answered. The answer is ${L[q.answer]}.`:ok?'Correct.':`Not this time. The answer is ${L[q.answer]}.`;fb.appendChild(v);}
-    const e=document.createElement('div');e.textContent=cleanExp(q.explanation);fb.appendChild(e);
+    fb.insertAdjacentHTML('beforeend',expH(q));
     if(q.ref){const r=document.createElement('div');r.className='refl';r.textContent='Reference: '+q.ref;fb.appendChild(r);}
     fb.insertAdjacentHTML('beforeend',qLinks(q,rev));}
   $('howRow').hidden=!(fig&&q.elev!==undefined&&rev);
@@ -1704,8 +1725,8 @@ function hubRead(v){v=String(v||'').replace(/\s+/g,'');const i=v.indexOf('#hub='
 const hubLinkHTML=()=>`<details class="hlk"><summary>Instructors: have a hub link? Paste it here</summary><div class="hlkf"><p class="mut sm" style="margin:0">On an iPad or iPhone, the Home Screen app keeps its own copy, so a hub link opened in Safari doesn’t reach it. Paste the link once and the app remembers your hub.</p><label class="fld">Your hub link<input id="hlkIn" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="https://…#hub=… or CODE.KEY"></label><button class="btn primary big" data-act="hublink">Open my hub</button><div class="mut sm" id="hlkMsg" role="status"></div></div></details>`;
 
 function checkQ(id){const q=byId[id],p=S.study[id],rev=p!==undefined,fig=q.figure==='density-altitude'&&q.elev!==undefined;
-  return `<div class="cq"><p>${esc(q.stem)}</p>${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}<div class="choices">${q.choices.map((c,i)=>`<button class="choice ${rev?(i===q.answer?'right':i===p?'wrong':''):''}" data-ans="${id}:${i}" ${rev?'disabled':''}><b>${L[i]}</b><span>${esc(c)}</span>${rev&&i===q.answer?`<em class="tag ok">${ICON.check}Correct</em>`:rev&&i===p?`<em class="tag no">${ICON.x}Your pick</em>`:''}</button>`).join('')}</div>
-  ${rev?`<div class="fb"><div class="verdict ${p===q.answer?'ok':'no'}">${p===q.answer?'Correct.':`Not this time. The answer is ${L[q.answer]}.`}</div><div>${esc(cleanExp(q.explanation))}</div>${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>`:''}
+  return `<div class="cq"><p>${esc(q.stem)}</p>${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}<div class="choices">${q.choices.map((c,i)=>`<button class="choice ${rev?(i===q.answer?'right':i===p?'wrong':''):''}${rev&&hasW(q)?' hasw':''}" data-ans="${id}:${i}" ${rev?'disabled':''}><b>${L[i]}</b><span>${esc(c)}</span>${rev&&hasW(q)?whyH(q,i,p):rev&&i===q.answer?`<em class="tag ok">${ICON.check}Correct</em>`:rev&&i===p?`<em class="tag no">${ICON.x}Your pick</em>`:''}</button>`).join('')}</div>
+  ${rev?`<div class="fb"><div class="verdict ${p===q.answer?'ok':'no'}">${p===q.answer?'Correct.':`Not this time. The answer is ${L[q.answer]}.`}</div>${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>`:''}
   ${fig?`<button class="btn" data-go="q:${id}">${ICON.chart}Work it on the full-size chart</button>`:''}</div>`;}
 
 function widget(w){
@@ -1850,8 +1871,8 @@ function practiceQ(qid,picked,who){const q=byId[qid];if(!q)return qid?`<div clas
   const fig=q.figure==='density-altitude'&&q.elev!==undefined;
   return `<details class="pq" open><summary>Practice question ${esc(q.id)} · ${esc(AREA[q.area]||q.area)}${picked!=null?` · ${who} picked ${L[picked]}, the answer is ${L[q.answer]}`:''}</summary>
     <p>${esc(q.stem)}</p>${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}
-    <div class="choices">${q.choices.map((c,i)=>`<div class="choice ${i===q.answer?'right':i===picked?'wrong':''}"><b>${L[i]}</b><span>${esc(c)}</span>${i===q.answer?`<em class="tag ok">${ICON.check}Answer</em>`:i===picked?`<em class="tag no">${ICON.x}${who} picked</em>`:''}</div>`).join('')}</div>
-    <div class="fb"><div>${esc(cleanExp(q.explanation))}</div>${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>
+    <div class="choices">${q.choices.map((c,i)=>`<div class="choice ${i===q.answer?'right':i===picked?'wrong':''}${hasW(q)?' hasw':''}"><b>${L[i]}</b><span>${esc(c)}</span>${hasW(q)?whyH(q,i,picked,who):i===q.answer?`<em class="tag ok">${ICON.check}Answer</em>`:i===picked?`<em class="tag no">${ICON.x}${who} picked</em>`:''}</div>`).join('')}</div>
+    <div class="fb">${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>
     <button class="btn" data-go="q:${esc(q.id)}">Open it in Study${fig?' with the chart':''}</button></details>`;}
 
 function vAsk(qid){const q=byId[qid],t=MAP[qid];return `<button class="back" data-go="${LV.back||'home'}">${ICON.back}Back</button><h2 class="lt big">Ask about this question</h2>${practiceQ(qid,lastAns(qid),'You')}${askCard(t,qid)}`;}
@@ -2488,7 +2509,7 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
   return [
   ['Getting started',[
    ['What is Balloon Written Prep?',`<p>A free study app for the FAA knowledge test (the “written”) for a balloon pilot certificate, Private or Commercial. The tabs at the top hold four parts:</p>
-    <ul><li><b>Study</b>: every question, one at a time. Pick an answer and you see right away if it’s right, with an explanation and its FAA reference.</li>
+    <ul><li><b>Study</b>: every question, one at a time. Pick an answer and you see right away if it’s right: a short reason sits under each answer, why it’s right or what’s wrong with it, then the idea behind the question and its FAA reference.</li>
     <li><b>Practice test</b>: a timed test the same size as the real one.</li>
     <li><b>Learn</b>: a short lesson for each topic, your readiness score, a knowledge check of every area, drills of your weakest areas, radio practice (Talk to the tower), a review list of questions you missed, and a study plan.</li>
     <li><b>Reference</b>: pocket cards to read or print.</li></ul>
@@ -2552,7 +2573,7 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
   ['Your instructor',[
    ['How do I join my instructor’s class?',`<p>Open the invite link your instructor sent you, type your name, and tap <b>Join class</b>. Or go to <b>Learn</b>, find <b>Your questions</b>, and type the class code and your name there.</p>
     <p>Your class comes with you when you sign in or use Export and Import. To leave, go to Your questions on the Learn page and tap <b>Leave class</b> (or leave and delete your questions). Leaving deletes any practice-test scores you sent.</p><button class="lnk" data-help-go="learn">Go to Learn</button>`],
-   ['How do I ask my instructor a question?',`<p>After you answer a practice question, tap <b>Ask … about this</b> under the explanation. Every lesson also has an ask box at the bottom. Type your question in your own words and send it.</p>
+   ['How do I ask my instructor a question?',`<p>After you answer a practice question, tap <b>Ask … about this</b> below the answer. Every lesson also has an ask box at the bottom. Type your question in your own words and send it.</p>
     <p>The answer shows up under <b>Your questions</b> on the Learn page.</p>`],
    ['Can I get a notification when my instructor answers?',`<p>Yes. After you send a question, or under Your questions on the Learn page, tap <b>Notify me when … answers</b> and allow notifications. Each device is set up on its own.</p>
     <p>On an iPhone or iPad this works only in the Home Screen app, on iOS 16.4 or newer. The Home Screen app keeps its own copy, so bring your class into it first: sign in there, or use the sign-in code under Your questions (<b>Move to the Home Screen app or another device</b>).</p>`],
