@@ -996,7 +996,7 @@ const NEWS=[
   'Readiness: one score on the Learn page that shows how close you are to booking your test, and what would move it.',
   'Knowledge check: every area of the test on one chart, weakest first. Tap an area to see its topics.',
   'Drill my weakest areas: a quick round of 10 or 20 questions from the areas you score lowest in.',
-  'Talk to the tower: practise radio calls out loud or by typing, and see how each part of your call compares with the AIM.']},
+  'Radio calls: practise radio calls out loud or by typing, and see how each part of your call compares with the AIM.']},
  {v:'2026-10-26',items:[
   'My past tests: every practice test you finish is kept, and you can open one to go over the questions you missed. Find it on the Practice test page.',
   'Questions I keep missing gathers the ones you miss again and again, so you can practise just those.',
@@ -1708,7 +1708,7 @@ function vHome(){const n=nextStep(),due=dueIds().length,fl=BANK.filter(q=>S.flag
     h+=`<section class="card lc"><div class="eyebrow">Your next step</div><h2 class="lt">${esc(T.title)}</h2><p class="mut">${esc(n.why)} ${T.lesson?`One lesson, about ${T.minutes} minutes, with check questions built in.`:`Practice its ${nq(c)}.`}</p><button class="btn primary big" data-go="topic:${n.t}">${T.lesson?'Start lesson':'Open topic'}</button>${p?'<button class="linkb" data-go="plan">See your whole study plan</button>':''}</section>`;}
   h+=kcCard();
   h+=`<div class="tiles"><button class="tile" data-go="due" ${due?'':'disabled'}>${ICON.review}<b>${due?due+' to review':'Nothing to review'}</b><span>${due?'Missed questions, back for another try':'Missed questions come back here the next day'}</span>${dueSoon()?`<span class="rsoon">${dueSoon()}</span>`:''}</button><button class="tile" data-go="flags" ${fl?'':'disabled'}>${ICON.flag}<b>${fl} flagged</b><span>Questions you marked to come back to</span></button>
-  <button class="tile wide" data-go="tower">${ICON.radio}<b>Talk to the tower</b><span>Practise radio calls out loud: Class D, CTAF, landing near an airport</span></button>
+  <button class="tile wide" data-go="tower">${ICON.radio}<b>Radio calls</b><span>Practise radio calls out loud: Class D, CTAF, landing near an airport</span></button>
   <button class="tile wide" data-go="${p?'plan':'test'}">${ICON.plan}<b>${p?'Your study plan':'Get a study plan'}</b><span>${p?`From your last practice test (${p.pct}%): weakest areas first`:'Take a practice test and your plan is built from the results'}</span></button></div>`;
   Object.entries(S.hubs).forEach(([c,H])=>{h+=`<button class="tile wide" data-go="hub:${esc(c)}">${ICON.chat}<b>Instructor hub${H.name?': '+esc(H.name):''}</b><span>See and answer your students' questions</span></button>`;});
   h+=myQsHTML();
@@ -2512,7 +2512,7 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
    ['What is Balloon Written Prep?',`<p>A free study app for the FAA knowledge test (the “written”) for a balloon pilot certificate, Private or Commercial. The tabs at the top hold four parts:</p>
     <ul><li><b>Study</b>: every question, one at a time. Pick an answer and you see right away if it’s right: a short reason sits under each answer, why it’s right or what’s wrong with it, then the idea behind the question and its FAA reference.</li>
     <li><b>Practice test</b>: a timed test the same size as the real one.</li>
-    <li><b>Learn</b>: a short lesson for each topic, your readiness score, a knowledge check of every area, drills of your weakest areas, radio practice (Talk to the tower), a review list of questions you missed, and a study plan.</li>
+    <li><b>Learn</b>: a short lesson for each topic, your readiness score, a knowledge check of every area, drills of your weakest areas, radio practice (Radio calls), a review list of questions you missed, and a study plan.</li>
     <li><b>Reference</b>: pocket cards to read or print.</li></ul>
     <p>Density altitude questions have the chart right beside them, with tools to zoom, draw a line and read it.</p>`],
    ['Is it free?',`<p>Yes. No ads, no subscription, and you don’t need an account.</p>${TIP_URL?'<p>If it helps you, there’s a link at the bottom of the page to leave a tip. That’s completely optional.</p>':''}`],
@@ -2555,7 +2555,7 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
    ['What is the knowledge check?',`<p>A chart of every area on your test (8 for Private, 9 for Commercial), with a dashed line at ${PASS}%, and a list with your weakest area first. Each area’s percentage uses your latest answer to every test-style question you’ve tried there, from Study, Learn, drills and practice tests. Tap an area to see its topics, drill it, or open its lessons.</p>`],
    ['How does “Drill my weakest areas” work?',`<p>It’s a short round of 10 or 20 test-style questions from the areas you score lowest in. You can add or remove areas before you start. Questions due for review come first, then ones you’ve missed before, then ones you haven’t seen.</p>
     <p>You see the answer after each one. There’s no timer, and you can stop any time. Drill answers count just like Study: they update your topic levels, your review list and your readiness.</p>`],
-   ['How does “Talk to the tower” work? Does it use my microphone?',`<p>It’s radio practice for balloon pilots, on the Learn page: five made-up situations (a tower’s Class D airspace, launching inside one, a field with no tower, landing beside an airport, and surprise instructions). Hold the talk button and say your call, or type it. A practice controller answers with scripted replies, and each part of your call is checked against the AIM, with a link to the paragraph.</p>
+   ['How does “Radio calls” work? Does it use my microphone?',`<p>It’s radio practice for balloon pilots, on the Learn page: five made-up situations (a tower’s Class D airspace, launching inside one, a field with no tower, landing beside an airport, and surprise instructions). Hold the talk button and say your call, or type it. A practice controller answers with scripted replies, and each part of your call is checked against the AIM, with a link to the paragraph.</p>
     <p>Speaking uses your browser’s own speech-to-text, and the browser asks for the microphone the first time. Some browsers do that on their maker’s servers: Chrome sends the recording to Google to turn it into words. The app keeps only the words, on your device, while you practise, and saves just which situations you’ve done. Typing works everywhere and sends nothing.</p>
     <p>Never use these airports, call signs or frequencies on a real radio.</p>`]]],
   ['Your progress',[
@@ -2597,7 +2597,7 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
   ['Privacy',[
    ['What do you keep about me?',`<p>Without an account, your studying stays on your device. Only what you choose to send leaves it: questions to your instructor, a practice-test score you send, and problem reports.</p>
     <p>If you sign in, we keep your study progress and how you sign in, never your email address itself. There are no ads, trackers or analytics.</p>
-    <p>If you speak your calls in Talk to the tower, your browser may send the recording to its own speech service to turn it into words (Chrome sends it to Google). Typing your calls avoids that.</p><a class="lnk" href="privacy.html">Read the privacy page</a>`]]]];}
+    <p>If you speak your calls in Radio calls, your browser may send the recording to its own speech service to turn it into words (Chrome sends it to Google). Typing your calls avoids that.</p><a class="lnk" href="privacy.html">Read the privacy page</a>`]]]];}
 function renderHelp(){const el=$('help');if(el.dataset.n==='1')return;if(ALLQ.length)el.dataset.n='1';  // built once (after the bank loads), so open answers stay open while the app re-renders
   el.innerHTML=`<button class="back" data-help-back>${ICON.back}Back</button><div><div class="eyebrow">Balloon Written Prep</div><h2 class="lt big" id="hlpH" tabindex="-1">Help &amp; FAQ</h2><p class="mut" style="margin-top:6px">Short answers to common questions. Tap a question to open it.</p></div>
 ${helpQs().map(([g,qs])=>`<section class="hlpg"><h3>${g}</h3>${qs.map(([q,a])=>`<details><summary>${q}</summary><div class="hlpa">${a}</div></details>`).join('')}</section>`).join('')}`;}
@@ -3123,7 +3123,7 @@ const TW_MAP={
 // a little balloon for the maps: envelope + basket, its top left at x-17,y
 const twBal=(x,y,s)=>{s=s||1;return `<g transform="translate(${x} ${y}) scale(${s}) translate(-60 -70)"><path d="M60 70c-10 0-17 8-17 17 0 8 8 15 13 20h8c5-5 13-12 13-20 0-9-7-17-17-17z" fill="var(--isa)"/><rect x="56" y="110" width="8" height="6" rx="1" fill="var(--pa)"/></g>`;};
 function vTower(){const sp=twMode(),any=TWS.some(s=>s.set?s.set.some(x=>twDoneN(twKey('surprise',x.id))):twDoneN(s.id));
-  let h=`<button class="back" data-go="home">${ICON.back}Learn</button><div><div class="eyebrow">Radio practice</div><h2 class="lt big">Talk to the tower</h2><p style="margin-top:6px">Balloon pilots don’t use the radio much, which is the best reason to practise. Read the situation, say your call out loud or type it, and a practice controller answers. Then see how your call compares with the AIM.</p></div>
+  let h=`<button class="back" data-go="home">${ICON.back}Learn</button><div><div class="eyebrow">Radio practice</div><h2 class="lt big">Radio calls</h2><p style="margin-top:6px">Balloon pilots don’t use the radio much, which is the best reason to practise. Read the situation, say your call out loud or type it, and a practice controller answers. Then see how your call compares with the AIM.</p></div>
     <div class="tw-how" role="group" aria-label="How you’ll answer"><button class="mode" data-tw="m:speak" aria-pressed="${sp==='speak'}"${SRC?'':' disabled'}>Speak</button><button class="mode" data-tw="m:type" aria-pressed="${sp==='type'}">Type</button></div>${SRC?'':'<p class="mut sm">This browser can’t turn speech into text, so type your calls here. Chrome, Edge and Safari can.</p>'}`;
   TWS.forEach((s,i)=>{let st,ok=false;
     if(s.set){const n=s.set.filter(x=>twDoneN(twKey('surprise',x.id))).length;st=n?`✓ ${n} of ${s.set.length} done`:'New';ok=n>0;}
