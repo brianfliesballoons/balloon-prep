@@ -11,6 +11,12 @@
     ],
     "answer": 2,
     "explanation": "Mist (BR) is coded for visibilities from 5/8 mile up to less than 7 miles; once visibility drops below 5/8 mile, the obscuration is coded FG. Mist and fog do not share one code, and VCFG means fog 5 to 10 miles from the station, not fog at the station.",
+    "reasons": [
+      "Mist and fog have separate codes. BR (mist) is only for visibility from 5/8 mile up to less than 7 miles.",
+      "VCFG means fog 5 to 10 miles from the station. Here the fog is at the station, lowering its own visibility.",
+      "At 1/2 mile the visibility is below 5/8 statute mile, so the obscuration changes from BR (mist) to FG (fog)."
+    ],
+    "idea": "The same moisture gets a different code as visibility drops: BR from 5/8 to under 7 miles, FG below 5/8 mile.",
     "ref": "FAA-H-8083-28B 24.3.1.2 (ASOS reporting note), 18.1.2, 24.4.3.8.2",
     "figure": null,
     "difficulty": 2,
@@ -30,6 +36,12 @@
     ],
     "answer": 1,
     "explanation": "When the sky is totally hidden by a surface-based obscuration, the vertical visibility (VV) is the ceiling, and it is given in hundreds of feet above the ground. VV002 is an indefinite ceiling of 200 feet AGL; it is not a cloud-top report, and METAR heights are AGL, not MSL.",
+    "reasons": [
+      "When a surface-based obscuration hides the whole sky, the vertical visibility (VV) counts as the ceiling, even with no BKN or OVC layer.",
+      "VV002 is vertical visibility into the fog, given in hundreds of feet above the ground. It is an indefinite ceiling of 200 feet AGL.",
+      "VV is not a cloud-top report, and METAR heights are AGL, not MSL."
+    ],
+    "idea": "A sky hidden by fog or another surface obscuration reports VV, and that vertical visibility is the ceiling in feet AGL.",
     "ref": "FAA-H-8083-28B 24.4.3.9",
     "figure": null,
     "difficulty": 1,
@@ -49,6 +61,12 @@
     ],
     "answer": 1,
     "explanation": "The wind group gives the direction the wind blows from, in degrees true, then the average speed, then G and the peak gust speed. The gust value is the maximum speed, not an amount added to the average, and METAR directions are true, not magnetic.",
+    "reasons": [
+      "The direction is where the wind blows from, not toward, and 26 is the peak gust speed, not an amount added to 15 knots.",
+      "The wind is from 270° true at an average 15 knots, and G26 gives the peak gust speed of 26 knots.",
+      "METAR wind directions are true, not magnetic, and 15G26 means an average with peak gusts, not a range."
+    ],
+    "idea": "A METAR wind group reads: direction from, in degrees true, average speed, then G and the peak gust speed.",
     "ref": "FAA-H-8083-28B 24.4.3.5, 24.4.3.5.1",
     "figure": null,
     "difficulty": 1,
@@ -68,6 +86,12 @@
     ],
     "answer": 1,
     "explanation": "When the wind is over 6 knots and its direction varies by 60° or more, the extremes are reported clockwise after the wind group, separated by V. METARs are observations, so this is not a forecast shift, and variable visibility is reported in the remarks (VIS 1/2V2), not in this position.",
+    "reasons": [
+      "A METAR is an observation, not a forecast. The V group reports how the direction varied, not a coming wind shift.",
+      "With wind over 6 knots and a direction change of 60° or more, the two extremes are reported clockwise, joined by V, after the wind group.",
+      "This group follows the wind group, so it is wind direction. Variable visibility goes in the remarks, coded like VIS 1/2V2."
+    ],
+    "idea": "Position in a METAR tells you what a group means; a V group right after the wind is a variable wind direction.",
     "ref": "FAA-H-8083-28B 24.4.3.5.3, 24.4.3.13.7",
     "figure": null,
     "difficulty": 2,
@@ -87,6 +111,12 @@
     ],
     "answer": 0,
     "explanation": "Cloud heights are reported to the nearest 100 feet up to 5,000 feet, the nearest 500 feet from 5,001 to 10,000 feet, and the nearest 1,000 feet above 10,000 feet. 6,500 feet fits the 500-foot step; 6,300 feet and 12,500 feet are not reportable values in their ranges.",
+    "reasons": [
+      "6,500 feet falls in the 5,001 to 10,000 foot range, which is reported to the nearest 500 feet, so BKN065 is a valid group.",
+      "6,300 feet is in the range reported to the nearest 500 feet, so it would be rounded to 6,500. BKN063 cannot appear.",
+      "Above 10,000 feet heights go to the nearest 1,000 feet, so 12,500 is not a reportable value. It would be 12,000 or 13,000."
+    ],
+    "idea": "Cloud heights step by 100 feet up to 5,000, by 500 feet to 10,000, and by 1,000 feet above that.",
     "ref": "FAA-H-8083-28B 24.4.3.9 (Table 24-5)",
     "figure": null,
     "difficulty": 3,
@@ -106,6 +136,12 @@
     ],
     "answer": 1,
     "explanation": "Each layer is coded with the total sky it and all the layers below it cover, because the observer must assume a higher layer also lies above the lower ones: 2/8 (FEW), 3/8 (SCT), then 5/8 (BKN), which makes 5,000 feet the ceiling. Coding each layer by its own share alone gives FEW at every level, and the full 5/8 is not applied to the lower layers.",
+    "reasons": [
+      "This codes each layer by its own share alone. Each layer must be coded with the total sky covered by it and all layers below it.",
+      "Adding up: 2/8 is FEW, 2/8 plus 1/8 is 3/8 (SCT), and 3/8 plus 2/8 is 5/8 (BKN), so 5,000 feet is the ceiling.",
+      "This applies the full 5/8 to every layer. The lower layers only cover 2/8 and 3/8 in total, so they are FEW and SCT."
+    ],
+    "idea": "Sky cover is cumulative: each layer's code counts everything at and below it, so cover can only stay level or grow upward.",
     "ref": "FAA-H-8083-28B 24.4.3.9 (Table 24-4, Figure 24-4)",
     "figure": null,
     "difficulty": 3,
@@ -125,6 +161,12 @@
     ],
     "answer": 2,
     "explanation": "M means minus, so the temperature is 3°C and the dew point is -1°C, a spread of 4°C. Reading M01 as +1°C gives 2°C, and 3°C is just the temperature, not the spread.",
+    "reasons": [
+      "This reads M01 as +1°C. M means minus, so the dew point is -1°C, not +1°C.",
+      "3°C is the temperature itself, not the spread between temperature and dew point.",
+      "The temperature is 3°C and M01 is a dew point of -1°C, so the spread is 3 minus (-1), or 4°C."
+    ],
+    "idea": "In METAR temperatures, M means minus; subtract a negative dew point and the spread gets larger.",
     "ref": "FAA-H-8083-28B 24.4.3.10",
     "figure": null,
     "difficulty": 1,
@@ -144,6 +186,12 @@
     ],
     "answer": 2,
     "explanation": "The altimeter group starts with A and gives inches of mercury with the decimal point left out, so A2987 is 29.87. SLP112 is sea level pressure in millibars (1011.2 mb), used by forecasters, not an altimeter setting in inches.",
+    "reasons": [
+      "SLP112 is sea level pressure in millibars (1011.2 mb) for forecasters. It is not an altimeter setting in inches.",
+      "SLP112 decodes to 1011.2 millibars, not inches of mercury. Pilots set the altimeter from the A group.",
+      "The altimeter group starts with A and gives inches of mercury with the decimal left out, so A2987 is 29.87."
+    ],
+    "idea": "Set the altimeter from the A group in inches of mercury; SLP in the remarks is millibars for forecasters.",
     "ref": "FAA-H-8083-28B 24.4.3.11, 24.4.3.13.22",
     "figure": null,
     "difficulty": 1,
@@ -163,6 +211,12 @@
     ],
     "answer": 0,
     "explanation": "A SPECI is an unscheduled report taken when special criteria, such as a wind shift or a drop in visibility, are met between the hourly METARs, and it holds all the METAR elements. The routine hourly report is the METAR, and a changed forecast is a TAF AMD, not a SPECI.",
+    "reasons": [
+      "A SPECI is an unscheduled report made between hourly METARs when special criteria are met, such as a wind shift or a visibility drop.",
+      "The routine report near the top of each hour is the METAR, not a SPECI.",
+      "A SPECI is an observation, not a forecast. A changed terminal forecast is issued as a TAF AMD."
+    ],
+    "idea": "METAR is the routine hourly observation, SPECI the special one in between; forecasts change through a TAF AMD.",
     "ref": "FAA-H-8083-28B 24.4.1, 24.4.2",
     "figure": null,
     "difficulty": 1,
@@ -182,6 +236,12 @@
     ],
     "answer": 0,
     "explanation": "VC means in the vicinity, between 5 and 10 statute miles from the point of observation, and no intensity is coded with it. Weather at the station is coded without VC, and weather beyond 10 miles is not coded in the body at all but may appear in remarks as DSNT.",
+    "reasons": [
+      "VC means in the vicinity, 5 to 10 statute miles from the observation point, so VCSH is showers in that ring.",
+      "Showers at the station would be coded without VC, and no intensity such as light is coded with VC.",
+      "Weather beyond 10 miles is not coded in the body at all; it may show up in the remarks as DSNT (distant)."
+    ],
+    "idea": "Distance words in a METAR are fixed: at the station, VC for 5 to 10 miles, DSNT for beyond 10 miles.",
     "ref": "FAA-H-8083-28B 24.4.3.8.2",
     "figure": null,
     "difficulty": 1,
@@ -201,6 +261,12 @@
     ],
     "answer": 2,
     "explanation": "Automated systems report lightning within 5 NM as TS in the body and lightning 5 to 10 NM away as VCTS in the body. Only lightning beyond 10 NM but less than 30 NM appears as a remark, LTG DSNT plus the direction. A storm 20 miles away can still send outflow winds to a launch site.",
+    "reasons": [
+      "Lightning 5 to 10 NM away is reported as VCTS in the body, not as a remark.",
+      "Lightning within 5 NM is reported as TS in the body of the report, not as LTG DSNT in the remarks.",
+      "At an automated station, LTG DSNT plus a direction means lightning beyond 10 NM but less than 30 NM, here to the west."
+    ],
+    "idea": "Automated lightning reports scale by distance: TS within 5 NM, VCTS for 5 to 10, LTG DSNT for 10 to 30 NM.",
     "ref": "FAA-H-8083-28B 24.4.3.13.10",
     "figure": null,
     "difficulty": 2,
@@ -220,6 +286,12 @@
     ],
     "answer": 0,
     "explanation": "PK WND gives the direction (three digits), the peak speed since the last METAR, then a slash and the time of occurrence, here in minutes past the hour. Direction comes before speed, and a METAR remark reports what happened, not a forecast.",
+    "reasons": [
+      "PK WND gives direction (280°), then the peak speed (45 knots), then after the slash the time, here 15 minutes past the hour.",
+      "Direction comes first, then speed, so 28045 is 280° at 45 knots. The /15 is minutes past the hour, not 1500 UTC.",
+      "A METAR remark reports what already happened since the last report. It is not a forecast."
+    ],
+    "idea": "Remark groups follow a fixed order, so decode by position: direction, speed, then the time it happened.",
     "ref": "FAA-H-8083-28B 24.4.3.13.4",
     "figure": null,
     "difficulty": 2,
@@ -239,6 +311,12 @@
     ],
     "answer": 1,
     "explanation": "WSHFT is followed by the time the wind shift began, and FROPA is added when the shift is believed to be from a frontal passage. The number is a time, not a number of degrees, and the remark describes an observed event, not a forecast.",
+    "reasons": [
+      "The remark describes an observed event, not a forecast. WSHFT 30 FROPA reports a shift that already began.",
+      "WSHFT is followed by the time the shift began, here 30 minutes past the hour, and FROPA means it is believed due to a frontal passage.",
+      "The 30 is a time, not a number of degrees the wind turned."
+    ],
+    "idea": "Numbers in METAR remarks are often times; check what each group's number stands for before reading it as an amount.",
     "ref": "FAA-H-8083-28B 24.4.3.13.5",
     "figure": null,
     "difficulty": 2,
@@ -258,6 +336,12 @@
     ],
     "answer": 2,
     "explanation": "PRESFR (pressure falling rapidly) is reported when the pressure is falling at 0.06 inch per hour or more and the change totals at least 0.02 inch at observation time. It is an observed rate, not a six-hour total or a forecast, and it often comes with an approaching front or storm.",
+    "reasons": [
+      "PRESFR is an hourly rate of fall, not a total change since the last six-hourly report.",
+      "PRESFR reports pressure that is falling now. Remarks describe observed conditions, not a forecast.",
+      "PRESFR, pressure falling rapidly, is reported when pressure falls at 0.06 inch per hour or more, with at least 0.02 inch total at observation time."
+    ],
+    "idea": "A rapid pressure fall in the remarks is an observed warning sign that a front or storm is often approaching.",
     "ref": "FAA-H-8083-28B 24.4.3.13.21; FAA-H-8083-11B Ch. 4 (Aviation Routine Weather Report: PRESFR)",
     "figure": null,
     "difficulty": 2,
@@ -277,6 +361,12 @@
     ],
     "answer": 1,
     "explanation": "An obscuration is normally coded only when visibility is below 7 miles, but shallow fog (MIFG), partial fog (PRFG) and patches of fog (BCFG) are exceptions. Fog 5 to 10 miles away would be VCFG, and an equal temperature and dew point alone does not put fog in the report.",
+    "reasons": [
+      "Fog 5 to 10 miles away would be coded VCFG. BCFG means patches of fog at the station.",
+      "Obscurations are normally coded only below 7 miles visibility, but shallow fog (MIFG), partial fog (PRFG) and patches (BCFG) are exceptions.",
+      "An equal temperature and dew point alone does not put fog in the report. BCFG is there because fog patches are present."
+    ],
+    "idea": "Shallow, partial and patchy fog can be reported even with good prevailing visibility, so read the weather codes, not just the visibility.",
     "ref": "FAA-H-8083-28B 24.4.3.8.3, 24.4.3.8.5",
     "figure": null,
     "difficulty": 2,
@@ -296,6 +386,12 @@
     ],
     "answer": 1,
     "explanation": "An obscuration remark names the phenomenon, then its sky cover and height, so FU BKN020 is a broken smoke layer at 2,000 feet above the surface. Remarks in an observation do not forecast, and METAR heights are AGL; a surface-based layer would show a height of 000.",
+    "reasons": [
+      "Remarks in an observation report what is there now. They do not forecast a thicker layer.",
+      "An obscuration remark names the phenomenon, then its cover and height, so FU BKN020 is a broken smoke layer at 2,000 feet AGL.",
+      "METAR heights are AGL, not MSL, and a layer reaching down to the surface would show a height of 000."
+    ],
+    "idea": "A sky layer can be made of smoke or haze, not cloud; the obscuration remark names what the layer is.",
     "ref": "FAA-H-8083-28B 24.4.3.13.17",
     "figure": null,
     "difficulty": 2,
@@ -315,6 +411,12 @@
     ],
     "answer": 1,
     "explanation": "251755Z is the 25th day of the month at 1755 UTC. Subtracting 7 hours gives 1055 local time. Subtracting 8 hours would use Pacific Standard Time, and adding 7 hours instead of subtracting gives the wrong day.",
+    "reasons": [
+      "Subtracting 8 hours uses Pacific Standard Time. The station is on Daylight Time, which is UTC minus 7.",
+      "251755Z is the 25th at 1755 UTC. Subtracting 7 hours for PDT gives 1055, or 10:55 a.m. on the 25th.",
+      "This adds 7 hours instead of subtracting them, which also pushes the time onto the wrong day."
+    ],
+    "idea": "Z times are UTC; to get local time in the U.S., subtract the zone offset, and use the daylight offset in summer.",
     "ref": "FAA-H-8083-28B 24.4.3.3",
     "figure": null,
     "difficulty": 2,
@@ -334,6 +436,12 @@
     ],
     "answer": 0,
     "explanation": "The FAA ties radar terms to reflectivity: less than 26 dBZ is light, 26–40 dBZ is moderate, more than 40–50 dBZ is heavy, and 50+ dBZ is extreme. Radar shows precipitation, not turbulence or outflow winds, so the shower can be hazardous well beyond its echo.",
+    "reasons": [
+      "The FAA ties 'heavy' to reflectivity over 40 to 50 dBZ. Above 50 dBZ is called extreme.",
+      "26 to 40 dBZ is the range the FAA calls moderate, not heavy.",
+      "Less than 26 dBZ is the range the FAA calls light."
+    ],
+    "idea": "Radar intensity words map to dBZ ranges, but radar shows precipitation only, not the turbulence or outflow around it.",
     "ref": "FAA-H-8083-28B 24.6.1.4 (Table 24-8); AIM 7-1-11",
     "figure": null,
     "difficulty": 2,
@@ -353,6 +461,12 @@
     ],
     "answer": 2,
     "explanation": "The first group after the station (270530Z) is when the forecast was prepared. The valid period 2706/2806 runs from the 27th at 0600Z to the 28th at 0600Z, a 24-hour forecast. The issue time is not the start of the valid period.",
+    "reasons": [
+      "0530Z is when the forecast was prepared, not when it starts, and the valid period is 24 hours, not 30.",
+      "2706/2806 ends on the 28th, not the 27th. The valid period runs a full 24 hours.",
+      "The group 2706/2806 means from the 27th at 0600Z to the 28th at 0600Z, a 24-hour forecast."
+    ],
+    "idea": "In a TAF, the issue time and the valid period are separate groups; read the DDhh/DDhh pair for the valid times.",
     "ref": "FAA-H-8083-28B 27.4.2.3, 27.4.2.4",
     "figure": null,
     "difficulty": 1,
@@ -372,6 +486,12 @@
     ],
     "answer": 2,
     "explanation": "An FM group is self-contained: everything before it is superseded, and all elements are repeated even if they do not change (significant weather is omitted only when none is expected). Carrying unlisted elements forward is how a TEMPO group works, not an FM group, and here the sky changes to SCT050.",
+    "reasons": [
+      "Carrying unlisted elements forward is how TEMPO works. An FM group restates everything and replaces what came before.",
+      "The sky also changes at 1600Z, to SCT050. An FM group sets a whole new set of conditions, not just the wind.",
+      "An FM group is self-contained and supersedes everything before it, so nothing from the first line still applies."
+    ],
+    "idea": "FM starts a fresh forecast period that replaces the old one; TEMPO only overlays brief changes on it.",
     "ref": "FAA-H-8083-28B 27.4.2.10.1",
     "figure": null,
     "difficulty": 2,
@@ -391,6 +511,12 @@
     ],
     "answer": 2,
     "explanation": "TEMPO covers temporary changes with a better than 50 percent chance, each lasting an hour or less and in total less than half the period. A 30 percent chance would be a PROB30 group, and a lasting change would be a new FM group.",
+    "reasons": [
+      "A 30 percent chance would be coded as a PROB30 group. TEMPO means a better than 50 percent chance.",
+      "A lasting change would be a new FM group. TEMPO describes brief spells that come and go.",
+      "TEMPO means temporary changes with better than a 50 percent chance, each lasting an hour or less and less than half the period in total."
+    ],
+    "idea": "TEMPO means likely, brief and on and off; plan for those conditions at times during the window, not all of it.",
     "ref": "FAA-H-8083-28B 27.4.2.10.2",
     "figure": null,
     "difficulty": 2,
@@ -410,6 +536,12 @@
     ],
     "answer": 2,
     "explanation": "NWS forecasters use PROB30 only for a low-probability (30 percent) thunderstorm or precipitation event and its related wind, visibility and sky. It is not a share of the TAF period, and the hour-or-less temporary changes belong in TEMPO.",
+    "reasons": [
+      "PROB30 is a probability, not a share of the TAF period's time.",
+      "Brief temporary changes belong in TEMPO, where each lasts an hour or less, not 30 minutes.",
+      "NWS forecasters use PROB30 only for a 30 percent chance of a thunderstorm or precipitation, with its related wind, visibility and sky."
+    ],
+    "idea": "Each TAF change group has one job: FM for lasting change, TEMPO for likely brief spells, PROB30 for low-chance storms or precipitation.",
     "ref": "FAA-H-8083-28B 27.4.2.10.3",
     "figure": null,
     "difficulty": 1,
@@ -429,6 +561,12 @@
     ],
     "answer": 1,
     "explanation": "BECMG (becoming) shows a gradual change expected sometime within the period, usually about two hours, and only the changing elements are listed. A sudden change at a set time is an FM group, and a probability is a PROB group. NWS TAFs do not use BECMG.",
+    "reasons": [
+      "A sudden, complete change at a set time is an FM group, not BECMG.",
+      "BECMG means becoming: a gradual change sometime between 1300Z and 1500Z on the 10th, listing only the elements that change.",
+      "A probability is coded as a PROB group. BECMG carries no probability."
+    ],
+    "idea": "BECMG is a gradual change across a window; it appears in military TAFs, but NWS TAFs do not use it.",
     "ref": "AIM 7-1-29 (BECMG group); AIM 7-1-28",
     "figure": null,
     "difficulty": 2,
@@ -448,6 +586,12 @@
     ],
     "answer": 0,
     "explanation": "TAFs use SKC for zero oktas of cloud. CLR is a METAR term from automated stations meaning no clouds detected at or below 12,000 feet, and NSW means no significant weather and is used only in a TEMPO group.",
+    "reasons": [
+      "TAFs use SKC for zero oktas of cloud, a forecast of no clouds at all.",
+      "CLR is a METAR term from automated stations, meaning no clouds detected at or below 12,000 feet. It is not a TAF forecast term.",
+      "NSW means no significant weather and is used only in a TEMPO group. It says nothing about clouds."
+    ],
+    "idea": "Know which product uses which code: CLR is an automated METAR report, SKC is the TAF forecast of no clouds.",
     "ref": "FAA-H-8083-28B 27.4.2.9.1, 27.4.2.7",
     "figure": null,
     "difficulty": 2,
@@ -467,6 +611,12 @@
     ],
     "answer": 0,
     "explanation": "WS is followed by the top of the shear layer in hundreds of feet AGL, then the forecast wind at that height. The 40 knots is the wind at 1,500 feet, not the amount of shear, and the surface wind is given in its own group. For a balloon, that means a large wind change during the first 1,500 feet of climb.",
+    "reasons": [
+      "WS is followed by the top of the shear layer in hundreds of feet AGL, then the forecast wind at that height: 240° at 40 knots at 1,500 feet.",
+      "The 40 knots is the wind at 1,500 feet, not the amount of shear, and the height is AGL, not MSL.",
+      "The surface wind has its own group. WS015/24040KT describes the wind at the top of the shear layer, not surface gusts."
+    ],
+    "idea": "A forecast wind shear group warns of a big wind change between the surface and the given height, right where a balloon climbs.",
     "ref": "FAA-H-8083-28B 27.4.2.9.4",
     "figure": null,
     "difficulty": 3,
@@ -486,6 +636,12 @@
     ],
     "answer": 0,
     "explanation": "In a TAF, VC means a doughnut-shaped area 5 to 10 SM from the center of the runway complex, and a VC forecast is a prevailing condition (at least a 50 percent chance). Storms at the airport would be coded TS without VC, and a 30 percent chance would be a PROB30 group. CB is added to the cloud group whenever thunderstorms appear, even in the vicinity.",
+    "reasons": [
+      "In a TAF, VC means a ring 5 to 10 statute miles from the center of the runway complex, so VCTS is storms in that ring.",
+      "Storms at the airport would be coded TS without VC.",
+      "A 30 percent chance would be a PROB30 group. A VC forecast is a prevailing condition, at least a 50 percent chance."
+    ],
+    "idea": "VC in a TAF marks the 5 to 10 mile ring around the airport, and CB appears in the clouds whenever thunderstorms are forecast.",
     "ref": "FAA-H-8083-28B 27.4.2.8, 27.4.2.9.3",
     "figure": null,
     "difficulty": 2,
@@ -505,6 +661,12 @@
     ],
     "answer": 2,
     "explanation": "A TAF is a forecast for the area within 5 statute miles of the center of the airport's runway complex. A site 15 miles away is outside it, so the pilot should also use area products such as the GFA and local observations. The 5-to-10-mile ring is only where vicinity (VC) weather is described.",
+    "reasons": [
+      "A TAF does not cover 25 nautical miles. It covers only 5 statute miles around the center of the runway complex.",
+      "The 5 to 10 mile ring is only where vicinity (VC) weather is described. The TAF's own forecast area ends at 5 statute miles.",
+      "A TAF covers 5 statute miles around the runway complex, so a site 15 miles away needs area products like the GFA and local observations too."
+    ],
+    "idea": "A TAF is a point forecast for the airport area; for sites farther out, add area forecasts and nearby observations.",
     "ref": "FAA-H-8083-28B 27.4, 27.4.2.8",
     "figure": null,
     "difficulty": 2,
@@ -524,6 +686,12 @@
     ],
     "answer": 1,
     "explanation": "An amended TAF is issued when the forecaster judges the old one unrepresentative, and it replaces the earlier TAF as soon as it is issued. Pilots should not wait for the start of its valid period, and no later routine TAF is needed to confirm it.",
+    "reasons": [
+      "An amended TAF replaces the old one as soon as it is issued, so waiting for its valid period means flying on a forecast already judged wrong.",
+      "A TAF AMD supersedes and cancels the earlier TAF the moment it is issued, because the old one was judged unrepresentative.",
+      "No later routine TAF is needed to confirm an amendment. It takes effect when issued."
+    ],
+    "idea": "The newest amended forecast is the one to use, starting the moment it is issued.",
     "ref": "FAA-H-8083-28B 27.4.2.1, 27.4.2.4",
     "figure": null,
     "difficulty": 2,
@@ -543,6 +711,12 @@
     ],
     "answer": 0,
     "explanation": "MI means shallow: visibility at 6 feet AGL is 5/8 mile or more, while the apparent visibility inside the fog layer is less. Fog patches are BCFG (and partial fog PRFG), and freezing fog is FZFG. Even shallow fog can hide fences and wires at the edge of a field.",
+    "reasons": [
+      "MI means shallow: visibility at 6 feet AGL is 5/8 mile or more, while visibility inside the fog layer is less.",
+      "Fog patches are coded BCFG, and partial fog is PRFG. MI is shallow fog.",
+      "Freezing fog is coded FZFG. MI means shallow, not freezing."
+    ],
+    "idea": "Fog descriptors (MI shallow, BC patches, PR partial, FZ freezing) change what to expect, and even shallow fog can hide obstacles.",
     "ref": "FAA-H-8083-28B 27.4.2.7.3 (Table 27-4)",
     "figure": null,
     "difficulty": 2,
@@ -562,6 +736,12 @@
     ],
     "answer": 0,
     "explanation": "In a TAF, VRB is used for very light winds (1–6 knots) or when convective activity makes the direction variable, which is why a higher speed and gusts can appear with VRB here. Gusts alone do not make the direction variable, and a TAF is a forecast, not a sensor reading.",
+    "reasons": [
+      "In a TAF, VRB is used for very light winds (1 to 6 knots) or when convective activity makes the direction variable, as with these thunderstorms.",
+      "Gusts alone do not make a direction variable. VRB comes from light winds or convection.",
+      "A TAF is a forecast, not a sensor reading. VRB says nothing about broken equipment."
+    ],
+    "idea": "VRB with a strong, gusty wind in a TAF signals convection, so expect shifting directions near the storms.",
     "ref": "FAA-H-8083-28B 27.4.2.5",
     "figure": null,
     "difficulty": 2,
@@ -581,6 +761,12 @@
     ],
     "answer": 0,
     "explanation": "Each group is DDff+TT: direction in tens of degrees true, speed in knots, then temperature. 2725+09 is 270° at 25 knots and +9°C. FB directions are true, not magnetic, and the direction uses only the first two digits.",
+    "reasons": [
+      "2725+09 decodes as 270° true at 25 knots and +9°C, using the DDff+TT format.",
+      "FB wind directions are true, not magnetic.",
+      "Only the first two digits are the direction in tens of degrees. 27 means 270°, and 25 is the speed in knots."
+    ],
+    "idea": "Decode FB groups by position: two digits for direction in tens of degrees true, two for knots, then temperature.",
     "ref": "FAA-H-8083-28B 27.2.1.1.1",
     "figure": null,
     "difficulty": 1,
@@ -600,6 +786,12 @@
     ],
     "answer": 1,
     "explanation": "FB levels through 12,000 feet are true altitudes (MSL), so 3,000 feet above a 3,000-foot site is the 6,000-foot level. Reading the levels as heights above the ground puts the balloon 3,000 feet too low, and only the levels at and above 18,000 feet are pressure altitudes.",
+    "reasons": [
+      "FB levels are not heights above ground. Through 12,000 feet they are MSL, so this choice puts the balloon 3,000 feet too low.",
+      "FB levels through 12,000 feet are true altitudes (MSL), so 3,000 feet above a 3,000-foot site is the 6,000-foot level.",
+      "Only the FB levels at and above 18,000 feet are pressure altitudes. The low levels are MSL and need no correction."
+    ],
+    "idea": "Add the site elevation to the planned height above ground before picking an FB level, since the low levels are MSL.",
     "ref": "FAA-H-8083-25C Ch. 13 (Winds and Temperature Aloft Forecast (FB)); FAA-H-8083-11B Ch. 4 (Wind and Temperature Aloft Forecast (FD Report)); FAA-H-8083-28B 3.3.1.1 (winds aloft heights MSL)",
     "figure": null,
     "difficulty": 2,
@@ -619,6 +811,12 @@
     ],
     "answer": 1,
     "explanation": "For speeds of 100 to 199 knots, 50 is added to the direction digits (26 + 50 = 76) and 100 is subtracted from the speed (15). Above 24,000 feet the minus sign is left out because temperatures there are always negative. 261547 would decode as 260° at 15 knots.",
+    "reasons": [
+      "261547 leaves the speed coded as 15 with no flag, so it would decode as 260° at 15 knots, not 115 knots.",
+      "For speeds of 100 to 199 knots, 50 is added to the direction (26 + 50 = 76) and 100 subtracted from speed (15). Above 24,000 feet the minus sign is dropped.",
+      "Above 24,000 feet the minus sign is left out because the temperature is always negative there, so -47 is written 47."
+    ],
+    "idea": "For FB winds of 100 to 199 knots, the code adds 50 to the direction digits and drops 100 from the speed.",
     "ref": "FAA-H-8083-28B 27.2.1.1.1",
     "figure": null,
     "difficulty": 3,
@@ -638,6 +836,12 @@
     ],
     "answer": 1,
     "explanation": "The FB gives signed temperatures only from 6,000 feet up (the handbook's decoding table shows 3,000 feet as 'not forecast'), and it also omits temperature at any level within 2,500 feet of the station's elevation. The 6,000-foot level shows +11°C, so temperatures are not limited to levels above 6,000 feet, and the surface temperature is not implied.",
+    "reasons": [
+      "The FB does not imply a surface temperature. The 3,000-foot level simply has no temperature forecast.",
+      "The FB gives temperatures only from 6,000 feet up; its decoding table shows 3,000 feet as 'not forecast'.",
+      "The 6,000-foot level shows +11°C, so temperatures are given at 6,000 feet, not only above it."
+    ],
+    "idea": "Missing numbers in an FB are by design: no temperature at 3,000 feet, and none within 2,500 feet of the station.",
     "ref": "FAA-H-8083-28B 27.2.1.1, 27.2.1.1.1, 27.2.1.1.2 (Table 27-1)",
     "figure": null,
     "difficulty": 2,
@@ -657,6 +861,12 @@
     ],
     "answer": 0,
     "explanation": "Winds are not forecast within 1,500 feet of the station's elevation, and temperatures are not forecast within 2,500 feet. 6,000 feet is 1,900 feet above this station, so a wind is given but no temperature.",
+    "reasons": [
+      "6,000 feet is 1,900 feet above the station: more than 1,500 feet, so a wind is given, but within 2,500 feet, so no temperature.",
+      "Temperatures are not forecast within 2,500 feet of the station's elevation, and 6,000 feet is only 1,900 feet above this station.",
+      "Winds are left out only within 1,500 feet of the station. At 1,900 feet above it, a wind is still forecast."
+    ],
+    "idea": "Subtract station elevation from the FB level: under 1,500 feet, no wind; under 2,500 feet, no temperature.",
     "ref": "FAA-H-8083-28B 27.2.1.1",
     "figure": null,
     "difficulty": 3,
@@ -676,6 +886,12 @@
     ],
     "answer": 0,
     "explanation": "Each FB forecast carries a 'for use' window. From the 0000Z run, the 6-hour forecast is for use 0200–0900Z, the 12-hour 0900–1800Z, and the 24-hour 1800–0600Z. A 1330Z launch falls in the 12-hour window.",
+    "reasons": [
+      "From the 0000Z run, the 12-hour forecast valid at 1200Z is for use from 0900Z to 1800Z, which covers 1330Z.",
+      "The 6-hour forecast is for use only from 0200Z to 0900Z. Newest does not matter; the 'for use' window does.",
+      "The 24-hour forecast is for use from 1800Z to 0600Z, which does not include 1330Z."
+    ],
+    "idea": "Pick the FB forecast by its 'for use' window, not by its valid time or how new it looks.",
     "ref": "FAA-H-8083-28B 27.2.1.1.2 (Table 27-2)",
     "figure": null,
     "difficulty": 2,
@@ -695,6 +911,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook notes that FB winds are updated only four times daily, give one value for each of three broad time periods, and come from points about 100 to 150 miles apart, while models such as the Rapid Refresh update hourly on a fine grid. FB directions are true, and FB levels start at 3,000 feet.",
+    "reasons": [
+      "FB wind directions are true, not magnetic, so no magnetic conversion is the issue.",
+      "FB levels start at 3,000 feet, so winds below 12,000 feet are forecast.",
+      "FB winds update only four times a day, give one value for each of three broad periods, and come from points about 100 to 150 miles apart."
+    ],
+    "idea": "Coarse forecasts cover broad times and places; hourly, fine-grid model winds fill in the detail a low, slow balloon needs.",
     "ref": "FAA-H-8083-28B 27.2",
     "figure": null,
     "difficulty": 2,
@@ -714,6 +936,12 @@
     ],
     "answer": 1,
     "explanation": "AIRMET Sierra covers IFR conditions (ceiling below 1,000 feet and/or visibility below 3 miles) and extensive mountain obscuration. Tango covers moderate turbulence, strong surface winds and low-level wind shear, and Zulu covers moderate icing and freezing levels.",
+    "reasons": [
+      "AIRMET Tango covers moderate turbulence, strong surface winds and low-level wind shear, not low ceilings and visibility.",
+      "AIRMET Sierra covers IFR conditions, ceilings below 1,000 feet and/or visibility below 3 miles, plus extensive mountain obscuration.",
+      "AIRMET Zulu covers moderate icing and freezing levels, not ceilings and visibility."
+    ],
+    "idea": "Remember the three AIRMETs by hazard: Sierra for IFR and obscuration, Tango for turbulence and wind, Zulu for icing.",
     "ref": "FAA-H-8083-28B 26.3.1.1, 26.3.1.3; AIM 7-1-6",
     "figure": null,
     "difficulty": 1,
@@ -733,6 +961,12 @@
     ],
     "answer": 2,
     "explanation": "AIRMETs over the CONUS are snapshots no more than 3 hours apart. The FAA tells users to assume the hazard starts immediately after the earlier snapshot and exists between snapshots unless a start or end time is defined, so waiting for the 03-hour time or the midpoint is not safe.",
+    "reasons": [
+      "The FAA says not to wait for the later snapshot. Unless a start time is given, assume the hazard starts right after the earlier one.",
+      "There is no midpoint rule. The FAA tells users to assume the hazard begins right after the earlier snapshot.",
+      "Unless a start time is defined, the FAA says to assume the hazard starts immediately after the earlier snapshot and exists between them."
+    ],
+    "idea": "Treat graphical AIRMET snapshots conservatively: a hazard shown at a later time may exist any time after the earlier one.",
     "ref": "FAA-H-8083-28B 26.3.1.1; AIM 7-1-6",
     "figure": null,
     "difficulty": 2,
@@ -752,6 +986,12 @@
     ],
     "answer": 0,
     "explanation": "CONUS AIRMETs are scheduled every 6 hours (0245, 0845, 1445 and 2045 UTC) and are updated or amended as needed. The hourly H+55 schedule belongs to Convective SIGMETs, and non-convective SIGMETs are the unscheduled product.",
+    "reasons": [
+      "CONUS AIRMETs are scheduled every 6 hours (0245, 0845, 1445 and 2045 UTC) and amended as needed.",
+      "The hourly H+55 schedule belongs to Convective SIGMETs, not AIRMETs.",
+      "Non-convective SIGMETs are the unscheduled product. AIRMETs run on a set 6-hour schedule."
+    ],
+    "idea": "Advisories differ in timing: AIRMETs every 6 hours, Convective SIGMETs hourly, non-convective SIGMETs whenever needed.",
     "ref": "FAA-H-8083-28B 26.3.3 (Table 26-4); AIM 7-1-6",
     "figure": null,
     "difficulty": 2,
@@ -771,6 +1011,12 @@
     ],
     "answer": 1,
     "explanation": "Non-convective SIGMETs cover severe or greater turbulence, severe icing, widespread dust storms or sandstorms, and volcanic ash. Strong sustained surface winds are an AIRMET Tango item, and IFR ceilings are AIRMET Sierra.",
+    "reasons": [
+      "Strong sustained surface winds are an AIRMET Tango item, not a SIGMET.",
+      "Non-convective SIGMETs cover severe or greater turbulence, severe icing, widespread dust or sandstorms, and volcanic ash.",
+      "Widespread IFR ceilings are an AIRMET Sierra item, not a SIGMET."
+    ],
+    "idea": "SIGMETs are for severe hazards such as severe turbulence or icing; moderate turbulence, strong surface winds and IFR conditions go in AIRMETs.",
     "ref": "FAA-H-8083-28B 26.2.4.1.1; AIM 7-1-6",
     "figure": null,
     "difficulty": 2,
@@ -790,6 +1036,12 @@
     ],
     "answer": 1,
     "explanation": "A non-convective SIGMET is valid for up to 4 hours and is reissued as long as the conditions continue. Two hours is the valid time of a Convective SIGMET or a CWA, and 12 hours is how far the graphical AIRMET forecasts extend. Volcanic ash and tropical cyclone SIGMETs are the exception, at up to 6 hours (the AWH lists that exception for SIGMETs outside the CONUS).",
+    "reasons": [
+      "Two hours is the valid time of a Convective SIGMET or a CWA, not a non-convective SIGMET.",
+      "A non-convective SIGMET, such as one for severe icing, is valid for up to 4 hours and is reissued while conditions continue.",
+      "Twelve hours is how far the graphical AIRMET forecasts extend, not a SIGMET's valid time."
+    ],
+    "idea": "Match each advisory to its valid time: non-convective SIGMET 4 hours, Convective SIGMET and CWA 2 hours.",
     "ref": "FAA-H-8083-28B 26.2.4.1.2, 26.2.5.2; AIM 7-1-6",
     "figure": null,
     "difficulty": 2,
@@ -809,6 +1061,12 @@
     ],
     "answer": 2,
     "explanation": "Convective SIGMETs are issued hourly at 55 minutes past the hour and are valid for 2 hours or until superseded by the next hourly issuance. 1955Z is only the next scheduled issuance, and 4 hours is the valid time of a non-convective SIGMET.",
+    "reasons": [
+      "1955Z is only the next scheduled issuance. The SIGMET itself is valid for 2 hours.",
+      "Four hours, ending 2255Z, is the valid time of a non-convective SIGMET, not a Convective SIGMET.",
+      "Convective SIGMETs are issued hourly at 55 past and valid for 2 hours, so 1855Z plus 2 hours is 2055Z."
+    ],
+    "idea": "Convective SIGMETs refresh every hour but each one is valid for 2 hours unless superseded.",
     "ref": "FAA-H-8083-28B 26.2.4.2.3",
     "figure": null,
     "difficulty": 2,
@@ -828,6 +1086,12 @@
     ],
     "answer": 0,
     "explanation": "Any Convective SIGMET implies severe or greater turbulence, severe icing and low-level wind shear. Tornadoes, large hail and 50-knot gusts are criteria that can trigger a Convective SIGMET, but they are not implied by every one.",
+    "reasons": [
+      "Every Convective SIGMET implies severe or greater turbulence, severe icing and low-level wind shear, even if the text omits them.",
+      "Tornadoes and large hail can trigger a Convective SIGMET, but they are not implied by every one.",
+      "50-knot surface gusts are one possible trigger for a Convective SIGMET, not something every one implies."
+    ],
+    "idea": "Any Convective SIGMET area carries implied severe turbulence, icing and wind shear: no place for a balloon.",
     "ref": "FAA-H-8083-28B 26.2.4.2; AIM 7-1-6",
     "figure": null,
     "difficulty": 2,
@@ -847,6 +1111,12 @@
     ],
     "answer": 0,
     "explanation": "CWAs come from the NWS Center Weather Service Unit at each ARTCC and are valid for up to 2 hours. They are issued when conditions meet or approach advisory criteria and no AWC advisory covers them, or to refine one that does. The AWC issues AIRMETs and SIGMETs, and Flight Service relays advisories rather than writing them.",
+    "reasons": [
+      "CWAs come from the NWS Center Weather Service Unit (CWSU) at each ARTCC and are valid for up to 2 hours.",
+      "The Aviation Weather Center issues AIRMETs and SIGMETs, not CWAs, and a CWA is valid up to 2 hours, not 4.",
+      "Flight Service relays advisories rather than writing them, and a CWA has a set valid time of up to 2 hours."
+    ],
+    "idea": "A CWA is a short-term, local advisory from the center's weather unit that fills gaps in or refines AWC advisories.",
     "ref": "FAA-H-8083-28B 26.4, 26.4.1, 26.4.2",
     "figure": null,
     "difficulty": 2,
@@ -866,6 +1136,12 @@
     ],
     "answer": 0,
     "explanation": "/OV gives the location where the weather occurred, using a NAVAID or airport, three digits for the radial and three for the distance in nautical miles. In PIREPs only visibility is in statute miles, and altitude and time have their own /FL and /TM fields.",
+    "reasons": [
+      "/OV gives a NAVAID or airport, three digits for the radial and three for the distance in nautical miles: 180° radial, 15 NM.",
+      "PIREP distances are in nautical miles. Only visibility is given in statute miles.",
+      "Altitude and time have their own fields, /FL and /TM. /OV is the location only."
+    ],
+    "idea": "Each PIREP field has one job; read /OV as place, /TM as time and /FL as altitude.",
     "ref": "FAA-H-8083-28B 24.5.1, 24.5.1.2.1",
     "figure": null,
     "difficulty": 2,
@@ -885,6 +1161,12 @@
     ],
     "answer": 0,
     "explanation": "All PIREP altitudes are MSL unless noted, so the pilot was at 3,500 feet MSL with a broken layer based at 3,000 and topped at 4,500 feet MSL. METAR and TAF cloud heights are AGL, and the /FL label in a PIREP does not mean a flight level below 18,000 feet.",
+    "reasons": [
+      "PIREP altitudes are MSL unless noted, so the pilot was at 3,500 feet MSL with a layer based at 3,000 and topped at 4,500 MSL.",
+      "Only METAR and TAF cloud heights are AGL. PIREP heights are MSL unless noted.",
+      "Below 18,000 feet, /FL in a PIREP is just the altitude label, not a flight level based on 29.92. The heights are MSL."
+    ],
+    "idea": "Switching between PIREPs (MSL) and METARs or TAFs (AGL) means converting heights with the field elevation.",
     "ref": "FAA-H-8083-28B 24.5.1, 24.5.1.4, 24.5.1.6",
     "figure": null,
     "difficulty": 2,
@@ -904,6 +1186,12 @@
     ],
     "answer": 2,
     "explanation": "Pilots can report any observation, good or bad, and reporting forecast weather that was not found helps the NWS verify forecasts (turbulence forecast but not found is coded NEG). Nothing limits PIREPs to hazards or bars a report that disagrees with an advisory.",
+    "reasons": [
+      "Pilots can report any observation, good or bad. PIREPs are not limited to hazards.",
+      "Nothing bars a PIREP that disagrees with an advisory. A report of forecast weather not found helps verify the forecast.",
+      "Reporting forecast weather that was not found helps the NWS check forecasts; turbulence forecast but not found is coded NEG."
+    ],
+    "idea": "A PIREP of smooth or better-than-forecast weather is useful data, not wasted airtime.",
     "ref": "FAA-H-8083-28B 24.5.1, 24.5.1.10; AIM 7-1-18",
     "figure": null,
     "difficulty": 1,
@@ -923,6 +1211,12 @@
     ],
     "answer": 2,
     "explanation": "Data-linked mosaic radar shows where precipitation was, and it may be 15 to 20 minutes older than the age shown. Radar shows precipitation, not turbulence or outflow winds, so it is for broad strategic avoidance, never for picking a path close to a storm.",
+    "reasons": [
+      "Radar shows precipitation, not turbulence, gust fronts or outflow winds.",
+      "Data-linked radar shows where rain was, not where it is now, so its edge is never a safe boundary.",
+      "Mosaic radar shows where precipitation was, and the image may be 15 to 20 minutes older than the age shown."
+    ],
+    "idea": "Phone radar is old and shows only rain; use it for staying far from storms, never for threading close to one.",
     "ref": "FAA-H-8083-28B 3.2.2, 24.6.1.6; AIM 7-1-26, 7-1-27",
     "figure": null,
     "difficulty": 2,
@@ -942,6 +1236,12 @@
     ],
     "answer": 1,
     "explanation": "Composite reflectivity takes the highest value from all the radar's elevation scans over each point. Base reflectivity uses only the lowest (0.5°) scan, and the echo tops product estimates precipitation tops using the 18 dBZ echo.",
+    "reasons": [
+      "Using only the lowest scan, about 0.5°, is base reflectivity, not composite reflectivity.",
+      "Composite reflectivity takes the highest value from all the radar's elevation scans over each point.",
+      "Estimated precipitation tops come from the echo tops product, based on the 18 dBZ echo."
+    ],
+    "idea": "Know what each radar product samples: base is the lowest scan, composite the strongest echo in the column, echo tops the height.",
     "ref": "FAA-H-8083-28B 24.6.1.5.2, 24.6.1.5.3, 24.6.1.5.4",
     "figure": null,
     "difficulty": 2,
@@ -961,6 +1261,12 @@
     ],
     "answer": 0,
     "explanation": "Visible imagery uses reflected sunlight and is useful only in daylight. GeoColor switches to an infrared product at night, showing liquid-water clouds such as fog and stratus in blue. Water vapor imagery shows moisture in the middle and upper troposphere, not near the ground.",
+    "reasons": [
+      "At night GeoColor switches to an infrared product that shows liquid-water clouds such as fog and low stratus in blue.",
+      "Visible imagery uses reflected sunlight, so an hour before sunrise it shows nothing useful.",
+      "Water vapor imagery shows moisture in the middle and upper troposphere, not fog near the ground."
+    ],
+    "idea": "Pick satellite imagery by time of day and target: visible needs daylight, and water vapor sees only mid and upper levels.",
     "ref": "FAA-H-8083-28B 24.7.2, 24.7.2.1, 24.7.2.4",
     "figure": null,
     "difficulty": 2,
@@ -980,6 +1286,12 @@
     ],
     "answer": 2,
     "explanation": "The stem points in the direction the wind blows from, a full barb is 10 knots and a half barb is 5 knots, so this is 25 knots from the northwest. Counting a full barb as 5 knots gives 15 knots, and reading the stem as the downwind direction reverses the wind.",
+    "reasons": [
+      "The stem points to where the wind comes from, so this wind is from the northwest, not toward it.",
+      "A full barb is 10 knots, not 5. Two full barbs and a half barb make 25 knots.",
+      "The stem points from the northwest, and two full barbs (10 knots each) plus a half barb (5 knots) give 25 knots."
+    ],
+    "idea": "Station-plot wind barbs: the stem points into the wind, full barb 10 knots, half barb 5.",
     "ref": "FAA-H-8083-28B 25.2.3.4.5",
     "figure": null,
     "difficulty": 1,
@@ -999,6 +1311,12 @@
     ],
     "answer": 1,
     "explanation": "Isobars are lines of equal pressure; the closer together they are, the steeper the pressure gradient and the stronger the wind. Centers of high pressure usually have widely spaced isobars and light winds, and isobars say nothing directly about moisture.",
+    "reasons": [
+      "High-pressure centers usually have widely spaced isobars and light winds, not tightly packed ones.",
+      "Closely spaced isobars mean a steep pressure gradient, and the steeper the gradient, the stronger the wind.",
+      "Isobars are lines of equal pressure. They say nothing directly about moisture or fog."
+    ],
+    "idea": "Isobar spacing reads as wind strength: tight means strong wind, wide means light wind.",
     "ref": "FAA-H-8083-28B 10.3.1, 25.2.3; FAA-H-8083-11B Ch. 4 (Pressure Gradient)",
     "figure": null,
     "difficulty": 1,
@@ -1018,6 +1336,12 @@
     ],
     "answer": 1,
     "explanation": "The WPC's prog charts are forecast snapshots of pressure systems, fronts and precipitation at set future valid times. The surface analysis chart is the one built from observations, and winds and temperatures aloft come from FB and upper-air products.",
+    "reasons": [
+      "Observed front positions from the latest observations are what the surface analysis chart shows.",
+      "A prog chart is a forecast snapshot of pressure systems, fronts and precipitation for a set future valid time.",
+      "Winds and temperatures aloft come from FB and upper-air products, not the surface prog chart."
+    ],
+    "idea": "Analysis charts show what is happening now; prog charts show what is forecast for a future time.",
     "ref": "FAA-H-8083-28B 25.2.3, 27.10",
     "figure": null,
     "difficulty": 1,
@@ -1037,6 +1361,12 @@
     ],
     "answer": 2,
     "explanation": "An abbreviated briefing updates a previous briefing or supplies a few specific items; the specialist asks for the time and source of the earlier briefing so nothing is left out. A full standard briefing is not required, and an outlook briefing is for departures 6 or more hours away.",
+    "reasons": [
+      "A delay does not void the first briefing or require a full new one. An update calls for an abbreviated briefing.",
+      "An outlook briefing is for departures 6 or more hours away, not for updating an earlier briefing.",
+      "An abbreviated briefing updates an earlier one; the specialist asks its time and source so nothing is left out."
+    ],
+    "idea": "Match the briefing to the need: standard for first full picture, abbreviated for updates, outlook for 6 or more hours out.",
     "ref": "FAA-H-8083-28B 3.3.1.2, 3.3.1.3; AIM 7-1-5",
     "figure": null,
     "difficulty": 1,
@@ -1056,6 +1386,12 @@
     ],
     "answer": 1,
     "explanation": "In a standard briefing, current conditions are not included when the departure is more than 2 hours away unless the pilot asks. Adverse conditions and winds aloft are always part of a standard briefing when they apply to the flight.",
+    "reasons": [
+      "Adverse conditions are always part of a standard briefing when they apply to the flight.",
+      "With the launch more than 2 hours away, current conditions are left out of a standard briefing unless the pilot asks.",
+      "Winds aloft are always part of a standard briefing when they apply."
+    ],
+    "idea": "Current conditions matter only close to departure, so ask for them or get an update nearer launch time.",
     "ref": "FAA-H-8083-28B 3.3.1.1; AIM 7-1-5",
     "figure": null,
     "difficulty": 2,
@@ -1075,6 +1411,12 @@
     ],
     "answer": 1,
     "explanation": "VNR is the briefer's judgment that VFR flight is doubtful in the reported or forecast conditions. It is advisory only, and the decision belongs to the pilot, weighed against experience, the aircraft and the conditions. It creates no prohibition or IFR requirement, but it is a strong reason to stay on the ground.",
+    "reasons": [
+      "VFR not recommended creates no prohibition, and no waiver is involved.",
+      "VNR is the briefer's advisory judgment that VFR flight is doubtful; the go or no-go decision stays with the pilot.",
+      "VNR creates no IFR requirement. It is advice, though a strong reason to stay on the ground."
+    ],
+    "idea": "Briefer statements like VNR are advice; the pilot in command owns the go or no-go decision.",
     "ref": "FAA-H-8083-28B 3.3.1.1; AIM 7-1-5",
     "figure": null,
     "difficulty": 1,
@@ -1094,6 +1436,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook states that pilots may receive a regulatory-compliant briefing through online weather resources without contacting Flight Service, and Flight Service's website offers online briefings that are logged. Pilots who do call are encouraged to self-brief first. Airspace class does not change this.",
+    "reasons": [
+      "Recorded phone briefings are not the only option. The handbook says online sources can give a regulatory-compliant briefing.",
+      "Airspace class does not change where a pilot may get a compliant briefing.",
+      "The handbook says pilots may get a regulatory-compliant briefing online, such as through 1800wxbrief.com, without calling Flight Service."
+    ],
+    "idea": "A compliant briefing can come online or by phone; what counts is getting all available weather information for the flight.",
     "ref": "FAA-H-8083-28B 3.3.1, 3.3.3, 3.3.3.1",
     "figure": null,
     "difficulty": 1,
@@ -1113,6 +1461,12 @@
     ],
     "answer": 0,
     "explanation": "In late 2023 the HEMS tool was moved into the Graphical Forecasts for Aviation as GFA-LA, which focuses on altitudes up to 5,000 feet AGL with overlays such as roads, NAVAIDs, airports and heliports. That suits low, short balloon flights far from a reporting station. The Low-Level SIGWX chart is a national 12- and 24-hour snapshot of hazards up to FL240, and the FB table is a list of point forecasts, not a map tool.",
+    "reasons": [
+      "In late 2023 the HEMS tool became the GFA Low Altitude (GFA-LA) mode, covering up to 5,000 feet AGL with roads, NAVAIDs, airports and heliports.",
+      "The Low-Level SIGWX chart is a national 12- and 24-hour snapshot of hazards up to FL240, not a 5,000-foot map tool.",
+      "The FB is a table of point wind and temperature forecasts, not a map with roads and heliports."
+    ],
+    "idea": "For low flights away from reporting stations, area tools like GFA-LA fill the gap that point forecasts leave.",
     "ref": "FAA-H-8083-28B 28.2, 27.9.1; FAA-H-8083-11B Ch. 4 (Internet Sources: HEMS)",
     "figure": null,
     "difficulty": 2,
@@ -1132,6 +1486,12 @@
     ],
     "answer": 2,
     "explanation": "Balloon forecasts are issued by select NWS Weather Forecast Offices, are mostly automated from radiosonde or model soundings, and vary in content to fit the local ballooning community. The handbook's example notes it is not routinely updated outside its scheduled issuance, so pilots should ask their local WFO what it offers.",
+    "reasons": [
+      "Balloon forecasts are not national or from every office. Select offices issue them, and content varies by area.",
+      "The Aviation Weather Center does not issue them. Select NWS Weather Forecast Offices do, and they are not routinely updated hourly.",
+      "Select NWS Weather Forecast Offices issue balloon forecasts, mostly automated from soundings, with content that varies to suit local pilots."
+    ],
+    "idea": "Balloon forecasts are a local service, so ask your nearby Weather Forecast Office what it offers and when.",
     "ref": "FAA-H-8083-28B 27.22, 27.22.1",
     "figure": null,
     "difficulty": 2,
@@ -1151,6 +1511,12 @@
     ],
     "answer": 2,
     "explanation": "Rising unsaturated air cools at the dry adiabatic rate of about 3°C per 1,000 feet, so 2,000 feet cools it about 6°C. 4°C uses the standard-atmosphere rate of about 2°C per 1,000 feet, which is an average, not a parcel rate, and 1°C is the dew point's drop of about 0.5°C per 1,000 feet.",
+    "reasons": [
+      "4°C uses the standard-atmosphere rate of about 2°C per 1,000 feet, an average, not the rate a lifted parcel cools.",
+      "1°C uses the dew point's drop of about 0.5°C per 1,000 feet, not the air temperature's.",
+      "Rising unsaturated air cools at the dry adiabatic rate of about 3°C per 1,000 feet, so 2,000 feet cools it about 6°C."
+    ],
+    "idea": "Keep three rates apart: dry adiabatic about 3°C, standard about 2°C, dew point about 0.5°C per 1,000 feet.",
     "ref": "FAA-H-8083-28B 12.2, 5.8; FAA-H-8083-11B Ch. 4 (Atmospheric Stability & Instability)",
     "figure": null,
     "difficulty": 2,
@@ -1170,6 +1536,12 @@
     ],
     "answer": 0,
     "explanation": "Temperature and dew point converge about 4.4°F per 1,000 feet in rising air, so a 22°F spread gives 22 ÷ 4.4 = 5, or about 5,000 feet above the ground. Dividing by the 5.4°F dry lapse rate alone gives about 4,100 feet, and the estimate is a height above the station, not MSL.",
+    "reasons": [
+      "The 22°F spread divided by the 4.4°F-per-1,000-foot convergence rate gives about 5,000 feet above the ground.",
+      "4,100 feet comes from dividing by the 5.4°F dry lapse rate alone. The rate to use is how fast temperature and dew point converge, 4.4°F.",
+      "The estimate is a height above the station (AGL), not above sea level."
+    ],
+    "idea": "Cloud base estimate: temperature-dew point spread divided by the convergence rate, giving height above the ground.",
     "ref": "FAA-H-8083-11B Ch. 4 (Temperature/Dew Point Relationship)",
     "figure": null,
     "difficulty": 2,
@@ -1189,6 +1561,12 @@
     ],
     "answer": 2,
     "explanation": "An unsaturated parcel cools at the dry adiabatic rate, faster than this layer's lapse rate, so after a small lift it is colder and denser than its surroundings and sinks back; the layer is conditionally unstable, stable for unsaturated air. It rises on its own only if lifted past saturation to its level of free convection, and it would stay put only if the lapse rate equaled its own (neutral stability).",
+    "reasons": [
+      "This layer is unstable only for saturated air. An unsaturated parcel cools faster than the layer, so it sinks back unless lifted past saturation.",
+      "A parcel stays put only when the lapse rate equals its own rate, which is neutral stability. That is not this layer.",
+      "An unsaturated parcel cools at the dry rate, faster than this layer, so after a small lift it is colder and denser and sinks back."
+    ],
+    "idea": "Compare the parcel's cooling rate with the layer's lapse rate: if the parcel cools faster, it sinks back, and the air is stable for it.",
     "ref": "FAA-H-8083-28B 13.3.2, 13.3.4, 13.3.5 (Figure 13-5); FAA-H-8083-11B Ch. 4 (Types of Stability)",
     "figure": null,
     "difficulty": 2,
@@ -1208,6 +1586,12 @@
     ],
     "answer": 2,
     "explanation": "A lapse rate greater than the dry adiabatic rate is called superadiabatic, which is absolute instability: any parcel nudged upward keeps rising. Conditional instability needs a lapse rate between the moist and dry rates, and absolute stability needs one smaller than the moist rate. This is why balloons meet strong thermals over hot pavement.",
+    "reasons": [
+      "Conditional instability needs a lapse rate between the moist and dry adiabatic rates, not greater than the dry rate.",
+      "Absolute stability needs a lapse rate smaller than the moist adiabatic rate, the opposite of this case.",
+      "A lapse rate greater than the dry adiabatic rate is superadiabatic, which is absolute instability: a nudged parcel keeps rising."
+    ],
+    "idea": "Compare the lapse rate with the dry and moist rates: above dry is absolutely unstable, below moist absolutely stable, between is conditional.",
     "ref": "FAA-H-8083-28B 13.3.3; FAA-H-8083-11B Ch. 4 (Types of Stability)",
     "figure": null,
     "difficulty": 2,
@@ -1227,6 +1611,12 @@
     ],
     "answer": 0,
     "explanation": "A positive lifted index means a stable column and a negative one means an unstable column, so the forecast shows the air becoming unstable as the sun heats the ground. Lower values mean less stability, not more. The handbook's own balloon forecast example uses these same lifted index entries.",
+    "reasons": [
+      "A positive lifted index means stable air and a negative one unstable, so +3 turning to -1 shows the air destabilizing as the sun heats the ground.",
+      "Lower lifted index values mean less stability, not more, so a drop from +3 to -1 is a move toward unstable air.",
+      "This reverses the signs. Positive (+3) is stable and negative (-1) is unstable, so the air starts stable."
+    ],
+    "idea": "Lifted index sign: positive is stable, negative is unstable, and a falling value means rising instability.",
     "ref": "FAA-H-8083-28B 13.5.1, 27.22.1",
     "figure": null,
     "difficulty": 2,
@@ -1246,6 +1636,12 @@
     ],
     "answer": 1,
     "explanation": "Daytime heating lowers stability and nighttime cooling raises it, and the swing is largest over land with a clear sky, dry air and light wind. Water, cloud cover, moist air and strong wind all reduce the daily temperature range, so they reduce the stability swing too.",
+    "reasons": [
+      "Water, cloud cover, moist air and strong wind all reduce the daily temperature range, so they shrink the stability swing.",
+      "Over land with clear skies, dry air and light wind the daily heating and cooling are largest, so stability swings the most.",
+      "Overcast skies, moist air and strong wind all reduce the daily temperature range, which reduces the stability swing."
+    ],
+    "idea": "Whatever widens the day-night temperature range also widens the swing between stable mornings and unstable afternoons.",
     "ref": "FAA-H-8083-28B 13.4.3",
     "figure": null,
     "difficulty": 2,
@@ -1265,6 +1661,12 @@
     ],
     "answer": 1,
     "explanation": "Sinking air is compressed and warms, the upper part more than the lower, which reduces the lapse rate and increases stability. The result is often an inversion that acts as a lid over smoke and haze for days. Sinking air does not cool or destabilize; rising air does.",
+    "reasons": [
+      "Sinking air is compressed and warms; it does not cool or form low clouds and drizzle.",
+      "Sinking air warms by compression, more aloft than below, which adds stability and often forms an inversion that traps haze.",
+      "Sinking air stabilizes the air. Rising air is what destabilizes it and builds thunderstorms."
+    ],
+    "idea": "Sinking air in a high warms, stabilizes and caps the low air under an inversion, often with haze.",
     "ref": "FAA-H-8083-28B 13.4.2; FAA-H-8083-11B Ch. 4 (Effects of Stable & Unstable Air)",
     "figure": null,
     "difficulty": 2,
@@ -1284,6 +1686,12 @@
     ],
     "answer": 0,
     "explanation": "Barren ground such as plowed fields heats quickly and sends up rising air, while water and thick vegetation stay cooler and tend to produce sinking air. The Balloon Flying Handbook warns that this can make a pilot overshoot over bare ground or land short over water or trees.",
+    "reasons": [
+      "Bare ground such as a plowed field heats quickly and sends up rising air, while water stays cooler and tends to bring sinking air.",
+      "This is reversed. The plowed field heats fast and gives rising air, and the cooler pond gives sinking air.",
+      "Surface convection matters right down near the ground, and the handbook warns it can cause overshoots or short landings."
+    ],
+    "idea": "Different surfaces heat differently: bare ground pushes a low balloon up, water and thick vegetation can pull it down.",
     "ref": "FAA-H-8083-11B Ch. 4 (Convective Currents; Turbulence: Thermal)",
     "figure": null,
     "difficulty": 2,
@@ -1303,6 +1711,12 @@
     ],
     "answer": 1,
     "explanation": "Heating from below happens when cold air moves over a warmer surface or the ground is strongly heated by the sun, and it builds convective currents. Warming the bottom of a column lowers its stability, so an inversion is not strengthened. Advection fog needs warm, moist air over a colder surface, the reverse of this case.",
+    "reasons": [
+      "Warming the bottom of a column lowers its stability, so heating from below weakens an inversion rather than strengthening it.",
+      "Cold air over sun-warmed ground is heated from below, which builds convective currents and thermal turbulence low down.",
+      "Advection fog needs warm, moist air moving over a colder surface, the reverse of cold air over warming ground."
+    ],
+    "idea": "Cold air over a warm surface is heated from below, becomes unstable and turns bumpy close to the ground.",
     "ref": "FAA-H-8083-11B Ch. 4 (Turbulence: Thermal); FAA-H-8083-28B 13.4.1",
     "figure": null,
     "difficulty": 2,
@@ -1322,6 +1736,12 @@
     ],
     "answer": 1,
     "explanation": "Ground fog is a shallow form of radiation fog and usually burns off rather rapidly after sunrise; deeper radiation fog generally clears before noon unless clouds move in over it. Warming the ground lowers the relative humidity, so the fog does not keep thickening through the day.",
+    "reasons": [
+      "Ground fog does not wait for a front; it usually burns off rather quickly after sunrise.",
+      "Ground fog is a shallow radiation fog and usually burns off fairly quickly after sunrise.",
+      "Warming the ground lowers the relative humidity, so the fog thins and clears instead of thickening."
+    ],
+    "idea": "Radiation fog is a product of overnight cooling, so the sun usually clears it, shallow fog first.",
     "ref": "FAA-H-8083-28B 18.1.1.1.1",
     "figure": null,
     "difficulty": 1,
@@ -1341,6 +1761,12 @@
     ],
     "answer": 2,
     "explanation": "Radiation fog is shallow when the wind is calm. Winds up to about 5 knots mix the air slightly and spread the cooling through a deeper layer, deepening the fog, while stronger winds disperse it or lift it into stratus. A light breeze does not change how the fog formed.",
+    "reasons": [
+      "Light wind does not stop radiation fog. Up to about 5 knots it deepens it; only stronger winds disperse it or lift it into stratus.",
+      "A light breeze does not change how the fog formed. It is still radiation fog, just deeper.",
+      "Winds up to about 5 knots mix the air slightly and spread the cooling through a deeper layer, deepening the fog."
+    ],
+    "idea": "For radiation fog, calm gives shallow fog, a light breeze deepens it, and a stronger wind breaks it up or lifts it.",
     "ref": "FAA-H-8083-28B 18.1.1.1.1; FAA-H-8083-11B Ch. 4 (Fog Formation)",
     "figure": null,
     "difficulty": 2,
@@ -1360,6 +1786,12 @@
     ],
     "answer": 0,
     "explanation": "Advection fog forms when moist air moves over a colder surface, and it can move in rapidly regardless of the time of day or night. On the West Coast it often forms over cold water and is carried inland by the wind. It is more extensive and persistent than radiation fog and does not need nighttime cooling.",
+    "reasons": [
+      "Advection fog forms when moist air moves over a colder surface, and it can move in rapidly at any time of day or night.",
+      "Advection fog does not need nighttime cooling. It can move in at any hour, so a clear dawn is no promise.",
+      "Advection fog is more extensive and persistent than radiation fog. On the West Coast it forms over cold water and the wind carries it inland."
+    ],
+    "idea": "Fog that moves in with the wind follows the wind, not the clock; watch an offshore fog bank on an onshore breeze.",
     "ref": "FAA-H-8083-28B 18.1.1.1.2",
     "figure": null,
     "difficulty": 2,
@@ -1379,6 +1811,12 @@
     ],
     "answer": 0,
     "explanation": "Upslope fog forms when moist, stable air is cooled adiabatically as it moves up sloping terrain, and unlike radiation fog it can form under cloudy skies. It is common on the eastern slopes of the Rockies. Steam fog needs cold air moving over warmer water.",
+    "reasons": [
+      "Moist, stable air cooled adiabatically as it flows up sloping terrain forms upslope fog, which can form under cloudy skies.",
+      "Radiation fog comes from the ground cooling under clear skies at night. Here the air is cooled by rising up the slope, under overcast.",
+      "Steam fog needs cold air moving over warmer water. This is moist air rising up sloping land."
+    ],
+    "idea": "Name fog by how the air cooled: nighttime ground cooling, moving over a cold surface, rising up a slope, or cold air over warmer water.",
     "ref": "FAA-H-8083-28B 18.1.1.1.3",
     "figure": null,
     "difficulty": 1,
@@ -1398,6 +1836,12 @@
     ],
     "answer": 2,
     "explanation": "Steam fog forms when very cold air moves over warmer water; the rising streamers mark a shallow unstable layer, so convective turbulence can be expected in it. Advection fog is warm air over a colder surface, and radiation fog forms over land because water cools little at night.",
+    "reasons": [
+      "Advection fog is warm air over a colder surface. Rising wisps over a river come from cold air over warmer water, and that air is not smooth.",
+      "Radiation fog forms over land, because water cools little at night.",
+      "Very cold air over warmer water makes steam fog, and its rising streamers mark a shallow unstable layer with some convective turbulence."
+    ],
+    "idea": "Steam fog means cold air heated from below by water, so expect some bumps low over the water.",
     "ref": "FAA-H-8083-28B 18.1.1.1.5, 18.1.1.1.1; FAA-H-8083-11B Ch. 4 (Some Fog Types & Characteristics)",
     "figure": null,
     "difficulty": 2,
@@ -1417,6 +1861,12 @@
     ],
     "answer": 0,
     "explanation": "Fog formed when precipitation saturates the cold air under a front is frontal, or precipitation-induced, fog. It is most common with warm fronts and can be dense, cover large areas and last a long time. Radiation fog comes from nighttime cooling of the ground, and steam fog from cold air over warm water.",
+    "reasons": [
+      "Precipitation that saturates cold air under a front makes frontal fog, which can be dense, widespread and long-lasting.",
+      "Radiation fog comes from nighttime cooling of the ground, not from rain falling into cold air.",
+      "Steam fog forms when cold air moves over warm water, not when rain saturates air under a front."
+    ],
+    "idea": "Frontal fog ties its life to the front's rain, so it can cover large areas and last a long time.",
     "ref": "FAA-H-8083-28B 18.1.1.1.4; FAA-H-8083-11B Ch. 4 (Some Fog Types & Characteristics)",
     "figure": null,
     "difficulty": 2,
@@ -1436,6 +1886,12 @@
     ],
     "answer": 1,
     "explanation": "Fog forms when the temperature and dew point become nearly equal, and the Aviation Weather Handbook notes it seldom forms with a spread greater than 2°C (4°F). The Balloon Flying Handbook gives a similar figure of 2.2°C. Spreads of 5°C or 10°C are far too wide for fog unless the air keeps cooling.",
+    "reasons": [
+      "A 5°C spread is far too wide for fog unless the air keeps cooling.",
+      "The Aviation Weather Handbook says fog seldom forms with a spread greater than 2°C (4°F).",
+      "A 10°C spread is far too wide for fog. The air would need to cool a great deal first."
+    ],
+    "idea": "Watch the spread: fog needs temperature and dew point nearly equal, within about 2°C.",
     "ref": "FAA-H-8083-28B 18.1.1; FAA-H-8083-11B Ch. 4 (Fog Formation)",
     "figure": null,
     "difficulty": 1,
@@ -1455,6 +1911,12 @@
     ],
     "answer": 0,
     "explanation": "Overnight, cooler air sinks from the slopes and fills the valley from the bottom (cold air drainage), bringing the air to its dew point. The fog is usually densest around sunrise, when surface temperatures are often lowest, and it is most common in autumn and spring. Higher ground may stay clear.",
+    "reasons": [
+      "Valley fog is usually densest around sunrise, when surface temperatures are often lowest.",
+      "Midnight is too early. The air keeps cooling through the night, so valley fog is usually densest around sunrise, when surface temperatures are often lowest.",
+      "Valley fog is usually densest around sunrise, when surface temperatures are often lowest, not in the warmer early afternoon."
+    ],
+    "idea": "Fog from overnight cooling peaks at the coldest time, around sunrise, which is also prime launch time.",
     "ref": "FAA-H-8083-28B 18.1.1.1.1.1; FAA-H-8083-11B Ch. 4 (Valley Fog)",
     "figure": null,
     "difficulty": 1,
@@ -1474,6 +1936,12 @@
     ],
     "answer": 1,
     "explanation": "A current of warm air overrunning cold air near the surface makes an inversion aloft. Radiational cooling on a clear, calm night makes a surface-based inversion, and strong daytime heating makes the low layer unstable, the opposite of an inversion.",
+    "reasons": [
+      "Clear-sky radiational cooling on a calm night makes a surface-based inversion, not one aloft.",
+      "A current of warm air overrunning colder air near the surface makes an inversion aloft.",
+      "Strong daytime heating makes the low layer unstable, the opposite of an inversion."
+    ],
+    "idea": "Inversions from ground cooling sit at the surface; inversions from warm air riding over cold air sit aloft.",
     "ref": "FAA-H-8083-11B Ch. 4 (Temperature Variation with Altitude); FAA-H-8083-28B 19.2.3.1",
     "figure": null,
     "difficulty": 2,
@@ -1493,6 +1961,12 @@
     ],
     "answer": 0,
     "explanation": "Low-level inversions generally dissipate through the day as the sun heats the ground and the air mixes. The inversion keeps the faster wind above it at bay: the cold surface air stays calm while warmer air moves over it. Once heating mixes the cold layer away, that faster wind reaches the ground. The ground warms, not cools, after sunrise, and a stronger inversion would keep the surface air calm. Instructor's note (Brian Lynch): not a rule of thumb, but a trend to watch for every morning.",
+    "reasons": [
+      "As the sun heats the ground the air mixes and the inversion dissipates, letting the faster wind above reach the ground.",
+      "The ground warms after sunrise, it does not cool, and the change comes from mixing, not a steeper pressure gradient.",
+      "A stronger inversion would keep the surface air calm. The wind picks up because the inversion weakens and mixes out."
+    ],
+    "idea": "A calm morning under strong winds aloft is temporary; expect the surface wind to rise as heating breaks the inversion.",
     "ref": "FAA-H-8083-11B Ch. 4 (Temperature Variation with Altitude; Wind Shear); FAA-H-8083-28B 13.4.3, 19.2.3.1",
     "figure": null,
     "difficulty": 2,
@@ -1512,6 +1986,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook ties low-level wind shear to passing frontal systems, thunderstorms, and temperature inversions with strong upper-level winds of more than 25 knots. Light, uniform winds at all levels are the absence of shear, which is why they make for easy balloon flying.",
+    "reasons": [
+      "Clear, calm high pressure with light winds at every level has no strong wind change with height, so little shear.",
+      "The handbook ties low-level wind shear to fronts, thunderstorms, and inversions with strong winds aloft of more than 25 knots.",
+      "Light, steady winds from one direction at all levels are the absence of shear."
+    ],
+    "idea": "Shear lives where air changes fast: across fronts, around storms, and at an inversion under strong winds aloft.",
     "ref": "FAA-H-8083-11B Ch. 4 (Low Level Wind Shear)",
     "figure": null,
     "difficulty": 1,
@@ -1531,6 +2011,12 @@
     ],
     "answer": 0,
     "explanation": "Ahead of a warm front, warm moist air slides up over the cold air, giving cirriform and then stratiform cloud, light to moderate precipitation, poor visibility and fog, while the pressure keeps falling. Towering cumulus and a sharp wind shift belong to a cold front, and clearing with rising pressure comes after a front passes.",
+    "reasons": [
+      "Ahead of a warm front, warm air slides over cold air: cirrus, then lower layer cloud, falling pressure, and possibly drizzle or fog.",
+      "Towering cumulus and an abrupt wind shift with fast-rising pressure belong to a cold front, not a warm front.",
+      "Clearing skies and rising pressure come after a front passes, not in the day before a warm front."
+    ],
+    "idea": "Lowering, thickening cloud from cirrus down, with falling pressure, is the warning sign of a warm front on the way.",
     "ref": "FAA-H-8083-11B Ch. 4 (Warm Front); FAA-H-8083-28B 11.3.1",
     "figure": null,
     "difficulty": 2,
@@ -1550,6 +2036,12 @@
     ],
     "answer": 2,
     "explanation": "A stationary front is neither advancing nor retreating at the surface, but air can still rise along it. Stable, saturated air gives stratiform cloud and possibly drizzle, while conditionally unstable air would give cumuliform cloud and possible thunderstorms. Fast squall lines go with fast-moving cold fronts.",
+    "reasons": [
+      "A stationary front does not move at the surface, but air can still rise along it and make cloud.",
+      "Fast squall lines go with fast-moving cold fronts, not a front that has not moved.",
+      "Air rising along a stationary front gives stratiform cloud and possible drizzle when the air is stable and saturated."
+    ],
+    "idea": "Stability decides frontal weather: stable air lifted gives layer cloud and drizzle, unstable air gives cumulus and storms.",
     "ref": "FAA-H-8083-11B Ch. 4 (Stationary Front); FAA-H-8083-28B 11.3.3",
     "figure": null,
     "difficulty": 2,
@@ -1569,6 +2061,12 @@
     ],
     "answer": 2,
     "explanation": "An occlusion forms when a fast-moving cold front overtakes a slow-moving warm front, so warm-front weather is followed quickly by cold-front weather. Warm fronts move more slowly than cold fronts, and a front that stops moving is a stationary front.",
+    "reasons": [
+      "This is reversed. Warm fronts move more slowly than cold fronts, so the cold front catches the warm front.",
+      "A front that stops moving is a stationary front, not an occluded one.",
+      "An occlusion forms when a fast-moving cold front overtakes a slow-moving warm front."
+    ],
+    "idea": "An occluded front packs warm-front weather and then cold-front weather close together.",
     "ref": "FAA-H-8083-11B Ch. 4 (Occluded Front); FAA-H-8083-28B 11.3.4",
     "figure": null,
     "difficulty": 1,
@@ -1588,6 +2086,12 @@
     ],
     "answer": 0,
     "explanation": "A continuous line of thunderstorms, or squall line, may form along or ahead of a fast-moving cold front, especially when the warm air ahead is unstable; prefrontal storms can occur many miles ahead of the front. High-pressure centers have sinking, stable air, and warm fronts usually bring stratiform weather.",
+    "reasons": [
+      "A squall line may form along or ahead of a fast-moving cold front, especially with unstable warm air ahead, sometimes many miles ahead.",
+      "Warm fronts usually bring stratiform weather, not a line of thunderstorms.",
+      "High-pressure centers have sinking, stable air, which works against thunderstorms."
+    ],
+    "idea": "Prefrontal storms can form well ahead of a fast cold front, so the front's line on a map is not the edge of the danger.",
     "ref": "FAA-H-8083-11B Ch. 4 (Fast-Moving Cold Front; Frontal Thunderstorms)",
     "figure": null,
     "difficulty": 1,
@@ -1607,6 +2111,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook notes that many balloon pilots have a rule against flying within 18 to 24 hours before a frontal passage, especially if the front has significant strength, because fronts bring wind shifts, precipitation and sharp temperature changes. Flight Service can often advise when a front will pass a reporting station. Instructor's note (Brian Lynch): it's pilot discretion, but for good reason.",
+    "reasons": [
+      "2 to 3 hours is far too short. The handbook cites a rule of 18 to 24 hours before a frontal passage.",
+      "Many balloon pilots will not fly within 18 to 24 hours before a significant front, because of wind shifts, precipitation and temperature changes.",
+      "48 to 72 hours is not the figure the handbook gives. It says 18 to 24 hours."
+    ],
+    "idea": "Fronts bring wind shifts, precipitation and sharp temperature changes, so build a wide buffer before one arrives.",
     "ref": "FAA-H-8083-11B Ch. 4 (Surface Fronts)",
     "figure": null,
     "difficulty": 1,
@@ -1626,6 +2136,12 @@
     ],
     "answer": 1,
     "explanation": "Friction turns the surface wind across the isobars toward lower pressure, so in the Northern Hemisphere the wind spirals counterclockwise and inward into a low, and clockwise and outward from a high. Outward flow belongs to a high, and clockwise rotation in the Northern Hemisphere also belongs to a high.",
+    "reasons": [
+      "Clockwise and outward is how surface wind blows around a high in the Northern Hemisphere, not a low.",
+      "Friction turns the surface wind toward lower pressure, so it spirals counterclockwise and inward into a Northern Hemisphere low.",
+      "Outward flow belongs to a high. Around a low, surface air spirals inward."
+    ],
+    "idea": "Northern Hemisphere surface winds: counterclockwise and in around lows, clockwise and out around highs.",
     "ref": "FAA-H-8083-28B 10.5; FAA-H-8083-11B Ch. 4 (Wind Patterns)",
     "figure": null,
     "difficulty": 1,
@@ -1645,6 +2161,12 @@
     ],
     "answer": 0,
     "explanation": "Above the friction layer the wind blows parallel to the isobars, with low pressure on the left when you face downwind in the Northern Hemisphere. With the low to the north, the wind must blow toward the east, so it comes from the west. A south wind would blow straight across the isobars from high to low, which happens only partly, near the surface.",
+    "reasons": [
+      "Above friction the wind follows the isobars with low pressure on the left facing downwind, so with the low north it blows east, from the west.",
+      "An east wind would put the low on the right when facing downwind. In the Northern Hemisphere the low is on the left.",
+      "A south wind would blow straight across the isobars from high to low, which happens only partly, near the surface."
+    ],
+    "idea": "Facing downwind in the Northern Hemisphere, low pressure is on your left; use that to place wind relative to pressure systems.",
     "ref": "FAA-H-8083-28B 10.4, 10.5; FAA-H-8083-11B Ch. 4 (Wind Patterns; Surface Friction)",
     "figure": null,
     "difficulty": 3,
@@ -1664,6 +2186,12 @@
     ],
     "answer": 2,
     "explanation": "Coriolis force is zero at the equator and greatest at the poles, and it also grows with wind speed. It deflects moving air to the right in the Northern Hemisphere, which is why winds aloft blow along the isobars instead of straight from high to low pressure.",
+    "reasons": [
+      "Coriolis force is zero at the equator, not greatest.",
+      "30° latitude is not the peak. Coriolis grows from zero at the equator to its greatest at the poles.",
+      "Coriolis force is greatest at the poles and zero at the equator, and it also grows with wind speed."
+    ],
+    "idea": "Coriolis grows with latitude and wind speed, which is why winds aloft run along the isobars instead of across them.",
     "ref": "FAA-H-8083-28B 10.3.2; FAA-H-8083-11B Ch. 4 (Coriolis Force)",
     "figure": null,
     "difficulty": 1,
@@ -1683,6 +2211,12 @@
     ],
     "answer": 2,
     "explanation": "A sea breeze front marks the leading edge of cool, moist marine air pushing inland as the land heats, and it often brings a wind shift and a line of enhanced cumulus. A land breeze blows from land to sea at night or early morning, and a warm front is a large-scale air mass boundary, not a daily coastal effect.",
+    "reasons": [
+      "A land breeze blows from land to sea at night or early morning, not onshore in late morning.",
+      "A warm front is a large-scale air-mass boundary, not a daily coastal wind shift with an inland cumulus line.",
+      "A sea breeze front is the leading edge of cool, moist marine air pushing inland, often with a wind shift and a line of cumulus."
+    ],
+    "idea": "On warm days near the coast, a sudden onshore wind shift and a cumulus line mark the sea breeze front arriving.",
     "ref": "FAA-H-8083-28B 10.6.1, 10.6.1.1",
     "figure": null,
     "difficulty": 2,
@@ -1702,6 +2236,12 @@
     ],
     "answer": 1,
     "explanation": "At night the land cools faster than the water, so higher pressure over the land drives a land breeze toward the sea, usually at night and in the early morning. The land breeze is usually weaker than the sea breeze, which blows from sea to land during the day.",
+    "reasons": [
+      "A sea breeze blows from sea to land during the day. A dawn wind from land to sea is a land breeze.",
+      "At night the land cools faster than water, so a land breeze blows toward the sea; it is usually weaker than the daytime sea breeze.",
+      "The land breeze is usually weaker than the sea breeze, not stronger."
+    ],
+    "idea": "Coastal breezes flip daily: a weak land breeze at night and early morning, a stronger sea breeze by day.",
     "ref": "FAA-H-8083-28B 10.6.2; FAA-H-8083-11B Ch. 4 (Convective Currents)",
     "figure": null,
     "difficulty": 1,
@@ -1721,6 +2261,12 @@
     ],
     "answer": 0,
     "explanation": "Sunlit slopes heat the air in contact with them, lowering pressure over the slopes, so the daytime valley (anabatic) breeze blows up the valley and slopes. The downslope mountain (katabatic) breeze is the nighttime flow, which ends as the slopes warm.",
+    "reasons": [
+      "Sunlit slopes heat the air against them, so by late morning the valley (anabatic) breeze blows up the valley and slopes.",
+      "The downslope mountain (katabatic) breeze is the nighttime flow, and it ends as the slopes warm.",
+      "Daytime heating of the slopes drives an upslope breeze, so the wind does not simply stay calm until sunset."
+    ],
+    "idea": "Mountain winds follow the sun: upslope and up-valley by day, downslope and down-valley at night.",
     "ref": "FAA-H-8083-28B 10.6.4, 10.6.6; FAA-H-8083-11B Ch. 4 (Anabatic Winds; Katabatic Winds)",
     "figure": null,
     "difficulty": 2,
@@ -1740,6 +2286,12 @@
     ],
     "answer": 2,
     "explanation": "Lenticular clouds form in mountain waves; they stay in place, forming on the windward side and dissipating on the lee side. Mountain waves can hold sustained downdrafts and updrafts over 3,000 feet per minute, with rotors and severe turbulence in the lower levels. They are not a sign of smooth air or of a warm front.",
+    "reasons": [
+      "Smooth lenticular clouds mark a mountain wave, with strong downdrafts and rotor turbulence, not smooth air.",
+      "Lenticular clouds come from mountain waves, not an approaching warm front.",
+      "Lenticular clouds stand still in a mountain wave, which can hold downdrafts and updrafts over 3,000 feet per minute plus rotors and severe turbulence."
+    ],
+    "idea": "Smooth-looking, stationary lens clouds downwind of a ridge warn of violent air below them.",
     "ref": "FAA-H-8083-11B Ch. 4 (Mountain Wave; Rotors)",
     "figure": null,
     "difficulty": 2,
@@ -1759,6 +2311,12 @@
     ],
     "answer": 1,
     "explanation": "Wind flows fairly smoothly up the windward side, and its rising currents help carry an aircraft over the crest. On the lee side the air follows the terrain down and becomes turbulent, tending to push an aircraft toward the slope, and the stronger the wind the worse it gets.",
+    "reasons": [
+      "On the windward side the wind flows fairly smoothly up the slope, and its rising currents help carry an aircraft over the crest.",
+      "On the lee side the air follows the terrain down and turns turbulent, pushing an aircraft toward the slope, worse in stronger wind.",
+      "The downward flow is not limited to the crest. It follows the terrain down the lee side."
+    ],
+    "idea": "Wind over a ridge lifts on the upwind side and pushes down, with turbulence, on the downwind side.",
     "ref": "FAA-H-8083-11B Ch. 4 (Obstructions & Wind)",
     "figure": null,
     "difficulty": 1,
@@ -1778,6 +2336,12 @@
     ],
     "answer": 2,
     "explanation": "The Balloon Flying Handbook says disrupted airflow often extends horizontally as much as ten times the height of the object when winds are 8 to 10 knots, so a 60-foot tree line can disturb the air about 600 feet downwind. A landing just past the trees may see the balloon 'drop in'.",
+    "reasons": [
+      "60 feet is only the height of the trees. The disturbance can reach about ten times that height downwind.",
+      "6,000 feet is one hundred times the height. The handbook's figure is about ten times, or 600 feet.",
+      "With winds of 8 to 10 knots, disrupted airflow can extend about ten times the object's height, so 60-foot trees disturb about 600 feet."
+    ],
+    "idea": "Obstacles stir the air downwind for roughly ten times their height in moderate wind, so allow room past trees before landing.",
     "ref": "FAA-H-8083-11B Ch. 4 (Obstructions & Wind)",
     "figure": null,
     "difficulty": 2,
@@ -1797,6 +2361,12 @@
     ],
     "answer": 2,
     "explanation": "The towering cumulus stage is defined by a strong updraft, which can exceed 3,000 feet per minute. The cell becomes mature when precipitation reaches the surface and downdrafts form beside the updrafts, and the dissipating stage is dominated by downdrafts, leaving an anvil.",
+    "reasons": [
+      "Downdrafts and rain at the ground mark the mature stage, not the first stage.",
+      "An anvil top as the cell weakens marks the dissipating stage, the last one.",
+      "The towering cumulus stage is defined by a strong updraft, which can exceed 3,000 feet per minute, with no rain at the ground yet."
+    ],
+    "idea": "Thunderstorm life: updraft only, then rain and downdrafts together (mature), then downdrafts dominate (dissipating).",
     "ref": "FAA-H-8083-28B 22.3; FAA-H-8083-11B Ch. 4 (Stages in Thunderstorm Development)",
     "figure": null,
     "difficulty": 1,
@@ -1816,6 +2386,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook warns that thunderstorm hazards may extend well away from the central core, sometimes as much as 30 miles or more. The first gust of the outflow can exceed 75 knots and shift up to 180° from the prevailing wind, so a storm that looks far away can still reach a launch or landing site.",
+    "reasons": [
+      "Thunderstorm hazards are not limited to about 5 miles. The handbook says they can reach 30 miles or more.",
+      "The handbook warns that thunderstorm hazards, such as strong gusty winds, can extend 30 miles or more from the core.",
+      "The hazards are not limited to the anvil. Outflow gusts over 75 knots can reach far from the storm."
+    ],
+    "idea": "A thunderstorm's reach is far wider than its cloud; give it tens of miles, not a few.",
     "ref": "FAA-H-8083-11B Ch. 4 (Thunderstorms; Stages in Thunderstorm Development); AIM 7-1-26",
     "figure": null,
     "difficulty": 1,
@@ -1835,6 +2411,12 @@
     ],
     "answer": 1,
     "explanation": "Virga at the cloud base and a ring of blowing dust are sometimes the only visible clues to a dry microburst. A typical microburst is less than 2.5 miles across and lasts about 5 to 15 minutes, with downdrafts up to 6,000 feet per minute. A dust devil is a small rotating column, not a spreading ring, and a sea breeze front is a coastal boundary, not an outflow under a shower.",
+    "reasons": [
+      "A dust devil is a small rotating column, not a ring of dust spreading outward.",
+      "Virga plus a spreading ring of blowing dust is a classic sign of a dry microburst, an intense downdraft spreading out on the ground.",
+      "A sea breeze front is a coastal boundary, not an outflow spreading from under a shower."
+    ],
+    "idea": "Virga with blowing dust below it can be the only visible sign of a dry microburst; stay well clear.",
     "ref": "FAA-H-8083-28B 22.7.3; AIM 7-1-24",
     "figure": null,
     "difficulty": 2,
@@ -1854,6 +2436,12 @@
     ],
     "answer": 2,
     "explanation": "The Balloon Flying Handbook lists the minimum factors as conditionally unstable air with relatively high moisture and some type of lifting, such as heating, terrain, fronts or convergence. Stable air resists the vertical growth a cumulonimbus needs, and dry air can rise without forming clouds at all.",
+    "reasons": [
+      "Stable air resists the vertical growth a thunderstorm needs, so stable air with an inversion does not build storms.",
+      "Dry air can rise without forming any cloud, so moisture is required. Strong winds aloft and clear skies are not among the three factors.",
+      "The handbook lists conditionally unstable air, relatively high moisture, and some type of lift as the minimum factors."
+    ],
+    "idea": "A thunderstorm needs all three: unstable air, moisture and lift; remove one and the storm cannot build.",
     "ref": "FAA-H-8083-11B Ch. 4 (Minimum Factors)",
     "figure": null,
     "difficulty": 1,
@@ -1873,6 +2461,12 @@
     ],
     "answer": 2,
     "explanation": "Popcorn convection forms in response to daytime heating, usually in the afternoon, and these air mass storms almost always dissipate near or just after sunset as the land loses its heat. An evening flight still needs a check that the storms and their outflow have truly ended.",
+    "reasons": [
+      "Air mass storms are driven by daytime heating, so by just before sunrise they have long since died.",
+      "Around noon heating is still building, which is when these storms grow, not when they die.",
+      "Popcorn storms form from daytime heating and almost always dissipate near or just after sunset as the land cools."
+    ],
+    "idea": "Heat-driven storms follow the sun, so evening flights still need a check that storms and their outflow are truly done.",
     "ref": "FAA-H-8083-28B 13.6.4; FAA-H-8083-11B Ch. 4 (Air Mass Thunderstorms)",
     "figure": null,
     "difficulty": 1,

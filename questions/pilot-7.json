@@ -11,6 +11,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook's propane primer says propane boils at -44 °F and butane at 32 °F, so propane keeps a consistently higher vapor pressure for a given temperature, which the burner needs. Balloon burners still vaporize the liquid in a coil. And propane in the tank is at the same temperature as the air around it; -44 °F is only its boiling point at normal pressure.",
+    "reasons": [
+      "Balloon burners do vaporize propane, in a coil heated by the burner's own flame. Burning in liquid form is not the reason propane is chosen.",
+      "Propane in the tank is at the same temperature as the air around it. -44 °F is only its boiling point at normal pressure.",
+      "Propane boils at -44 °F and butane at 32 °F, so propane keeps a higher vapor pressure at any temperature, which the burner needs."
+    ],
+    "idea": "A fuel's boiling point sets its vapor pressure; the lower the boiling point, the more tank pressure on a cold morning.",
     "ref": "FAA-H-8083-11B Ch. 2 (Figure 2-11, Propane Primer)",
     "figure": null,
     "difficulty": 1,
@@ -30,6 +36,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook calls this a 'sniff test': propane's odorant, ethyl mercaptan, has a distinctive smell that makes even small leaks easy to detect, so the pilot checks each connection at both the tank and the burner. Using a flame to find a leak invites a fire. With the valves closed and the lines bled there is no pressure in the fittings, so there would be nothing to hear.",
+    "reasons": [
+      "The handbook calls this a sniff test: propane's odorant, ethyl mercaptan, makes even small leaks easy to smell at the tank and the burner.",
+      "Using a flame to look for a leak invites a fire.",
+      "With the valves closed and the lines bled, there is no pressure in the fittings, so a leak would make no sound to hear."
+    ],
+    "idea": "Leak checks need the system pressurized and a safe detector; propane is odorized so your nose can find leaks.",
     "ref": "FAA-H-8083-11B Ch. 6 (Burner and Fuel System); Ch. 2 (Figure 2-11)",
     "figure": null,
     "difficulty": 1,
@@ -49,6 +61,12 @@
     ],
     "answer": 2,
     "explanation": "The propane primer gives a rough figure of 6,800 times the original liquid volume, which is why even a small liquid leak is a serious fire hazard. The smaller figures badly understate how far a small spill can spread as a burnable mixture, especially since the vapor is heavier than air and pools in low places.",
+    "reasons": [
+      "80 times badly understates it. The handbook's rough figure is about 6,800 times the liquid volume.",
+      "1,600 times still understates it. The handbook gives about 6,800 times the original liquid volume.",
+      "The propane primer gives a rough figure of 6,800 times the liquid volume, which is why even a small liquid leak is a serious fire hazard."
+    ],
+    "idea": "A small liquid propane leak turns into a large, heavier-than-air burnable cloud that pools in low places.",
     "ref": "FAA-H-8083-11B Ch. 2 (Figure 2-11, Propane Primer)",
     "figure": null,
     "difficulty": 2,
@@ -68,6 +86,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says the pressure relief valve releases propane if the tank exceeds its maximum design pressure, normally at 375 psi. About 150 psi is propane's approximate vapor pressure at 90 °F (Appendix A), an ordinary hot-day value, so a valve set that low would vent on summer days. 240 psi is not the setting the handbook gives either.",
+    "reasons": [
+      "About 150 psi is propane's vapor pressure at 90 °F, an ordinary hot day, so a valve set that low would vent in summer.",
+      "240 psi is not the setting the handbook gives. It says the valve normally releases at 375 psi.",
+      "The handbook says the relief valve releases propane if the tank exceeds its maximum design pressure, normally at 375 psi."
+    ],
+    "idea": "Relief valves are set well above normal hot-day tank pressure, so they vent only when the tank nears its design limit.",
     "ref": "FAA-H-8083-11B Ch. 2 (Fuel Tanks); Appendix A",
     "figure": null,
     "difficulty": 2,
@@ -87,6 +111,12 @@
     ],
     "answer": 0,
     "explanation": "The propane primer explains that the burner's own heat vaporizes the liquid in the coil, and that a coil with no fuel flowing through it during burner operation may be damaged by overheating, since nothing is carrying the heat away. Unvaporized liquid at the jets is a concern when fuel flows, not when it doesn't. The pilot light has its own supply and valve, separate from the coil.",
+    "reasons": [
+      "Flowing fuel carries the flame's heat away from the coil. With no fuel flowing, nothing cools it, so the coil may be damaged by overheating.",
+      "Unvaporized liquid at the jets is a concern when fuel is flowing, not when no fuel flows through the coil.",
+      "The pilot light has its own supply and valve, separate from the coil, so it does not depend on fuel in that coil."
+    ],
+    "idea": "A vaporizer coil is cooled by the fuel running through it; heat a coil with no flow and it can overheat.",
     "ref": "FAA-H-8083-11B Ch. 2 (Figure 2-11, Propane Primer)",
     "figure": null,
     "difficulty": 2,
@@ -106,6 +136,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook notes the growing use of inflation or 'pony' tanks but says no manufacturer's written procedure exists for them and the practice is strongly discouraged. It adds that a pilot who regularly needs those one or two gallons is probably neglecting other parts of performance planning. A leak check does not turn an unapproved fuel system change into an approved one.",
+    "reasons": [
+      "The handbook does not recommend it. It strongly discourages the practice, and says a pilot who needs that fuel is probably neglecting other performance planning.",
+      "A sniff test checks for leaks; it does not turn an unapproved fuel system change into an approved one.",
+      "The handbook says no manufacturer's written procedure exists for plumbing in an inflation or pony tank, and strongly discourages it."
+    ],
+    "idea": "Changes to the fuel system need a manufacturer's written procedure; fix fuel shortfalls through performance planning instead.",
     "ref": "FAA-H-8083-11B Ch. 6 (Burner Check)",
     "figure": null,
     "difficulty": 2,
@@ -125,6 +161,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says most pilots do a burner check at the start of every flight, and that skipping it after the first flight of a rally, while common, may violate the manufacturer's operations manual and invites problems. One good check does not prove the system the next day, after transport and reassembly. The handbook does not treat burner checks as harmful wear.",
+    "reasons": [
+      "The handbook says skipping the burner check after the first flight is common but may violate the manufacturer's manual and invites problems.",
+      "The handbook does not treat burner checks as harmful wear. Most pilots do one at the start of every flight.",
+      "One good check does not prove the system the next day, after transport and reassembly."
+    ],
+    "idea": "Every flight gets its own burner check, because transport and reassembly can change what worked yesterday.",
     "ref": "FAA-H-8083-11B Ch. 6 (Burner Check)",
     "figure": null,
     "difficulty": 2,
@@ -144,6 +186,12 @@
     ],
     "answer": 1,
     "explanation": "The cold weather section says tanks must not be heated within 50 feet of an open flame, near an appliance with a pilot light, or in a closed area without natural ventilation, and that heat tapes need frequent inspection for electrical shorts. A closed vehicle is exactly the unventilated space to avoid, since propane vapor collects. The spit valve shows liquid level, not pressure, so it is not a heating gauge.",
+    "reasons": [
+      "A closed vehicle is exactly the unventilated space to avoid, because propane vapor collects there.",
+      "The handbook says never heat tanks within 50 feet of an open flame or an appliance with a pilot light, or in a closed area without natural ventilation, and inspect heat tapes often for shorts.",
+      "The spit valve shows liquid level, not pressure, so it cannot tell you when the tank is warm enough."
+    ],
+    "idea": "Heating propane tanks means keeping flames well away and vapor free to vent; know what each gauge actually measures.",
     "ref": "FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
     "figure": null,
     "difficulty": 2,
@@ -163,6 +211,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says balloon systems using a vapor feed pilot system may not be able to use nitrogen because it can result in an unreliable pilot light, so those systems commonly use heat tapes or heated tank covers. The handbook gives no freezing mechanism for nitrogen. Vapor systems draw from the same tanks and lose pressure in the cold like any other.",
+    "reasons": [
+      "The handbook says nitrogen can make a vapor-fed pilot light unreliable, so those systems usually warm the fuel with heat tapes or heated covers.",
+      "Vapor systems draw from the same tanks and lose pressure in the cold like any other system.",
+      "The handbook gives no freezing mechanism for nitrogen. The problem it names is an unreliable pilot light."
+    ],
+    "idea": "How a system feeds its pilot light decides which cold-weather pressure fix it can use.",
     "ref": "FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
     "figure": null,
     "difficulty": 2,
@@ -182,6 +236,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook lists the fueling adapter as support equipment and says pilots should carry their own so they know the adapters are clean and not worn, because dirty and worn adapters may damage a fuel system. Nothing in it says suppliers can't provide adapters, or that using one affects a tank's rating.",
+    "reasons": [
+      "The handbook says carry your own adapters so you know they are clean and not worn, since dirty, worn ones may damage a fuel system.",
+      "Nothing in the handbook says suppliers cannot lend adapters. The reason is the adapter's condition.",
+      "Nothing in the handbook says a supplier's adapter affects a tank's pressure rating."
+    ],
+    "idea": "Your fuel system is only as clean as the fittings that touch it, so control the equipment you connect.",
     "ref": "FAA-H-8083-11B Ch. 2 (Miscellaneous Items)",
     "figure": null,
     "difficulty": 1,
@@ -201,6 +261,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says that in a balloon with a parachute top, partial opening of the parachute valve is the normal way to cool the balloon, and that the opening closes and seals automatically because of the upward pressure inside once it is released. A full pull is not needed to make it reseal. A side rip panel is a deflation device, not the normal way to cool a balloon with a parachute top.",
+    "reasons": [
+      "A full pull is not needed for the parachute to reseal. Upward pressure inside closes it after any partial opening.",
+      "Partly opening the parachute valve is the normal way to cool the balloon; it closes and seals automatically from the pressure inside.",
+      "A side rip panel is a deflation device, not the normal way to cool a balloon with a parachute top."
+    ],
+    "idea": "Know which envelope openings are for cooling in flight and which are for deflation on the ground.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics; Envelope)",
     "figure": null,
     "difficulty": 1,
@@ -220,6 +286,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says turning vents let the pilot turn the balloon on its vertical axis in flight, to align the basket for landing or, on commercial balloons, to turn the logo toward a crowd. Rapid descent is the job of the deflation port or vent at the top. Cool air enters at the mouth when hot air is vented, not through turning vents.",
+    "reasons": [
+      "Cool air enters at the mouth when hot air is vented, not through turning vents.",
+      "Rapid descent is the job of the deflation port or vent at the top, not turning vents.",
+      "Turning vents rotate the balloon on its vertical axis, to line up the basket for landing or turn a logo toward a crowd."
+    ],
+    "idea": "Each envelope opening has one job: top vent or port for cooling and deflation, turning vents for rotation only.",
     "ref": "FAA-H-8083-11B Ch. 2 (Envelope)",
     "figure": null,
     "difficulty": 1,
@@ -239,6 +311,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says most envelopes are made of fabrics that last well into the 300-400 hour range, some newer fabrics longer, and advises having a used balloon inspected before purchase so it isn't near or past its useful life. The 100-hour inspection interval has nothing to do with fabric life. Dry storage helps, but no handbook figure supports thousands of hours.",
+    "reasons": [
+      "The handbook says most envelope fabrics last well into the 300 to 400 hour range, some newer fabrics longer.",
+      "Dry storage helps, but no handbook figure supports anything near 2,000 hours.",
+      "The 100-hour inspection interval has nothing to do with how long fabric lasts."
+    ],
+    "idea": "Fabric has a limited life measured in hours, so check a used envelope's hours and condition before buying.",
     "ref": "FAA-H-8083-11B Ch. 2 (Selecting a New or Used Balloon)",
     "figure": null,
     "difficulty": 1,
@@ -258,6 +336,12 @@
     ],
     "answer": 2,
     "explanation": "An appendaged envelope keeps less than 10 percent of its capacity in the added pieces, so it flies much like a standard balloon, but the handbook notes the added weight and a tendency to rotate during aggressive climbs and descents. Appendages add weight, not free heat. With under 10 percent of the volume in the appendages, any extra lift is small and is offset by their weight.",
+    "reasons": [
+      "Appendages add weight, not free heat. Nothing in them saves fuel.",
+      "Less than 10 percent of the volume is in the appendages, so any extra lift is small and offset by their weight.",
+      "The handbook notes the added weight and a tendency to rotate during aggressive climbs and descents."
+    ],
+    "idea": "Special shapes fly much like standard envelopes but add weight and handling quirks, so learn each one's manual.",
     "ref": "FAA-H-8083-11B Ch. 2 (Special Shape Balloons)",
     "figure": null,
     "difficulty": 2,
@@ -277,6 +361,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook's table puts AX8 at 2,200 to 3,000 cubic meters, about 77,682 to 105,930 cubic feet, so a 90,000 cubic foot envelope is an AX8. AX7 tops out near 77,682 cubic feet, a common sport size. AX9 starts near 105,930 cubic feet.",
+    "reasons": [
+      "AX9 starts near 105,930 cubic feet, well above 90,000.",
+      "AX8 runs from 2,200 to 3,000 cubic meters, about 77,682 to 105,930 cubic feet, so 90,000 cubic feet is an AX8.",
+      "AX7 tops out near 77,682 cubic feet, below 90,000."
+    ],
+    "idea": "AX classes are volume bands; find which band the envelope's cubic feet fall in.",
     "ref": "FAA-H-8083-11B Ch. 2 (Figure 2-16, Popular balloon size ranges)",
     "figure": null,
     "difficulty": 2,
@@ -296,6 +386,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says bigger balloons use less fuel, operate cooler, and last longer, and that higher elevations, hotter climates, or passengers call for a larger balloon. It says most pilots find smaller balloons easier to handle, fly, and pack up, and that competitions and sport flying call for a smaller one.",
+    "reasons": [
+      "The handbook says bigger balloons use less fuel, operate cooler and last longer.",
+      "The handbook says most pilots find smaller balloons easier to handle, fly and pack up.",
+      "The handbook says competition and sport flying call for a smaller balloon, not a bigger one."
+    ],
+    "idea": "Size is a tradeoff: bigger runs cooler and lasts longer, smaller handles easier and suits sport flying.",
     "ref": "FAA-H-8083-11B Ch. 2 (Advantages of Balloon Sizes)",
     "figure": null,
     "difficulty": 1,
@@ -315,6 +411,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says a wet envelope heated to flight temperature can be seriously damaged, because the heat degrades fabric coatings and shortens the fabric's life, and that a wet balloon should never be dried by heating it to equilibrium. A standing inflation at flight temperature is that very practice. The same section says rain makes the envelope heavier, so the fabric clearly does take on water.",
+    "reasons": [
+      "Standing it up at flight temperature is exactly the practice the handbook warns against; heat damages wet fabric coatings.",
+      "Rain makes the envelope heavier, so the fabric clearly does take on water.",
+      "Heat degrades the coatings of wet fabric and shortens its life, so a wet balloon is never dried by heating it to equilibrium."
+    ],
+    "idea": "Wet fabric and heat do not mix; dry a wet envelope without bringing it to flight temperature.",
     "ref": "FAA-H-8083-11B Ch. 3 (Weather: weather tips)",
     "figure": null,
     "difficulty": 2,
@@ -334,6 +436,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says contour flying is rarely higher than 300 feet AGL, and because mechanical instruments have several seconds of lag and electronic instruments are very sensitive, pilots must rely on their own observation; it also says to look outside, not at instruments, below about 200 feet. Altimeters work at any height, and a variometer is designed to show climbs and descents.",
+    "reasons": [
+      "Balloon altimeters work at any height. The problem low down is instrument lag and sensitivity, not a 500-foot floor.",
+      "Mechanical instruments lag several seconds and electronic ones are very sensitive, so low down the pilot must rely on observation and judgment.",
+      "A variometer is designed to show climbs and descents. Its problem at low level is lag, not needing level flight."
+    ],
+    "idea": "Close to the ground, eyes outside beat instruments, because instrument readings arrive too late or jump too much.",
     "ref": "FAA-H-8083-11B Ch. 7 (Contour Flying Techniques; Descents)",
     "figure": null,
     "difficulty": 2,
@@ -353,6 +461,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook's table says twigs sway and flags extend around 7-8 mph. Smoke drifting off vertical marks only about 2-3 mph, and dust and paper kicking up off the ground means more than 12 mph, which hasn't happened here.",
+    "reasons": [
+      "The handbook's table says twigs sway and flags extend around 7 to 8 mph.",
+      "Over 12 mph would kick dust and paper up off the ground, which is not happening here.",
+      "About 2 to 3 mph only makes smoke drift off vertical. Extended flags and swaying twigs mean more wind."
+    ],
+    "idea": "Read wind from what it moves: smoke drift is light, swaying twigs and flags moderate, lifting dust and paper strong.",
     "ref": "FAA-H-8083-11B Ch. 6 (Figure 6-2, Simple wind observations)",
     "figure": null,
     "difficulty": 1,
@@ -372,6 +486,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the fabric of a laid-out envelope begins rippling around 8 mph, and 10-12 mph sends small bubbles of air past a closed throat and up along the load tapes. A 3-4 mph breeze would barely move the fabric. A 20-25 mph wind would be far beyond these cues, and well beyond the conditions most pilots launch in.",
+    "reasons": [
+      "The handbook says 10 to 12 mph sends small bubbles of air past a closed throat and up along the load tapes.",
+      "20 to 25 mph is far beyond these cues and beyond what most pilots launch in.",
+      "A 3 to 4 mph breeze would barely move the fabric. Rippling starts around 8 mph."
+    ],
+    "idea": "A laid-out envelope is a wind gauge: rippling near 8 mph, air bubbles running up the tapes near 10 to 12 mph.",
     "ref": "FAA-H-8083-11B Ch. 6 (Weather Brief)",
     "figure": null,
     "difficulty": 2,
@@ -391,6 +511,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook lists pibal actions that clearly mean cancel: rolling along the ground, not clearing obstacles, climbing then diving, or dramatic changes in speed or direction, which indicate wind shear. A steady rise in the forecast direction confirms the forecast. A gentle turn with height is normal and is exactly what pilots use to steer.",
+    "reasons": [
+      "A gentle turn with height is normal and is exactly what pilots use to steer.",
+      "A steady rise in the forecast direction confirms the forecast; it is no reason to cancel.",
+      "The handbook lists climbing then diving as a cancel sign, along with rolling on the ground, not clearing obstacles, and sharp speed or direction changes."
+    ],
+    "idea": "A pibal that dives or changes speed or direction sharply is showing wind shear; a steady, gently turning climb is normal.",
     "ref": "FAA-H-8083-11B Ch. 6 (Weather Brief)",
     "figure": null,
     "difficulty": 1,
@@ -410,6 +536,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the different mixtures create different rates of ascent, which gives a better perspective of the low-level winds: comparing the three tracks shows how the wind changes with height. All three still climb, so none stays at the surface to show the ground wind, and the handbook gives no reason about making them last longer.",
+    "reasons": [
+      "Different mixtures climb at different rates, and comparing the tracks shows how the wind changes with height low down.",
+      "The handbook gives no reason about making them last longer. The point is different climb rates.",
+      "All three still climb, so none stays at the surface to show the ground wind."
+    ],
+    "idea": "Pibals that climb at different rates trace different paths, and comparing them shows how the wind changes with height low down.",
     "ref": "FAA-H-8083-11B Ch. 6 (Weather Brief)",
     "figure": null,
     "difficulty": 2,
@@ -429,6 +561,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook names four people as optimum, with an optional fifth on the fan. Two people can't hold the mouth open and the crown line at once. The handbook warns that too many crewmembers often work against each other from lack of coordination, and that needing extra crew because of wind is a reason to consider canceling.",
+    "reasons": [
+      "The handbook names four as optimum: one on the burner, two on the mouth, one on the crown line, with an optional fifth on the fan.",
+      "Two people cannot hold the mouth open and the crown line at the same time.",
+      "Too many crew often work against each other from lack of coordination, and needing extra crew because of wind is a reason to consider canceling."
+    ],
+    "idea": "Inflation needs enough trained hands for each job, and needing more because of wind is a warning sign.",
     "ref": "FAA-H-8083-11B Ch. 6 (Number of Crewmembers)",
     "figure": null,
     "difficulty": 1,
@@ -448,6 +586,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the balloon's direction is very hard to judge from a moving vehicle and often changes soon after launch if the winds aloft differ, so the crew should drive just far enough to be clear, park with a good view, and determine the direction before chasing. Racing off along the forecast may send them the wrong way. A crew that lingers on the field is of little use to a pilot who may need help.",
+    "reasons": [
+      "Direction is hard to judge from a moving vehicle and often changes after launch, so the crew parks clear of the field with a good view first.",
+      "A crew that lingers on the field is of little use to a pilot who may need help.",
+      "Driving off along the forecast track may send the crew the wrong way if the winds aloft differ from the forecast."
+    ],
+    "idea": "Confirm where the balloon is really going before chasing it, because the track after launch often differs from the forecast.",
     "ref": "FAA-H-8083-11B Ch. 6 (Direction of Flight); Ch. 7 (Inflight Crew Management)",
     "figure": null,
     "difficulty": 1,
@@ -467,6 +611,12 @@
     ],
     "answer": 1,
     "explanation": "A crown line tied to the basket forms a huge loop that can snag a tree limb, so the handbook says to secure it with a light, breakaway tie. It also notes that knots, flags or other objects on the line may snag in trees. A connection that can never come loose is the opposite of what is wanted if the loop catches on something.",
+    "reasons": [
+      "The handbook warns that knots, flags or other objects on the line may snag in trees.",
+      "A crown line tied to the basket forms a huge loop that can snag a tree limb, so the handbook says use a light, breakaway tie.",
+      "A connection that can never come loose is the opposite of what is wanted if the loop catches on a tree."
+    ],
+    "idea": "Anything hanging from a balloon in flight should be able to break free if it snags.",
     "ref": "FAA-H-8083-11B Ch. 6 (The Crown Line)",
     "figure": null,
     "difficulty": 2,
@@ -486,6 +636,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says the crew puts weight on the basket by hanging their arms over the side, not holding on, while the pilot heats well past equilibrium (about 20° above it as a starting point). On 'weight off' they must clear the basket completely, with no one left hanging outside. Gripping handles or sitting on the rim risks someone being carried up as the balloon leaves.",
+    "reasons": [
+      "Gripping the handles risks someone being carried up as the balloon leaves.",
+      "The crew hangs their arms over the side without holding on, and clears the basket completely on 'weight off'.",
+      "Sitting on the rim also risks someone being carried up. The handbook says hang arms over the side, not hold on."
+    ],
+    "idea": "On a fast launch, ground crew add weight without gripping, so nobody can be lifted off the ground.",
     "ref": "FAA-H-8083-11B Ch. 6 (Launch)",
     "figure": null,
     "difficulty": 2,
@@ -505,6 +661,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says the tether site should be at least twice, and preferably three times, the size of a normal launch area for that balloon. A tethered balloon still moves and leans within its lines, and the lines themselves need room. Tethering puts forces on the balloon that can exceed design limits, so a cramped site adds risk.",
+    "reasons": [
+      "Tether lines do not shrink the space needed. A tethered balloon still moves and leans, and the lines need room too.",
+      "The handbook says a tether site should be at least twice, and preferably three times, the size of a normal launch area.",
+      "A tethered balloon still moves within its lines, and tethering puts forces on it that can exceed design limits, so a same-size site is cramped."
+    ],
+    "idea": "Tethering adds forces and movement, so it needs more room than a free launch, not less.",
     "ref": "FAA-H-8083-11B Ch. 7 (Tethering/Mooring)",
     "figure": null,
     "difficulty": 1,
@@ -524,6 +686,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook's tether tips say to plan for any one line to fail or come untied with no notice, and to have a backup plan ready to keep control. They also say preparation matters more than whether the system is commercial, and that lines should be inspected often to make sure both ends stay secure, especially under heavy loads or in stronger wind.",
+    "reasons": [
+      "The handbook says to inspect lines often so both ends stay secure, especially under heavy loads or in stronger wind.",
+      "The handbook says preparation matters more than whether the system is commercial, so a backup plan is still needed.",
+      "The handbook's tether tips say to plan for any one line to fail or come untied without notice, and have a backup plan ready."
+    ],
+    "idea": "Plan a tether so the loss of any single line is survivable.",
     "ref": "FAA-H-8083-11B Ch. 7 (Tethering/Mooring)",
     "figure": null,
     "difficulty": 2,
@@ -543,6 +711,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says that with three prospective sites in front of the balloon, the pilot should aim for the one in the middle, so a wrong guess about the surface wind still leaves a field on either side. Betting on a forecast turn leaves no margin if the turn doesn't happen. (When fields lie one after another along the track, the advice is different: take the first one.)",
+    "reasons": [
+      "Aiming for the middle field leaves a field on either side if the surface wind guess is wrong.",
+      "Betting on a forecast turn leaves no margin if the turn does not happen.",
+      "Size alone is not the handbook's test. Aiming at the middle field keeps options on both sides."
+    ],
+    "idea": "Aim where a wrong wind guess still leaves a field: with fields side by side take the middle, one after another take the first.",
     "ref": "FAA-H-8083-11B Ch. 8 (Some Basic Rules of Landing)",
     "figure": null,
     "difficulty": 2,
@@ -562,6 +736,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook puts it simply: 'Is it safe, is it legal, and is it polite?' Ease of recovery matters, but it comes after safety and landowner relations. A landing site is by definition downwind of the balloon, and being next to a road is a convenience, not a test of suitability.",
+    "reasons": [
+      "Ease of recovery matters, but it comes after the handbook's first questions: safe, legal and polite.",
+      "The handbook's three questions are: Is it safe, is it legal, and is it polite?",
+      "A landing site is downwind of the balloon by definition, and being next to a road is a convenience, not a suitability test."
+    ],
+    "idea": "Judge every landing site first on safety, then legality, then landowner relations; convenience comes after.",
     "ref": "FAA-H-8083-11B Ch. 8 (Some Basic Rules of Landing)",
     "figure": null,
     "difficulty": 1,
@@ -581,6 +761,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says to plan the landing early enough that fuel isn't a distraction, and always with enough fuel to make a couple more approaches if the first is unsuccessful. 91.151's 30-minute rule is written for airplanes, not balloons. Planning for only one approach leaves no way out if the wind or an obstacle spoils it.",
+    "reasons": [
+      "Planning for only one approach leaves no way out if the wind or an obstacle spoils it.",
+      "The 30-minute rule in 91.151 is written for airplanes, not balloons.",
+      "The handbook says always set up to land with enough fuel for a couple more approaches if the first one fails."
+    ],
+    "idea": "Start the landing while fuel still gives you second and third chances.",
     "ref": "FAA-H-8083-11B Ch. 8 (Some Basic Rules of Landing); 14 CFR 91.151",
     "figure": null,
     "difficulty": 2,
@@ -600,6 +786,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says the step-down approach uses varying descent rates to find the lower-level winds and keep options open. It warns against long level segments below minimum safe altitudes without intending to land, since an observer may think the pilot has given up the approach and is flying too low. Both other choices describe exactly that kind of low level flight.",
+    "reasons": [
+      "Flying level at treetop height without landing is the long low level run the handbook warns against.",
+      "A step-down approach uses varying descent rates to find lower winds, without long level runs below minimum safe altitudes.",
+      "Holding level at about 100 feet AGL to inspect fields is a long low level segment below minimum safe altitudes."
+    ],
+    "idea": "On approach, keep descending with purpose; long level runs down low look like low flying, not landing.",
     "ref": "FAA-H-8083-11B Ch. 8 (Step-Down Approach)",
     "figure": null,
     "difficulty": 2,
@@ -619,6 +811,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook contrasts a pilot who targets the landing spot and must squeak over the obstacle with one who aims for safe clearance (about ten feet above the silo) knowing a short vent on the far side sharpens the descent. Its figures show the first method leads to overcontrol or a close shave, while the second leaves room for small deviations. A hard vent from a high, overshooting approach is the most difficult and least controlled option.",
+    "reasons": [
+      "Targeting the spot and squeaking over the barn by 2 or 3 feet leads to overcontrol or a close shave.",
+      "Aiming for safe clearance, about ten feet above the silo, then a short vent past it, leaves room for small deviations.",
+      "A hard vent from a high, overshooting approach is the most difficult and least controlled option."
+    ],
+    "idea": "Plan the approach around clearing the obstacle safely first, then steepen; do not aim the landing spot through the obstacle.",
     "ref": "FAA-H-8083-11B Ch. 8 (Obstacles and Approach Angles; Figures 8-5, 8-6)",
     "figure": null,
     "difficulty": 3,
@@ -638,6 +836,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook gives three reasons: the weight shift lifts the leading edge so the basket is less likely to dig in and tip over early, the tilted basket tends to slide and lose speed before tipping, and passengers are less likely to fall out the front. Weight at the rear lifts the front edge rather than pressing it down. Room for the pilot is not one of the reasons. (In a high-wind landing, passengers stand at the front instead.)",
+    "reasons": [
+      "Weight at the rear lifts the leading edge, so the basket slides and loses speed instead of digging in and tipping early.",
+      "Weight at the rear lifts the front edge rather than pressing it down.",
+      "Room for the pilot is not one of the reasons. The handbook's reasons are the lifted front edge, sliding, and passengers staying in."
+    ],
+    "idea": "Where people stand changes how the basket meets the ground: toward the rear for a normal landing, toward the front for a high-wind one.",
     "ref": "FAA-H-8083-11B Ch. 8 (Stand in the Appropriate Area of the Basket)",
     "figure": null,
     "difficulty": 2,
@@ -657,6 +861,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says to avoid the word 'brace' because it gives the impression that knees should be locked or muscles tensed. Feet and knees should be together with the knees bent, so the legs work as springs. Its concern is posture, not fear, and no rule forbids the word.",
+    "reasons": [
+      "No rule forbids the word. The handbook's concern is the posture it suggests.",
+      "The handbook gives no such reason. Its concern is the posture the word suggests, locked knees and tensed muscles, not fear.",
+      "The handbook avoids 'brace' because it suggests locked knees or tensed muscles; feet and knees together, knees bent, lets the legs act as springs."
+    ],
+    "idea": "Landing briefings should produce bent, springy knees; choose words that bring about that posture.",
     "ref": "FAA-H-8083-11B Ch. 8 (Place Feet and Knees Together, with Knees Bent)",
     "figure": null,
     "difficulty": 1,
@@ -676,6 +886,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says even a small wind can make the basket bounce and slide after first contact, and if a 200-pound passenger gets out, the balloon immediately begins to ascend. That is why everyone stays in until the pilot tells each person to exit. Cooling takes time, and the sudden loss of 200 pounds acts at once.",
+    "reasons": [
+      "The handbook's point is the loss of weight, not a tip toward one side.",
+      "Losing 200 pounds makes the balloon suddenly lighter, so it immediately begins to climb.",
+      "Cooling takes time, while the loss of 200 pounds acts at once."
+    ],
+    "idea": "Everyone stays in until the pilot says so, because any weight leaving the basket makes the balloon climb.",
     "ref": "FAA-H-8083-11B Ch. 8 (Stay in the Basket)",
     "figure": null,
     "difficulty": 1,
@@ -695,6 +911,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the choice should depend on how hard the impact will be, because a pilot may instinctively grab the burner handle during a rough landing, firing the burner and damaging the fabric. Its normal high-wind sequence shuts off the fuel valves, drains the lines and turns off the pilot lights once committed. The burner has no effect on how the deflation port opens.",
+    "reasons": [
+      "On a rough landing a pilot may instinctively grab the burner handle, firing the burner into the fabric.",
+      "The handbook's risk is the pilot firing the burner by reflex, not the pilot light blowing out.",
+      "The burner has no effect on how the deflation port opens."
+    ],
+    "idea": "In a rough landing a pilot may grab the burner by reflex, so decide on a lit burner by how hard the impact will be.",
     "ref": "FAA-H-8083-11B Ch. 8 (High-Wind Landing)",
     "figure": null,
     "difficulty": 2,
@@ -714,6 +936,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says facing the direction of flight 'cannot be overemphasized': feet and shoulders forward, turning only the head to judge height and detect climbs and descents. Many NTSB and FAA reports describe contact with ground obstacles because the pilot was looking another way. Instruments lag at low level, so watching them instead of the path ahead is the habit to break.",
+    "reasons": [
+      "Instruments lag at low level, so watching them instead of the path ahead is the habit to break.",
+      "Facing sideways is not the handbook's advice. It stresses feet and shoulders forward toward the direction of flight.",
+      "Facing the direction of flight, turning only the head, helps judge height and detect climbs and descents."
+    ],
+    "idea": "Low and close to obstacles, face where you are going; many collisions happen while looking elsewhere.",
     "ref": "FAA-H-8083-11B Ch. 7 (Contour Flying Techniques)",
     "figure": null,
     "difficulty": 1,
@@ -733,6 +961,12 @@
     ],
     "answer": 1,
     "explanation": "With the vent line lost, the burner is the only control, so the handbook says to stay low, land in the largest area possible, expect rebound and drag in wind, and even accept a less desirable field to avoid power lines. Shutting off the fuel removes the one control left. Climbing high only means a longer, less controlled descent with no way to vent.",
+    "reasons": [
+      "Climbing high only means a longer, less controlled descent with no way to vent.",
+      "With the vent line lost, the burner is the only control, so stay low and land in the largest area available.",
+      "Shutting off the fuel removes the one control left."
+    ],
+    "idea": "When you lose the vent, protect the burner as your last control and pick the biggest, safest field.",
     "ref": "FAA-H-8083-11B Ch. 7 (Loss/Malfunction of Vent or Deflation Line)",
     "figure": null,
     "difficulty": 2,
@@ -752,6 +986,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says a pilot light failure in a dual burner system is not a serious issue, because the second burner still controls the balloon, and the pilot may relight it by using both burners together. Shutting down the working burner throws away the control that makes this a minor problem. A landing as soon as practical is the advice for a single burner that won't relight.",
+    "reasons": [
+      "Shutting down the working burner throws away the control that makes this a minor problem.",
+      "A pilot light failure on a dual burner is not serious; the other burner still controls the balloon. Landing soon is advice for a single burner.",
+      "Firing both burners together lets the lit side relight the other."
+    ],
+    "idea": "On a dual burner, the working side is your control and your relight source; never shut it down to fix the other.",
     "ref": "FAA-H-8083-11B Ch. 7 (Loss/Malfunction of Pilot Light)",
     "figure": null,
     "difficulty": 2,
@@ -771,6 +1011,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says pilot lights are extremely reliable, and that failures usually come from the valve controlling the pilot light or from fuel contamination clogging the orifice in the pilot regulator. It doesn't name wind or a damaged burner can as usual causes. Knowing the likely causes points the pilot to fuel quality and pilot valve maintenance.",
+    "reasons": [
+      "The handbook does not name a damaged burner can as a usual cause.",
+      "The handbook says failures usually come from the pilot light valve or from dirty fuel clogging the pilot regulator orifice.",
+      "The handbook does not name wind as a usual cause."
+    ],
+    "idea": "Pilot light reliability comes down to clean fuel and a well-kept pilot valve.",
     "ref": "FAA-H-8083-11B Ch. 7 (Loss/Malfunction of Pilot Light)",
     "figure": null,
     "difficulty": 2,
@@ -790,6 +1036,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says to study and memorize emergency checklists and not to read one during an emergency; reading checklists is for aircraft with two- or three-person crews. The pilot takes prompt action to keep flying the balloon and resolve the problem, then refers to the flight manual when the situation permits to confirm nothing was missed. Having a passenger read it aloud is still reading a checklist during the emergency.",
+    "reasons": [
+      "The handbook says not to read a checklist during an emergency; reading checklists suits aircraft with two- or three-person crews.",
+      "A passenger reading it aloud is still reading a checklist during the emergency.",
+      "Memorize the emergency checklists, act at once to keep flying and fix the problem, then check the flight manual when you can."
+    ],
+    "idea": "In a balloon, emergency checklists live in memory; act first, then confirm with the manual.",
     "ref": "FAA-H-8083-11B Ch. 6 (Emergency Checklist); Ch. 7 (Fuel Leak)",
     "figure": null,
     "difficulty": 1,
@@ -809,6 +1061,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says that, because of the balloon's basic simplicity, virtually all emergencies fall into three groups: loss or malfunction of the vent or deflation line, loss or malfunction of the pilot light, and fuel leaks. It covers small fires at a leaking fuel fitting under the fuel-leak heading. Power lines, trees and water are landing hazards discussed elsewhere in the handbook.",
+    "reasons": [
+      "These are not the handbook's three groups. Small fires at a leaking fitting fall under the fuel-leak heading.",
+      "Power lines, trees and water are landing hazards discussed elsewhere in the handbook.",
+      "Because a balloon is so simple, virtually all in-flight emergencies are a lost vent or deflation line, a pilot light failure, or a fuel leak."
+    ],
+    "idea": "A simple aircraft has few failure points, so master the three basic emergencies.",
     "ref": "FAA-H-8083-11B Ch. 7 (In Flight Emergencies)",
     "figure": null,
     "difficulty": 1,
@@ -828,6 +1086,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 8-1-6 says complete dark adaptation needs at least 30 minutes of total darkness, but a pilot can reach a moderate degree within 20 minutes under dim red lighting. Five minutes is far too short for the rods to adapt. Red light allows adaptation, which is why it is used, although it has drawbacks of its own.",
+    "reasons": [
+      "Red light allows dark adaptation; that is why it is used.",
+      "Five minutes is far too short. Complete dark adaptation needs at least 30 minutes of total darkness.",
+      "The AIM says a moderate degree of dark adaptation can be reached within 20 minutes under dim red light."
+    ],
+    "idea": "Dark adaptation takes time: full needs 30 minutes of darkness, and dim red light gives a moderate amount in 20.",
     "ref": "AIM 8-1-6 (Vision Under Dim and Bright Illumination)",
     "figure": null,
     "difficulty": 2,
@@ -847,6 +1111,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 8-1-6 says red light severely distorts colors, especially on aeronautical charts, and can make it hard to focus on nearby objects, so it advises red light only where the best outside night vision is needed, with white light available for map reading. Red light preserves dark adaptation better than white, which is its whole purpose. It does not make small print easier to read.",
+    "reasons": [
+      "The AIM says red light severely distorts colors, especially on aeronautical charts.",
+      "Red light preserves dark adaptation better than white; that is its whole purpose.",
+      "Red light does not make small print easier to read; the AIM says it can make nearby objects hard to focus on."
+    ],
+    "idea": "Red light protects night vision but hides chart colors, so keep white light handy for map reading.",
     "ref": "AIM 8-1-6 (Vision Under Dim and Bright Illumination)",
     "figure": null,
     "difficulty": 2,
@@ -866,6 +1136,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 8-1-8 says exterior lights greatly increase an aircraft's conspicuity day or night, and to keep interior lights low at night. Flying dark is not an option before sunrise anyway, since 91.209 requires lighted position lights from sunset to sunrise. Bright light inside the basket would cost the pilot dark adaptation and glare on the instruments.",
+    "reasons": [
+      "Exterior lights greatly increase how visible an aircraft is, and keeping interior lights low protects night vision.",
+      "Flying dark before sunrise is not allowed: 91.209 requires lighted position lights from sunset to sunrise.",
+      "Bright light in the basket would cost the pilot dark adaptation and put glare on the instruments."
+    ],
+    "idea": "Light outward to be seen and keep it dim inward to see.",
     "ref": "AIM 8-1-8 (Lights On); 14 CFR 91.209",
     "figure": null,
     "difficulty": 2,
@@ -885,6 +1161,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says many pilots launch in afternoon winds knowing they generally decrease significantly as sunset approaches, but that during an evening glow the winds may remain gusty until well after sunset; it presents the double crown line as one way to keep a balloon held on the ground stable in gusty wind. Sunset brings no guaranteed calm, and the handbook gives no rule that the wind reverses at sunset.",
+    "reasons": [
+      "Sunset brings no guaranteed calm. The handbook warns glow winds may stay gusty well after sunset.",
+      "The handbook gives no rule that the wind reverses at sunset.",
+      "Winds usually ease toward sunset, but during an evening glow they may stay gusty until well after the sun goes down."
+    ],
+    "idea": "A trend toward calm at sunset is not a promise, so keep a glow balloon secured for gusts.",
     "ref": "FAA-H-8083-11B Ch. 6 (The Crown Line; Figure 6-6)",
     "figure": null,
     "difficulty": 2,
@@ -904,6 +1186,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says a deflated envelope can be expected to sink because it is heavier than water, while fuel tanks float because they are lighter than water, even when full. That is why the basket, with its tanks, becomes the flotation device to hold on to, and why the tank placement can make it tip or rest on its side.",
+    "reasons": [
+      "This swaps the two. The deflated envelope is heavier than water and sinks, while the tanks are lighter than water even when full, so they float.",
+      "A deflated envelope is heavier than water and sinks, and fuel tanks are lighter than water even when full, so the basket with its tanks is what to hold on to.",
+      "The envelope does not float for a while; once deflated it sinks right away. Only the tanks float, and they keep floating even when full."
+    ],
+    "idea": "After a water landing, the basket with its tanks is the float to hold on to, not the envelope.",
     "ref": "FAA-H-8083-11B Ch. 8 (Water Landings)",
     "figure": null,
     "difficulty": 2,
@@ -923,6 +1211,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook calls layered clothing that traps warm air standard cold-weather gear, and says to use natural fibers rather than synthetics because cold weather commonly promotes static electricity. A hat matters because significant body heat escapes from the head, and warm gloves and footwear are a must. It also warns pilots and crew to know the symptoms of hypothermia and frostbite, so light clothing is the wrong plan.",
+    "reasons": [
+      "Layers trap warm air, natural fibers avoid the static that cold weather promotes, and a hat, gloves and warm footwear keep heat in.",
+      "The handbook warns about hypothermia and frostbite, so light clothing is the wrong plan.",
+      "The handbook says use natural fibers rather than synthetics, because cold weather promotes static electricity."
+    ],
+    "idea": "Cold-weather crew dress in natural-fiber layers, with a hat, gloves and warm footwear, to stay warm and avoid static.",
     "ref": "FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
     "figure": null,
     "difficulty": 1,
@@ -942,6 +1236,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says cold weather offers more stable air and less fuel consumption, which means long, gentle flights. Its two main disadvantages are keeping enough pressure in the fuel system, because colder propane has less vapor pressure, and keeping people warm. It also warns that seals and O-rings may shrink or become brittle in the cold, which can cause leaks.",
+    "reasons": [
+      "The handbook says cold weather offers more stable air and less fuel use, so flights can be long and gentle.",
+      "The handbook warns that seals and O-rings may shrink or become brittle in the cold, which can cause leaks.",
+      "Colder propane has less vapor pressure, so keeping enough tank pressure is a main cold-weather problem."
+    ],
+    "idea": "Cold air helps lift and stability but hurts fuel pressure, seals and people, so prepare for all of those.",
     "ref": "FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
     "figure": null,
     "difficulty": 1,
@@ -961,6 +1261,12 @@
     ],
     "answer": 1,
     "explanation": "45.21(c) requires nationality and registration marks to be painted on or affixed with similar permanence, have no ornamentation, contrast in color with the background, and be legible, and 45.21(b) bars designs that confuse the marks. Meeting the 3-inch height minimum for balloons in 45.29 does not excuse the style rules. No exception exists for special shapes or flight manual listings.",
+    "reasons": [
+      "No exception exists for special shapes or flight manual listings.",
+      "45.21(c) requires marks with no ornamentation, a color that contrasts with the background, and legibility.",
+      "The 3-inch height minimum for balloons in 45.29 does not excuse the style rules in 45.21."
+    ],
+    "idea": "Registration marks must be plain, contrasting and legible, whatever the size or design of the balloon.",
     "ref": "14 CFR 45.21(b), (c); 14 CFR 45.29(b)(2)",
     "figure": null,
     "difficulty": 2,
@@ -980,6 +1286,12 @@
     ],
     "answer": 1,
     "explanation": "61.51(d) lets a pilot log solo time when she is the sole occupant, and 61.51(e)(4) lets a student pilot log PIC time when she is the sole occupant, has a solo endorsement under 61.87, and is undergoing training for a pilot certificate. So a student is not barred from logging PIC. Training time under 61.51(h) is training received from an authorized instructor, and none was aboard.",
+    "reasons": [
+      "A student pilot can log PIC time: 61.51(e)(4) allows it when she is the sole occupant, solo endorsed and in training.",
+      "She may log solo time as sole occupant under 61.51(d), and PIC time under 61.51(e)(4) with a solo endorsement while in training.",
+      "Training time under 61.51(h) is training received from an authorized instructor, and none was aboard."
+    ],
+    "idea": "One flight can be logged several ways at once; check each logging rule's conditions separately.",
     "ref": "14 CFR 61.51(d), (e)(4), (h)",
     "figure": null,
     "difficulty": 2,
@@ -999,6 +1311,12 @@
     ],
     "answer": 0,
     "explanation": "61.51(h)(2) says logged training time must be endorsed legibly by the authorized instructor and include a description of the training given, the length of the lesson, and the instructor's signature and certificate number; the rule also lists the instructor's certificate expiration date or recent experience end date, consistent with 61.197. The description and length belong in the entry itself, so a bare signature, or initials beside a date, falls short. Instructor's note (Brian Lynch): there is no balloon CFI, so a commercial balloon pilot signs on the pilot certificate. My entry carries my name, my commercial LTA pilot certificate number, my signature, the date and lesson notes.",
+    "reasons": [
+      "The entry must describe the training and its length, with the instructor's signature and certificate number. A balloon instructor signs with a commercial balloon pilot certificate number.",
+      "61.51(h)(2) requires the description and length in the entry itself, not in a separate notebook.",
+      "Initials beside a date fall short. The entry needs a description, the lesson length, and a signature with certificate number."
+    ],
+    "idea": "A training entry must stand on its own: what was taught, how long, and who taught it, signed with a certificate number.",
     "ref": "14 CFR 61.51(h)",
     "figure": null,
     "difficulty": 2,
@@ -1018,6 +1336,12 @@
     ],
     "answer": 1,
     "explanation": "61.56(e) says a person who has satisfactorily accomplished one or more phases of an FAA-sponsored pilot proficiency program within the period in 61.56(c), since the beginning of the 24th calendar month before the flight, need not accomplish the flight review. Practical tests and proficiency checks are a separate exception in 61.56(d). The rule has no passenger restriction tied to it.",
+    "reasons": [
+      "Practical tests and proficiency checks are one exception, in 61.56(d); a WINGS phase is another, in 61.56(e).",
+      "Under 61.56(e), a completed phase of an FAA-sponsored proficiency program within the review period replaces the flight review.",
+      "61.56(e) has no passenger restriction tied to it."
+    ],
+    "idea": "A flight review can be met several ways; a WINGS phase in the last 24 calendar months counts.",
     "ref": "14 CFR 61.56(c), (d), (e)",
     "figure": null,
     "difficulty": 2,
@@ -1037,6 +1361,12 @@
     ],
     "answer": 2,
     "explanation": "61.56(g) says a student pilot need not accomplish the flight review if she is undergoing training for a certificate and has a current solo flight endorsement under 61.87. The general 24-month requirement in 61.56(c) carries this exception. Part 61 has no rule that the instructor must be present on the field for a solo flight.",
+    "reasons": [
+      "Part 61 has no rule that the instructor must be on the field for a solo flight.",
+      "The 24-month flight review rule in 61.56(c) has an exception in 61.56(g) for students in training with a current solo endorsement.",
+      "61.56(g) says a student in training with a current solo endorsement under 61.87 need not have a flight review."
+    ],
+    "idea": "A student in training with a current solo endorsement is exempt from the flight review; the endorsement is what authorizes solo.",
     "ref": "14 CFR 61.56(c), (g); 14 CFR 61.87",
     "figure": null,
     "difficulty": 1,
@@ -1056,6 +1386,12 @@
     ],
     "answer": 1,
     "explanation": "61.89(a)(6) bars a student pilot from acting as PIC with a flight or surface visibility of less than 3 statute miles during daylight hours, or 5 at night. The 1-mile Class G minimum in 91.155 applies to other pilots, but the student rule is stricter. An instructor's endorsement can add limitations under 61.89(a)(8), not remove this one.",
+    "reasons": [
+      "The 1-mile Class G minimum in 91.155 applies to other pilots. The student rule in 61.89 is stricter.",
+      "61.89(a)(6) bars a student from acting as PIC with less than 3 statute miles visibility by day, or 5 at night.",
+      "An instructor's endorsement can add limitations under 61.89(a)(8), but it cannot remove this one."
+    ],
+    "idea": "Student pilot limits sit on top of the general weather minimums; apply whichever is stricter.",
     "ref": "14 CFR 61.89(a)(6), (a)(8); 14 CFR 91.155",
     "figure": null,
     "difficulty": 2,
@@ -1075,6 +1411,12 @@
     ],
     "answer": 1,
     "explanation": "61.89(a) lists separate limits: a student may not act as PIC carrying a passenger, carrying property for compensation or hire, for compensation or hire, or in furtherance of a business. Flying the store's banner over the fair furthers the store's business, so 61.89(a)(4) bars the flight whether or not the free propane counts as compensation. An instructor's endorsement can add limits under 61.89(a)(8); it can't remove these.",
+    "reasons": [
+      "Whether or not propane counts as payment, flying the store's banner furthers its business, which 61.89(a)(4) bars.",
+      "61.89(a)(4) bars a student from acting as PIC in furtherance of a business, and flying the store's banner furthers its business.",
+      "An instructor's endorsement can add limits under 61.89(a)(8); it cannot remove these."
+    ],
+    "idea": "Student limits cover more than pay: no passengers, no hire, and no flying that furthers a business.",
     "ref": "14 CFR 61.89(a)(2)-(4), (a)(8)",
     "figure": null,
     "difficulty": 2,
@@ -1094,6 +1436,12 @@
     ],
     "answer": 2,
     "explanation": "61.87(b) requires a test covering the applicable parts of 61 and 91, the airspace rules and procedures where the solo will be flown, and the flight characteristics and limits of the make and model. The student's authorized instructor administers it and must review all incorrect answers before authorizing solo. Testing centers and examiners handle certificate tests, not this pre-solo test.",
+    "reasons": [
+      "A testing center gives certificate knowledge tests. The pre-solo test is given by the student's authorized instructor.",
+      "Examiners handle certificate tests. The pre-solo test is given and reviewed by the authorized instructor.",
+      "61.87(b) has the authorized instructor give the pre-solo test and review every incorrect answer before authorizing solo."
+    ],
+    "idea": "Pre-solo knowledge is checked by the student's own instructor, who must close every gap before solo.",
     "ref": "14 CFR 61.87(b)",
     "figure": null,
     "difficulty": 2,
@@ -1113,6 +1461,12 @@
     ],
     "answer": 1,
     "explanation": "61.87(k) lists layout and assembly, flight preparation, ascents and descents, landing and recovery, emergency procedures, operation of the heat source, ballast, valves, vents and rip panels, use of deflation valves or rip panels for simulating an emergency, the effect of wind on climb and approach angles, and obstruction detection and avoidance. A controlled ascent to 3,000 feet is a commercial aeronautical experience item. A student may not carry a passenger at all.",
+    "reasons": [
+      "A controlled ascent to 3,000 feet is a commercial aeronautical experience item, not on the 61.87(k) pre-solo list.",
+      "61.87(k) includes use of deflation valves or rip panels for simulating an emergency.",
+      "A student may not carry a passenger at all, so this is not a pre-solo training item."
+    ],
+    "idea": "Pre-solo training covers the basics of a whole flight, layout to recovery, including emergency use of deflation devices.",
     "ref": "14 CFR 61.87(k); 14 CFR 61.89(a)(1)",
     "figure": null,
     "difficulty": 2,
@@ -1132,6 +1486,12 @@
     ],
     "answer": 2,
     "explanation": "91.403(a) makes the owner or operator primarily responsible for maintaining the aircraft in an airworthy condition, including compliance with part 39 (airworthiness directives). The rule names neither the last inspector nor the scheduled pilot. The pilot in command still decides under 91.7(b) whether the balloon is in condition for safe flight, but that does not move the maintenance duty to the pilot.",
+    "reasons": [
+      "91.403(a) does not name the last inspector; it makes the owner or operator responsible.",
+      "The PIC decides under 91.7(b) whether the balloon is safe to fly, but the maintenance duty stays with the owner or operator.",
+      "91.403(a) makes the owner or operator primarily responsible for airworthiness, including airworthiness directives."
+    ],
+    "idea": "Owners or operators keep the aircraft airworthy; the pilot decides whether it is safe for each flight.",
     "ref": "14 CFR 91.403(a); 14 CFR 91.7(b)",
     "figure": null,
     "difficulty": 2,
@@ -1151,6 +1511,12 @@
     ],
     "answer": 1,
     "explanation": "91.17(c)(1) says a crewmember must, on request of a law enforcement officer, submit to a test of alcohol concentration in blood or breath when the officer is authorized under state or local law to conduct it and is investigating a suspected violation of state or local law covering the same conduct as 91.17(a)(1), (a)(2) or (a)(4). The rule needs neither the FAA's involvement nor an FAA witness.",
+    "reasons": [
+      "91.17(c)(1) does not require an FAA inspector to be present.",
+      "A crewmember must submit to a breath or blood alcohol test when an officer authorized by state or local law requests it during such an investigation.",
+      "Testing is not limited to the FAA. 91.17(c)(1) covers state and local officers authorized by their own law."
+    ],
+    "idea": "Alcohol testing can come from authorized local police as well as the FAA, and the pilot must comply.",
     "ref": "14 CFR 91.17(c)(1)",
     "figure": null,
     "difficulty": 2,
@@ -1170,6 +1536,12 @@
     ],
     "answer": 0,
     "explanation": "91.113(c) gives an aircraft in distress the right-of-way over all other air traffic, which overrides the category rule in 91.113(d) that normally favors the balloon. The 'aircraft on the right' rule applies only between aircraft of the same category. In any case the pilot of a balloon, which can't turn, should do what it can to stay clear.",
+    "reasons": [
+      "91.113(c) gives an aircraft in distress the right-of-way over all other traffic.",
+      "The 'aircraft on the right' rule applies only between aircraft of the same category.",
+      "The balloon's category right-of-way in 91.113(d) is overridden by distress under 91.113(c)."
+    ],
+    "idea": "Distress beats every other right-of-way rule; category and position rules come after.",
     "ref": "14 CFR 91.113(c), (d)",
     "figure": null,
     "difficulty": 1,
@@ -1189,6 +1561,12 @@
     ],
     "answer": 1,
     "explanation": "91.15 bars dropping any object that creates a hazard to persons or property, but does not prohibit dropping an object if reasonable precautions are taken to avoid injury or damage. The handbook suggests tissue balls, small air-filled toy balloons or a bit of shaving foam, which fall slowly and harm nothing. The rule has no open-water requirement.",
+    "reasons": [
+      "91.15 does not bar all dropping; it allows it if reasonable precautions are taken against injury or damage.",
+      "91.15 allows dropping an object if reasonable precautions avoid injury or damage, and a slow-falling tissue ball harms nothing.",
+      "91.15 has no open-water requirement. Dropping an object is allowed anywhere if reasonable precautions are taken to avoid injury or damage."
+    ],
+    "idea": "Dropping objects is about hazard: harmless items with precautions are allowed; anything hazardous is not.",
     "ref": "14 CFR 91.15; FAA-H-8083-11B Ch. 7 (Winds Below)",
     "figure": null,
     "difficulty": 1,
@@ -1208,6 +1586,12 @@
     ],
     "answer": 2,
     "explanation": "91.119(b) measures 1,000 feet above the highest obstacle within a 2,000-foot horizontal radius of the aircraft. The handbook says that flying below 1,000 feet AGL within 2,000 feet of a congested area violates the rule even if the land below is farmland, so near a housing tract the balloon must be above 1,000 feet AGL or 2,000 feet away from the houses. The handbook notes that case law treats a subdivision as a congested area, so the 500-foot standards of 91.119(c) don't apply this close to one.",
+    "reasons": [
+      "Within 2,000 feet of a congested area, the 500-foot standard of 91.119(c) does not apply; 1,000 feet is needed.",
+      "Staying 500 feet from each house is the 91.119(c) standard, which does not apply this close to a congested area.",
+      "91.119(b) requires 1,000 feet above the highest obstacle within 2,000 feet, so the balloon must climb above 1,000 feet AGL or stay 2,000 feet away."
+    ],
+    "idea": "Measure minimum altitude by what lies within 2,000 feet around you, not just what is directly below.",
     "ref": "14 CFR 91.119(b), (c); FAA-H-8083-11B Ch. 7 (Minimum Safe Altitude Requirements)",
     "figure": null,
     "difficulty": 3,
@@ -1227,6 +1611,12 @@
     ],
     "answer": 1,
     "explanation": "91.119(c) requires 500 feet above the surface over other than congested areas, except over open water or sparsely populated areas, where the aircraft may not be operated closer than 500 feet to any person, vessel, vehicle or structure. Here nothing is within 1,000 feet, so that standard is met. The 1,000-foot rule belongs to congested areas and open-air assemblies of people under 91.119(b), not water. The pilot must still meet 91.119(a) and must move away if a boat comes near.",
+    "reasons": [
+      "91.119(c) has an exception for open water and sparsely populated areas: keep 500 feet from people, vessels, vehicles and structures.",
+      "Over open water, the rule is 500 feet from any person, vessel, vehicle or structure, and nothing is within 1,000 feet.",
+      "The 1,000-foot rule is for congested areas and open-air assemblies of people under 91.119(b), not water."
+    ],
+    "idea": "Over open water and sparse areas, minimum altitude becomes a distance from things, and it changes if a boat comes near.",
     "ref": "14 CFR 91.119(a)-(c); FAA-H-8083-11B Ch. 7 (Minimum Safe Altitude Requirements)",
     "figure": null,
     "difficulty": 2,
@@ -1246,6 +1636,12 @@
     ],
     "answer": 2,
     "explanation": "47.31(c) lets the applicant carry the second copy of the Aircraft Registration Application as temporary authority to operate without registration, valid for operation within the United States, and 91.203(a)(2) accepts it in place of the registration certificate for operation within the United States. Leaving the country needs the actual certificate. The temporary authority isn't available if no registration number was assigned or once 12 months have passed since the first application after the ownership transfer.",
+    "reasons": [
+      "47.31(c) allows the second copy of the application as temporary authority, so the balloon may fly within the U.S.",
+      "The temporary authority is valid only within the United States. Leaving the country needs the actual certificate.",
+      "47.31(c) and 91.203(a)(2) accept the second copy of the application in place of the certificate, for operation within the United States."
+    ],
+    "idea": "The second copy of the registration application is a U.S.-only stand-in for the certificate while the new one is processed.",
     "ref": "14 CFR 47.31(c); 14 CFR 91.203(a)(2)",
     "figure": null,
     "difficulty": 2,
@@ -1265,6 +1661,12 @@
     ],
     "answer": 0,
     "explanation": "47.40(a), as amended in 2022, says a registration certificate expires seven years after the last day of the month in which it is issued, and 47.40(b) allows renewal during the six months before it expires. The three-year period was the old rule and still appears in the Balloon Flying Handbook, so go by the current regulation. A sale ends a registration (47.41), but it is not the only way it ends.",
+    "reasons": [
+      "47.40(a), as amended in 2022, sets seven years from the last day of the month it was issued.",
+      "Three years was the old rule and still appears in the Balloon Flying Handbook. The current regulation says seven.",
+      "A sale ends a registration under 47.41, but certificates also expire after a fixed term of seven years."
+    ],
+    "idea": "When a handbook and a regulation disagree, go by the current regulation.",
     "ref": "14 CFR 47.40; 14 CFR 47.41; FAA-H-8083-11B Ch. 2 (Certificate of Aircraft Registration: outdated three-year figure)",
     "figure": null,
     "difficulty": 2,
@@ -1284,6 +1686,12 @@
     ],
     "answer": 0,
     "explanation": "47.41(a)(2) ends the registration when the aircraft is totally destroyed or scrapped, and 47.41(b)(3) requires notice, and return of a paper certificate with the back completed, within 21 days of the termination. The 60-day period applies after the death of the holder, to the estate. NTSB reports have nothing to do with registration, and a fire in storage isn't an aircraft accident.",
+    "reasons": [
+      "47.41(b)(3) requires notice and return of a paper certificate within 21 days of the termination.",
+      "The 60-day period applies after the death of the holder, to the estate.",
+      "NTSB reports have nothing to do with registration, and a fire in storage is not an aircraft accident."
+    ],
+    "idea": "Registration ends when the aircraft is destroyed, and the Registry must hear about it within 21 days.",
     "ref": "14 CFR 47.41(a)(2), (b)",
     "figure": null,
     "difficulty": 2,
@@ -1303,6 +1711,12 @@
     ],
     "answer": 1,
     "explanation": "45.27(d) requires a nonspherical balloon to display the marks on each side of the balloon near its maximum cross section and immediately above either the rigging band or the points of attachment of the basket or cabin suspension cables. (A spherical balloon shows them in two diametrically opposite places near its maximum horizontal circumference, under 45.27(c).) Neither rule puts the marks on the basket or at the crown.",
+    "reasons": [
+      "45.27 puts balloon marks on the envelope near its widest part, on each side, not on the basket.",
+      "45.27(d) puts a nonspherical balloon's marks on each side near its widest point, just above the rigging band or suspension cable attachments.",
+      "45.27 puts the marks near the widest part of the envelope, on each side, not once at the crown."
+    ],
+    "idea": "Balloon marks go on the envelope at its widest part, on more than one side, where they can be seen.",
     "ref": "14 CFR 45.27(c), (d)",
     "figure": null,
     "difficulty": 2,
@@ -1322,6 +1736,12 @@
     ],
     "answer": 0,
     "explanation": "45.29(b)(2) says the marks on airships, spherical balloons and nonspherical balloons must be at least 3 inches high. The 12-inch minimum is for fixed-wing aircraft and rotorcraft (and for aircraft entering an ADIZ). Two inches is an old allowance for certain airplanes marked before 1981, not for balloons.",
+    "reasons": [
+      "45.29(b)(2) says marks on spherical and nonspherical balloons must be at least 3 inches high.",
+      "Two inches is an old allowance for certain airplanes marked before 1981, not for balloons.",
+      "The 12-inch minimum is for fixed-wing aircraft and rotorcraft, and for aircraft entering an ADIZ."
+    ],
+    "idea": "Mark sizes depend on aircraft type; balloons need at least 3 inches.",
     "ref": "14 CFR 45.29(b)",
     "figure": null,
     "difficulty": 1,
@@ -1341,6 +1761,12 @@
     ],
     "answer": 0,
     "explanation": "91.409(a) requires an annual inspection within the preceding 12 calendar months for every aircraft, and says an inspection done under 91.409(b) may not be substituted for it unless a person authorized to perform annual inspections does it and enters it as an 'annual' in the records. This one meets neither condition, so the annual is overdue and the balloon may not be operated at all, with or without paying passengers. (The reverse does work: an annual satisfies the 100-hour requirement.)",
+    "reasons": [
+      "A 100-hour inspection replaces an annual only if an annual-authorized person does it and records it as an annual. Neither was true.",
+      "A 100-hour inspection does not restart the annual period unless it meets both 91.409(a) conditions.",
+      "With the annual overdue, the balloon may not be operated at all, with or without paying passengers."
+    ],
+    "idea": "An annual satisfies a 100-hour inspection, but a 100-hour only counts as an annual if done and recorded as one by an authorized person.",
     "ref": "14 CFR 91.409(a), (b)",
     "figure": null,
     "difficulty": 2,
@@ -1360,6 +1786,12 @@
     ],
     "answer": 1,
     "explanation": "91.417(a)(2) lists the records that carry the aircraft's history: total time in service, status of life-limited parts, time since overhaul of items with set overhaul times, current inspection status, current AD status, and major alteration forms. 91.417(b)(2) says those must be retained and transferred with the aircraft when it is sold. The 1-year retention in 91.417(b)(1) applies to individual work records under (a)(1), not to these.",
+    "reasons": [
+      "The 1-year retention in 91.417(b)(1) is for individual work records, not these history records, which must go with the aircraft.",
+      "91.417(b)(2) requires the history records under 91.417(a)(2) to transfer with the aircraft when it is sold.",
+      "One inspection entry is not enough. All the 91.417(a)(2) records, like total time and AD status, must transfer."
+    ],
+    "idea": "Records that define the aircraft's overall status follow it to the new owner; routine work records are kept for a year.",
     "ref": "14 CFR 91.417(a)(2), (b)",
     "figure": null,
     "difficulty": 2,
@@ -1379,6 +1811,12 @@
     ],
     "answer": 2,
     "explanation": "830.5(a)(2) lists the inability of any required flight crewmember to perform normal flight duties as a result of injury or illness as a serious incident requiring immediate notification, even without an accident. The 10-day written report under 830.15(a) is for accidents; for an incident, a report is filed only if the NTSB asks for one.",
+    "reasons": [
+      "The 10-day written report under 830.15(a) is for accidents. This is a serious incident needing immediate notice.",
+      "No injury or damage is needed. 830.5(a)(2) lists crew illness that stops normal flight duties as a serious incident.",
+      "830.5(a)(2) lists the inability of a required crewmember to perform duties due to illness as needing immediate notification."
+    ],
+    "idea": "Some serious incidents need immediate NTSB notice even when no one is hurt and nothing is damaged.",
     "ref": "49 CFR 830.5(a)(2); 49 CFR 830.15(a)",
     "figure": null,
     "difficulty": 2,
@@ -1398,6 +1836,12 @@
     ],
     "answer": 0,
     "explanation": "830.10(d) says the operator of an aircraft involved in an accident or incident shall retain all records, reports, internal documents and memoranda dealing with it until authorized by the Board to the contrary. There is no fixed 1-year period, and filing the report does not end the duty.",
+    "reasons": [
+      "830.10(d) says keep all records about the accident until the NTSB authorizes otherwise.",
+      "There is no fixed 1-year period in 830.10(d).",
+      "Filing the written report does not end the duty to keep the records."
+    ],
+    "idea": "After an accident, keep everything until the NTSB releases you.",
     "ref": "49 CFR 830.10(d)",
     "figure": null,
     "difficulty": 2,
@@ -1417,6 +1861,12 @@
     ],
     "answer": 2,
     "explanation": "830.15(b) says each crewmember, if physically able at the time the report is submitted, shall attach a statement setting forth the facts, conditions and circumstances as they appear to him; one who is incapacitated submits it as soon as able. Signing the operator's report doesn't replace that statement, and the rule calls for a written statement with the report.",
+    "reasons": [
+      "830.15(b) requires each able crewmember to attach a written statement to the report.",
+      "Signing the operator's report does not replace the crewmember's own written statement.",
+      "830.15(b) says each able crewmember attaches a statement of the facts and circumstances as they appear to him or her."
+    ],
+    "idea": "The accident report carries each crewmember's own account, attached in writing.",
     "ref": "49 CFR 830.15(a), (b)",
     "figure": null,
     "difficulty": 2,
@@ -1436,6 +1886,12 @@
     ],
     "answer": 0,
     "explanation": "91.155(a) sets Class G minimums by height: at or below 1,200 feet AGL by day, 1 mile and clear of clouds; above 1,200 feet AGL but below 10,000 MSL, 1 mile by day with 500 below, 1,000 above and 2,000 horizontal. Clear of clouds applies only at the lower level. Three miles is the night figure in that Class G layer, and the Class E figure below 10,000 MSL.",
+    "reasons": [
+      "Above 1,200 feet AGL but below 10,000 feet MSL in Class G by day, it is 1 mile with 500 below, 1,000 above and 2,000 horizontal.",
+      "Three miles is the night figure in this Class G layer, and the Class E figure below 10,000 MSL.",
+      "Clear of clouds applies in Class G only at or below 1,200 feet AGL; at 2,500 AGL the cloud distances apply."
+    ],
+    "idea": "In Class G, the minimums change with height above ground and with day or night; check both.",
     "ref": "14 CFR 91.155(a); FAA-H-8083-11B Ch. 5 (Figure 5-1)",
     "figure": null,
     "difficulty": 2,
@@ -1455,6 +1911,12 @@
     ],
     "answer": 1,
     "explanation": "91.155(a) sets Class B at 3 statute miles flight visibility and clear of clouds. The handbook explains that aircraft cleared into Class B receive radar separation, which is why the cloud clearance is reduced to clear of clouds. The 500/1,000/2,000 distances apply in Classes C, D and E below 10,000 MSL, and 1 mile clear of clouds is the low Class G daytime minimum.",
+    "reasons": [
+      "The 500/1,000/2,000 distances apply in Classes C, D and E below 10,000 MSL, not Class B.",
+      "Class B is 3 statute miles and clear of clouds, since cleared aircraft get radar separation.",
+      "1 mile and clear of clouds is the low Class G daytime minimum, not Class B."
+    ],
+    "idea": "Class B has reduced cloud clearance because ATC separates everyone in it.",
     "ref": "14 CFR 91.155(a); FAA-H-8083-11B Ch. 5 (Class B Airspace)",
     "figure": null,
     "difficulty": 1,
@@ -1474,6 +1936,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says it is perfectly legal to operate a balloon under the lateral limits of Class B airspace; a clearance is needed only to enter the Class B itself (91.131). Balloons without an engine-driven electrical system are excepted from the veil's transponder and ADS-B Out rules as long as they stay outside Class A, B and C and below the Class B ceiling or 10,000 MSL, whichever is lower. Two-way radio contact is a Class C and D entry rule, and this balloon is in neither.",
+    "reasons": [
+      "Two-way radio contact is a Class C and D entry rule, and this balloon is in neither.",
+      "A clearance is needed only to enter Class B itself. Below the shelf, the balloon is not in Class B.",
+      "Under the shelf it needs no clearance, and with no engine-driven electrical system it is excepted from the veil's transponder and ADS-B Out rules."
+    ],
+    "idea": "A Class B shelf starts at its floor; below it, a balloon needs no clearance, and the veil exception covers equipment.",
     "ref": "FAA-H-8083-11B Ch. 5 (Class B Airspace); 14 CFR 91.131(a); 14 CFR 91.215(b)(3); 14 CFR 91.225(e)",
     "figure": null,
     "difficulty": 2,
@@ -1493,6 +1961,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 3-4-3 says restricted areas hold unusual, often invisible hazards such as artillery firing or guided missiles, and that entering without authorization from the using or controlling agency may be extremely hazardous. VFR flight in an active MOA needs no clearance, but a restricted area is not a MOA. This one starts at the surface, so there is no going under it. Note that temporary restricted areas aren't charted, so check NOTAMs as well.",
+    "reasons": [
+      "This restricted area starts at the surface, so there is no going under it.",
+      "VFR flight in an active MOA needs no clearance, but a restricted area is not a MOA.",
+      "Restricted areas can hold invisible hazards such as artillery firing, so the AIM says entering without authorization may be extremely hazardous."
+    ],
+    "idea": "Active restricted areas need permission from the using or controlling agency; temporary ones are in NOTAMs, not on charts.",
     "ref": "AIM 3-4-3; 14 CFR part 73",
     "figure": null,
     "difficulty": 1,
@@ -1512,6 +1986,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 3-4-4 defines a warning area as airspace extending from three nautical miles outward from the U.S. coast, over domestic or international waters, that contains activity that may be hazardous to nonparticipating aircraft, and says its purpose is to warn pilots. Airspace where flight is banned is a prohibited area. No special use airspace is defined as IFR-only around airports.",
+    "reasons": [
+      "A warning area extends from 3 NM off the coast and may contain activity hazardous to nonparticipating aircraft.",
+      "No special use airspace is defined as IFR-only around airports.",
+      "Airspace where all flight is banned is a prohibited area, not a warning area."
+    ],
+    "idea": "Warning areas are offshore cautions, not bans; know which special use airspace forbids entry and which only warns.",
     "ref": "AIM 3-4-4; FAA-H-8083-11B Ch. 5 (Warning Areas)",
     "figure": null,
     "difficulty": 2,
@@ -1531,6 +2011,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 3-4-6 says alert areas warn of a high volume of pilot training or an unusual type of aerial activity, that all activity must follow the regulations without waiver, and that participating and transiting pilots are equally responsible for collision avoidance. No clearance is required. Normal right-of-way rules still apply, so a balloon keeps its usual right-of-way, but it should still watch closely.",
+    "reasons": [
+      "No clearance is required to enter an alert area.",
+      "Normal right-of-way rules still apply, so a balloon keeps its usual right-of-way.",
+      "Alert areas warn of heavy training or unusual activity; no clearance is needed, and all pilots share collision avoidance."
+    ],
+    "idea": "Alert areas just raise the traffic warning; the normal rules apply and everyone must look out.",
     "ref": "AIM 3-4-6",
     "figure": null,
     "difficulty": 2,
@@ -1550,6 +2036,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 3-4-7 says the distinguishing feature of a controlled firing area is that its activities are suspended immediately when spotter aircraft, radar or ground lookouts see an aircraft approaching, so there is no need to chart them; they don't make a nonparticipating aircraft change its flight path. They need no clearance and are not limited to high altitudes.",
+    "reasons": [
+      "Controlled firing area activity stops as soon as an approaching aircraft is spotted, so there is no need to chart them.",
+      "Controlled firing areas are not charted at all, on any chart, and they need no clearance.",
+      "Controlled firing areas are not limited to high altitudes or Class A airspace."
+    ],
+    "idea": "Controlled firing areas stop for you, so they are not charted and need no clearance or route change.",
     "ref": "AIM 3-4-7; FAA-H-8083-11B Ch. 5 (Controlled Firing Areas)",
     "figure": null,
     "difficulty": 2,
@@ -1569,6 +2061,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 3-4-2 defines a prohibited area as airspace of defined dimensions within which the flight of aircraft is prohibited, established for security or other reasons associated with the national welfare, and depicted on charts with a P and a number. It has no altitude or radio-contact opening, and no exception for balloons.",
+    "reasons": [
+      "Prohibited areas have no exception for balloons.",
+      "Prohibited areas have no altitude or radio-contact opening.",
+      "A prohibited area is airspace where flight is prohibited, for security or national welfare reasons, charted with a P and a number."
+    ],
+    "idea": "P on the chart means no flight at all, for any aircraft, at any altitude within it.",
     "ref": "AIM 3-4-2; FAA-H-8083-11B Ch. 5 (Prohibited Areas)",
     "figure": null,
     "difficulty": 1,
@@ -1588,6 +2086,12 @@
     ],
     "answer": 2,
     "explanation": "For an (a)(3) TFR, 91.137(d) allows only certain operations: flights directly to or from an airport in the area (not to observe the event) or forced by weather or terrain, IFR flights, aircraft carrying incident or event personnel or law enforcement officials, and accredited news media with a flight plan filed. No altitude exception exists. Sightseeing over the event is exactly what the TFR is meant to keep out.",
+    "reasons": [
+      "Sightseeing over the event is exactly what an (a)(3) TFR is meant to keep out.",
+      "91.137(d) has no altitude exception for this kind of TFR.",
+      "91.137(d) allows aircraft carrying incident or event personnel, so a balloon carrying working event staff may operate."
+    ],
+    "idea": "A congestion TFR keeps sightseers out and lets only listed working flights in; altitude does not earn an exception.",
     "ref": "14 CFR 91.137(a)(3), (d)",
     "figure": null,
     "difficulty": 3,
@@ -1607,6 +2111,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 5-1-3 says pointer NOTAMs are issued to point to additional aeronautical information, should be issued for items such as TFRs, airshows, temporary special use airspace and major system interruptions, and must use the same keyword as the NOTAM they point to. An obstruction is reported in an ordinary NOTAM (D). A pointer does not cancel anything: a NOTAM is cancelled when the information is charted or the condition returns to normal.",
+    "reasons": [
+      "A pointer NOTAM points to other information, such as a TFR or airshow, using the same keyword as the NOTAM it points to.",
+      "A pointer cancels nothing. A NOTAM ends when the information is charted or the condition returns to normal.",
+      "A new obstruction is reported in an ordinary NOTAM (D), not a pointer."
+    ],
+    "idea": "Pointer NOTAMs are signposts that lead you to the real NOTAM; follow them to the details.",
     "ref": "AIM 5-1-3 (NOTAM Classification)",
     "figure": null,
     "difficulty": 2,
@@ -1626,6 +2136,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 7-5-6 says the landing of aircraft is prohibited on lands or waters administered by the National Park Service, U.S. Fish and Wildlife Service or U.S. Forest Service without authorization from that agency, with exceptions for emergencies beyond the operator's control, officially designated landing sites, and approved federal business. The 2,000-foot figure is a requested minimum altitude for overflight, not permission to land, and the prohibition covers all of those agencies' lands.",
+    "reasons": [
+      "The ban covers all National Park Service lands, not just wilderness areas.",
+      "The 2,000-foot figure is a requested overflight altitude, not permission to land.",
+      "Landing on park lands needs the agency's authorization, except in emergencies, at designated sites, or on approved federal business."
+    ],
+    "idea": "Federal park, refuge and forest lands are off limits for landing without permission; plan landing sites outside them.",
     "ref": "AIM 7-5-6",
     "figure": null,
     "difficulty": 2,
@@ -1645,6 +2161,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 7-5-6 quotes AC 91-36, which defines the surface of a national park area as the highest terrain within 2,000 feet laterally of the route of flight, or the uppermost rim of a canyon or valley. Using the lowest point or the ground directly below would let an aircraft pass far closer than 2,000 feet to nearby ridges and rims.",
+    "reasons": [
+      "AC 91-36 defines the surface as the highest terrain within 2,000 feet laterally of the route, or a canyon or valley's upper rim.",
+      "Using the ground directly below would let an aircraft pass far closer than 2,000 feet to nearby ridges and rims.",
+      "Using the lowest point in the park would let an aircraft pass far closer than 2,000 feet to the terrain."
+    ],
+    "idea": "Over parks and refuges, measure the 2,000 feet from the highest nearby terrain, not the ground below.",
     "ref": "AIM 7-5-6 (NOTE: AC 91-36)",
     "figure": null,
     "difficulty": 2,
@@ -1664,6 +2186,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 3-5-4 says procedures for parachute jump areas are in 14 CFR part 105 and that tabulations of parachute jump areas in the U.S. are contained in the Chart Supplement. Sectionals show a parachute jumping area symbol, but the legend only explains symbols; it doesn't list the areas. The glossary defines terms.",
+    "reasons": [
+      "The AIM says parachute jump areas in the U.S. are tabulated in the Chart Supplement.",
+      "The Pilot/Controller Glossary defines terms; it does not list jump areas.",
+      "Sectionals show a jump area symbol, but the legend only explains symbols; it does not list the areas."
+    ],
+    "idea": "For details on airports and activity areas, look in the Chart Supplement, not just the sectional.",
     "ref": "AIM 3-5-4",
     "figure": null,
     "difficulty": 1,
@@ -1683,6 +2211,12 @@
     ],
     "answer": 1,
     "explanation": "The Chart User's Guide says sectional and terminal area charts typically show man-made obstacles extending more than 200 feet AGL, or more than 299 feet AGL within yellow city tint, and that obstacle data can be incomplete. A 180-foot tower can be completely missing from the chart, which is one reason contour flying requires constant lookout. Obstacles may be charted lit or unlit, and sectionals do show them.",
+    "reasons": [
+      "Obstacles may be charted lit or unlit. Lighting does not decide whether one appears.",
+      "Sectionals typically chart man-made obstacles only above 200 feet AGL, so a 180-foot tower can be missing entirely.",
+      "Sectionals do show obstacles, as terminal area charts do."
+    ],
+    "idea": "The chart misses shorter obstacles, so a low-flying balloon must rely on constant lookout.",
     "ref": "FAA Chart User's Guide (VFR Terms and Symbols: Obstacles)",
     "figure": null,
     "difficulty": 2,
@@ -1702,6 +2236,12 @@
     ],
     "answer": 1,
     "explanation": "The Chart User's Guide says that when a specialist can't verify an obstacle's position or elevation, it is marked UC, meaning it is under construction or being reported but has not been verified. Lighting is shown with its own symbol, and a separate group obstacle symbol marks clustered obstacles. A UC obstacle may be taller or in a different spot than charted.",
+    "reasons": [
+      "Clustered obstacles have their own group obstacle symbol. UC means unverified.",
+      "UC means the obstacle is under construction or being reported but not yet verified.",
+      "Lighting has its own symbol. UC is about verification, not lighting."
+    ],
+    "idea": "An unverified obstacle may be taller or elsewhere than charted, so give it extra room.",
     "ref": "FAA Chart User's Guide (Obstacles)",
     "figure": null,
     "difficulty": 2,
@@ -1721,6 +2261,12 @@
     ],
     "answer": 2,
     "explanation": "The Chart User's Guide says miscellaneous activity area symbols (such as glider, hang glider, ultralight, aerobatic or parachute activity) near an airport indicate that both the miscellaneous activity and regular air operations may be present, and that pilots are expected to check NOTAMs for more information. The symbol doesn't give days of operation, and it doesn't exclude other traffic.",
+    "reasons": [
+      "The symbol does not give days of operation.",
+      "The symbol does not exclude other traffic; both kinds of operations may be present.",
+      "A glider symbol near an airport means glider activity and regular operations may both be present; check NOTAMs."
+    ],
+    "idea": "Activity symbols flag extra traffic to expect, not restrictions; check NOTAMs for the details.",
     "ref": "FAA Chart User's Guide (Miscellaneous Activity Areas)",
     "figure": null,
     "difficulty": 2,
@@ -1740,6 +2286,12 @@
     ],
     "answer": 2,
     "explanation": "The PHAK defines pilotage as navigation by reference to landmarks or checkpoints. Dead reckoning is navigation solely by computation from time, speed, distance and direction, which a balloon pilot does when estimating where the current wind will carry the balloon. Radio navigation uses ground or satellite signals such as VOR or GPS, not visual landmarks.",
+    "reasons": [
+      "Dead reckoning is navigation solely by computing from time, speed, distance and direction, not matching landmarks.",
+      "Radio navigation uses ground or satellite signals, such as VOR or GPS, not visual landmarks.",
+      "Pilotage is navigation by reference to landmarks or checkpoints, like matching a highway, tower and lake to the chart."
+    ],
+    "idea": "Pilotage is matching landmarks to the chart; dead reckoning is figuring position from time, speed and direction.",
     "ref": "FAA-H-8083-25C Ch. 16 (Pilotage; Dead Reckoning)",
     "figure": null,
     "difficulty": 1,
@@ -1759,6 +2311,12 @@
     ],
     "answer": 2,
     "explanation": "West longitude is measured westward from the prime meridian, so the numbers get smaller as you move east. Going from 118°20'W to 118°05'W means the balloon moved east. The latitude didn't change, so there was no north-south movement.",
+    "reasons": [
+      "The latitude stayed at 35°10'N, so there was no north-south movement.",
+      "Moving west would make the west longitude number larger. It got smaller.",
+      "West longitude numbers get smaller as you move east, so going from 118°20'W to 118°05'W is moving east."
+    ],
+    "idea": "In west longitude, smaller numbers are farther east, so watch which way the numbers change.",
     "ref": "FAA-H-8083-25C Ch. 16 (Latitude and Longitude)",
     "figure": null,
     "difficulty": 2,
@@ -1778,6 +2336,12 @@
     ],
     "answer": 1,
     "explanation": "A compass reads from magnetic north, while charts and winds aloft forecasts use true north. True = magnetic + east variation (and magnetic = true - east variation), so 300° + 12° = 312° true. 288° comes from subtracting east variation, which is the true-to-magnetic step done backward. 300° ignores variation.",
+    "reasons": [
+      "300° is the magnetic reading. It ignores the variation.",
+      "True equals magnetic plus east variation, so 300° plus 12° east is 312° true.",
+      "288° subtracts east variation, which is the true-to-magnetic step done backward."
+    ],
+    "idea": "Know which way you are converting: magnetic plus east variation gives true, and true minus east variation gives magnetic.",
     "ref": "FAA-H-8083-25C Ch. 16 (Variation); FAA-H-8083-11B Ch. 3 (Navigation)",
     "figure": null,
     "difficulty": 2,
@@ -1797,6 +2361,12 @@
     ],
     "answer": 0,
     "explanation": "Put both numbers in the same units first: 4 statute miles ÷ 1.15 ≈ 3.5 nautical miles, and 3.5 NM ÷ 9 knots ≈ 0.39 hour, or about 23 minutes. Dividing 4 by 9 without converting gives about 27 minutes. Multiplying by 1.15 instead of dividing (4.6 ÷ 9) gives about 31 minutes.",
+    "reasons": [
+      "4 statute miles is about 3.5 nautical miles, and 3.5 NM at 9 knots takes about 0.39 hour, or about 23 minutes.",
+      "27 minutes comes from dividing 4 by 9 without converting statute miles to nautical miles first.",
+      "31 minutes comes from multiplying by 1.15 instead of dividing when converting to nautical miles."
+    ],
+    "idea": "Put distance and speed in the same units before dividing: statute miles with mph, nautical miles with knots.",
     "ref": "FAA-H-8083-25C Ch. 16 (Dead Reckoning; knots to mph)",
     "figure": null,
     "difficulty": 2,
@@ -1816,6 +2386,12 @@
     ],
     "answer": 1,
     "explanation": "One statute mile in 6 minutes is 10 statute miles per hour. To change mph to knots, divide by 1.15: 10 ÷ 1.15 ≈ 8.7 knots. Ten is the speed in mph, not knots. 11.5 comes from multiplying by 1.15, which converts knots to mph, the wrong direction.",
+    "reasons": [
+      "11.5 comes from multiplying by 1.15, which converts knots to mph, the wrong direction.",
+      "One statute mile in 6 minutes is 10 mph, and 10 divided by 1.15 is about 8.7 knots.",
+      "10 is the speed in mph, not knots."
+    ],
+    "idea": "To turn mph into knots, divide by 1.15; to turn knots into mph, multiply.",
     "ref": "FAA-H-8083-25C Ch. 16 (Dead Reckoning; knots to mph)",
     "figure": null,
     "difficulty": 2,
@@ -1835,6 +2411,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 5-1-3 says UNREL (unreliable) indicates the expected level of GPS and/or WAAS service may not be available, so pilots must determine whether the signal is adequate for the use intended and should have other means of navigation. It doesn't mean the system is shut off, and it isn't limited to altitude. For a balloon, that means checking position against landmarks and the chart.",
+    "reasons": [
+      "UNREL is not limited to altitude. It means the expected GPS service as a whole may not be available.",
+      "UNREL means the expected GPS service may not be there, so the pilot judges whether the signal is adequate and cross-checks position.",
+      "UNREL does not mean the system is shut off. It means the expected level of service may not be available, so the pilot must judge whether the signal is adequate."
+    ],
+    "idea": "When a NOTAM flags GPS as unreliable, back it up with landmarks and the chart.",
     "ref": "AIM 5-1-3 (GPS NOTAMs)",
     "figure": null,
     "difficulty": 2,
@@ -1854,6 +2436,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 8-1-8 says to use the horizon as a reference point: an aircraft above the horizon is probably on a higher flight path, and one below the horizon is probably flying at a lower altitude. A collision course is shown by a target with no relative motion that grows larger, not by its position relative to the horizon.",
+    "reasons": [
+      "The AIM says an aircraft below the horizon is probably flying at a lower altitude.",
+      "A collision course shows as a target with no relative motion that grows larger, not by where it sits against the horizon.",
+      "An aircraft above the horizon is probably higher. One below it is probably lower."
+    ],
+    "idea": "Use the horizon to judge relative height, and watch for a target that stays still and grows: a collision course.",
     "ref": "AIM 8-1-8 (Determining Relative Altitude)",
     "figure": null,
     "difficulty": 1,
@@ -1873,6 +2461,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 8-1-6 explains that although the eyes take in about a 200° arc at a glance, only the fovea sends sharp, focused images, and an aircraft recognizable at 7 miles in foveal vision would have to be within 7/10 of a mile if outside it. Short steps of no more than 10°, each held about 1 second, bring each part of the sky into central vision. Peripheral vision is good at catching movement, not detail.",
+    "reasons": [
+      "Peripheral vision is good at catching movement, not detail.",
+      "Only the small foveal area sends sharp images, so short steps of no more than 10°, each held about 1 second, bring each part of the sky into it.",
+      "The eyes take in about a 200° arc, but only the fovea sees sharply, not the whole arc."
+    ],
+    "idea": "Scan in short steps with brief pauses, because only central vision is sharp enough to spot distant traffic.",
     "ref": "AIM 8-1-6 (Scanning for Other Aircraft)",
     "figure": null,
     "difficulty": 2,
@@ -1892,6 +2486,12 @@
     ],
     "answer": 1,
     "explanation": "In the ATC light signal table, alternating red and green means exercise extreme caution, both on the ground and in flight. Steady green in flight means cleared to land, and steady red in flight means give way to other aircraft and continue circling. A balloon can't circle, which is why the handbook advises calling early enough to land short if entry is denied.",
+    "reasons": [
+      "Steady green in flight means cleared to land.",
+      "Alternating red and green means exercise extreme caution, both on the ground and in flight.",
+      "Steady red in flight means give way to other aircraft and continue circling."
+    ],
+    "idea": "Learn light signals by color and pattern, and since a balloon cannot circle, call early near towered airports.",
     "ref": "AIM 4-3-13; FAA-H-8083-11B Ch. 5 (Figure 5-18)",
     "figure": null,
     "difficulty": 1,
