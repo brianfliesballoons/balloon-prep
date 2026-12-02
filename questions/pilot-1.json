@@ -11,6 +11,12 @@
   ],
   "answer": 1,
   "explanation": "Since May 22, 2023, 14 CFR 61.23(a)(2)(iii) requires at least a second-class medical certificate to exercise commercial balloon privileges for compensation or hire. The old balloon exemption now covers only private privileges and flight training (61.3(c)(2)(vi)), so self-certification no longer applies to paid passenger flights.",
+  "reasons": [
+   "Third class falls short. Since May 22, 2023, 14 CFR 61.23(a)(2)(iii) requires at least a second-class medical for commercial balloon flying for compensation or hire.",
+   "Since May 22, 2023, 14 CFR 61.23(a)(2)(iii) requires at least a second-class medical certificate to use commercial balloon privileges for compensation or hire.",
+   "Self-certifying was the old exemption. It now covers only private privileges and flight training (61.3(c)(2)(vi)), not paid passenger flights."
+  ],
+  "idea": "Paid balloon passenger flights need a second-class medical; the no-medical exemption survives only for private flying and flight training.",
   "ref": "14 CFR 61.23(a)(2)(iii); 14 CFR 61.3(c)(2)(vi)",
   "figure": null,
   "difficulty": 1,
@@ -30,6 +36,12 @@
   ],
   "answer": 2,
   "explanation": "14 CFR 61.23(b)(5) and 61.3(c)(2)(vi)(B) exempt a commercial balloon pilot from holding a medical certificate while giving flight training under 61.133(a)(2)(ii). The FAA kept this exception in the same rule that imposed the second-class requirement for other paid balloon flights (87 FR 71218, effective May 22, 2023); carrying passengers or property for hire still requires a second-class medical.",
+  "reasons": [
+   "Paid flight training is the exception. 61.23(b)(5) and 61.3(c)(2)(vi)(B) exempt a commercial balloon pilot from holding a medical while giving flight training.",
+   "No medical of any class is needed here. 61.23(b)(5) exempts a commercial balloon pilot giving flight training under 61.133(a)(2)(ii).",
+   "61.23(b)(5) and 61.3(c)(2)(vi)(B) exempt a commercial balloon pilot from holding a medical certificate while giving flight training under 61.133(a)(2)(ii)."
+  ],
+  "idea": "The 2023 rule added a second-class medical for carrying passengers or property for hire but kept balloon flight training medical-free.",
   "ref": "14 CFR 61.23(b)(5); 14 CFR 61.3(c)(2)(vi)(B); 87 FR 71218 (Nov. 22, 2022)",
   "figure": null,
   "difficulty": 3,
@@ -49,6 +61,12 @@
   ],
   "answer": 2,
   "explanation": "Under 61.23(d)(2)(i), a second-class medical used for commercial privileges expires at the end of the last day of the 12th month after the month of the examination, at any age, which is March 31, 2027. March 31, 2028 is the 24-month duration for private-level privileges at age 40 or older, and the certificate never expires on the exam's day of the month.",
+  "reasons": [
+   "A medical never expires on the exam's day of the month. It runs to the end of the last day of the 12th month after the exam month.",
+   "March 31, 2028 is the 24-month duration for private-level privileges at age 40 or older, not for commercial privileges.",
+   "For commercial privileges, 61.23(d)(2)(i) has a second-class medical expire at the end of the last day of the 12th month after the exam month, at any age."
+  ],
+  "idea": "Medical durations count calendar months to the end of the month; commercial use of a second-class lasts 12 months at any age.",
   "ref": "14 CFR 61.23(d)(2)(i)",
   "figure": null,
   "difficulty": 2,
@@ -68,6 +86,12 @@
   ],
   "answer": 0,
   "explanation": "14 CFR 61.3(a)(1) and (a)(2) require the pilot certificate and a photo ID such as a driver's license or passport. 61.3(c)(1) adds the medical certificate whenever one is required, as it is for paid passenger flights. The logbook must be presented on reasonable request (61.51(i)) but need not be carried.",
+  "reasons": [
+   "61.3(a) requires the pilot certificate and a photo ID, and 61.3(c)(1) adds the medical whenever one is required, as it is for paid passenger flights.",
+   "The logbook need not be carried; it must only be shown on reasonable request (61.51(i)). This list also leaves out the photo ID and medical.",
+   "This leaves out the photo ID. 61.3(a)(2) requires an acceptable photo ID, such as a driver's license or passport, along with the certificates."
+  ],
+  "idea": "Carry what proves who you are and what you may do: pilot certificate, photo ID, and any medical the flight requires.",
   "ref": "14 CFR 61.3(a)(1)-(2), 61.3(c)(1)",
   "figure": null,
   "difficulty": 1,
@@ -87,6 +111,12 @@
   ],
   "answer": 1,
   "explanation": "61.57(a)(1) requires three takeoffs and three landings within the preceding 90 days, as sole manipulator of the controls, in an aircraft of the same category and class. A 6-calendar-month look-back belongs to instrument currency, and an airship is a different class from a balloon.",
+  "reasons": [
+   "One takeoff and landing is too few. 61.57(a)(1) requires three takeoffs and three landings within the preceding 90 days.",
+   "61.57(a)(1) requires three takeoffs and three landings within 90 days, as sole manipulator of the controls, in an aircraft of the same category and class.",
+   "Two errors: a 6-calendar-month look-back belongs to instrument currency, and an airship is a different class from a balloon."
+  ],
+  "idea": "Passenger currency is three takeoffs and landings in 90 days, as sole manipulator, in the same category and class.",
   "ref": "14 CFR 61.57(a)(1)",
   "figure": null,
   "difficulty": 1,
@@ -106,6 +136,12 @@
   ],
   "answer": 0,
   "explanation": "61.56(c) requires a flight review since the beginning of the 24th calendar month before the month of the flight, so a review in June 2024 is good through the end of June 2026. Counting 24 months to the exact day (June 14) ignores the calendar-month rule.",
+  "reasons": [
+   "61.56(c) counts calendar months, so a June 2024 flight review stays good through the end of June 2026.",
+   "This counts 24 months to the exact day. 61.56(c) uses calendar months, so the review runs to the end of June 2026.",
+   "This counts only 12 months. Under 61.56(c) a flight review lasts 24 calendar months, through the end of June 2026."
+  ],
+  "idea": "A flight review lasts 24 calendar months and ends on the last day of the month, not on the anniversary date.",
   "ref": "14 CFR 61.56(c)",
   "figure": null,
   "difficulty": 2,
@@ -125,6 +161,12 @@
   ],
   "answer": 2,
   "explanation": "61.51(a) requires a record only of time used toward a certificate, rating or flight review and time used to meet recent flight experience requirements, such as the three takeoffs and landings of 61.57. Many pilots log every flight for insurance or employer reasons, but the regulation does not require it.",
+  "reasons": [
+   "Many pilots log every flight for insurance or employer reasons, but 61.51(a) does not require it.",
+   "Paid PIC time is not the test. 61.51(a) requires logging only time used toward a certificate, rating, flight review or recent experience.",
+   "61.51(a) requires logging only time used toward a certificate, rating or flight review, and time used to meet recent experience, like the three takeoffs and landings of 61.57."
+  ],
+  "idea": "The regulation requires logging only time you will use to prove a qualification; everything else is optional record keeping.",
   "ref": "14 CFR 61.51(a)",
   "figure": null,
   "difficulty": 2,
@@ -144,6 +186,12 @@
   ],
   "answer": 1,
   "explanation": "61.129(h)(4)(ii)(C) requires one controlled ascent to 3,000 feet above the launch site in a balloon with an airborne heater. 2,000 feet is the private pilot hot air requirement (61.109(h)(2)(iii)), and 5,000 feet is the commercial requirement for a gas balloon.",
+  "reasons": [
+   "2,000 feet is the private pilot hot air requirement (61.109(h)(2)(iii)), not the commercial one.",
+   "61.129(h)(4)(ii)(C) requires one controlled ascent to 3,000 feet above the launch site in a balloon with an airborne heater.",
+   "5,000 feet is the commercial requirement for a gas balloon, not a hot air balloon."
+  ],
+  "idea": "Controlled-ascent heights step up by certificate and balloon type: private hot air 2,000, commercial hot air 3,000, commercial gas 5,000.",
   "ref": "14 CFR 61.129(h)(4)(ii)(C); 14 CFR 61.109(h)(2)(iii)",
   "figure": null,
   "difficulty": 2,
@@ -163,6 +211,12 @@
   ],
   "answer": 2,
   "explanation": "61.133(b)(2) restricts a pilot tested in a hot air balloon to balloons with an airborne heater; the limitation is removed after the required gas balloon experience and an instructor's logbook endorsement. The 50-nautical-mile and night passenger limitation in 61.133(b)(1) applies to airplane and powered-lift applicants without an instrument rating.",
+  "reasons": [
+   "The 50-nautical-mile and night passenger limitation in 61.133(b)(1) applies to airplane and powered-lift applicants without an instrument rating.",
+   "The limitation 61.133(b)(2) places on a hot air applicant is about balloon type, not logged hours: balloons with an airborne heater only.",
+   "61.133(b)(2) limits a pilot tested in a hot air balloon to balloons with an airborne heater, until gas balloon experience and an instructor's endorsement remove it."
+  ],
+  "idea": "A balloon certificate limitation follows the type of balloon you tested in, not your hours or flight distance.",
   "ref": "14 CFR 61.133(b)(1)-(2)",
   "figure": null,
   "difficulty": 2,
@@ -182,6 +236,12 @@
   ],
   "answer": 0,
   "explanation": "61.133(a)(2)(ii)(D) authorizes commercial balloon pilots to give the training and endorsements required for a flight review, an operating privilege or recency of experience in balloons. Flight below VFR minimums and airship training are airship privileges (61.133(a)(2)(i)); they require an airship class rating (61.3(e)(4), 61.31(d)), which this pilot does not hold.",
+  "reasons": [
+   "61.133(a)(2)(ii)(D) lets commercial balloon pilots give the training and endorsements required for a flight review in balloons.",
+   "Flight below VFR minimums is an airship privilege (61.133(a)(2)(i)) and requires an airship class rating, which this pilot lacks.",
+   "Airship training is an airship privilege that requires an airship class rating (61.3(e)(4), 61.31(d)), which this pilot does not hold."
+  ],
+  "idea": "A commercial balloon pilot may instruct in balloons without a flight instructor certificate, but privileges stay inside the class held.",
   "ref": "14 CFR 61.133(a)(2)(i)-(ii); 14 CFR 61.3(e)(4); 14 CFR 61.31(d)",
   "figure": null,
   "difficulty": 2,
@@ -201,6 +261,12 @@
   ],
   "answer": 2,
   "explanation": "The balloon list in 61.127(b)(8) opens with fundamentals of instructing, technical subjects and a preflight lesson on a maneuver to be performed in flight, reflecting the instructing privileges of 61.133(a)(2)(ii). Navigation and emergency operations appear in both the balloon list and the airplane list in 61.127(b)(1). It is there because commercial balloon pilots may give flight training.",
+  "reasons": [
+   "Navigation appears in both lists: the balloon list in 61.127(b)(8) and the airplane list in 61.127(b)(1).",
+   "Emergency operations appears in both the balloon list and the airplane list, so it doesn't set balloons apart.",
+   "The balloon list in 61.127(b)(8) opens with fundamentals of instructing, because commercial balloon pilots may give flight training."
+  ],
+  "idea": "Commercial balloon training includes instructing topics because the commercial balloon certificate itself carries instructing privileges.",
   "ref": "14 CFR 61.127(b)(1), 61.127(b)(8)",
   "figure": null,
   "difficulty": 2,
@@ -220,6 +286,12 @@
   ],
   "answer": 1,
   "explanation": "91.17(a) sets limits that all apply at once: no acting as a crewmember within 8 hours after any alcoholic beverage, while under the influence, or with an alcohol concentration of 0.04 or greater. Being under 0.04 at 0630 doesn't satisfy the 8-hour rule. The 12-to-24-hour interval is the AIM's recommendation, not a regulation.",
+  "reasons": [
+   "Being under 0.04 isn't enough. At 0630 only 7.5 hours have passed, and 91.17(a) also requires 8 hours after any alcoholic drink.",
+   "All 91.17(a) limits apply at once: 8 hours after any drink (2300 plus 8 is 0700), not under the influence, and below 0.04.",
+   "The 12-to-24-hour interval is the AIM's recommendation, not a regulation. 91.17(a) sets 8 hours."
+  ],
+  "idea": "The alcohol rule has three separate limits, 8 hours, not under the influence, and under 0.04, and every one must be met.",
   "ref": "14 CFR 91.17(a); AIM 8-1-1",
   "figure": null,
   "difficulty": 2,
@@ -239,6 +311,12 @@
   ],
   "answer": 0,
   "explanation": "91.3(b) permits deviation from any Part 91 rule to the extent the emergency requires, and 91.3(c) requires a written report only on request of the Administrator. The 10-day NTSB report applies to accidents under 49 CFR 830.15, not to rule deviations.",
+  "reasons": [
+   "91.3(b) allows deviation to the extent the emergency requires, and 91.3(c) requires a written report only if the Administrator asks for one.",
+   "The 10-day NTSB report applies to accidents under 49 CFR 830.15, not to rule deviations.",
+   "There is no automatic 48-hour report. 91.3(c) requires a written report only when the Administrator requests one."
+  ],
+  "idea": "In an emergency the PIC may depart from any Part 91 rule as needed, and reports only if the FAA asks.",
   "ref": "14 CFR 91.3(b)-(c)",
   "figure": null,
   "difficulty": 1,
@@ -258,6 +336,12 @@
   ],
   "answer": 1,
   "explanation": "91.151 prescribes VFR fuel reserves only for airplanes (30 minutes day, 45 minutes night) and rotorcraft (20 minutes). For a flight not in the vicinity of an airport, 91.103(a) still requires the PIC to become familiar with weather, fuel requirements and alternatives, so the reserve is the pilot's own planned minimum.",
+  "reasons": [
+   "The 30-minute day reserve in 91.151 applies only to airplanes, not balloons.",
+   "91.151 sets reserves only for airplanes and rotorcraft. 91.103(a) still requires the PIC to know the fuel requirements, so the reserve is the pilot's own planned minimum.",
+   "The 20-minute reserve in 91.151 is for rotorcraft, not balloons."
+  ],
+  "idea": "Balloons have no legal fuel reserve number; the pilot plans one under the general preflight duty of 91.103(a).",
   "ref": "14 CFR 91.103(a); 14 CFR 91.151",
   "figure": null,
   "difficulty": 3,
@@ -277,6 +361,12 @@
   ],
   "answer": 2,
   "explanation": "Each paragraph of 91.107(a) excepts a free balloon that incorporates a basket or gondola, so neither the belt briefing nor the fasten-belt notice applies. A thorough passenger briefing on landing position and handholds is still sound practice, but it is not a 91.107 requirement.",
+  "reasons": [
+   "Each paragraph of 91.107(a) excepts a free balloon with a basket or gondola, so the belt briefing is not required.",
+   "The fasten-belt notice is excepted too: every paragraph of 91.107(a) excepts a free balloon that has a basket or gondola.",
+   "Each paragraph of 91.107(a) excepts a free balloon with a basket or gondola. A landing-position briefing is still sound practice, but not a 91.107 requirement."
+  ],
+  "idea": "The 91.107 safety belt rules don't reach basket balloons; good passenger briefings come from sound practice, not that rule.",
   "ref": "14 CFR 91.107(a)(1)-(3)",
   "figure": null,
   "difficulty": 2,
@@ -296,6 +386,12 @@
   ],
   "answer": 0,
   "explanation": "91.113(d)(1) gives a balloon the right-of-way over any other category of aircraft; a glider has the right-of-way only over powered aircraft. The 'aircraft to the right' rule applies when both aircraft are of the same category, and an aircraft in distress has the right-of-way over all others, balloons included (91.113(c)).",
+  "reasons": [
+   "91.113(d)(1) gives a balloon the right-of-way over any other category of aircraft, gliders included.",
+   "A glider has the right-of-way only over powered aircraft. Under 91.113(d)(1) a balloon has it over every other category.",
+   "The 'aircraft to the right' rule applies only when both aircraft are of the same category, and a balloon and a glider are not."
+  ],
+  "idea": "Balloons have the right-of-way over every other category; only an aircraft in distress outranks them, and the right-hand rule is same-category only.",
   "ref": "14 CFR 91.113(c)-(d)",
   "figure": null,
   "difficulty": 1,
@@ -315,6 +411,12 @@
   ],
   "answer": 2,
   "explanation": "91.119(b) requires 1,000 feet above the highest obstacle within a 2,000-foot horizontal radius over any congested area or open-air assembly of persons. 500 feet above the surface is the rule over other than congested areas (91.119(c)).",
+  "reasons": [
+   "500 feet above the surface is the 91.119(c) rule over other than congested areas, not over a town.",
+   "The radius is wrong. 91.119(b) measures the 1,000 feet from the highest obstacle within 2,000 feet horizontally, not 1,000 feet.",
+   "91.119(b) requires 1,000 feet above the highest obstacle within a 2,000-foot horizontal radius over any congested area or open-air assembly of persons."
+  ],
+  "idea": "Over congested areas think 1,000 feet up and 2,000 feet out; elsewhere the minimum drops to 500 feet above the surface.",
   "ref": "14 CFR 91.119(b)-(c)",
   "figure": null,
   "difficulty": 1,
@@ -334,6 +436,12 @@
   ],
   "answer": 1,
   "explanation": "91.409(a) requires an annual inspection for every aircraft, and 91.409(b) adds the 100-hour limit for any aircraft carrying a person other than a crewmember for hire, with no balloon exception. A 100-hour inspection can't substitute for the annual unless a person authorized to perform annuals does it and records it as an annual.",
+  "reasons": [
+   "There is no balloon exception. 91.409(b) adds the 100-hour limit for any aircraft carrying a person other than a crewmember for hire.",
+   "91.409(a) requires an annual for every aircraft, and 91.409(b) adds the 100-hour limit for any aircraft carrying a non-crewmember for hire.",
+   "A 100-hour inspection can't replace the annual unless a person authorized to do annuals performs it and records it as an annual."
+  ],
+  "idea": "Every aircraft needs an annual; carrying people for hire adds a 100-hour limit on top, balloons included.",
   "ref": "14 CFR 91.409(a)-(b)",
   "figure": null,
   "difficulty": 2,
@@ -353,6 +461,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 1.1 defines time in service, for maintenance records, as the time from the moment an aircraft leaves the surface of the earth until it touches it at the next point of landing. Inflation, standing burns and deflation on the ground don't count toward the 91.409(b) interval.",
+  "reasons": [
+   "Cold inflation and deflation happen on the ground. Time in service starts only when the balloon leaves the surface.",
+   "14 CFR 1.1 defines time in service as from the moment the aircraft leaves the surface until it touches it at the next point of landing.",
+   "Burner use on the ground doesn't count. Standing burns before liftoff are not time in service under 14 CFR 1.1."
+  ],
+  "idea": "For maintenance hours only time off the ground counts; inflation, standing burns and deflation are not time in service.",
   "ref": "14 CFR 1.1 (Time in service); 14 CFR 91.409(b)",
   "figure": null,
   "difficulty": 3,
@@ -372,6 +486,12 @@
   ],
   "answer": 0,
   "explanation": "91.417(b)(1) covers inspection and maintenance records listed in 91.417(a)(1). The records that must be kept and transferred with the aircraft at sale are those in 91.417(a)(2), such as total time in service, life-limited parts status, current inspection status and airworthiness directive status.",
+  "reasons": [
+   "91.417(b)(1) keeps inspection records like the 100-hour until the work is repeated or superseded, or for 1 year after the work is done.",
+   "The records that transfer at sale are the 91.417(a)(2) items, such as total time in service and AD status, not a single inspection record.",
+   "There is no 3-year period. Inspection records under 91.417(b)(1) are kept until repeated or superseded, or for 1 year."
+  ],
+  "idea": "Individual inspection records are short-lived; status records like total time and AD status transfer with the aircraft when sold.",
   "ref": "14 CFR 91.417(a)-(b)",
   "figure": null,
   "difficulty": 2,
@@ -391,6 +511,12 @@
   ],
   "answer": 0,
   "explanation": "49 CFR 830.2 defines a fracture of any bone (except simple fractures of fingers, toes or nose) as a serious injury, which makes this an accident whatever the aircraft's condition. 830.5 requires immediate notification and 830.15(a) requires the report (NTSB Form 6120.1/2) within 10 days. Hospitalization for more than 48 hours is only one of several ways an injury qualifies as serious.",
+  "reasons": [
+   "A broken ankle is a serious injury under 49 CFR 830.2, making this an accident. 830.5 requires immediate notice and 830.15(a) a report within 10 days.",
+   "Aircraft damage doesn't matter here. The serious injury alone makes this an accident, which needs immediate notification under 830.5, not just a report.",
+   "Hospitalization over 48 hours is only one way an injury is serious. A fracture of any bone, except simple finger, toe or nose fractures, also qualifies."
+  ],
+  "idea": "A serious injury makes it an accident whatever the aircraft's condition, and an accident needs immediate NTSB notice plus a 10-day report.",
   "ref": "49 CFR 830.2, 830.5(a), 830.15(a)",
   "figure": null,
   "difficulty": 3,
@@ -410,6 +536,12 @@
   ],
   "answer": 0,
   "explanation": "31.85 requires an altimeter and a rate of climb indicator for all balloons, plus a fuel quantity gauge and an envelope temperature indicator for hot air balloons. A compass is required only for captive gas balloons (31.85(c)).",
+  "reasons": [
+   "31.85 requires a compass only for captive gas balloons (31.85(c)), not hot air balloons, so it's the item not on the list.",
+   "31.85 does require an envelope temperature indicator for hot air balloons, along with a fuel quantity gauge.",
+   "31.85 requires a rate of climb indicator, along with an altimeter, for all balloons."
+  ],
+  "idea": "Hot air balloon basic equipment: altimeter and rate of climb indicator for all balloons, plus fuel quantity gauge and envelope temperature indicator.",
   "ref": "14 CFR 31.85",
   "figure": null,
   "difficulty": 2,
@@ -429,6 +561,12 @@
   ],
   "answer": 0,
   "explanation": "91.155(a) sets 1 statute mile and clear of clouds for day flight in Class G at or below 1,200 feet AGL for aircraft other than helicopters. The 1-mile, 500/1,000/2,000 minimum applies in Class G by day above 1,200 feet AGL and below 10,000 feet MSL.",
+  "reasons": [
+   "91.155(a) sets 1 statute mile and clear of clouds for day flight in Class G at or below 1,200 feet AGL.",
+   "These minimums are far stricter than needed. By day in Class G at or below 1,200 feet AGL, 91.155(a) requires only 1 mile and clear of clouds.",
+   "1 mile with 500/1,000/2,000 applies in Class G by day above 1,200 feet AGL. At 800 feet AGL, clear of clouds is enough."
+  ],
+  "idea": "In Class G the cloud clearance depends on height: by day at or below 1,200 feet AGL it is simply clear of clouds.",
   "ref": "14 CFR 91.155(a)",
   "figure": null,
   "difficulty": 1,
@@ -448,6 +586,12 @@
   ],
   "answer": 2,
   "explanation": "91.155(a) requires 3 statute miles and 500 feet below, 1,000 feet above and 2,000 feet horizontal from clouds in Class E below 10,000 feet MSL. The 5-mile, 1,000/1,000/1-mile minimum applies in Class E at or above 10,000 feet MSL.",
+  "reasons": [
+   "1 mile and clear of clouds is well below what 91.155(a) requires in Class E below 10,000 MSL: 3 miles and 500/1,000/2,000.",
+   "5 miles with 1,000 below, 1,000 above and 1 mile horizontal applies in Class E at or above 10,000 feet MSL, not at 4,500.",
+   "91.155(a) requires 3 statute miles, and 500 below, 1,000 above and 2,000 horizontal from clouds, in Class E below 10,000 feet MSL."
+  ],
+  "idea": "Class E minimums change at 10,000 feet MSL: below it 3 miles and 500/1,000/2,000; at or above it 5 miles and 1,000/1,000/1 mile.",
   "ref": "14 CFR 91.155(a)",
   "figure": null,
   "difficulty": 2,
@@ -467,6 +611,12 @@
   ],
   "answer": 1,
   "explanation": "91.129(c)(1) requires two-way radio communications with the ATC facility before entering Class D and maintained while inside. An explicit clearance is the Class B requirement (91.131(a)(1)), and Class D carries no general transponder requirement under 91.215.",
+  "reasons": [
+   "An explicit clearance is the Class B requirement (91.131(a)(1)). Class D needs two-way radio contact, not a clearance.",
+   "91.129(c)(1) requires two-way radio communications with the ATC facility before entering Class D, maintained while inside.",
+   "Class D carries no general transponder requirement under 91.215."
+  ],
+  "idea": "Class B needs a clearance; Class D needs only two-way radio contact established before entry.",
   "ref": "14 CFR 91.129(c)(1); AIM 3-2-5",
   "figure": null,
   "difficulty": 1,
@@ -486,6 +636,12 @@
   ],
   "answer": 1,
   "explanation": "The balloon exceptions in 91.215(b)(3) and 91.225(e) apply only outside Class B and Class C airspace. For an aircraft not equipped with a transponder or ADS-B Out, 91.215(d)(3) and 91.225(g)(2) require the deviation request at least 1 hour in advance, and 91.131(a)(1) and (c)(2) still require a clearance and an operable two-way radio.",
+  "reasons": [
+   "The balloon equipment exceptions in 91.215(b)(3) and 91.225(e) apply only outside Class B and Class C airspace.",
+   "Without a transponder or ADS-B Out, 91.215(d)(3) and 91.225(g)(2) require the deviation request at least 1 hour ahead, and 91.131 still requires a clearance.",
+   "ATC can authorize it. 91.215(d)(3) and 91.225(g)(2) allow the equipment deviation when it's requested at least 1 hour in advance."
+  ],
+  "idea": "Balloon equipment exceptions end at the Class B and C boundary; inside, you need an advance ATC deviation plus a clearance.",
   "ref": "14 CFR 91.131(a)(1), (c)(2); 14 CFR 91.215(b)(3), (d)(3); 14 CFR 91.225(e), (g)(2)",
   "figure": null,
   "difficulty": 3,
@@ -505,6 +661,12 @@
   ],
   "answer": 2,
   "explanation": "91.215(b)(3) requires staying outside Class A, B and C airspace and below the lower of the Class B/C ceiling or 10,000 feet MSL; 91.225(e) sets the same limits for ADS-B Out (outside Class B and C, below the lower ceiling). The 2,500-foot AGL figure comes from the separate at-or-above-10,000-feet-MSL rule, where balloons are also excepted.",
+  "reasons": [
+   "Staying outside Class B isn't enough. The balloon must also stay outside Class A and C, below the lower of the Class B/C ceiling or 10,000 MSL.",
+   "The 2,500-foot AGL figure comes from the separate at-or-above-10,000-feet-MSL rule, not this exception.",
+   "91.215(b)(3) requires staying outside Class A, B and C and below the lower of the Class B/C ceiling or 10,000 feet MSL; 91.225(e) matches for ADS-B Out."
+  ],
+  "idea": "The balloon transponder and ADS-B exception works only outside Class A, B and C and below the lower overlying ceiling.",
   "ref": "14 CFR 91.215(b)(3); 14 CFR 91.225(e)",
   "figure": null,
   "difficulty": 3,
@@ -524,6 +686,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 3-4-5: MOAs separate military training from IFR traffic; VFR pilots may enter but should use extreme caution and contact the controlling agency for traffic advisories. Permission from the using or controlling agency is the rule for restricted and prohibited areas (91.133(a)).",
+  "reasons": [
+   "AIM 3-4-5 says VFR pilots may enter an active MOA but should use extreme caution and contact the controlling agency for traffic advisories.",
+   "Permission from the using or controlling agency is the rule for restricted and prohibited areas (91.133(a)), not MOAs.",
+   "VFR flight is allowed in an active MOA. MOAs exist to separate military training from IFR traffic."
+  ],
+  "idea": "MOAs separate military training from IFR traffic; VFR may enter with caution, while restricted areas need permission.",
   "ref": "AIM 3-4-5; 14 CFR 91.133(a)",
   "figure": null,
   "difficulty": 2,
@@ -543,6 +711,12 @@
   ],
   "answer": 2,
   "explanation": "91.137(b) limits an (a)(1) TFR to aircraft participating in hazard relief under the direction of the official in charge on scene. AIM 3-5-3 notes such areas are normally within 2,000 feet above the surface and a 3-NM radius, but the NOTAM defines the actual dimensions, so a balloon must plan around it, not over it.",
+  "reasons": [
+   "Altitude doesn't buy entry. 91.137(b) limits an (a)(1) TFR to the hazard relief effort. Such areas are normally within 2,000 feet above the surface and a 3-NM radius, but the NOTAM sets the actual size.",
+   "Notifying Flight Service doesn't grant access. 91.137(b) allows only aircraft taking part in hazard relief under the on-scene official.",
+   "91.137(b) limits an (a)(1) TFR to aircraft participating in hazard relief under the direction of the official in charge of on-scene emergency response."
+  ],
+  "idea": "A disaster-area TFR is closed to all but the relief effort; read the NOTAM for its size and plan around it.",
   "ref": "14 CFR 91.137(a)(1), (b); AIM 3-5-3",
   "figure": null,
   "difficulty": 2,
@@ -562,6 +736,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 7-5-6 requests a minimum of 2,000 feet above the surface of National Wildlife Refuges, National Park Service areas and Forest Service wilderness areas. It is a request rather than a Part 91 rule, though some charted areas also have federal statutory restrictions.",
+  "reasons": [
+   "AIM 7-5-6 requests at least 2,000 feet above the surface over National Wildlife Refuges, National Park Service areas and wilderness areas.",
+   "1,000 feet is too low. AIM 7-5-6 requests a minimum of 2,000 feet above the surface.",
+   "500 feet is too low. AIM 7-5-6 requests a minimum of 2,000 feet above the surface."
+  ],
+  "idea": "Over charted refuges, parks and wilderness, the AIM asks for 2,000 feet above the surface: a request, not a Part 91 rule.",
   "ref": "AIM 7-5-6",
   "figure": null,
   "difficulty": 1,
@@ -581,6 +761,12 @@
   ],
   "answer": 1,
   "explanation": "East variation is subtracted when converting true to magnetic ('east is least'), so 090° minus 10° gives 080°. Adding is correct only for west variation, and courses measured against a sectional's lines of longitude are true, not magnetic.",
+  "reasons": [
+   "This adds the variation. East variation is subtracted when going from true to magnetic ('east is least'); adding is for west.",
+   "East variation is subtracted when converting true to magnetic ('east is least'): 090° minus 10° is 080°.",
+   "Courses measured against a sectional's lines of longitude are true, not magnetic, so the variation must still be applied."
+  ],
+  "idea": "To go from true to magnetic, subtract east variation and add west variation.",
   "ref": "FAA-H-8083-25C Ch. 16 (Variation)",
   "figure": null,
   "difficulty": 2,
@@ -600,6 +786,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 3-5-2: MTRs with no segment above 1,500 feet AGL are identified by four digits; routes with one or more segments above 1,500 feet AGL use three. VR routes are flown under VFR, generally at speeds above 250 knots, so a balloon near one should expect fast, low military traffic.",
+  "reasons": [
+   "VR routes are flown under VFR, not IFR. The number of digits tells altitude, not flight rules.",
+   "Routes with one or more segments above 1,500 feet AGL use three digits, not four.",
+   "Per AIM 3-5-2, MTRs with no segment above 1,500 feet AGL are identified by four digits."
+  ],
+  "idea": "Four-digit MTRs stay at or below 1,500 feet AGL, so expect fast, low military traffic near them.",
   "ref": "AIM 3-5-2",
   "figure": null,
   "difficulty": 3,
@@ -619,6 +811,12 @@
   ],
   "answer": 1,
   "explanation": "A ceiling is the lowest layer reported as broken or overcast (14 CFR 1.1), so FEW030 doesn't count and BKN045 is the ceiling. METAR cloud heights are in hundreds of feet above ground level.",
+  "reasons": [
+   "FEW030 is a few clouds, not a broken or overcast layer, so it doesn't count as a ceiling.",
+   "A ceiling is the lowest layer reported broken or overcast (14 CFR 1.1). BKN045 is 4,500 feet AGL.",
+   "OVC250 is overcast but higher. The ceiling is the lowest broken or overcast layer, which is BKN045."
+  ],
+  "idea": "Find the ceiling by scanning for the lowest BKN or OVC layer; FEW never counts, and heights are hundreds of feet AGL.",
   "ref": "14 CFR 1.1 (Ceiling); FAA-H-8083-28B 24.4.3.9",
   "figure": null,
   "difficulty": 1,
@@ -638,6 +836,12 @@
   ],
   "answer": 0,
   "explanation": "Automated stations use CLR when no layers are detected at or below 12,000 feet, so higher clouds may still be present. SKC is used when a human observer reports no layers; an indefinite ceiling is coded as vertical visibility (VV), not CLR.",
+  "reasons": [
+   "Automated stations use CLR when no layers are detected at or below 12,000 feet, so higher clouds may still be present.",
+   "A human observer reporting no layers uses SKC, not CLR. This report is AUTO.",
+   "An indefinite ceiling is coded as vertical visibility (VV), not CLR."
+  ],
+  "idea": "CLR is an automated report limited to 12,000 feet; it never promises a cloud-free sky above that.",
   "ref": "FAA-H-8083-28B 24.4.3.9, Table 24-4",
   "figure": null,
   "difficulty": 2,
@@ -657,6 +861,12 @@
   ],
   "answer": 2,
   "explanation": "An FM group replaces all earlier forecast conditions from its start time until the next FM group, so from 1700Z on the 20th until 0200Z on the 21st the forecast wind is 26014G24KT. The variable 4-knot wind applies only before 1700Z.",
+  "reasons": [
+   "The variable 4-knot wind applies only before 1700Z. The FM201700 group replaces it.",
+   "220° at 6 knots starts with FM210200, at 0200Z on the 21st, well after 1800Z on the 20th.",
+   "FM201700 replaces all earlier conditions until the next FM group at 0200Z on the 21st, so at 1800Z the wind is 26014G24KT."
+  ],
+  "idea": "Each FM group fully replaces the forecast from its start time until the next FM group begins.",
   "ref": "FAA-H-8083-28B 27.4.2.10.1",
   "figure": null,
   "difficulty": 2,
@@ -676,6 +886,12 @@
   ],
   "answer": 1,
   "explanation": "In the FB, 9900 means light and variable, with wind speed less than 5 knots. A level within 1,500 feet of the station's elevation is left blank rather than coded 9900, and 9900 does not mean calm.",
+  "reasons": [
+   "9900 does not mean calm; it means light and variable under 5 knots. No temperature is coded at 3,000 feet here.",
+   "In the FB, 9900 means light and variable, with wind speed less than 5 knots.",
+   "A level within 1,500 feet of the station elevation is left blank, not coded 9900."
+  ],
+  "idea": "In winds aloft, 9900 means light and variable under 5 knots, while a blank means no forecast for that level.",
   "ref": "FAA-H-8083-28B 27.2.1.1, 27.2.1.1.1",
   "figure": null,
   "difficulty": 1,
@@ -695,6 +911,12 @@
   ],
   "answer": 0,
   "explanation": "A direction code over 36 means 50 was added to the direction and 100 subtracted from the speed: 73 - 50 = 23 (230°) and 19 + 100 = 119 knots. Above 24,000 feet the sign is omitted because temperatures are always negative, so 60 is -60 °C.",
+  "reasons": [
+   "73 minus 50 is 23 (230°), 19 plus 100 is 119 knots, and above 24,000 feet temperatures are always negative, so -60 °C.",
+   "This forgets to add 100 to the speed. A direction code over 36 means 50 was added to the direction and 100 subtracted from the speed.",
+   "The sign is omitted above 24,000 feet because temperatures there are always negative, so 60 means -60 °C."
+  ],
+  "idea": "A direction code over 36 means subtract 50 from direction and add 100 to speed; above 24,000 feet temperatures are negative.",
   "ref": "FAA-H-8083-28B 27.2.1.1.1",
   "figure": null,
   "difficulty": 3,
@@ -714,6 +936,12 @@
   ],
   "answer": 2,
   "explanation": "Wind forecasts are not issued for altitudes within 1,500 feet of a location's elevation, and 6,000 feet is only 700 feet above this station. Light and variable winds would be coded 9900, not left blank; temperatures are likewise omitted within 2,500 feet of the station.",
+  "reasons": [
+   "Light and variable winds would be coded 9900, not left blank.",
+   "Nothing is missing. Wind forecasts are simply not issued within 1,500 feet of the station elevation.",
+   "6,000 feet is only 700 feet above this 5,300-foot station, and winds aren't forecast within 1,500 feet of a location's elevation."
+  ],
+  "idea": "Blank FB levels near a high station are normal: winds are omitted within 1,500 feet and temperatures within 2,500 feet.",
   "ref": "FAA-H-8083-28B 27.2.1.1",
   "figure": null,
   "difficulty": 3,
@@ -733,6 +961,12 @@
   ],
   "answer": 1,
   "explanation": "FB winds give the direction the wind blows from, referenced to true north: 2715 is from 270° at 15 knots. A balloon moving with that air travels toward 090° true.",
+  "reasons": [
+   "270° is where the wind blows from. The balloon moves with the air, toward 090°.",
+   "2715 is wind from 270° at 15 knots, so a balloon moving with that air travels toward 090° true.",
+   "FB wind directions are referenced to true north, not magnetic."
+  ],
+  "idea": "Forecast winds aloft give the from-direction in true degrees; a balloon drifts toward the opposite heading.",
   "ref": "FAA-H-8083-28B 27.2.1.1.1",
   "figure": null,
   "difficulty": 2,
@@ -752,6 +986,12 @@
   ],
   "answer": 2,
   "explanation": "Urgent PIREPs cover tornadoes, funnel clouds and waterspouts; severe or extreme turbulence; severe icing; hail; low-level wind shear within 2,000 feet of the surface; and volcanic ash. Moderate turbulence and light icing are reported as routine (UA) PIREPs.",
+  "reasons": [
+   "Moderate turbulence is reported as a routine (UA) PIREP, not an urgent one.",
+   "Light icing is reported as a routine (UA) PIREP; only severe icing makes the urgent list.",
+   "Severe or extreme turbulence is on the urgent PIREP (UUA) list."
+  ],
+  "idea": "Urgent PIREPs are for the severe end: severe turbulence or icing, hail, tornadoes, low-level wind shear and volcanic ash.",
   "ref": "FAA-H-8083-28B 24.5.1.1.1",
   "figure": null,
   "difficulty": 2,
@@ -771,6 +1011,12 @@
   ],
   "answer": 0,
   "explanation": "AIRMET Tango covers moderate turbulence, strong sustained surface winds (over 30 knots) and non-convective low-level wind shear. AIRMET Sierra covers IFR conditions and mountain obscuration, and a Convective SIGMET addresses thunderstorm hazards.",
+  "reasons": [
+   "AIRMET Tango covers moderate turbulence, strong sustained surface winds over 30 knots, and non-convective low-level wind shear.",
+   "AIRMET Sierra covers IFR conditions and mountain obscuration, not turbulence or wind.",
+   "A Convective SIGMET addresses thunderstorm hazards, not non-convective turbulence and wind."
+  ],
+  "idea": "Match the AIRMET letter to the hazard: Tango for turbulence and wind, Sierra for IFR and mountain obscuration.",
   "ref": "FAA-H-8083-28B 26.3.1.2, 26.3.1.3; AIM 7-1-6",
   "figure": null,
   "difficulty": 2,
@@ -790,6 +1036,12 @@
   ],
   "answer": 1,
   "explanation": "Convective SIGMETs are issued for severe thunderstorms (surface winds of 50 knots or more, surface hail of 3/4 inch or more, or tornadoes), embedded thunderstorms, lines of thunderstorms, and heavy-precipitation thunderstorms covering at least 40 percent of a large area. Severe icing and widespread dust storms are criteria for a non-convective SIGMET.",
+  "reasons": [
+   "Severe icing not tied to thunderstorms is a criterion for a non-convective SIGMET.",
+   "Convective SIGMETs cover severe thunderstorms, including those with surface hail of 3/4 inch or more in diameter.",
+   "Widespread dust storms are a criterion for a non-convective SIGMET."
+  ],
+  "idea": "Convective SIGMETs are about thunderstorms only; severe icing and dust storms belong to the non-convective SIGMET.",
   "ref": "AIM 7-1-6; FAA-H-8083-28B 26.2.4.2",
   "figure": null,
   "difficulty": 2,
@@ -809,6 +1061,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 7-1-4 describes the GFA as the digital and graphical product designed to replace the legacy FA. It shows observations from the past 14 hours and forecasts up to 15 hours ahead for clouds, flight category, precipitation, thunderstorms, icing, turbulence and winds. A TAF covers only the area around one airport, and the FB gives winds and temperatures aloft.",
+  "reasons": [
+   "A TAF covers only the area around one airport, so it can't replace an area forecast.",
+   "The FB gives only winds and temperatures aloft, not clouds, precipitation or flight category.",
+   "AIM 7-1-4 describes the GFA as the digital and graphical product designed to replace the legacy FA."
+  ],
+  "idea": "For a regional picture of clouds, weather and hazards, use the GFA; TAFs and FBs are narrower products.",
   "ref": "AIM 7-1-4",
   "figure": null,
   "difficulty": 2,
@@ -828,6 +1086,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 7-1-5 says to request an outlook briefing when the proposed departure is 6 or more hours away; it is for planning only. The pilot should then get a standard briefing (or an abbreviated briefing to update) before launch, which includes adverse conditions, current conditions, forecasts, winds aloft and NOTAMs.",
+  "reasons": [
+   "AIM 7-1-5 says to request an outlook briefing when departure is 6 or more hours away; here it is 11.5 hours.",
+   "An abbreviated briefing updates information you already have; for a departure 6 or more hours away, AIM 7-1-5 says request an outlook.",
+   "A standard briefing is the one to get before launch. With departure 6 or more hours away, AIM 7-1-5 says request an outlook."
+  ],
+  "idea": "Briefing type follows timing: outlook for 6 or more hours out, standard before launch, abbreviated to update.",
   "ref": "AIM 7-1-5",
   "figure": null,
   "difficulty": 1,
@@ -847,6 +1111,12 @@
   ],
   "answer": 0,
   "explanation": "Resenting rules and regulations is the anti-authority attitude, and its antidote is 'Follow the rules. They are usually right.' 'It could happen to me' answers invulnerability, and 'Not so fast. Think first' answers impulsivity.",
+  "reasons": [
+   "Resenting rules is the anti-authority attitude, and its antidote is 'Follow the rules. They are usually right.'",
+   "'It could happen to me' is the antidote for invulnerability, not for resenting rules.",
+   "'Not so fast. Think first' is the antidote for impulsivity, not for resenting rules."
+  ],
+  "idea": "Name the attitude from the thought, then use its matching antidote; resentment of rules signals anti-authority.",
   "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-5); FAA-H-8083-25C Ch. 2",
   "figure": null,
   "difficulty": 1,
@@ -866,6 +1136,12 @@
   ],
   "answer": 2,
   "explanation": "The PHAK lists 'a passenger the pilot does not want to disappoint' among the external pressures that push a pilot to complete a flight at the expense of safety. The building winds themselves are an environment hazard; the urge to fly in them anyway is the external pressure.",
+  "reasons": [
+   "This pressure comes from the passengers, not the pilot. The PHAK lists a passenger the pilot doesn't want to disappoint as an external pressure.",
+   "The building winds are an environment hazard, but the urge to fly in them anyway is the external pressure.",
+   "The PHAK lists 'a passenger the pilot does not want to disappoint' among the external pressures that push a pilot to fly at the expense of safety."
+  ],
+  "idea": "Separate the hazard from the push: weather is enVironment, while people urging you to fly anyway are External pressures.",
   "ref": "FAA-H-8083-25C Ch. 2 (PAVE Checklist)",
   "figure": null,
   "difficulty": 1,
@@ -885,6 +1161,12 @@
   ],
   "answer": 1,
   "explanation": "Carbon monoxide from engine exhaust binds to hemoglobin so the blood cannot carry enough oxygen, which the Balloon Flying Handbook classifies as hypemic hypoxia. Histotoxic hypoxia is the cells' inability to use oxygen (alcohol, drugs), and hypoxic hypoxia comes from the low partial pressure of oxygen at altitude.",
+  "reasons": [
+   "Hypoxic hypoxia comes from the low partial pressure of oxygen at altitude, not from engine exhaust.",
+   "Carbon monoxide binds to hemoglobin so the blood can't carry enough oxygen, which the Balloon Flying Handbook calls hypemic hypoxia.",
+   "Histotoxic hypoxia is the cells' inability to use oxygen, as from alcohol or drugs."
+  ],
+  "idea": "Sort hypoxia by where oxygen fails: thin air (hypoxic), the blood (hypemic), or the cells (histotoxic).",
   "ref": "FAA-H-8083-11B Ch. 9 (Hypoxia); AIM 8-1-4",
   "figure": null,
   "difficulty": 3,
@@ -904,6 +1186,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 8-1-1 says the safest rule is not to fly as a crewmember while taking any medication unless the FAA has approved it, and 91.17(a)(3) prohibits flying while using any drug that affects the faculties contrary to safety. Illness and Medication are the first two items of the I'M SAFE checklist; the 8-hour figure is the alcohol rule and doesn't apply to medication.",
+  "reasons": [
+   "AIM 8-1-1 says the safest rule is not to fly as a crewmember while taking any medication unless the FAA has approved it.",
+   "The label isn't the test. 91.17(a)(3) prohibits flying on any drug that affects the faculties contrary to safety.",
+   "The 8-hour figure is the alcohol rule and doesn't apply to medication."
+  ],
+  "idea": "Treat any medication the FAA hasn't approved as grounding; Illness and Medication open the I'M SAFE checklist.",
   "ref": "AIM 8-1-1; 14 CFR 91.17(a)(3); FAA-H-8083-11B Ch. 1 (Fig. 1-6)",
   "figure": null,
   "difficulty": 2,
@@ -923,6 +1211,12 @@
   ],
   "answer": 2,
   "explanation": "Believing one's own actions make no difference to the outcome is resignation, and its antidote is 'I'm not helpless. I can make a difference.' Invulnerability is the belief that an accident can't happen to you, and macho is taking risks to impress others.",
+  "reasons": [
+   "Invulnerability is believing an accident can't happen to you. This pilot is saying the opposite: that nothing they do matters.",
+   "Macho is taking risks to impress others, which isn't what this pilot is saying.",
+   "Believing your actions make no difference is resignation, and its antidote is 'I'm not helpless. I can make a difference.'"
+  ],
+  "idea": "'It's all luck' thinking is resignation; the antidote is taking back the decisions that are still yours to make.",
   "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-5)",
   "figure": null,
   "difficulty": 2,

@@ -200,7 +200,8 @@ body.nofig .grid{grid-template-columns:minmax(0,760px);justify-content:center}
 .choice.wrong{border-color:var(--bad);background:var(--bad-bg)}
 /* a short reason under each choice after answering (q.reasons; Kevin's idea, Brian's Option A, 2026-12-01) */
 .choice.hasw{flex-wrap:wrap;row-gap:6px}
-.choice.hasw>span:not(.cwhy){flex:1 1 0;min-width:0}
+.choice.hasw>span:not(.cwhy){flex:1 1 13rem;min-width:0}
+/* long answers keep their width: the tag drops to its own line when both won't fit */
 .choice .wtag{margin-left:auto;font-style:normal;font-weight:700;font-size:.85rem;display:flex;align-items:center;gap:4px;flex:none;white-space:nowrap}
 .choice .wtag svg{width:15px;height:15px;flex:none}
 .choice .wtag.ok{color:var(--good)}.choice .wtag.no{color:var(--bad)}

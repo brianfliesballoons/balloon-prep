@@ -11,6 +11,12 @@
     ],
     "answer": 1,
     "explanation": "The PHAK says external pressure is the one risk factor category that can cause a pilot to ignore all the others; it puts time pressure on the pilot and figures into a majority of accidents. External pressures are hard to measure, not easy, and they are about people and schedules, not mechanical failures.",
+    "reasons": [
+      "External pressures are hard to measure, not easy. What makes them so important is that they can push a pilot to ignore every other risk.",
+      "The PHAK says external pressure is the one risk factor that can make a pilot ignore all the others, and it figures into a majority of accidents.",
+      "External pressures are about people and schedules, such as passengers and deadlines, not mechanical failures."
+    ],
+    "idea": "Pressure to fly, from people or the clock, is dangerous because it can override every other risk check a pilot makes.",
     "ref": "FAA-H-8083-25C Ch. 2 (Managing External Pressures)",
     "figure": null,
     "difficulty": 2,
@@ -30,6 +36,12 @@
     ],
     "answer": 0,
     "explanation": "The PHAK's tools for external pressure are personal procedures, managing passengers' expectations and being ready to accept delays, so telling passengers up front makes a cancellation expected rather than a letdown. Launching to decide later throws away the easy go/no-go point, and a shorter flight still exposes everyone to the same launch and landing winds.",
+    "reasons": [
+      "Managing passengers' expectations is one of the PHAK's tools. When cancellations are expected from the start, canceling becomes normal rather than a letdown.",
+      "A shorter flight still puts everyone through the same launch and landing winds, so it doesn't remove the real risk.",
+      "Launching to decide later throws away the easy go/no-go point on the ground, before anyone is committed to the air."
+    ],
+    "idea": "Set up personal procedures and passenger expectations ahead of time, so the pressure to fly never gets a chance to build.",
     "ref": "FAA-H-8083-25C Ch. 2 (Managing External Pressures)",
     "figure": null,
     "difficulty": 1,
@@ -49,6 +61,12 @@
     ],
     "answer": 1,
     "explanation": "The Balloon Flying Handbook uses this situation (sparse landing areas, a dying wind and sunset half an hour away) to show the pilot weighing whether to continue; every minute of flight shrinks the options. A faster wind aloft or a wind shift may never come, and either gamble could leave the balloon over the swamp at dusk with less fuel and no field.",
+    "reasons": [
+      "A wind shift back toward open country may never come, and waiting could leave the balloon over the swamp at dusk with no field.",
+      "With few landing areas, a dying wind and sunset near, every minute of flight shrinks the options. Taking the good field now keeps a safe outcome.",
+      "A faster wind aloft may never come. Climbing to hunt for it uses fuel and risks ending up over the swamp at dusk with no field."
+    ],
+    "idea": "When options are shrinking, take the good one you have instead of gambling on one that may never appear.",
     "ref": "FAA-H-8083-11B Ch. 1 (Risk Management, Fig. 1-8); Ch. 8 (Some Basic Rules of Landing)",
     "figure": null,
     "difficulty": 1,
@@ -68,6 +86,12 @@
     ],
     "answer": 0,
     "explanation": "Figure 1-6 ends with Eating: am I adequately nourished? The PHAK's IMSAFE version uses Emotion for the last letter, so both are worth knowing. Equipment and environment matter, but they belong to the balloon and environment risk elements, not to the pilot's personal fitness checklist.",
+    "reasons": [
+      "Figure 1-6 ends with Eating: am I adequately nourished? The PHAK's IMSAFE version uses Emotion for this last letter.",
+      "The environment is its own risk element, separate from the pilot. I'M SAFE checks only the pilot's personal fitness.",
+      "Equipment belongs to the balloon risk element, not to the pilot's personal fitness checklist."
+    ],
+    "idea": "I'M SAFE checks the pilot alone; the balloon and the environment are judged in their own risk elements.",
     "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-6); FAA-H-8083-25C Ch. 2 (IMSAFE)",
     "figure": null,
     "difficulty": 1,
@@ -87,6 +111,12 @@
     ],
     "answer": 2,
     "explanation": "Mitigate means reducing a risk the pilot has decided to accept, which is what extra crew, a shorter flight and a large field do. Eliminate would remove the hazard altogether, such as by canceling, and Transfer would hand the decision to someone else, such as a more experienced pilot.",
+    "reasons": [
+      "Eliminate would remove the hazard altogether, such as by canceling. This pilot still launches.",
+      "Transfer would hand the decision to someone else, such as a more experienced pilot. This pilot keeps the flight.",
+      "Mitigate means reducing a risk the pilot has decided to accept. Extra crew, a shorter flight and a large field all reduce it."
+    ],
+    "idea": "In TEAM, match the action: cancel is Eliminate, hand off is Transfer, and fly but shrink the risk is Mitigate.",
     "ref": "FAA-H-8083-25C Ch. 2 (TEAM Checklist); FAA-H-8083-11B Ch. 1 (Risk Management)",
     "figure": null,
     "difficulty": 1,
@@ -106,6 +136,12 @@
     ],
     "answer": 0,
     "explanation": "In the PHAK's Figure 2-5 example, an occasional likelihood with a catastrophic severity falls in the high-risk area, so the pilot must either not fly or fly only after finding ways to mitigate, eliminate or control the risk. 'Occasional' means the event will probably occur sometime, and a second opinion changes neither the likelihood nor the severity.",
+    "reasons": [
+      "Occasional likelihood with catastrophic severity falls in the high-risk area, so she must not fly or must first mitigate, eliminate or control the risk.",
+      "A second opinion changes neither how likely the event is nor how bad it would be, so the risk stays high.",
+      "'Occasional' means the event will probably occur sometime. It is no promise that today will be safe."
+    ],
+    "idea": "Risk combines likelihood and severity; a catastrophic outcome pushes even an occasional event into the high-risk area.",
     "ref": "FAA-H-8083-25C Ch. 2 (Risk; Fig. 2-5)",
     "figure": null,
     "difficulty": 2,
@@ -125,6 +161,12 @@
     ],
     "answer": 2,
     "explanation": "The PHAK says the easiest point to cancel for bad weather is before the pilot and passengers head out, while all the information is at hand; the second easiest is just before takeoff. Once the envelope is inflated or the balloon is airborne, the people and effort involved make canceling harder, and a balloon cannot simply fly back to its launch site.",
+    "reasons": [
+      "Once the envelope is inflated, the people and effort already involved make canceling harder, not easier.",
+      "Once airborne, canceling is hardest of all, because a balloon cannot simply fly back to its launch site.",
+      "The PHAK says the easiest point to cancel for weather is before the pilot and passengers head out, while all the information is at hand. The second easiest is just before takeoff."
+    ],
+    "idea": "Every step toward launch makes canceling harder, so make the weather call as early as possible.",
     "ref": "FAA-H-8083-25C Ch. 2 (The 5 Ps Check)",
     "figure": null,
     "difficulty": 1,
@@ -144,6 +186,12 @@
     ],
     "answer": 0,
     "explanation": "The PHAK describes the resigned pilot as one who feels he can't make a difference and may go along with unreasonable requests just to be a 'nice guy'; the antidote is 'I'm not helpless. I can make a difference.' Impulsivity is acting before thinking, and macho is taking chances to impress others, and neither is what drives this pilot.",
+    "reasons": [
+      "Resignation is feeling you can't make a difference and going along with unreasonable requests. Its antidote: 'I'm not helpless. I can make a difference.'",
+      "Impulsivity is acting before thinking. This pilot isn't rushing; he feels he has no say.",
+      "Macho is taking chances to impress others. This pilot is giving in, not showing off."
+    ],
+    "idea": "Name a hazardous attitude by what drives it: giving in is resignation, rushing is impulsivity, showing off is macho.",
     "ref": "FAA-H-8083-25C Ch. 2 (Hazardous Attitudes, Fig. 2-4); FAA-H-8083-11B Ch. 1 (Fig. 1-5)",
     "figure": null,
     "difficulty": 2,
@@ -163,6 +211,12 @@
     ],
     "answer": 1,
     "explanation": "Trying to prove oneself or impress others is the macho attitude, and its antidote is 'Taking chances is foolish.' 'Follow the rules. They are usually right' answers anti-authority, and 'Not so fast. Think first' answers impulsivity.",
+    "reasons": [
+      "'Follow the rules. They are usually right' is the antidote to anti-authority, not to showing off.",
+      "Trying to impress others is the macho attitude, and its antidote is 'Taking chances is foolish.'",
+      "'Not so fast. Think first' is the antidote to impulsivity, acting before thinking."
+    ],
+    "idea": "Each hazardous attitude has its own antidote, so learn them as matched pairs.",
     "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-5); FAA-H-8083-25C Ch. 2 (Fig. 2-4)",
     "figure": null,
     "difficulty": 1,
@@ -182,6 +236,12 @@
     ],
     "answer": 1,
     "explanation": "The PHAK says getting behind the aircraft comes from letting events control the pilot's actions, and a constant state of surprise at what happens next is its mark. Peer pressure is deciding on emotion in response to other pilots, and scud running is flying low to keep the ground in sight in poor weather.",
+    "reasons": [
+      "Scud running is flying low to keep the ground in sight in poor weather. Nothing here involves low clouds.",
+      "Getting behind the aircraft means letting events control the pilot's actions, and constant surprise at what happens next is its mark.",
+      "Peer pressure is deciding on emotion in response to other pilots. She is reacting late, not following anyone."
+    ],
+    "idea": "Constant surprise is the warning sign that events, not the pilot, are running the flight.",
     "ref": "FAA-H-8083-25C Ch. 2 (Operational Pitfalls, Fig. 2-15)",
     "figure": null,
     "difficulty": 1,
@@ -201,6 +261,12 @@
     ],
     "answer": 0,
     "explanation": "The PHAK lists operating without adequate fuel reserves as a pitfall, usually caused by overconfidence or poor planning; the Balloon Flying Handbook adds that a pilot should plan the landing early enough that fuel is never a distraction. Loss of positional or situational awareness means not knowing where the aircraft is or what is happening, and duck-under syndrome is descending below minimums on an instrument approach.",
+    "reasons": [
+      "Flying past the planned reserve is operating without adequate fuel reserves, usually from overconfidence or poor planning.",
+      "Duck-under syndrome is descending below minimums on an instrument approach. It has nothing to do with fuel.",
+      "Loss of situational awareness means not knowing where the aircraft is or what is happening. This pilot knows; he just flew past his reserve."
+    ],
+    "idea": "Plan the landing early enough that fuel is never a distraction, whatever the passengers ask for.",
     "ref": "FAA-H-8083-25C Ch. 2 (Operational Pitfalls, Fig. 2-15); FAA-H-8083-11B Ch. 8 (Some Basic Rules of Landing)",
     "figure": null,
     "difficulty": 1,
@@ -220,6 +286,12 @@
     ],
     "answer": 1,
     "explanation": "The PHAK says the first effect of high workload is working harder but accomplishing less; as it grows, attention narrows to one item, and only at task saturation does the pilot stop taking in input from various sources. Faster and more accurate decisions are the opposite of what overload produces.",
+    "reasons": [
+      "Stopping input from all sources comes last, at task saturation, not first.",
+      "The PHAK says the first effect is working harder but accomplishing less. As workload grows, attention narrows to one item.",
+      "Overload does the opposite: it does not produce faster or more accurate decisions."
+    ],
+    "idea": "High workload degrades a pilot in stages: less done for more effort, then narrowed attention, then saturation.",
     "ref": "FAA-H-8083-25C Ch. 2 (Workload Management)",
     "figure": null,
     "difficulty": 2,
@@ -239,6 +311,12 @@
     ],
     "answer": 2,
     "explanation": "The PHAK says to prepare for high-workload periods during times of low workload, and the Balloon Flying Handbook lists the many tasks around touchdown and says to plan the landing early, then repeat the briefing once the decision to land is made. Saving everything for the final descent stacks tasks into the busiest moment, and fuel and field choices stay with the pilot in command.",
+    "reasons": [
+      "Fuel and field choices stay with the pilot in command. Handing them to the crew gives away the pilot's own job.",
+      "Saving the briefing for the final descent stacks one more task into the busiest moment. Brief early, then repeat it once the decision to land is made.",
+      "The PHAK says to prepare for high-workload periods during low workload. Briefing and picking fields mid-flight frees up the landing."
+    ],
+    "idea": "Do the preparation in the quiet part of a flight, so the busy part holds only what must happen then.",
     "ref": "FAA-H-8083-25C Ch. 2 (Workload Management); FAA-H-8083-11B Ch. 8 (Passenger Briefings & Management; Crew Responsibilities)",
     "figure": null,
     "difficulty": 2,
@@ -258,6 +336,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says that if inflation needs more crew than usual because of wind, the pilot should consider canceling: the balloon may get airborne, but flying outside one's comfort zone and facing a windy landing can impair concentration. More hands may get the envelope up but do nothing for the landing, and rushing the launch adds risk.",
+    "reasons": [
+      "More hands may get the envelope up, but they do nothing for a windy landing at the other end.",
+      "The handbook says to consider canceling when wind makes inflation need extra crew: the landing may be just as windy, and flying outside one's comfort zone can impair concentration.",
+      "Rushing the launch adds risk and does nothing about the windy landing still to come."
+    ],
+    "idea": "A hard, windy inflation is a warning about the whole flight, especially the landing.",
     "ref": "FAA-H-8083-11B Ch. 6 (Number of Crewmembers)",
     "figure": null,
     "difficulty": 1,
@@ -277,6 +361,12 @@
     ],
     "answer": 0,
     "explanation": "The PHAK says the pilot in command can ask passengers to help with tasks such as watching for traffic, and in the Balloon Flying Handbook's OODA example a passenger warns the pilot of power lines on approach. Handing a passenger the burner or the landing decision gives away control and judgment that belong to the pilot.",
+    "reasons": [
+      "The PHAK says a pilot can ask passengers to help watch for traffic, and the handbook's OODA example has a passenger warn of power lines.",
+      "The burner is the balloon's main control. Handing it to a passenger gives away control that belongs to the pilot.",
+      "Choosing the landing field is a judgment that belongs to the pilot in command, not to a passenger."
+    ],
+    "idea": "Passengers can add extra eyes, but control and decisions stay with the pilot.",
     "ref": "FAA-H-8083-25C Ch. 2 (Internal Resources); FAA-H-8083-11B Ch. 1 (The OODA Loop, Fig. 1-10)",
     "figure": null,
     "difficulty": 1,
@@ -296,6 +386,12 @@
     ],
     "answer": 1,
     "explanation": "The Balloon Flying Handbook notes that GPS units break or fall overboard and batteries fail, so pilots should know the 'old-school' sight-picture method; the PHAK warns that a moving map is never meant to replace a sectional and that over-reliance on automation erodes basic skills. Accuracy and a current database are no help once the device stops working.",
+    "reasons": [
+      "Accuracy is no help once the phone breaks, falls overboard or its battery dies.",
+      "GPS units break, fall overboard and lose power, so know the sight-picture method. The PHAK says a moving map never replaces a sectional.",
+      "A current map database is no help once the device stops working."
+    ],
+    "idea": "Over-reliance on automation erodes basic skills, so always keep a non-electronic way to find your track.",
     "ref": "FAA-H-8083-11B Ch. 7 (Direction); FAA-H-8083-25C Ch. 2 (Automation)",
     "figure": null,
     "difficulty": 1,
@@ -315,6 +411,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says some beginners fixate on the instruments and forget to scan outside, and an instructor may cover the instrument pack with a spare glove or a hand to break that habit; instruments must never distract from obstacle avoidance. More instruments deepen the fixation, and flying higher only avoids the lesson.",
+    "reasons": [
+      "More instruments deepen the fixation instead of breaking it.",
+      "The handbook says an instructor may cover the instrument pack with a spare glove or a hand to break the habit of fixating on it.",
+      "Flying higher only avoids the lesson. Instruments must never distract from obstacle avoidance."
+    ],
+    "idea": "Instruments support the outside scan; they must never replace looking for obstacles.",
     "ref": "FAA-H-8083-11B Ch. 7 (Use of Instruments)",
     "figure": null,
     "difficulty": 1,
@@ -334,6 +436,12 @@
     ],
     "answer": 0,
     "explanation": "The PHAK's example is the same idea with crosswinds: the flight manual figure is not the pilot's limit, and her own experience level is her personal limit until more training extends it, the difference between what is legal and what is smart. The Balloon Flying Handbook says manual limits and personal limits both apply, and stretching one's experience on a passenger flight is backwards.",
+    "reasons": [
+      "Her own experience sets her personal limit until more training extends it: the difference between what is legal and what is smart.",
+      "Flight manual limits and personal limits both apply. A legal 15 knots doesn't make it smart for a pilot whose experience stops at 8.",
+      "Stretching one's experience on a passenger flight is backwards. More training is what extends a personal limit."
+    ],
+    "idea": "A flight manual limit says what the balloon may do; a personal limit says what this pilot can safely do.",
     "ref": "FAA-H-8083-25C Ch. 2 (Mitigating Risk); FAA-H-8083-11B Ch. 3 (Weather)",
     "figure": null,
     "difficulty": 1,
@@ -353,6 +461,12 @@
     ],
     "answer": 0,
     "explanation": "Stagnant hypoxia happens when oxygen-rich blood isn't moving to the tissues, and the Balloon Flying Handbook notes that cold can reduce circulation to the extremities. Hypemic hypoxia is blood that can't carry enough oxygen, as with carbon monoxide, and histotoxic hypoxia is cells that can't use it, as with alcohol.",
+    "reasons": [
+      "Stagnant hypoxia is oxygen-rich blood not moving to the tissues, and cold can reduce circulation to the hands and feet.",
+      "Histotoxic hypoxia is cells that can't use oxygen, as with alcohol. Here the blood just isn't reaching her fingers.",
+      "Hypemic hypoxia is blood that can't carry enough oxygen, as with carbon monoxide. Here the blood isn't moving."
+    ],
+    "idea": "Sort hypoxia by where delivery fails: the blood can't carry oxygen (hypemic), isn't moving (stagnant), or cells can't use it (histotoxic).",
     "ref": "FAA-H-8083-11B Ch. 9 (Stagnant Hypoxia)",
     "figure": null,
     "difficulty": 2,
@@ -372,6 +486,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook lists blood donation as a cause of hypemic hypoxia: blood volume normalizes quickly, but restoring the lost hemoglobin can take several weeks, and an effect that seems slight on the ground can be a risk in flight. The 24-hour idea confuses volume with hemoglobin, and the risk isn't limited to very high altitudes.",
+    "reasons": [
+      "Blood volume does return quickly, but this confuses volume with hemoglobin, which can take several weeks to restore.",
+      "The handbook lists blood donation as a cause of hypemic hypoxia, because restoring the lost hemoglobin can take several weeks.",
+      "The risk isn't limited to very high altitudes. An effect that seems slight on the ground can be a risk in flight."
+    ],
+    "idea": "Feeling fine on the ground doesn't prove fitness; reduced oxygen-carrying capacity shows up in flight.",
     "ref": "FAA-H-8083-11B Ch. 9 (Hypemic Hypoxia); FAA-H-8083-25C Ch. 17 (Hypemic Hypoxia)",
     "figure": null,
     "difficulty": 2,
@@ -391,6 +511,12 @@
     ],
     "answer": 0,
     "explanation": "As an unpressurized aircraft climbs, the percentage of oxygen in the air stays constant, but the lower pressure means fewer oxygen molecules enter the lungs and pass into the blood; this is hypoxic hypoxia. The percentage itself does not fall, and cold air is not the cause.",
+    "reasons": [
+      "The oxygen percentage stays constant, but lower pressure means fewer oxygen molecules enter the lungs and blood. This is hypoxic hypoxia.",
+      "Cold air is not the cause. The lower air pressure is what cuts the oxygen taken in.",
+      "The percentage of oxygen in the air doesn't fall with altitude. It is the pressure that drops."
+    ],
+    "idea": "At altitude, falling air pressure, not a falling oxygen percentage, is what shrinks the oxygen in each breath.",
     "ref": "FAA-H-8083-11B Ch. 9 (Hypoxic Hypoxia); FAA-H-8083-25C Ch. 17 (Hypoxic Hypoxia)",
     "figure": null,
     "difficulty": 1,
@@ -410,6 +536,12 @@
     ],
     "answer": 0,
     "explanation": "The Balloon Flying Handbook and PHAK define it as the maximum time the pilot has to make rational, life-saving decisions and carry them out at a given altitude without supplemental oxygen, and it shrinks rapidly above 10,000 feet. The legal oxygen rule in 91.211 (more than 30 minutes between 12,500 and 14,000 feet MSL) is a separate matter, and recovery time after descent is a different idea.",
+    "reasons": [
+      "It is the maximum time a pilot has to make and carry out rational, life-saving decisions at a given altitude without supplemental oxygen.",
+      "That mixes it up with the legal oxygen rule in 91.211 (more than 30 minutes between 12,500 and 14,000 feet MSL), a separate matter.",
+      "Recovery time after descending is a different idea. Useful consciousness is how long you can still act at altitude."
+    ],
+    "idea": "Time of useful consciousness shrinks rapidly above 10,000 feet, so oxygen decisions must come before judgment fails.",
     "ref": "FAA-H-8083-11B Ch. 9 (Symptoms of Hypoxia); FAA-H-8083-25C Ch. 17 (Fig. 17-1); 14 CFR 91.211(a)",
     "figure": null,
     "difficulty": 1,
@@ -429,6 +561,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 8-1-3 says the early symptoms of hyperventilation and hypoxia are similar and can occur together, so a pilot on oxygen should immediately set the regulator to 100 percent and check the system before turning to the rate and depth of breathing. Assuming hyperventilation could leave real hypoxia untreated, and shutting off oxygen at altitude makes hypoxia worse.",
+    "reasons": [
+      "Assuming hyperventilation could leave real hypoxia untreated, since the early symptoms of the two are similar.",
+      "Shutting off oxygen at altitude makes hypoxia worse, and hypoxia may be the real cause.",
+      "AIM 8-1-3 says hyperventilation and hypoxia start alike, so a pilot on oxygen first sets the regulator to 100 percent and checks the system."
+    ],
+    "idea": "When symptoms could be hypoxia or hyperventilation, fix the oxygen first, then deal with the rate and depth of breathing.",
     "ref": "AIM 8-1-3; FAA-H-8083-11B Ch. 9 (Hyperventilation)",
     "figure": null,
     "difficulty": 2,
@@ -448,6 +586,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 8-1-2 says carbon monoxide from smoking can cut the blood's oxygen-carrying capacity so much that tissues already get the oxygen they would get at a cabin altitude of several thousand feet. Nicotine does not raise oxygen levels, and while AIM 8-1-6 says smoking also impairs dark adaptation, its carbon monoxide adds to hypoxia at any altitude.",
+    "reasons": [
+      "Smoking does impair dark adaptation (AIM 8-1-6), but its carbon monoxide also adds to hypoxia at any altitude.",
+      "AIM 8-1-2 says carbon monoxide from smoking can leave tissues with the oxygen they'd get at a cabin altitude of several thousand feet.",
+      "Nicotine doesn't raise the blood's oxygen. The carbon monoxide in smoke cuts its oxygen-carrying capacity."
+    ],
+    "idea": "Carbon monoxide steals oxygen-carrying capacity, so a heavy smoker starts each flight as if already at altitude.",
     "ref": "AIM 8-1-2 (Hypoxia); AIM 8-1-6",
     "figure": null,
     "difficulty": 2,
@@ -467,6 +611,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 8-1-5 and the PHAK say atmospheric haze can create the illusion of being at a greater distance, so a field or a power line can be nearer than it looks. 'Closer' is the reverse of the haze illusion, and a false sense of climbing is a different, motion-based illusion.",
+    "reasons": [
+      "A false sense of climbing is a different, motion-based illusion, not what haze causes.",
+      "'Closer' is the reverse of the haze illusion.",
+      "Haze creates the illusion of greater distance, so a field or a power line can be nearer than it looks."
+    ],
+    "idea": "Haze makes things look farther away, so expect obstacles sooner than they appear.",
     "ref": "AIM 8-1-5; FAA-H-8083-25C Ch. 17 (Haze)",
     "figure": null,
     "difficulty": 2,
@@ -486,6 +636,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says deficiencies in vitamins A and C reduce night visual acuity, and carbon monoxide, smoking, alcohol, certain drugs and lack of oxygen can greatly decrease night vision. A shortage of these vitamins, not an excess, is the problem, and looking 5 to 10 degrees off center is the technique that improves night vision.",
+    "reasons": [
+      "The handbook says low vitamins A and C, smoking, alcohol and lack of oxygen, among others, can reduce night vision.",
+      "Looking 5 to 10 degrees off center is a technique that improves night vision. Neither habit in this choice is on the handbook's list of things that reduce it.",
+      "A shortage of vitamin C reduces night vision, not an excess. Cold air and a large breakfast aren't among the factors the handbook lists."
+    ],
+    "idea": "Anything that limits oxygen, such as smoking, alcohol or hypoxia, or a vitamin A or C shortage, dims night vision.",
     "ref": "FAA-H-8083-11B Ch. 9 (Night Vision)",
     "figure": null,
     "difficulty": 1,
@@ -505,6 +661,12 @@
     ],
     "answer": 0,
     "explanation": "The PHAK says most people feel thirsty only after about a 1.5-quart deficit (2 percent of body weight), and a little fluid shuts the thirst mechanism off; the advice is to drink at frequent intervals whether thirsty or not and to limit caffeine and alcohol, which are diuretics. Water has nothing to do with hyperventilation, and thirst is not a reliable early warning.",
+    "reasons": [
+      "Most people feel thirsty only after about a 1.5-quart deficit, and a little fluid shuts thirst off. Drink often, thirsty or not.",
+      "Drinking water has nothing to do with hyperventilation.",
+      "Thirst is not a reliable early warning; it shows up only after a real fluid loss."
+    ],
+    "idea": "Stay ahead of dehydration by drinking at frequent intervals and limiting caffeine and alcohol, which are diuretics.",
     "ref": "FAA-H-8083-25C Ch. 17 (Dehydration and Heatstroke); FAA-H-8083-11B Ch. 9 (Dehydration & Heatstroke)",
     "figure": null,
     "difficulty": 2,
@@ -524,6 +686,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says over-the-counter analgesics such as aspirin, acetaminophen and ibuprofen have few side effects at the correct dose and usually don't restrict flying, but prescription analgesics such as those with codeine or oxycodone almost always rule it out because of confusion, dizziness and vision problems. The condition being treated still matters, and the AIM's safest rule is not to fly on any medication unless the FAA approves it.",
+    "reasons": [
+      "At the correct dose, ibuprofen has few side effects and usually doesn't restrict flying, though the condition being treated still matters.",
+      "At the correct dose, acetaminophen has few side effects and usually doesn't restrict flying, though the condition being treated still matters.",
+      "Prescription painkillers with codeine or oxycodone almost always rule out flying because of confusion, dizziness and vision problems."
+    ],
+    "idea": "Judge both the drug and the condition; the AIM's safest rule is no flying on any medication unless the FAA approves it.",
     "ref": "FAA-H-8083-11B Ch. 9 (Drugs); AIM 8-1-1 (Medication)",
     "figure": null,
     "difficulty": 1,
@@ -543,6 +711,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 8-1-2 recommends waiting at least 24 hours after any scuba dive before flying above 8,000 feet. The 12-hour figure applies only to flights up to 8,000 feet after a dive that did not require a controlled ascent, and the AIM gives no 48-hour standard.",
+    "reasons": [
+      "The AIM gives no 48-hour standard. For flights above 8,000 feet, the wait is at least 24 hours.",
+      "AIM 8-1-2 recommends waiting at least 24 hours after any scuba dive before flying above 8,000 feet, and 10,500 feet is above that.",
+      "Twelve hours applies only to flights up to 8,000 feet after a dive with no controlled ascent. This flight goes higher."
+    ],
+    "idea": "After diving, the wait depends on how high you'll fly, and 8,000 feet is the dividing line.",
     "ref": "AIM 8-1-2 (Decompression Sickness After Scuba Diving)",
     "figure": null,
     "difficulty": 2,
@@ -562,6 +736,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 8-1-2 says that above 15,000 feet the periphery of the visual field grays out until only central vision remains (tunnel vision), and performance can seriously deteriorate within 15 minutes at 15,000 feet. Daytime vision is affected well below 25,000 feet, and it is side vision, not distant vision, that goes first.",
+    "reasons": [
+      "It is side vision, not distant vision, that goes first above 15,000 feet.",
+      "AIM 8-1-2 says above 15,000 feet the edges of the visual field gray out until only central vision remains: tunnel vision.",
+      "Daytime vision is affected well below 25,000 feet; tunnel vision begins above 15,000 feet."
+    ],
+    "idea": "Hypoxia narrows vision from the edges inward, and performance can seriously decline within 15 minutes at 15,000 feet.",
     "ref": "AIM 8-1-2 (Hypoxia)",
     "figure": null,
     "difficulty": 1,
@@ -581,6 +761,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says 'hold on tight' in two places is probably the least followed, because the flight has been gentle and passengers aren't ready for the jolt of a balloon weighing thousands of pounds meeting the ground; the pilot should point out the correct places to hold and hold on firmly too. Facing forward and keeping feet and knees together are also briefed, but the handbook singles out holding on.",
+    "reasons": [
+      "Keeping feet and knees together is also briefed, but the handbook singles out holding on as the least followed.",
+      "Facing the direction of travel is also briefed, but the handbook singles out holding on as the least followed.",
+      "After a gentle flight, passengers aren't ready for the jolt of landing, so 'hold on tight' in two places is probably the least followed."
+    ],
+    "idea": "A calm flight lulls passengers, so the pilot points out the handholds and holds on firmly too.",
     "ref": "FAA-H-8083-11B Ch. 8 ('Hold On Tight' in Two Places)",
     "figure": null,
     "difficulty": 1,
@@ -600,6 +786,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says that on instructional flights the crew follows the instructor's direction so the student can see and take part as much as possible, and must not take over any portion of the operation and deny the student the chance to learn. Relieving the pilot of routine tasks is the handbook's advice for competition flights, not training, and the instructor, not the crew, directs the student.",
+    "reasons": [
+      "On instructional flights, crew follow the instructor's direction so the student can see and take part as much as possible.",
+      "Relieving the pilot of routine tasks is the handbook's advice for competition flights. In training, it denies the student the chance to learn.",
+      "The instructor, not the crew, directs the student."
+    ],
+    "idea": "Crew behavior changes with the flight's purpose; on a training flight, the student's learning comes first.",
     "ref": "FAA-H-8083-11B Ch. 6 (Types of Flight)",
     "figure": null,
     "difficulty": 1,
@@ -619,6 +811,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook recommends a minimum of two in the chase vehicle, one driving and the other navigating and serving as a balloon spotter, and calls this perhaps the safest method; too many people in the vehicle can distract the driver. Four is the handbook's optimum inflation crew for a sport balloon, which is a different job.",
+    "reasons": [
+      "One person can't both drive safely and keep track of the balloon. The handbook recommends at least two.",
+      "The handbook recommends at least two: one drives, the other navigates and spots the balloon. It calls this perhaps the safest method.",
+      "Four is the handbook's optimum inflation crew for a sport balloon, a different job, and too many people can distract the driver."
+    ],
+    "idea": "Split the chase jobs so the driver only drives while someone else navigates and watches the balloon.",
     "ref": "FAA-H-8083-11B Ch. 6 (Number of Crewmembers); Ch. 3 (The Ground Crew)",
     "figure": null,
     "difficulty": 1,
@@ -638,6 +836,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says passengers may forget what they were told once the basket touches down, and a typical response is one foot forward with the knee locked, an unstable position that risks knee injury. The pilot should watch them, call out 'feet together,' 'knees bent' and 'hold on tight,' and model the stance. The other two are not the error the handbook describes.",
+    "reasons": [
+      "Sitting down isn't the error the handbook describes. It names one foot forward with the knee locked.",
+      "Passengers often forget the briefing at touchdown and put one foot forward with the knee locked, an unstable stance that risks knee injury.",
+      "Crouching too low isn't the error the handbook describes. It names one foot forward with the knee locked."
+    ],
+    "idea": "Even briefed passengers forget at touchdown, so watch them, call out 'feet together, knees bent, hold on tight' and model the stance.",
     "ref": "FAA-H-8083-11B Ch. 8 (Stay in the Basket)",
     "figure": null,
     "difficulty": 2,
@@ -657,6 +861,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook has the pilot give passengers their first briefing on flight and landing behavior before inflation, then reinforce it and give it again as soon as the decision to land is made. A single briefing on final comes at the busiest moment, and a signed agreement, which some companies use, supplements the briefings but does not replace them.",
+    "reasons": [
+      "The handbook has the first briefing before inflation, then repeats it as soon as the decision to land is made.",
+      "A single briefing on final comes at the busiest moment, and the handbook wants the first one before inflation.",
+      "A signed agreement, which some companies use, can supplement the briefings but doesn't replace them."
+    ],
+    "idea": "Brief early, then brief again when it counts; repetition is what gets passengers to do it right.",
     "ref": "FAA-H-8083-11B Ch. 6 (Passenger Briefing); Ch. 8 (Passenger Briefings & Management)",
     "figure": null,
     "difficulty": 1,
@@ -676,6 +886,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says to brief passengers again when they board: don't touch any control lines, take care of their possessions, stay within the confines of the basket, and above all obey the pilot in command. Balloon baskets normally have no passenger seats or belts, and 14 CFR 91.107(a) excepts a free balloon with a basket or gondola from the safety-belt rules, so a seat-belt briefing doesn't apply; passengers never run the burner or lean out.",
+    "reasons": [
+      "At boarding, the handbook has the pilot say: don't touch control lines, take care of belongings, stay inside the basket and obey the pilot.",
+      "Passengers never run the burner or lean out over the side.",
+      "Baskets normally have no passenger seats or belts, and 14 CFR 91.107(a) excepts a free balloon with a basket from the safety-belt rules."
+    ],
+    "idea": "A boarding briefing keeps passengers' hands off the controls and their bodies inside the basket, under the pilot's command.",
     "ref": "FAA-H-8083-11B Ch. 6 (Launch); 14 CFR 91.107(a)",
     "figure": null,
     "difficulty": 1,
@@ -695,6 +911,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says facing the direction of flight is the generally accepted stance, but in larger balloons with compartmented baskets some pilots have passengers face away; either is acceptable as long as it is briefed before flight and reinforced before landing. No rule ties the stance to the number of passengers.",
+    "reasons": [
+      "No rule ties the landing stance to the number of passengers.",
+      "Facing the direction of flight is the usual stance, but facing away is acceptable if it is briefed before flight and reinforced before landing.",
+      "The handbook allows facing away in larger balloons with compartmented baskets, as long as it is briefed."
+    ],
+    "idea": "The exact landing stance matters less than briefing it clearly before flight and again before landing.",
     "ref": "FAA-H-8083-11B Ch. 6 (Passenger Briefing); Ch. 8 (Face the Direction of Travel)",
     "figure": null,
     "difficulty": 2,
@@ -714,6 +936,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says some ride companies send an agreement ahead of time that includes the landing instructions and asks passengers to sign that they have reviewed and understand them; many pilots also demonstrate the landing stance on the ground. It adds to the briefings rather than replacing them, and weather, not paperwork, sets how long a balloon flight lasts.",
+    "reasons": [
+      "The agreement adds to the pilot's briefings; it never replaces them.",
+      "Weather, not paperwork, sets how long a balloon flight lasts.",
+      "Some ride companies send the landing instructions ahead and ask passengers to sign that they have reviewed and understood them."
+    ],
+    "idea": "Written agreements reinforce the landing briefing but never stand in for the pilot's own briefings.",
     "ref": "FAA-H-8083-11B Ch. 8 (Passenger Briefings & Management)",
     "figure": null,
     "difficulty": 1,
@@ -733,6 +961,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says the launch phase is the easy place to build landowner relations: pick launch sites that avoid flight paths and landings near sensitive areas such as livestock, expensive crops and nature preserves. It also says never to assume the right to use private property, and no landowner should be assumed to welcome a balloon.",
+    "reasons": [
+      "No landowner should be assumed to welcome a balloon, however large the farm.",
+      "The handbook says never to assume the right to use private property, launch included.",
+      "The launch phase is the easy place to build relations: pick sites whose likely flight paths avoid livestock, expensive crops and nature preserves."
+    ],
+    "idea": "Good landowner relations start with choices made on the ground, before the balloon flies over anyone.",
     "ref": "FAA-H-8083-11B Ch. 6 (Landowner Relations)",
     "figure": null,
     "difficulty": 1,
@@ -752,6 +986,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook treats domestic animals as property and notes that poultry, pigs, horses and cows can all be spooked by a balloon, so a conscientious pilot includes livestock in the 1,000-foot rule and stays at least 1,000 feet away. Five hundred feet is the 91.119(c) distance from persons, vessels, vehicles and structures, and 2,000 feet above the surface is the AIM's request over refuges and parks.",
+    "reasons": [
+      "Poultry, pigs, horses and cows can all be spooked by a balloon, so the handbook has a conscientious pilot stay at least 1,000 feet away.",
+      "Two thousand feet above the surface is the AIM's request over wildlife refuges and parks, not the handbook's livestock distance.",
+      "Five hundred feet is the 91.119(c) distance from persons, vessels, vehicles and structures, not the handbook's livestock distance."
+    ],
+    "idea": "Give animals on the ground more room than the regulation requires; a balloon overhead can frighten them.",
     "ref": "FAA-H-8083-11B Ch. 7 (Minimum Safe Altitude Requirements); 14 CFR 91.119(c)",
     "figure": null,
     "difficulty": 2,
@@ -771,6 +1011,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says a long windowless building with fans on the ends and roof usually means a poultry facility, where tens of thousands of birds can be startled by a burner blast and crowd so tightly that many are injured or suffocate; pilots should keep well clear. It is not a grain dryer, and no building is a reason to fly low, since 91.119 still applies.",
+    "reasons": [
+      "It isn't a grain dryer. A long windowless building with fans on the ends and roof usually means poultry.",
+      "No building is a reason to fly low, since 91.119 still applies, and this one likely holds thousands of birds.",
+      "Such buildings usually house poultry. A burner blast can startle tens of thousands of birds, who may crowd so tightly that many are injured or suffocate."
+    ],
+    "idea": "Learn to recognize animal housing from the air and keep well clear, so the burner doesn't panic those inside.",
     "ref": "FAA-H-8083-11B Ch. 7 (Landowner Relations: Identification of Animal Populations)",
     "figure": null,
     "difficulty": 2,
@@ -790,6 +1036,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says livestock breaking out as the balloon flies by demands immediate attention, since animals on a road are a serious traffic hazard; the crew should either find the farmer or take steps to contain or protect the livestock without endangering themselves. Driving on or leaving ignores a hazard the flight helped create and damages landowner relations.",
+    "reasons": [
+      "Driving on ignores a hazard the flight helped create, and cattle on a road are a serious traffic danger right now.",
+      "Leaving ignores a hazard the flight helped create and damages landowner relations.",
+      "Livestock breaking out demands immediate attention: find the farmer, or contain or protect the cattle without endangering the crew."
+    ],
+    "idea": "If the flight disturbs animals, the crew acts right away on the problem the flight helped create.",
     "ref": "FAA-H-8083-11B Ch. 7 (Landowner Relations: Identification of Animal Populations)",
     "figure": null,
     "difficulty": 1,
@@ -809,6 +1061,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook assumes most pibals rise about 300 feet per minute, so a pibal is about 150 feet up at 30 seconds, 300 feet at 1 minute and 450 feet at 1 minute 30 seconds. Three hundred feet is the 1-minute height, and 600 feet would take 2 minutes.",
+    "reasons": [
+      "Six hundred feet would take 2 minutes at 300 feet per minute.",
+      "At the assumed 300 feet per minute, 1 minute 30 seconds gives about 450 feet.",
+      "Three hundred feet is the height after 1 minute, not 1 minute 30 seconds."
+    ],
+    "idea": "Height equals rise rate times time; at 300 feet per minute, every 30 seconds adds about 150 feet.",
     "ref": "FAA-H-8083-11B Ch. 3 (Navigation; Appendix B)",
     "figure": null,
     "difficulty": 1,
@@ -828,6 +1086,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the plot forms a V starting at the launch site, with its legs at the extremes of the plotted winds, and the difference between the extremes is called steerage: flying higher tracks near the winds-aloft leg, contour flying near the surface leg, and changing altitude lets the pilot fly down the middle. Variation is the angle between true and magnetic north, and drift is not the handbook's term for this spread.",
+    "reasons": [
+      "The handbook calls the spread between the surface-wind and winds-aloft lines steerage: the range of tracks altitude changes can give.",
+      "Drift is not the handbook's term for this spread.",
+      "Variation is the angle between true and magnetic north, not a spread between wind tracks."
+    ],
+    "idea": "Plotting winds at different heights shows how much directional choice altitude changes can offer.",
     "ref": "FAA-H-8083-11B Ch. 3 (Navigation)",
     "figure": null,
     "difficulty": 2,
@@ -847,6 +1111,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says tissue balls fall about 350 feet per minute, and timing the fall lets the pilot estimate where the wind changes: after 1 minute the ball has dropped about 350 feet, so the change is near 700 − 350 = 350 feet AGL. Seven hundred feet is the release height, and 1,050 feet adds the fall instead of subtracting it. 14 CFR 91.15 allows dropping an object like this when reasonable precautions are taken to avoid injury or damage.",
+    "reasons": [
+      "Seven hundred feet is the release height, not where the ball turned.",
+      "1,050 feet adds the fall to the release height instead of subtracting it.",
+      "Falling about 350 feet per minute, the ball has dropped about 350 feet after 1 minute: 700 − 350 = 350 feet AGL. 14 CFR 91.15 allows such a drop when reasonable precautions are taken to avoid injury or damage."
+    ],
+    "idea": "To find a wind change below you, subtract how far the marker has fallen from your own height.",
     "ref": "FAA-H-8083-11B Ch. 7 (Winds Below); 14 CFR 91.15",
     "figure": null,
     "difficulty": 3,
@@ -866,6 +1136,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says officers may simply be curious or may think a law was broken; the pilot should always be polite, since most emergency responders know little about federal aviation law, and even when they are wrong there is no point antagonizing them, because it is better to listen than to end up in court. Arguing or leaving only makes the situation worse.",
+    "reasons": [
+      "The handbook says always be polite: most responders know little about federal aviation law, and listening beats ending up in court.",
+      "Arguing antagonizes the officer and only makes the situation worse, even when the pilot is right.",
+      "Leaving only makes the situation worse. Stay polite and listen."
+    ],
+    "idea": "On the ground, courtesy toward officials protects the pilot and the sport more than winning the argument.",
     "ref": "FAA-H-8083-11B Ch. 8 (Landowner Relations)",
     "figure": null,
     "difficulty": 1,
@@ -885,6 +1161,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says that if no one can be found, it may be necessary to carry the balloon and lift it over the fence; don't cut or knock down fences, which is probably trespassing, and in some places even carrying fence-cutting tools can be treated as having burglary tools. Trespass is often easy for the crew and vehicle even where it is hard for the balloon, so a landing gives no right to drive in.",
+    "reasons": [
+      "A landing gives no right to drive in. Trespass is often easy for the crew and vehicle even where it is hard for the balloon.",
+      "Cutting fences is probably trespassing, and in some places even carrying fence-cutting tools can be treated as having burglary tools.",
+      "If no one can be found, the crew may need to carry the balloon out and lift it over the fence, never cutting it."
+    ],
+    "idea": "A balloon landing gives no extra rights on private land; the crew must avoid damage and trespass.",
     "ref": "FAA-H-8083-11B Ch. 8 (Landowner Relations)",
     "figure": null,
     "difficulty": 2,
@@ -904,6 +1186,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says a crew chief should be named early to avoid conflicts: this person oversees all ground operations under the pilot's direction, directs the other crew and speaks for the pilot when meeting landowners. The go/no-go decision stays with the pilot in command, and ground crew have no FAA standing to fly the balloon.",
+    "reasons": [
+      "Ground crew have no FAA standing to fly the balloon, so a crew chief can't take over the burner.",
+      "The crew chief oversees ground operations under the pilot's direction, directs the other crew and speaks for the pilot with landowners.",
+      "The go/no-go decision stays with the pilot in command."
+    ],
+    "idea": "Naming a crew chief early avoids conflicts: one person runs the ground while the pilot keeps command.",
     "ref": "FAA-H-8083-11B Ch. 3 (The Ground Crew)",
     "figure": null,
     "difficulty": 1,
@@ -923,6 +1211,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says that from a distance a pilot may miss what rules a site out, such as livestock under a tree, standing water, a newly planted crop or another balloon deflating, and that crew can confirm the site, ask the landowner and report surface winds. Ground crew have no legal status under 14 CFR, and there is no field-size report.",
+    "reasons": [
+      "Ground crew have no legal status under 14 CFR, so they can't approve anything on the pilot's behalf.",
+      "There is no field-size report to the FAA after landing.",
+      "From a distance a pilot can miss livestock under a tree, standing water, a new crop or another balloon deflating; crew nearby can see them."
+    ],
+    "idea": "Crew on the ground add close-up eyes to the pilot's view from above.",
     "ref": "FAA-H-8083-11B Ch. 8 (Crew Responsibilities); Ch. 3 (The Ground Crew)",
     "figure": null,
     "difficulty": 1,
@@ -942,6 +1236,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says a good rule for the first half of the flight is to leapfrog ahead of the balloon, let it catch up and repeat, checking maps for the flight path, likely landing areas and routes. Staying under it would mean leaving public roads, which crews should stay on, and waiting at a forecast spot ignores changing winds.",
+    "reasons": [
+      "Waiting at a forecast spot ignores changing winds, and the balloon may land somewhere else.",
+      "Staying directly under the balloon would mean leaving public roads, which crews should stay on.",
+      "The handbook's rule for the first half is to leapfrog ahead, let the balloon catch up and repeat, checking maps for routes and likely landings."
+    ],
+    "idea": "A good chase stays flexible and ahead of the balloon while keeping to public roads.",
     "ref": "FAA-H-8083-11B Ch. 7 (Inflight Crew Management; Crew Behavior)",
     "figure": null,
     "difficulty": 1,
@@ -961,6 +1261,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says the pilot needs to know the crew is nearby, so when the vehicle stops, park it where the whole vehicle can be seen from the balloon; drive legally and politely, stay on public paved roads and obey no-trespassing signs. Speeding creates a false sense of emergency, and a crew stopped by police is no help, while vehicle trespass laws are strict.",
+    "reasons": [
+      "Speeding creates a false sense of emergency, and a crew stopped by police is no help to anyone.",
+      "The pilot needs to know the crew is nearby, so when stopped, park where the whole vehicle can be seen from the balloon.",
+      "Crews should stay on public paved roads and obey no-trespassing signs; vehicle trespass laws are strict."
+    ],
+    "idea": "A good chase crew stays visible, legal and polite, which keeps the pilot informed and landowners friendly.",
     "ref": "FAA-H-8083-11B Ch. 7 (Crew Behavior)",
     "figure": null,
     "difficulty": 1,
@@ -980,6 +1286,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says that when other balloons are launching from the same area, a crew member should step back to check that it is clear above, and that a slow climb is the best way to avoid running into balloons above, since the pilot can't see up through the envelope. A fast climb leaves the higher balloon no time to move, and waiting for every balloon to land isn't the handbook's advice.",
+    "reasons": [
+      "A fast climb leaves the higher balloon no time to move, and the pilot can't see up through the envelope.",
+      "Waiting for every balloon to land isn't the handbook's advice. A crew check above and a slow climb handle it.",
+      "The pilot can't see up through the envelope, so a crew member checks above, and a slow climb is the best way to avoid balloons overhead."
+    ],
+    "idea": "A balloon pilot can't see straight up, so use crew eyes and a slow climb whenever others may be above.",
     "ref": "FAA-H-8083-11B Ch. 6 (Launch)",
     "figure": null,
     "difficulty": 1,
@@ -999,6 +1311,12 @@
     ],
     "answer": 0,
     "explanation": "The Balloon Flying Handbook describes an unwritten, non-regulatory rule that the balloon below has the right-of-way because of its pilot's lack of visibility above; even so, the higher balloon needs time to climb away, so both pilots must stay alert. Neither height nor envelope size sets the custom, and the right-of-way rules of 91.113 still apply. Instructor's note (Brian Lynch): it isn't written, but it is as serious as any legal rule, because the balloon below can't see you. Don't abuse it: before a steep climb, check with your crew or other pilots that it's clear above, unless you are absolutely sure.",
+    "reasons": [
+      "By custom the lower balloon has the right-of-way, because its pilot can't see above. Treat it as seriously as a written rule; the higher balloon still needs time to climb away.",
+      "Envelope size doesn't set the custom. It rests on which pilot can't see, and the right-of-way rules of 91.113 still apply.",
+      "This reverses the custom. The lower balloon has the right-of-way, because its pilot can't see above."
+    ],
+    "idea": "The balloon below can't see you: honor the custom, and before a steep climb, check with crew or other pilots that it's clear above.",
     "ref": "FAA-H-8083-11B Ch. 6 (Launch); 14 CFR 91.113",
     "figure": null,
     "difficulty": 2,
@@ -1018,6 +1336,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says that once everything is loaded, a final check of the landing site makes sure no loose items are left, and a final check with the landowner and a quick thank-you is usually appropriate. Leaving without a word misses a chance to build goodwill, and one permission is not standing approval for future landings.",
+    "reasons": [
+      "Leaving without a word misses a chance to build goodwill with the landowner.",
+      "One permission is not standing approval for future landings.",
+      "The handbook ends with a final check that no loose items are left, then a check with the landowner and a quick thank-you."
+    ],
+    "idea": "Each landing ends with respect for the landowner's property and permission, which keeps the next landing welcome.",
     "ref": "FAA-H-8083-11B Ch. 8 (Packing the Balloon; Landowner Relations)",
     "figure": null,
     "difficulty": 1,
@@ -1037,6 +1361,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says some pilots wrongly leave out tether time: a tethered balloon is in flight configuration under Part 91, and all inflated time of a certificated balloon should be entered in the maintenance records so inspection times are met. Balloon flight time runs from first becoming buoyant until deflation, and there is no half-credit method.",
+    "reasons": [
+      "There is no half-credit method; all inflated time counts.",
+      "A tethered balloon is in flight configuration under Part 91, and balloon flight time runs from first becoming buoyant until deflation, so tether time can't be left out.",
+      "All inflated time of a certificated balloon goes in the maintenance records, tether time included, so inspection times are met."
+    ],
+    "idea": "For maintenance records, count all inflated time, whatever kind of flight it was.",
     "ref": "FAA-H-8083-11B Ch. 8 (Aircraft Log Books); 14 CFR 91.417",
     "figure": null,
     "difficulty": 2,
@@ -1056,6 +1386,12 @@
     ],
     "answer": 0,
     "explanation": "The PHAK and Balloon Flying Handbook say lifted unsaturated air cools 5.4°F per 1,000 feet and its dew point drops about 1°F per 1,000 feet, so the two converge at about 4.4°F per 1,000 feet (the Aviation Weather Handbook gives the Celsius version, 3°C and 0.5°C). The standard lapse rate describes the average atmosphere, not a rising parcel, and the moist rate applies only above the cloud base.",
+    "reasons": [
+      "Lifted unsaturated air cools 5.4°F per 1,000 feet while its dew point drops about 1°F, so the two close at about 4.4°F per 1,000 feet. In Celsius: 3°C and 0.5°C.",
+      "The 4.4 comes from 5.4 minus 1, not from the standard lapse rate, which describes the average atmosphere rather than a rising parcel of air.",
+      "The moist rate applies only above the cloud base. The rule of thumb finds where that base begins."
+    ],
+    "idea": "Cloud base is where a rising parcel's temperature catches its own dew point, which falls much more slowly.",
     "ref": "FAA-H-8083-25C Ch. 12 (Temperature/Dew Point Relationship); FAA-H-8083-11B Ch. 4 (Temperature/Dew Point Relationship); FAA-H-8083-28B 12.2",
     "figure": null,
     "difficulty": 2,
@@ -1075,6 +1411,12 @@
     ],
     "answer": 1,
     "explanation": "The Aviation Weather Handbook explains that relative humidity can change without any change in water vapor: as temperature falls toward a steady dew point, the spread narrows and relative humidity rises, reaching 100 percent when they meet. That is why the spread, not the dew point alone, is the fog warning.",
+    "reasons": [
+      "Relative humidity can change with no moisture added. It depends on how close the temperature is to the dew point.",
+      "As the temperature falls toward a steady dew point, the spread narrows and relative humidity rises, reaching 100 percent when they meet.",
+      "The spread is narrowing, so relative humidity rises, not falls."
+    ],
+    "idea": "Watch the temperature–dew point spread: as it narrows overnight, fog becomes likely.",
     "ref": "FAA-H-8083-28B 6.4; 6.6",
     "figure": null,
     "difficulty": 1,
@@ -1094,6 +1436,12 @@
     ],
     "answer": 0,
     "explanation": "In the air mass code, m means maritime (moist, formed over water) and T means tropical (warm), so mT air is warm and moist. Cold and dry is continental polar (cP), and extremely cold and deep is arctic (A).",
+    "reasons": [
+      "m means maritime, formed over water and moist; T means tropical, warm. So mT air is warm and moist.",
+      "Cold and dry describes continental polar (cP), not mT.",
+      "Extremely cold and deep describes arctic air, not mT."
+    ],
+    "idea": "Read an air mass code as where its moisture comes from (m or c) plus where its temperature comes from (T, P or A).",
     "ref": "FAA-H-8083-28B 11.2.1; FAA-H-8083-11B Ch. 4 (Air Masses)",
     "figure": null,
     "difficulty": 1,
@@ -1113,6 +1461,12 @@
     ],
     "answer": 0,
     "explanation": "The Balloon Flying Handbook says an air mass passing over a warmer surface is warmed from below, convective currents form and it becomes unstable, with good surface visibility; moist unstable air brings cumulus, showers and turbulence. Air cooled from below becomes stable and traps moisture, smoke and dust under an inversion, giving poor visibility, low stratus and fog, and air sinking under a strong high is also stable, often hazy.",
+    "reasons": [
+      "Air warmed from below forms convective currents and turns unstable, with good surface visibility; if moist, it brings cumulus and turbulence.",
+      "Air sinking under a strong high is stable and often hazy, not clear and bumpy.",
+      "Air cooled from below becomes stable and traps moisture, smoke and dust under an inversion, giving poor visibility, low stratus and fog."
+    ],
+    "idea": "Warmed from below means unstable, bumpy and clear; cooled from below means stable, smooth and hazy.",
     "ref": "FAA-H-8083-11B Ch. 4 (Air Masses: Characteristics); FAA-H-8083-28B 11.2.2",
     "figure": null,
     "difficulty": 2,
@@ -1132,6 +1486,12 @@
     ],
     "answer": 1,
     "explanation": "The Balloon Flying Handbook says Coriolis force is zero with calm winds and increases as wind speed increases; the Aviation Weather Handbook adds that at a given latitude it is directly proportional to wind speed, so doubling the wind doubles it. That is why surface friction, by slowing the wind, weakens Coriolis and lets surface wind cross the isobars toward low pressure. It is not strongest in light winds, and it does not act equally on all moving air.",
+    "reasons": [
+      "This is backward. Coriolis is zero in calm air and grows as the wind speeds up.",
+      "Coriolis is zero in calm air and grows with wind speed; at a given latitude, doubling the wind doubles it.",
+      "It doesn't act equally on all moving air; at a given latitude it is directly proportional to wind speed."
+    ],
+    "idea": "Slower wind means less Coriolis, which is why friction-slowed surface wind crosses the isobars toward low pressure.",
     "ref": "FAA-H-8083-11B Ch. 4 (Coriolis Force); FAA-H-8083-28B 10.3.2",
     "figure": null,
     "difficulty": 1,
@@ -1151,6 +1511,12 @@
     ],
     "answer": 2,
     "explanation": "The Balloon Flying Handbook says friction slows the wind up to an average of about 2,000 feet AGL, and above that the air normally flows parallel to the isobars, where Coriolis balances the pressure gradient (the Aviation Weather Handbook calls this the geostrophic wind). Flow straight across the isobars would happen only without Coriolis, and surface winds cross toward low pressure, not high.",
+    "reasons": [
+      "Flow straight across the isobars would happen only without Coriolis. Above the friction layer, Coriolis balances the pressure gradient.",
+      "Surface winds cross the isobars toward low pressure, not high, and above about 2,000 feet they run roughly parallel.",
+      "Above about 2,000 feet AGL, Coriolis balances the pressure gradient, so the wind flows roughly parallel to the isobars: the geostrophic wind."
+    ],
+    "idea": "Friction is what makes wind cross the isobars; remove it and the wind follows them.",
     "ref": "FAA-H-8083-11B Ch. 4 (Surface Friction); FAA-H-8083-28B 10.4",
     "figure": null,
     "difficulty": 2,
@@ -1170,6 +1536,12 @@
     ],
     "answer": 0,
     "explanation": "The Aviation Weather Handbook and Balloon Flying Handbook say the surface wind crosses the isobars at about 10° over water, increasing to 45° or more over rugged terrain, because more friction slows the wind more and weakens Coriolis more. The same pressure gradient doesn't give the same angle when the friction differs.",
+    "reasons": [
+      "Rugged terrain adds friction, slowing the wind and weakening Coriolis, so the angle reaches 45° or more, compared with about 10° over water.",
+      "This swaps the numbers: smooth water gives about 10°, rugged terrain about 45° or more.",
+      "The same pressure gradient doesn't give the same angle when the friction differs."
+    ],
+    "idea": "More surface friction means slower wind, weaker Coriolis and a bigger angle across the isobars.",
     "ref": "FAA-H-8083-28B 10.5; FAA-H-8083-11B Ch. 4 (Surface Friction)",
     "figure": null,
     "difficulty": 2,
@@ -1189,6 +1561,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says general weather patterns are closely related to the position, strength and orientation of the jet stream, and its preflight planning chapter tells pilots to watch pressure systems, fronts and the jet stream in the days before a flight. The jet stream is a high-altitude wind, not a dawn surface wind (a low-level jet is a separate feature), and it doesn't mark fog.",
+    "reasons": [
+      "The jet stream doesn't mark where fog forms.",
+      "The jet stream is a high-altitude wind, not a dawn surface wind. The low-level jet is a separate feature.",
+      "The handbook says general weather patterns are closely related to the jet stream's position, strength and orientation."
+    ],
+    "idea": "In the days before a flight, watch the big picture, pressure systems, fronts and the jet stream, to see the local weather coming.",
     "ref": "FAA-H-8083-11B Ch. 3 (Weather); Ch. 4 (The Jet Stream)",
     "figure": null,
     "difficulty": 1,
@@ -1208,6 +1586,12 @@
     ],
     "answer": 2,
     "explanation": "The PHAK explains that on cool, clear, calm nights, surfaces can chill the air touching them below its dew point; the moisture deposits as dew, or as frost if the temperature is below freezing. Rain freezing on contact is freezing rain, which forms clear ice, and droplets on a surface above freezing stay liquid.",
+    "reasons": [
+      "Rain freezing on contact is freezing rain, which forms clear ice, not frost.",
+      "Droplets on a surface above freezing stay liquid; they don't make frost.",
+      "On clear, calm nights a surface chills the air touching it below its dew point, and below freezing the moisture deposits as frost."
+    ],
+    "idea": "Dew and frost form the same way, a surface cooling air to its dew point; the temperature decides which one you get.",
     "ref": "FAA-H-8083-25C Ch. 12 (Dew and Frost); FAA-H-8083-28B 21.4.3",
     "figure": null,
     "difficulty": 1,
@@ -1227,6 +1611,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says rain or any frozen precipitation makes the balloon wet and heavier, often to the point that it can't hold altitude without exceeding the envelope's temperature limits, and heating wet fabric can degrade its coatings; precipitation also tends to make the air more unstable, with downdrafts, gusts, hail and lightning. Ice doesn't boost burner output, and wet fabric doesn't make the balloon climb.",
+    "reasons": [
+      "Rain or ice makes the balloon wet and heavier, often until it can't hold altitude without exceeding the envelope's temperature limits.",
+      "Ice doesn't boost burner output.",
+      "Wet fabric doesn't make the balloon climb. The added weight works the other way, and heating wet fabric can degrade its coatings."
+    ],
+    "idea": "Precipitation adds weight and instability, pushing the envelope toward its temperature limit, so balloons don't fly in it.",
     "ref": "FAA-H-8083-11B Ch. 3 (Weather)",
     "figure": null,
     "difficulty": 1,
@@ -1246,6 +1636,12 @@
     ],
     "answer": 1,
     "explanation": "The National Weather Service describes the Santa Ana as strong, hot winds that descend to the coast from the inland desert regions. The Aviation Weather Handbook explains why it arrives so warm and dry: descending air is compressed and warms about 3°C per 1,000 feet while its relative humidity falls, and it lists Santa Ana winds as a source of low-level wind shear. A Santa Ana blows from the land toward the sea, so it hasn't crossed the ocean, and friction isn't what warms it. Strong, gusty offshore winds like these are a reason to stay on the ground.",
+    "reasons": [
+      "A Santa Ana blows from the land toward the sea, so it hasn't crossed the ocean.",
+      "Descending air is compressed and warms about 3°C per 1,000 feet, so its relative humidity falls. The Aviation Weather Handbook also lists Santa Anas as a source of low-level wind shear.",
+      "Friction isn't what warms it. Compression as it descends warms it and lowers its relative humidity."
+    ],
+    "idea": "Air sinking downslope warms by compression and dries out, so strong offshore winds arrive hot, dry and gusty.",
     "ref": "NWS Glossary (Santa Ana Wind); FAA-H-8083-28B 12.2; 27.4.2.9.4",
     "figure": null,
     "difficulty": 2,
@@ -1265,6 +1661,12 @@
     ],
     "answer": 2,
     "explanation": "The Aviation Weather Handbook says dust devils form where the surface is strongly heated, usually at the boundary between surface types such as asphalt and dirt or irrigated fields and dirt roads, typically under clear skies and light winds, when the ground heats the air far more than the air just above it. An overcast dawn over wet ground gives little heating, and the handbook doesn't describe strong postfrontal winds over water as the setting.",
+    "reasons": [
+      "An overcast dawn over wet ground gives little heating, and dust devils need strong surface heating.",
+      "The handbook doesn't describe strong postfrontal winds over water as the setting. Dust devils need light wind and strongly heated ground.",
+      "Dust devils form where strong heating meets a boundary between surfaces, such as asphalt and dirt, typically under clear skies and light winds."
+    ],
+    "idea": "Dust devils need strong ground heating and light wind; expect them over mixed surfaces on clear, warming days.",
     "ref": "FAA-H-8083-28B 16.2.6.3.1",
     "figure": null,
     "difficulty": 1,
@@ -1284,6 +1686,12 @@
     ],
     "answer": 1,
     "explanation": "The Aviation Weather Handbook says winds in larger dust devils can reach 60 mph or more, strong ones can damage small structures, not all are easy to see, and pilots should not fly through them and should scan takeoff and landing areas. A dust devil can lift, spin and drop a balloon near the ground, so it makes a landing harder to control, not softer.",
+    "reasons": [
+      "A dust devil can lift, spin and drop a balloon near the ground, making a landing harder to control, not softer.",
+      "Winds in larger dust devils can reach 60 mph or more, and not all are easy to see. Pilots should not fly through them.",
+      "A dust devil can lift, spin and drop a balloon near the ground, and larger ones have winds of 60 mph or more."
+    ],
+    "idea": "Scan launch and landing areas for dust devils and stay clear; their winds are strong and not always visible.",
     "ref": "FAA-H-8083-28B 16.2.6.3.1; FAA-H-8083-11B Ch. 8 (Thermal Flight)",
     "figure": null,
     "difficulty": 1,
@@ -1303,6 +1711,12 @@
     ],
     "answer": 0,
     "explanation": "The Aviation Weather Handbook says the ground's frictional drag normally becomes insignificant above the lowest few thousand feet, but strong winds and rough terrain extend the friction layer to higher altitudes. Light wind over smooth ground keeps it shallow, and a strong surface inversion cuts the calm surface air off from the faster flow above.",
+    "reasons": [
+      "Strong wind and rough terrain extend the friction layer to higher altitudes.",
+      "A strong surface inversion cuts the calm surface air off from the faster flow above; it doesn't deepen the friction layer.",
+      "Light wind over smooth ground keeps the friction layer shallow."
+    ],
+    "idea": "The rougher the ground and the stronger the wind, the deeper the layer where the ground slows the wind.",
     "ref": "FAA-H-8083-28B 10.3.3",
     "figure": null,
     "difficulty": 2,
@@ -1322,6 +1736,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says balloons do not fly in significant or unstable weather, and a balloon should not be launched in the face of a squall line or during a tornado watch or warning. A watch does mean conditions are favorable rather than certain, but the handbook treats it as a no-go, and a storm's gust front can run many miles ahead of it.",
+    "reasons": [
+      "The handbook says a balloon should not be launched during a tornado watch or warning.",
+      "The handbook treats a watch as a no-go, and a storm's gust front can run many miles ahead of the storm.",
+      "A watch does mean conditions are favorable rather than certain, but the handbook still treats it as a no-go."
+    ],
+    "idea": "Balloons don't fly in significant or unstable weather; a severe-weather watch is reason enough to stay down.",
     "ref": "FAA-H-8083-11B Ch. 3 (Weather); Ch. 4 (Thunderstorms)",
     "figure": null,
     "difficulty": 1,
@@ -1341,6 +1761,12 @@
     ],
     "answer": 1,
     "explanation": "The Chart Users' Guide says contour lines join points of equal elevation (basic contours are 500 feet apart on sectionals), and closely spaced contours mean steep slopes while widely spaced contours mean gentle ones. Spacing shows steepness; the contour values show height, and contours have nothing to do with obstacles. Steep valley sides matter to a balloon pilot for drainage winds and landing options.",
+    "reasons": [
+      "Contour lines show elevation, not obstacles.",
+      "Closely spaced contours mean steep slopes; widely spaced ones mean gentle slopes. Basic contours on sectionals are 500 feet apart.",
+      "Spacing shows steepness. The contour values, not the spacing, show which side is higher."
+    ],
+    "idea": "On a chart, contour spacing tells you slope and contour values tell you height.",
     "ref": "FAA Chart Users' Guide (Land Features (Terrain) and Obstructions)",
     "figure": null,
     "difficulty": 1,
@@ -1360,6 +1786,12 @@
     ],
     "answer": 2,
     "explanation": "The Chart Users' Guide says a Class C ceiling value of T means the ceiling extends to, but not including, the floor of the overlying Class B airspace; SFC below it means this sector begins at the surface. Part-time Class C is shown by a separate note, and the Mode C veil has nothing to do with the label.",
+    "reasons": [
+      "Part-time Class C is shown by a separate note, not by a T.",
+      "The T has nothing to do with the Mode C veil.",
+      "T means the Class C extends up to, but not including, the floor of the Class B above. SFC means this sector starts at the surface."
+    ],
+    "idea": "When airspace is stacked, read each label as ceiling over floor, with T meaning 'up to the airspace above.'",
     "ref": "FAA Chart Users' Guide (Controlled Airspace: Class C)",
     "figure": null,
     "difficulty": 2,
@@ -1379,6 +1811,12 @@
     ],
     "answer": 0,
     "explanation": "The Chart Users' Guide reminds pilots that turbine blades and tips are not lighted; the obstruction lights sit on top of the nacelle at the hub, which can be 200 to 300 feet below the rotating blade tips. Clearing the light does not mean clearing the turbine, and the lights don't depend on the blades turning.",
+    "reasons": [
+      "Obstruction lights sit on the nacelle at the hub, which can be 200 to 300 feet below the blade tips. Blades and tips aren't lighted.",
+      "The lights don't depend on the blades turning.",
+      "The blades and tips aren't lighted. The lights sit at the hub, which can be 200 to 300 feet below the tips."
+    ],
+    "idea": "Clearing a turbine's light doesn't mean clearing the turbine; the unlit blades reach far higher.",
     "ref": "FAA Chart Users' Guide (Land Features (Terrain) and Obstructions)",
     "figure": null,
     "difficulty": 2,
@@ -1398,6 +1836,12 @@
     ],
     "answer": 1,
     "explanation": "The Chart Users' Guide says that in high-density areas such as city complexes, only the highest obstacle is shown, using the group obstacle symbol (at least two obstacles), to keep the chart readable. Other, lower obstacles may stand nearby; the symbol doesn't describe a light pattern, and the obstacles need not be the same height.",
+    "reasons": [
+      "The group symbol doesn't describe a light pattern. It means at least two obstacles.",
+      "In crowded areas, the group symbol marks at least two obstacles, and the elevation figures give the highest one.",
+      "The obstacles needn't be the same height. Only the highest is shown, and lower ones may stand nearby."
+    ],
+    "idea": "Charts simplify crowded areas, so expect more obstacles near a symbol than the chart shows.",
     "ref": "FAA Chart Users' Guide (Land Features (Terrain) and Obstructions; VFR Symbology: Obstructions)",
     "figure": null,
     "difficulty": 2,
@@ -1417,6 +1861,12 @@
     ],
     "answer": 2,
     "explanation": "The Chart Users' Guide defines airport elevation as the highest point on the usable portion of the landing areas. It isn't an average for the property, and it isn't measured at a building.",
+    "reasons": [
+      "Airport elevation isn't measured at a building such as the tower.",
+      "It isn't an average for the airport property.",
+      "Airport elevation is the highest point on the usable portion of the landing areas."
+    ],
+    "idea": "Charted airport elevation always refers to the highest usable landing surface.",
     "ref": "FAA Chart Users' Guide (Airports)",
     "figure": null,
     "difficulty": 1,
@@ -1436,6 +1886,12 @@
     ],
     "answer": 0,
     "explanation": "The Chart Users' Guide shows the length of the longest runway in hundreds of feet, rounded using 70 as the rounding point (8,070 feet is charted as 81 and 8,069 feet as 80), and the usable length may be less. The data block doesn't give width, and lengths are in feet, not meters.",
+    "reasons": [
+      "The data block gives the longest runway's length in hundreds of feet, so 38 means about 3,800 feet. Lengths round at 70: 8,070 feet is charted as 81.",
+      "The data block doesn't give runway width.",
+      "Runway lengths are charted in feet, not meters."
+    ],
+    "idea": "Sectional runway lengths are in hundreds of feet, and the usable length may be less than charted.",
     "ref": "FAA Chart Users' Guide (Airports)",
     "figure": null,
     "difficulty": 1,
@@ -1455,6 +1911,12 @@
     ],
     "answer": 1,
     "explanation": "In the Chart Users' Guide, L alone means runway lighting operates from sunset to sunrise, while *L means limitations exist, such as part-time, on-request or pilot-controlled lighting, so the pilot consults the Chart Supplement. A dash means no runway edge lights, and the airport beacon has its own symbol.",
+    "reasons": [
+      "No runway edge lights is shown by a dash, and the airport beacon has its own symbol.",
+      "*L means lighting limitations exist, such as part-time, on-request or pilot-controlled lighting, so the pilot checks the Chart Supplement.",
+      "That is what L alone means. The asterisk adds that limitations exist."
+    ],
+    "idea": "On a sectional, an asterisk flags conditions too detailed to chart; the Chart Supplement holds the details.",
     "ref": "FAA Chart Users' Guide (Airports)",
     "figure": null,
     "difficulty": 2,
@@ -1474,6 +1936,12 @@
     ],
     "answer": 2,
     "explanation": "The Chart Users' Guide says the compass rose is oriented to magnetic north, so bearings and radials read from it are magnetic. The chart's meridians run to true north, so a course measured against a meridian still needs variation applied, and runway direction plays no part in the rose.",
+    "reasons": [
+      "The chart's meridians run to true north, but the compass rose is oriented to magnetic north.",
+      "Runway direction plays no part in the compass rose.",
+      "The compass rose is oriented to magnetic north, so bearings and radials read from it are magnetic."
+    ],
+    "idea": "A VOR compass rose reads magnetic while chart meridians read true, so apply variation when moving between them.",
     "ref": "FAA Chart Users' Guide (Radio Aids to Navigation; VFR Symbology)",
     "figure": null,
     "difficulty": 1,
@@ -1493,6 +1961,12 @@
     ],
     "answer": 2,
     "explanation": "The Chart Users' Guide legend says an underline means no voice on that frequency, so the pilot can't hear voice broadcasts or talk on it. A shut-down NAVAID is shown with crosshatching, and NAVAIDs used to define Class B airspace have their own depiction.",
+    "reasons": [
+      "NAVAIDs that define Class B airspace have their own depiction, not an underline.",
+      "A shut-down NAVAID is shown with crosshatching, not an underline.",
+      "An underlined frequency means no voice on it, so the pilot can't hear voice broadcasts or talk on it."
+    ],
+    "idea": "Small chart marks carry exact meanings; an underline, crosshatching and special symbols each say something different.",
     "ref": "FAA Chart Users' Guide (VFR Symbology: Radio Aids to Navigation)",
     "figure": null,
     "difficulty": 2,
@@ -1512,6 +1986,12 @@
     ],
     "answer": 1,
     "explanation": "The Chart Users' Guide says Class B floors that extend 'upward from above' a certain altitude are preceded by a +, and operations at and below that altitude are outside the Class B. Without the +, a floor of 45 would put a balloon at 4,500 feet inside; the + never means the sector reaches the surface.",
+    "reasons": [
+      "Without the +, that would be true. The + means the floor begins above 4,500 feet, so 4,500 itself is outside.",
+      "A + before the floor means the Class B begins above that altitude, so operations at and below it are outside.",
+      "The + never means the sector reaches the surface."
+    ],
+    "idea": "Read every mark beside a Class B altitude; a plus sign puts the floor just above the number shown.",
     "ref": "FAA Chart Users' Guide (Controlled Airspace: Class B)",
     "figure": null,
     "difficulty": 3,
@@ -1531,6 +2011,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 3-5-6 says TRSAs aren't one of the airspace classes and have no Part 91 operating rules: the primary airport becomes Class D, the rest overlies Class E, and VFR participation in TRSA service is voluntary but encouraged. The Class D around the primary airport still needs radio contact, and nothing closes a TRSA to VFR traffic.",
+    "reasons": [
+      "Nothing closes a TRSA to VFR traffic.",
+      "A TRSA isn't one of the airspace classes. Only its primary airport becomes Class D, which needs radio contact.",
+      "AIM 3-5-6 says VFR participation in TRSA service is voluntary but encouraged, and TRSAs have no Part 91 operating rules."
+    ],
+    "idea": "A TRSA is a radar service, not an airspace class; the airspace underneath sets the actual rules.",
     "ref": "AIM 3-5-6; FAA Chart Users' Guide (Other Airspace Areas: TRSA)",
     "figure": null,
     "difficulty": 2,
@@ -1550,6 +2036,12 @@
     ],
     "answer": 1,
     "explanation": "The Chart Users' Guide says an unverified landing area is available but warrants more than ordinary precaution because of a lack of current information on field conditions, or information showing unusual operating limitations. Closed fields are charted as abandoned, for landmark value, and private fields are charted as non-public use.",
+    "reasons": [
+      "Private fields are charted with the non-public use symbol, not as unverified.",
+      "An unverified landing area is available but warrants more than ordinary caution, from missing current information or unusual limits.",
+      "Closed fields are charted as abandoned, for landmark value, not as unverified."
+    ],
+    "idea": "Airport symbols tell you how much is known about a field and how far to trust it.",
     "ref": "FAA Chart Users' Guide (VFR Symbology: Airports)",
     "figure": null,
     "difficulty": 2,
@@ -1569,6 +2061,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 3-4-1 says permanent special use airspace is charted with its hours, altitudes and controlling agency, and the Chart Users' Guide says prohibited, restricted and warning areas are listed in a tabulation on the chart, with alert areas and MOAs in their own list. Temporary restricted areas and temporary MOAs are not charted, so NOTAMs are still needed, and airport data blocks hold no special use airspace information.",
+    "reasons": [
+      "Prohibited, restricted and warning areas are listed in a tabulation on the chart, with hours, altitudes and controlling agency.",
+      "Airport data blocks hold no special use airspace information.",
+      "Permanent special use airspace is charted with its details. NOTAMs are needed for temporary areas, which aren't charted."
+    ],
+    "idea": "Permanent airspace details are on the chart; temporary ones come by NOTAM, so a preflight check needs both.",
     "ref": "AIM 3-4-1; FAA Chart Users' Guide (Chart Tabulations)",
     "figure": null,
     "difficulty": 2,
@@ -1588,6 +2086,12 @@
     ],
     "answer": 1,
     "explanation": "The Chart Users' Guide charts restricted or private airports (with soft runways or hard runways under 1,500 feet) as non-public use having landmark value. Being charted doesn't open them to the public, and the symbol says nothing about services. A balloon pilot who wants to launch or land at one still needs the owner's permission.",
+    "reasons": [
+      "The symbol says nothing about fuel or repair services.",
+      "Restricted or private airports are charted as non-public use because of their landmark value.",
+      "Being charted doesn't open them to the public. A balloon pilot still needs the owner's permission to use one."
+    ],
+    "idea": "A charted airport is not an open invitation; check its status and get permission before using a private field.",
     "ref": "FAA Chart Users' Guide (VFR Symbology: Airports)",
     "figure": null,
     "difficulty": 2,
@@ -1607,6 +2111,12 @@
     ],
     "answer": 2,
     "explanation": "The Chart Users' Guide says MTR route width varies and can extend several miles on either side of the charted centerline, with details in the DoD's FLIP AP/1B. The printed line is only the centerline, and there's no standard 1 NM width. Low-level military aircraft are fast, so the pilot should check route status and keep a sharp lookout.",
+    "reasons": [
+      "There is no standard 1 NM width. Route width varies.",
+      "The printed line is only the centerline, not the edge of the route.",
+      "MTR width varies and can extend several miles either side of the charted centerline; details are in the DoD's FLIP AP/1B."
+    ],
+    "idea": "Treat a military route as a wide corridor, check its status and keep a sharp lookout for fast, low aircraft.",
     "ref": "FAA Chart Users' Guide (Other Airspace Areas: Military Training Routes); AIM 3-5-2",
     "figure": null,
     "difficulty": 2,
@@ -1626,6 +2136,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says that from a level-flight rhythm, two consecutive standard burns add enough extra heat for a slow climb and three in a row give a faster climb; the pilot then returns to the level rhythm to hold that rate. The extra burn is surplus heat, not replacement, and one extra burn doesn't produce a maximum-rate climb.",
+    "reasons": [
+      "The second burn is surplus heat, not replacement, so the balloon begins to climb.",
+      "Two consecutive standard burns add enough extra heat for a slow climb, and three in a row give a faster one.",
+      "One extra burn gives only a slow climb, not a maximum-rate climb."
+    ],
+    "idea": "From a level rhythm, extra burns set a climb rate; then return to the rhythm to hold that rate.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents)",
     "figure": null,
     "difficulty": 1,
@@ -1645,6 +2161,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says an ascent of 200 to 300 feet per minute is slow enough to detect wind changes, while above 500 feet per minute the balloon can pass through small, narrow wind bands or slight direction changes without the pilot noticing. The faster rates save time but skip right past the layers the pilot is looking for.",
+    "reasons": [
+      "The handbook says 200 to 300 feet per minute is slow enough to detect wind changes at different altitudes.",
+      "Above 500 feet per minute, the balloon can pass through small, narrow wind bands without the pilot noticing.",
+      "At about 1,000 feet per minute, the balloon skips right past the narrow layers the pilot is looking for."
+    ],
+    "idea": "Climb slowly when hunting for a wind direction; fast climbs rush through thin layers unnoticed.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents)",
     "figure": null,
     "difficulty": 2,
@@ -1664,6 +2186,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says to launch and climb slowly, 100 to 200 feet per minute, to make an early decision about direction; with nothing to clear downwind, a slow ascent tests the wind and detects subtle changes, and it is also the best way to avoid balloons above. Fuel economy isn't the stated reason, and 91.119 allows lower flight only as needed for takeoff and landing, so lingering low isn't a goal.",
+    "reasons": [
+      "A slow climb of 100 to 200 feet per minute tests the wind early so the pilot can decide on direction, and helps avoid balloons above.",
+      "Fuel economy isn't the handbook's stated reason for the slow climb.",
+      "14 CFR 91.119 allows lower flight only as needed for takeoff and landing, so staying low isn't a goal."
+    ],
+    "idea": "Use the first minutes of a flight to read the winds, not just to gain height.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents); Ch. 6 (Launch)",
     "figure": null,
     "difficulty": 1,
@@ -1683,6 +2211,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says a rapid or steep descent is relative: 700 feet per minute started at 3,000 feet AGL is not necessarily rapid, but started at 300 feet it is rapid and may be critical, so rapid descents need plenty of height and distance from obstacles. What matters is the rate compared with the height left to stop it, given the balloon's slow response.",
+    "reasons": [
+      "A rapid descent is relative. Started at 3,000 feet AGL, 700 feet per minute isn't necessarily rapid.",
+      "Started at 300 feet, 700 feet per minute is rapid and may be critical, so it isn't normal from any height.",
+      "The handbook says 700 feet per minute isn't necessarily rapid from 3,000 feet AGL, but from 300 feet it is rapid and may be critical."
+    ],
+    "idea": "Judge a descent rate against the height left to stop it, given how slowly a balloon responds.",
     "ref": "FAA-H-8083-11B Ch. 7 (Rapid/Steep Descents)",
     "figure": null,
     "difficulty": 1,
@@ -1702,6 +2236,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says to make a long (twice standard) burn at the halfway point, burn again if there is no reaction, and stop immediately on sensing a reaction, letting the balloon descend to its pullout so the deceleration stops it just above the desired altitude. Because the balloon responds 6 to 15 seconds after a burn, burning until the descent stops piles on heat that will carry it into a climb, and venting now works against the recovery.",
+    "reasons": [
+      "Make a long burn at the halfway point and burn again if there is no reaction. Once the balloon responds, stop: the heat already added slows it to a pullout just above the desired altitude.",
+      "The balloon responds 6 to 15 seconds after a burn, so burning until the descent stops piles on heat that carries it into a climb.",
+      "Venting now works against the recovery."
+    ],
+    "idea": "Because heat acts seconds later, burn early and stop as soon as the balloon responds.",
     "ref": "FAA-H-8083-11B Ch. 7 (Rapid/Steep Descents; Contour Flying Techniques)",
     "figure": null,
     "difficulty": 2,
@@ -1721,6 +2261,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says hot air is constantly lost from the top of the envelope by leaking through the fabric, seams and deflation port, and heat is also lost by radiation; only the newest fabrics are nearly airtight, some grow more porous with age, and some colors radiate heat faster than others. With so many paths for heat to escape, level flight always needs regular burns.",
+    "reasons": [
+      "Hot air leaks out through the fabric, seams and deflation port, and heat is also lost by radiation.",
+      "Heat escapes through the fabric, seams and deflation port and by radiation, not only through the vent.",
+      "Only the newest fabrics are nearly airtight. Hot air leaks through the fabric, seams and deflation port."
+    ],
+    "idea": "An envelope always loses heat, so level flight always needs regular burns.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
     "figure": null,
     "difficulty": 1,
@@ -1740,6 +2286,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says an abrupt drop into slower air feels like going from no wind to a strong wind across the envelope, which removes the boundary layer on the fabric and greatly increases heat lost by conduction while distorting the envelope into a dish, which is very dangerous low down in a fully loaded balloon. The airflow doesn't usefully warm the envelope or seal it; it cools it.",
+    "reasons": [
+      "The sudden airflow cools the envelope rather than warming it.",
+      "It strips the boundary layer from the fabric and greatly increases heat lost by conduction, while dishing the envelope.",
+      "The airflow doesn't seal the fabric. It removes the boundary layer and speeds heat loss."
+    ],
+    "idea": "Any sudden wind across the envelope strips heat and dents its shape, which is most dangerous low down in a heavily loaded balloon.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 2,
@@ -1759,6 +2311,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says heat lost to a dish can change the slope of the approach and, without the pilot noticing, make it steeper; the stronger the shear, the greater the change. The lost heat must be replaced to make the balloon neutrally buoyant again, and more must be added to stop the downward momentum. Replacing only the loss leaves the balloon still sinking, and the normal rhythm ignores heat that is already gone.",
+    "reasons": [
+      "Heat lost to a dish steepens the approach, not flattens it, and replacing only the loss leaves the balloon still sinking.",
+      "The dish can steepen the approach without the pilot noticing. Replace the lost heat to get neutral, then add more to stop the sink.",
+      "The slope does change, and the normal rhythm ignores heat that is already gone."
+    ],
+    "idea": "After heat loss, replacing the heat only gets you back to neutral; stopping downward momentum takes more.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 2,
@@ -1778,6 +2336,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says some pilots intentionally create diminished capacity for a high-performance descent; in low or stable wind conditions it can be done successfully, but in strong wind shear it can prove disastrous. It is not a high-wind landing method, and distortion does reduce the envelope's capacity and push hot air out of the mouth.",
+    "reasons": [
+      "The handbook says deliberate distortion can work in low or stable winds but can prove disastrous in strong wind shear.",
+      "It isn't a high-wind landing method. In strong wind shear it can prove disastrous.",
+      "Distortion does reduce the envelope's capacity and pushes hot air out of the mouth."
+    ],
+    "idea": "A distorted envelope holds less hot air, so any technique that dishes it is dangerous in strong shear.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 2,
@@ -1797,6 +2361,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says to calibrate and time vent openings, to use the vent sparingly rather than in place of patience unless a rapid altitude change is needed, and notes that parachute vents usually carry a manufacturer's limit on how long they may be open, which can be disastrous to exceed. Venting dumps heat the burner must later replace, so it costs fuel rather than saving it.",
+    "reasons": [
+      "Venting dumps heat the burner must later replace, so it costs fuel rather than saving it.",
+      "Parachute vents usually carry a manufacturer's limit on how long they may be open, and exceeding it can be disastrous.",
+      "The handbook says to calibrate and time vent openings, use them sparingly unless a rapid altitude change is needed, and stay within the manufacturer's open-time limit."
+    ],
+    "idea": "Vent with patience and precision; every bit of heat let out has to be bought back with fuel.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents; Descents)",
     "figure": null,
     "difficulty": 1,
@@ -1816,6 +2386,12 @@
     ],
     "answer": 2,
     "explanation": "The burner is open 4 seconds out of every 40, one tenth of the time, so the fuel flow is about 202 × 0.1 ≈ 20 gallons per hour. Ten gallons would mean the valve was open only a twentieth of the time, and 50 gallons would mean a quarter of the time. Real burners and days vary, so the flight manual and the pilot's own records guide actual fuel planning.",
+    "reasons": [
+      "Ten gallons would mean the valve was open only a twentieth of the time, not a tenth.",
+      "Fifty gallons would mean the valve was open a quarter of the time, not a tenth.",
+      "Open 4 of every 40 seconds is one tenth of the time, so 202 × 0.1 ≈ 20 gallons per hour."
+    ],
+    "idea": "Fuel use scales with the share of time the burner is open; real planning still uses the flight manual and your own records.",
     "ref": "FAA-H-8083-11B Ch. 7 (The Standard Burn); Ch. 2 (Propane Primer)",
     "figure": null,
     "difficulty": 3,
@@ -1835,6 +2411,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says that because of burner design and the inefficiency of a valve that is only partly open, four 1-second burns do not produce as much heat as one 4-second burn; if less than a full burn is wanted, shorten the time the valve is open, not how far it opens. Short bursts are therefore not a one-for-one substitute for a full burn.",
+    "reasons": [
+      "Short bursts don't add more heat. A valve that is only partly open is inefficient.",
+      "Because of burner design and the inefficiency of a partly open valve, four 1-second bursts give less heat than one 4-second burn.",
+      "Short bursts aren't a one-for-one substitute; they add less heat. To add less, shorten the burn instead."
+    ],
+    "idea": "Control heat by how long the valve is open, not by how far it opens or by chopping burns into bursts.",
     "ref": "FAA-H-8083-11B Ch. 7 (The Standard Burn)",
     "figure": null,
     "difficulty": 2,
@@ -1854,6 +2436,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says the standard burn, four seconds, calibrates heat input so the pilot can plan in numbers of burns; it doesn't mean a burn that is standard between pilots, but each pilot opening and closing the valve the same way and making every burn exactly the same. It is a training method, not a manufacturer's rule.",
+    "reasons": [
+      "It is a training method, not a manufacturer's rule.",
+      "It isn't a standard shared between pilots. It means each pilot makes every one of their own burns the same way.",
+      "The four-second standard burn calibrates heat input: each of the pilot's burns is exactly the same, so the pilot can plan in numbers of burns."
+    ],
+    "idea": "Consistent burns turn heat into a countable unit, so a pilot can predict how the balloon will respond.",
     "ref": "FAA-H-8083-11B Ch. 7 (The Standard Burn)",
     "figure": null,
     "difficulty": 1,
@@ -1873,6 +2461,12 @@
     ],
     "answer": 2,
     "explanation": "Six hundred feet per minute is 10 feet per second, so 10 seconds of lag costs about 100 feet before the burn even begins to act, and more while the descent is being slowed. Sixty feet assumes 6 feet per second, and 600 feet treats 10 seconds as a full minute. This is why the Balloon Flying Handbook ties descent rate to height above the ground and stresses the 6 to 15 second response time.",
+    "reasons": [
+      "Sixty feet assumes 6 feet per second, but 600 feet per minute is 10 feet per second.",
+      "Six hundred feet treats 10 seconds as a full minute.",
+      "Six hundred feet per minute is 10 feet per second, so 10 seconds of lag costs about 100 feet before the burn acts."
+    ],
+    "idea": "Convert descent rate to feet per second and multiply by response time to see how much height the lag costs.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents & Descents; Descents, Fig. 7-5)",
     "figure": null,
     "difficulty": 2,
@@ -1892,6 +2486,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook lists adding weight to slow, stop or stabilize the basket among the ways ground crew help at landing, and says added weight or 'hands on' can let a pilot choose a smaller landing site or avoid obstacles, since it cuts the balloon's net lift at once. It changes nothing about shutting off the fuel and pilot lights before deflation.",
+    "reasons": [
+      "Crew weight changes nothing about shutting off the fuel and pilot lights before deflation.",
+      "Added weight slows, stops or steadies the basket and cuts net lift at once, so the pilot can choose a smaller site or avoid obstacles.",
+      "Hands on changes nothing about shutting off the fuel before deflating."
+    ],
+    "idea": "Crew weight is an instant way to cut net lift, which gives the pilot more landing options.",
     "ref": "FAA-H-8083-11B Ch. 1 (Human Resources); Ch. 8 (Ground Assistance)",
     "figure": null,
     "difficulty": 1,

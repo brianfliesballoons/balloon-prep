@@ -11,6 +11,12 @@
   ],
   "answer": 2,
   "explanation": "830.2 defines an aircraft accident as an occurrence between the time any person boards with the intention of flight and the time all such persons have disembarked, in which someone is killed or seriously injured or the aircraft is substantially damaged. Everyone had already left the basket, so this injury falls outside that window, even though a fracture is a serious injury. Part 830 also has no 'report only' category for an accident: an accident always needs immediate notification and the 10-day report.",
+  "reasons": [
+   "Part 830 has no 'report only' accident: any accident needs immediate notification and the 10-day report. And this one falls outside the accident window anyway.",
+   "A broken bone is a serious injury, but it makes an accident only between boarding for flight and everyone disembarking. Everyone had already left the basket.",
+   "The accident window runs from boarding with intent to fly until all those people have disembarked. Everyone was out, so this injury falls outside it."
+  ],
+  "idea": "Part 830's accident definition has a time window: from boarding with intent to fly until everyone aboard has disembarked.",
   "ref": "49 CFR 830.2 (Aircraft accident; Serious injury)",
   "figure": null,
   "difficulty": 3,
@@ -30,6 +36,12 @@
   ],
   "answer": 0,
   "explanation": "830.2 lists, as a serious injury, any injury that involves second- or third-degree burns, or any burns affecting more than 5 percent of the body surface. The 5 percent test is for burns of any degree; a second- or third-degree burn qualifies whatever its size. Hospitalization for more than 48 hours is a separate, independent test, not a requirement for every serious injury. So this flight was an accident, which requires immediate notification under 830.5.",
+  "reasons": [
+   "Under 830.2, any injury involving a second- or third-degree burn is a serious injury, whatever its size. That makes this flight an accident, which needs immediate notification under 830.5.",
+   "Hospitalization over 48 hours is one separate test for serious injury, not a requirement for all of them. A second-degree burn qualifies on its own.",
+   "The 5 percent test is for burns of any degree. A second- or third-degree burn is serious at any size."
+  ],
+  "idea": "Serious injury in 830.2 has several independent tests; meeting any one of them is enough.",
   "ref": "49 CFR 830.2 (Serious injury (5)); 49 CFR 830.5",
   "figure": null,
   "difficulty": 2,
@@ -49,6 +61,12 @@
   ],
   "answer": 0,
   "explanation": "830.2 defines substantial damage as damage that adversely affects structural strength, performance or flight characteristics and would normally need major repair or replacement, and it expressly excludes small punctured holes in the skin or fabric. With no serious injury and no substantial damage, there is no accident. Envelope damage is not on the 830.5(a) serious-incident list either, and small envelope repairs can even be preventive maintenance under part 43, appendix A.",
+  "reasons": [
+   "830.2 expressly excludes small punctured holes in the skin or fabric from substantial damage. With no serious injury either, there is no accident.",
+   "Damage alone doesn't make an accident; it must be substantial damage. Small punctures in the fabric are expressly excluded.",
+   "Envelope damage is not on the 830.5(a) serious-incident list. Small envelope repairs can even be preventive maintenance."
+  ],
+  "idea": "An accident needs death, serious injury or substantial damage; minor fabric damage meets none of these.",
   "ref": "49 CFR 830.2 (Substantial damage); 49 CFR 830.5(a); 14 CFR part 43, appendix A (c)(7)",
   "figure": null,
   "difficulty": 2,
@@ -68,6 +86,12 @@
   ],
   "answer": 1,
   "explanation": "830.5(a)(6) lists damage to property other than the aircraft estimated to exceed $25,000 (repair cost, or fair market value if a total loss, whichever is less) as a serious incident that requires immediate notification. Because it is an incident and not an accident, 830.15(a) requires the written report only when an authorized NTSB representative requests it. The 'nothing' answer forgets the incident list, and the 10-day answer reverses which step is mandatory.",
+  "reasons": [
+   "This reverses which step is mandatory. Over $25,000 of other property damage needs immediate notification; the written report is needed only if the NTSB asks.",
+   "Damage to other property estimated over $25,000 (repair cost, or fair market value if a total loss, whichever is less) is a listed serious incident (830.5(a)(6)). Notify at once; the report is due only on NTSB request.",
+   "This forgets the serious-incident list. Damage to other property estimated over $25,000 requires immediate notification, even with no injury."
+  ],
+  "idea": "Serious incidents need immediate notification, but unlike accidents, the written report is required only when the NTSB asks.",
   "ref": "49 CFR 830.5(a)(6); 49 CFR 830.15(a)",
   "figure": null,
   "difficulty": 3,
@@ -87,6 +111,12 @@
   ],
   "answer": 2,
   "explanation": "830.5(a)(4) lists in-flight fire as a serious incident requiring immediate notification. It is not an accident, because no one was seriously injured and the damage was not substantial, so under 830.15(a) a written report is filed only if the NTSB requests it. Putting the fire out does not remove the notification requirement.",
+  "reasons": [
+   "Putting the fire out does not remove the requirement. In-flight fire is a listed serious incident under 830.5(a)(4), so notification is immediate.",
+   "A fire alone does not make an accident; there was no serious injury or substantial damage. As an incident, the written report is filed only if the NTSB asks.",
+   "830.5(a)(4) lists in-flight fire as a serious incident, which requires immediate notification even when no one is hurt."
+  ],
+  "idea": "Some events need immediate NTSB notification even without injury or damage, because they are on the serious-incident list.",
   "ref": "49 CFR 830.5(a)(4); 49 CFR 830.15(a)",
   "figure": null,
   "difficulty": 2,
@@ -106,6 +136,12 @@
   ],
   "answer": 1,
   "explanation": "830.5(b) requires immediate notification when an aircraft is overdue and believed to have been in an accident. 830.15(a) then requires the report on the NTSB form (6120.1) within 10 days after an accident, or after 7 days if an overdue aircraft is still missing. Waiting until the balloon is found is not the rule, and Part 830 sets no 48-hour report.",
+  "reasons": [
+   "Part 830 sets no 48-hour report. The report is due within 10 days after an accident, or after 7 days if an overdue aircraft is still missing.",
+   "830.15(a) requires the written report after 7 days if an overdue aircraft is still missing.",
+   "The rule doesn't wait for the balloon to be found. If it is still missing after 7 days, the report is due then."
+  ],
+  "idea": "Know the two written-report clocks in 830.15(a): 10 days after an accident, 7 days for an overdue aircraft still missing.",
   "ref": "49 CFR 830.5(b); 49 CFR 830.15(a)",
   "figure": null,
   "difficulty": 3,
@@ -125,6 +161,12 @@
   ],
   "answer": 0,
   "explanation": "830.6 lists: aircraft type, nationality and registration; owner and operator; the pilot in command's name; date and time; last departure point and intended landing point; position relative to an easily defined geographical point; persons aboard, killed and seriously injured; nature of the accident, the weather and the known extent of damage; and any dangerous articles carried. Pilot experience, insurer and repair cost are not on the notification list.",
+  "reasons": [
+   "830.6 asks for the number of persons aboard, killed and seriously injured, if that information is available.",
+   "The insurer and repair cost are not on the 830.6 list. It asks only for the known extent of damage.",
+   "Pilot experience is not on the notification list. 830.6 asks for the pilot in command's name, not hours or flight review dates."
+  ],
+  "idea": "The NTSB notification describes the event itself: aircraft, people, place, time, weather and damage.",
   "ref": "49 CFR 830.6",
   "figure": null,
   "difficulty": 2,
@@ -144,6 +186,12 @@
   ],
   "answer": 1,
   "explanation": "830.10(b) allows wreckage to be disturbed or moved before the Board takes custody only as needed to remove persons injured or trapped, protect the wreckage from further damage, or protect the public from injury. Clearing it from a busy road fits the last reason. The rule does not depend on FAA approval, and taking photographs does not by itself permit packing the balloon away.",
+  "reasons": [
+   "830.10(b) does not depend on FAA approval. Wreckage may be moved only to free injured or trapped people, protect it, or protect the public.",
+   "830.10(b) allows moving wreckage before NTSB custody only for those three reasons. Clearing a busy road protects the public.",
+   "Photos don't give permission to move it. Only rescuing people, protecting the wreckage or protecting the public allow disturbing it before NTSB custody."
+  ],
+  "idea": "Before the NTSB takes custody, wreckage stays put unless people, the wreckage itself or the public need protecting.",
   "ref": "49 CFR 830.10(b)",
   "figure": null,
   "difficulty": 2,
@@ -163,6 +211,12 @@
   ],
   "answer": 0,
   "explanation": "830.10(c) requires sketches, descriptive notes and photographs, if possible, of the original positions and condition of the wreckage and any significant impact marks. 830.10(a) and (d) make the operator preserve the aircraft's records and keep all records about the accident until the Board says otherwise, so they stay with the operator, not with the FAA. Putting wreckage back would disturb it a second time.",
+  "reasons": [
+   "830.10(c) requires sketches, descriptive notes and photographs of the wreckage's original position and condition, if possible.",
+   "Putting the wreckage back would disturb it a second time. The rule asks for sketches, notes and photos of how it lay.",
+   "Records stay with the operator. 830.10(a) and (d) make the operator preserve and keep them until the Board says otherwise."
+  ],
+  "idea": "When wreckage must be moved, document how it lay so investigators can still reconstruct the scene.",
   "ref": "49 CFR 830.10(a), (c), (d)",
   "figure": null,
   "difficulty": 2,
@@ -182,6 +236,12 @@
   ],
   "answer": 0,
   "explanation": "61.133(b)(2)(ii) removes the airborne-heater limitation when the pilot obtains the required aeronautical experience in a gas balloon and receives a logbook endorsement from an authorized instructor attesting to that experience and to the ability to operate a gas balloon. No new practical or knowledge test is required, and more hot air time does not count toward gas balloon experience.",
+  "reasons": [
+   "61.133(b)(2)(ii) removes the limitation once the pilot has the required gas balloon experience and an authorized instructor's logbook endorsement.",
+   "More hot air time does not count as gas balloon experience. The limitation comes off with gas balloon experience and an endorsement.",
+   "No new practical or knowledge test is required. Gas balloon experience plus an instructor's logbook endorsement is enough."
+  ],
+  "idea": "The airborne-heater limitation is removed by experience and an endorsement in a gas balloon, not by more testing.",
   "ref": "14 CFR 61.133(b)(2)",
   "figure": null,
   "difficulty": 2,
@@ -201,6 +261,12 @@
   ],
   "answer": 2,
   "explanation": "61.133(a)(2)(ii) lets a commercial pilot with a lighter-than-air balloon rating give training for a certificate or rating, endorse an applicant for a balloon certificate, and endorse a logbook for solo operating privileges in a balloon. The FAA issues no flight instructor rating for balloons (61.5(c)), so this privilege comes with the commercial certificate itself. No examiner countersignature is required.",
+  "reasons": [
+   "No examiner countersignature is required. The privilege comes with the commercial balloon certificate itself.",
+   "The FAA issues no flight instructor rating for balloons (61.5(c)). Under 61.133, commercial balloon pilots endorse for solo themselves.",
+   "61.133(a)(2)(ii) lets a commercial balloon pilot give training and endorse a logbook for solo privileges in a balloon."
+  ],
+  "idea": "In balloons, instructing privileges come with the commercial certificate; there is no separate flight instructor certificate.",
   "ref": "14 CFR 61.133(a)(2)(ii)(A)-(C); 14 CFR 61.5(c)",
   "figure": null,
   "difficulty": 2,
@@ -220,6 +286,12 @@
   ],
   "answer": 0,
   "explanation": "61.23(a)(2)(iii) requires at least a second-class medical when exercising the privileges of a commercial certificate with a balloon class rating for compensation or hire. Acting as pilot in command for hire is a commercial privilege under 61.133(a)(1)(ii) even with no one else aboard. The exception that matters here is giving flight training (61.23(b)(5)), and a third-class medical does not meet the commercial requirement.",
+  "reasons": [
+   "Acting as pilot in command for hire uses commercial privileges, so 61.23(a)(2)(iii) requires at least a second-class medical.",
+   "Being paid to fly is itself a commercial privilege under 61.133(a)(1)(ii), even with no one else aboard. The second-class requirement applies.",
+   "A third-class medical does not meet the commercial requirement. Balloon flying for hire needs at least a second-class."
+  ],
+  "idea": "The medical follows the pay, not the passengers: balloon flying for hire needs a second-class medical, except flight training.",
   "ref": "14 CFR 61.23(a)(2)(iii), (b)(5); 14 CFR 61.133(a)(1)(ii)",
   "figure": null,
   "difficulty": 2,
@@ -239,6 +311,12 @@
   ],
   "answer": 1,
   "explanation": "61.23(b)(4) and 61.3(c)(2)(vi)(A) excuse a pilot with a balloon class rating from holding a medical certificate while exercising private pilot privileges in a balloon. Holding a commercial certificate does not oblige the pilot to use it; the second-class requirement applies only when commercial balloon privileges are used for compensation or hire. Carrying passengers alone does not trigger any medical requirement in a balloon.",
+  "reasons": [
+   "Carrying passengers alone triggers no medical requirement in a balloon. Unpaid flying uses private privileges, which need no medical.",
+   "61.23(b)(4) and 61.3(c)(2)(vi)(A) excuse a balloon pilot from holding a medical while exercising private privileges.",
+   "Holding a commercial certificate doesn't oblige the pilot to use it. The second-class applies only when flying for compensation or hire."
+  ],
+  "idea": "What matters is which privileges are used: unpaid balloon flying is private and needs no medical.",
   "ref": "14 CFR 61.23(b)(4); 14 CFR 61.3(c)(2)(vi)(A)",
   "figure": null,
   "difficulty": 2,
@@ -258,6 +336,12 @@
   ],
   "answer": 1,
   "explanation": "61.23(b)(5) and 61.3(c)(2)(vi)(B) require no medical certificate when a commercial balloon pilot gives flight training under 61.133(a)(2)(ii). Carrying passengers for hire needs a second-class medical (61.23(a)(2)(iii)), and under 61.23(d) a second-class used for commercial privileges lasts 12 calendar months at any age; the 24-month figure applies only to lower-level privileges at age 40 or older. Feeling fit does not substitute for the certificate.",
+  "reasons": [
+   "Paying passengers require a second-class medical within its 12-month commercial limit. Feeling fit does not substitute for the certificate.",
+   "61.23(b)(5) and 61.3(c)(2)(vi)(B) require no medical when a commercial balloon pilot gives flight training.",
+   "For commercial privileges a second-class lasts 12 calendar months at any age (61.23(d)). The 24-month figure covers lower-level privileges at 40 or older."
+  ],
+  "idea": "For commercial balloon pilots, paid flight training is the exception to the second-class medical requirement.",
   "ref": "14 CFR 61.23(a)(2)(iii), (b)(5), (d); 14 CFR 61.3(c)(2)(vi)(B)",
   "figure": null,
   "difficulty": 2,
@@ -277,6 +361,12 @@
   ],
   "answer": 0,
   "explanation": "61.3(c)(2)(i) excuses a person exercising student pilot privileges while seeking a balloon class rating from holding a medical certificate. The driver's-license alternative in 61.3(c)(2)(ii) is for students seeking sport pilot privileges in aircraft other than gliders or balloons. A third-class medical is the usual requirement for airplane students, not balloon students.",
+  "reasons": [
+   "61.3(c)(2)(i) excuses a student seeking a balloon rating from holding a medical certificate.",
+   "The driver's-license alternative is for sport pilot students in aircraft other than gliders or balloons. A balloon student needs no medical at all.",
+   "A third-class medical is the usual requirement for airplane students, not balloon students, who are exempt."
+  ],
+  "idea": "Balloon students and private balloon pilots need no medical; it enters only with commercial flying for hire, other than flight training.",
   "ref": "14 CFR 61.3(c)(2)(i)-(ii)",
   "figure": null,
   "difficulty": 1,
@@ -296,6 +386,12 @@
   ],
   "answer": 0,
   "explanation": "61.57(a)(1) requires three takeoffs and three landings within the preceding 90 days, as sole manipulator, in the same category and class, before carrying persons. 61.57(a)(2) lets a pilot who is not current act as pilot in command to regain currency under day VFR with no persons or property aboard other than those needed for the flight. A flight review (61.56) is a separate requirement; the instructor may combine the two, but the review alone does not supply the three takeoffs and landings.",
+  "reasons": [
+   "61.57(a)(2) lets a pilot who isn't current regain currency in day VFR with no one aboard except people needed for the flight.",
+   "A flight review is a separate requirement under 61.56. It does not supply the three takeoffs and landings 61.57(a) requires.",
+   "The three takeoffs and landings must come before carrying persons. A flight with a passenger aboard can't be used to get current."
+  ],
+  "idea": "Passenger currency must be earned before passengers board: three takeoffs and landings in 90 days, same category and class.",
   "ref": "14 CFR 61.57(a)(1)-(2); 14 CFR 61.56(h)",
   "figure": null,
   "difficulty": 2,
@@ -315,6 +411,12 @@
   ],
   "answer": 0,
   "explanation": "61.57(b) applies only to flights carrying persons between 1 hour after sunset and 1 hour before sunrise. A 0610 launch is 30 minutes before sunrise, outside that period, so only the 61.57(a) daytime requirement applies. The 6-calendar-month look-back belongs to instrument currency. Note that a separate rule, 91.209, still requires lighted position lights before sunrise.",
+  "reasons": [
+   "The night rule covers 1 hour after sunset to 1 hour before sunrise. A 0610 launch is 30 minutes before sunrise, so only the 90-day rule applies.",
+   "The 6-calendar-month look-back belongs to instrument currency. Passenger-carrying currency uses the preceding 90 days.",
+   "Night currency applies only from 1 hour after sunset to 1 hour before sunrise. This launch is outside that period."
+  ],
+  "idea": "Night currency runs 1 hour after sunset to 1 hour before sunrise; position lights run sunset to sunrise.",
   "ref": "14 CFR 61.57(a)-(b); 14 CFR 91.209(a)",
   "figure": null,
   "difficulty": 3,
@@ -334,6 +436,12 @@
   ],
   "answer": 2,
   "explanation": "61.56(a) requires at least 1 hour of flight training and 1 hour of ground training, including a review of the current part 91 general operating and flight rules and the maneuvers and procedures the reviewer considers necessary. The three-flight substitute in 61.56(b) is for glider pilots only, and no regulation lets a balloon pilot skip the flight portion.",
+  "reasons": [
+   "Three instructional flights is the 61.56(b) substitute for glider pilots only. Balloon pilots need flight and ground training.",
+   "No regulation lets a balloon pilot skip the flight portion. The review needs at least 1 hour of flight training as well.",
+   "61.56(a) requires at least 1 hour of flight training and 1 hour of ground training, including a review of part 91 rules."
+  ],
+  "idea": "A balloon flight review always has both parts: at least 1 hour in the air and 1 hour on the ground.",
   "ref": "14 CFR 61.56(a)-(b)",
   "figure": null,
   "difficulty": 1,
@@ -353,6 +461,12 @@
   ],
   "answer": 1,
   "explanation": "61.56(d)(1) says a pilot who has passed a practical test for a pilot certificate or rating within the review period need not accomplish a flight review. The period in 61.56(c) runs from the beginning of the 24th calendar month before the month of the flight, so a March 2025 test is good through the end of March 2027. Counting to the exact day ignores the calendar-month rule, and 12 months is not the flight review interval.",
+  "reasons": [
+   "This counts to the exact day. The review period is measured in calendar months, so it runs through the end of March 2027.",
+   "Passing a practical test stands in for a flight review (61.56(d)(1)). The 24-calendar-month period makes a March 2025 test good through March 31, 2027.",
+   "12 months is not the flight review interval. The period is 24 calendar months."
+  ],
+  "idea": "Flight review periods run in calendar months, so validity ends on the last day of the month.",
   "ref": "14 CFR 61.56(c), (d)(1)",
   "figure": null,
   "difficulty": 2,
@@ -372,6 +486,12 @@
   ],
   "answer": 1,
   "explanation": "61.56(c)(1) requires a flight review 'given in an aircraft for which that pilot is rated'; it does not have to be in the category being flown. Recent experience is different: the 61.57 takeoffs and landings must be in the same category and class, so she still needs three balloon takeoffs and landings within 90 days to carry passengers. The flight review rule makes no distinction for flights for hire.",
+  "reasons": [
+   "The flight review rule makes no distinction for flights for hire. A review in any aircraft she is rated in counts.",
+   "61.56(c)(1) requires the review only in an aircraft for which she is rated. It need not be a balloon.",
+   "The flight review does not have to match the category flown. It is the 61.57 takeoffs and landings that must be in the same category and class."
+  ],
+  "idea": "Flight reviews carry across aircraft you are rated in; passenger currency under 61.57 must be in the same category and class.",
   "ref": "14 CFR 61.56(c)(1); 14 CFR 61.57(a)",
   "figure": null,
   "difficulty": 2,
@@ -391,6 +511,12 @@
   ],
   "answer": 0,
   "explanation": "61.51(b)(1) requires the date, total flight time, the locations where the aircraft departed and arrived, and the type and identification of the aircraft, plus the type of pilot experience and the conditions of flight. Passenger names are not a required entry, though many ride operators keep them in separate records.",
+  "reasons": [
+   "Passenger names are not a required entry under 61.51(b), though ride operators often keep them in separate records.",
+   "61.51(b)(1) does require the type and identification of the aircraft.",
+   "61.51(b)(1) does require the locations where the aircraft departed and arrived."
+  ],
+  "idea": "A required logbook entry records the flight itself: date, time, places, aircraft, type of experience and conditions.",
   "ref": "14 CFR 61.51(b)",
   "figure": null,
   "difficulty": 1,
@@ -410,6 +536,12 @@
   ],
   "answer": 1,
   "explanation": "61.51(d) allows solo flight time to be logged only when the pilot is the sole occupant of the aircraft (the only exception is a student acting as pilot in command of an airship that requires more than one pilot). A rated private pilot who is sole manipulator may log the flight as pilot-in-command time under 61.51(e)(1)(i), but it will not count as one of the required solo flights.",
+  "reasons": [
+   "Solo means sole occupant, not only pilot. With the spouse aboard, it is not solo time.",
+   "A rated private pilot who is sole manipulator logs PIC time (61.51(e)(1)(i)). Solo time needs the pilot to be the sole occupant (61.51(d)), so this flight won't count as a required solo.",
+   "Touching the controls is not the test. Solo time requires being the only person aboard."
+  ],
+  "idea": "Solo means alone in the aircraft; PIC time is a separate logging category with its own tests.",
   "ref": "14 CFR 61.51(d), (e)(1)(i); 14 CFR 61.129(h)(4)(ii)(B)",
   "figure": null,
   "difficulty": 2,
@@ -429,6 +561,12 @@
   ],
   "answer": 1,
   "explanation": "61.3(l) requires a certificate holder to present the certificate and photo ID on request from the Administrator, an authorized NTSB representative, any federal, state, or local law enforcement officer, or an authorized TSA representative. A landowner is not on that list, although showing it as a courtesy may help landowner relations. The FAA is only one of the four.",
+  "reasons": [
+   "A landowner is not on the 61.3(l) list. Showing it as a courtesy may help landowner relations, but it is not required.",
+   "61.3(l) lists any federal, state or local law enforcement officer among those who may ask to see the certificate.",
+   "The FAA is only one of four. The FAA, an authorized NTSB representative, any law enforcement officer, and TSA may all ask."
+  ],
+  "idea": "Four can require you to show your certificate: the FAA, the NTSB, law enforcement and the TSA.",
   "ref": "14 CFR 61.3(l)",
   "figure": null,
   "difficulty": 1,
@@ -448,6 +586,12 @@
   ],
   "answer": 0,
   "explanation": "61.60 says a certificate holder who changes permanent mailing address may not exercise the certificate's privileges after 30 days from the change unless the FAA Airman Certification Branch has been notified in writing. If the new mailing address is a post office box, the pilot must also give a current residential address.",
+  "reasons": [
+   "61.60 allows 30 days after the change; after that, privileges stop unless the Airman Certification Branch was notified in writing. A post office box address also needs a current residential address.",
+   "60 days is not the 61.60 limit. Privileges stop 30 days after the change without written notice.",
+   "90 days is not the 61.60 limit. The deadline is 30 days after the change."
+  ],
+  "idea": "A new permanent mailing address must be reported to the FAA in writing within 30 days to keep using the certificate.",
   "ref": "14 CFR 61.60",
   "figure": null,
   "difficulty": 1,
@@ -467,6 +611,12 @@
   ],
   "answer": 0,
   "explanation": "61.83(b) sets the minimum student pilot age at 14 for a glider or balloon. 16 is the student minimum for other aircraft (61.83(a)) and also the minimum for a private balloon certificate (61.103(b)); 17 is the private minimum for aircraft other than gliders and balloons.",
+  "reasons": [
+   "61.83(b) sets 14 as the minimum student pilot age for a glider or balloon.",
+   "16 is the student minimum for other aircraft and the private balloon minimum. A balloon student can start at 14.",
+   "17 is the private pilot minimum for aircraft other than gliders and balloons, not a student minimum."
+  ],
+  "idea": "Balloon age minimums run lower than for powered aircraft: 14 for a student certificate, 16 for private.",
   "ref": "14 CFR 61.83(a)-(b); 14 CFR 61.103(a)-(b)",
   "figure": null,
   "difficulty": 1,
@@ -486,6 +636,12 @@
   ],
   "answer": 0,
   "explanation": "61.87(n) prohibits solo flight unless the student has an endorsement for the specific make and model from an instructor who gave the training within the 90 days preceding the flight, and 61.87(p)(4) keeps solo privileges current only if an instructor updates the logbook every 90 days. Recent solo flights do not extend the endorsement, and it does not run until the checkride.",
+  "reasons": [
+   "61.87(n) requires an endorsement from an instructor who gave the training within the preceding 90 days. At 100 days, it has lapsed.",
+   "The endorsement does not run until the checkride. Under 61.87(p)(4) an instructor must update it every 90 days.",
+   "Recent solo flights do not extend the endorsement. Only an instructor's update every 90 days keeps it current."
+  ],
+  "idea": "Student solo endorsements lapse after 90 days unless an instructor renews them; the student's own flying doesn't reset the clock.",
   "ref": "14 CFR 61.87(n), (p)(4)",
   "figure": null,
   "difficulty": 2,
@@ -505,6 +661,12 @@
   ],
   "answer": 2,
   "explanation": "61.89(a)(1) prohibits a student pilot from acting as pilot in command of an aircraft carrying a passenger, with no exception for waivers, cost sharing or another student aboard. The flight would also no longer be solo under 61.87(a), because the student would not be the sole occupant.",
+  "reasons": [
+   "61.89(a)(1) has no exception for waivers or cost sharing. A student pilot may not carry a passenger.",
+   "There is no exception for another student aboard. A student pilot may not act as pilot in command with any passenger.",
+   "61.89(a)(1) prohibits a student pilot from acting as pilot in command of an aircraft carrying a passenger."
+  ],
+  "idea": "Student privileges are solo privileges: no passengers of any kind.",
   "ref": "14 CFR 61.89(a)(1); 14 CFR 61.87(a)",
   "figure": null,
   "difficulty": 1,
@@ -524,6 +686,12 @@
   ],
   "answer": 1,
   "explanation": "61.103(b) sets 16 as the minimum age for a private certificate with a glider or balloon rating; 61.103(a) sets 17 for other ratings. Fourteen is the minimum age for a balloon student pilot certificate (61.83(b)), not the private certificate.",
+  "reasons": [
+   "14 is the minimum for a balloon student pilot certificate (61.83(b)), not the private certificate.",
+   "61.103(b) sets 16 as the minimum age for a private certificate with a balloon rating.",
+   "17 is the private minimum for other ratings (61.103(a)). For gliders and balloons it is 16."
+  ],
+  "idea": "Keep the balloon ladder straight: 14 for the student certificate, 16 for the private certificate.",
   "ref": "14 CFR 61.103(a)-(b); 14 CFR 61.83(b)",
   "figure": null,
   "difficulty": 1,
@@ -543,6 +711,12 @@
   ],
   "answer": 1,
   "explanation": "61.109(h) requires 10 hours of flight training with at least six training flights; for a balloon with an airborne heater, (h)(2) adds two 1-hour training flights within 2 calendar months before the test, one solo flight, and one controlled ascent to 2,000 feet above the launch site. Two solo flights and a 3,000-foot ascent are the commercial hot air requirements (61.129(h)(4)(ii)); two 2-hour flights are the gas balloon requirement.",
+  "reasons": [
+   "Two 2-hour flights are the gas balloon requirement. For a hot air balloon, (h)(2) calls for two 1-hour training flights.",
+   "61.109(h)(2) includes one solo flight and one controlled ascent to 2,000 feet above the launch site, plus two 1-hour training flights within 2 calendar months before the test.",
+   "Two solos and a 3,000-foot ascent are the commercial hot air requirements (61.129(h)(4)(ii)). Private needs one solo and 2,000 feet."
+  ],
+  "idea": "Private and commercial hot air training differ: private is one solo and 2,000 feet; commercial is two solos and 3,000 feet.",
   "ref": "14 CFR 61.109(h)(1)-(2); 14 CFR 61.129(h)(4)(ii)",
   "figure": null,
   "difficulty": 2,
@@ -562,6 +736,12 @@
   ],
   "answer": 0,
   "explanation": "61.123(a) sets a minimum age of 18, and 61.123(h) requires the applicant to hold at least a private pilot certificate (or meet 61.73). A medical certificate is not an eligibility requirement; once certificated, the pilot needs a second-class medical only to fly for compensation or hire other than flight training (61.23).",
+  "reasons": [
+   "61.123 requires the applicant to be at least 18 (61.123(a)) and hold at least a private pilot certificate (61.123(h)).",
+   "A medical is not an eligibility requirement. Once certificated, the pilot needs a second-class only to fly for hire other than flight training.",
+   "16 is not the commercial age, and a student certificate isn't enough. The applicant must be 18 and hold at least a private certificate."
+  ],
+  "idea": "Eligibility for a certificate and what you need to use it for hire are separate questions.",
   "ref": "14 CFR 61.123(a), (h); 14 CFR 61.23(a)(2)(iii)",
   "figure": null,
   "difficulty": 1,
@@ -581,6 +761,12 @@
   ],
   "answer": 1,
   "explanation": "61.129(h) requires at least 35 hours of flight time as a pilot, including 20 hours in balloons, 10 flights in balloons, two flights as pilot in command, and 10 hours of flight training with at least 10 training flights. The 20 and 10 figures are parts of that total, not the total itself, and there is no 35-hour pilot-in-command requirement.",
+  "reasons": [
+   "The total is 35 hours, not 50, and there is no 35-hour pilot-in-command requirement.",
+   "61.129(h) requires 35 hours as a pilot, including 20 hours in balloons and 10 flights in balloons.",
+   "20 hours in balloons and 10 hours of training are parts of the total, not the total. The total is 35 hours."
+  ],
+  "idea": "Read experience requirements as a total with parts inside it; don't mistake a part for the total.",
   "ref": "14 CFR 61.129(h)(1)-(4)",
   "figure": null,
   "difficulty": 2,
@@ -600,6 +786,12 @@
   ],
   "answer": 1,
   "explanation": "61.129(h)(4)(ii)(B) requires two solo flights in a balloon with an airborne heater, along with two 1-hour training flights in the 2 calendar months before the test and one controlled ascent to 3,000 feet. One solo flight is the private requirement (61.109(h)(2)(ii)), and 10 is the number of training flights and of flights in balloons.",
+  "reasons": [
+   "One solo flight is the private requirement (61.109(h)(2)(ii)). The commercial hot air rule requires two.",
+   "61.129(h)(4)(ii)(B) requires two solo flights in a balloon with an airborne heater.",
+   "10 is the number of training flights and of flights in balloons, not of solo flights."
+  ],
+  "idea": "The commercial hot air extras are two 1-hour training flights, two solos and a controlled ascent to 3,000 feet.",
   "ref": "14 CFR 61.129(h)(4)(ii); 14 CFR 61.109(h)(2)",
   "figure": null,
   "difficulty": 2,
@@ -619,6 +811,12 @@
   ],
   "answer": 1,
   "explanation": "91.7(b) makes the pilot in command responsible for determining whether the aircraft is in condition for safe flight and requires the pilot to discontinue the flight when unairworthy mechanical, electrical, or structural conditions occur. Being airworthy at launch does not cover a defect that develops later. In practice the pilot shuts off the tank feeding the leak and lands as soon as practical.",
+  "reasons": [
+   "Being airworthy at launch doesn't cover a defect that develops in flight. 91.7(b) requires the pilot to discontinue the flight.",
+   "91.7(b) requires discontinuing the flight when an unairworthy mechanical condition occurs. Shut off the tank feeding the leak and land as soon as practical.",
+   "Finishing the flight ignores 91.7(b). An unairworthy condition in flight means discontinuing the flight, not just writing it up later."
+  ],
+  "idea": "Airworthiness is judged throughout the flight; a new defect in the air ends the flight.",
   "ref": "14 CFR 91.7(a)-(b); FAA-H-8083-11B Ch. 7 (Fuel Leak)",
   "figure": null,
   "difficulty": 1,
@@ -638,6 +836,12 @@
   ],
   "answer": 1,
   "explanation": "91.9(a) prohibits operating a civil aircraft without complying with the operating limitations in its approved flight manual, markings and placards, or as otherwise prescribed by the certificating authority. For a balloon, 14 CFR 31.81 requires each operating limitation to be established and furnished in a Balloon Flight Manual or on a placard, and the maximum envelope temperature is one of them. No rule permits a brief excursion for a heavy load; the fix is a lighter load or a cooler day. The violation exists whether or not damage results.",
+  "reasons": [
+   "91.9 is violated whether or not damage results. Operating outside the flight manual's limits is itself the violation.",
+   "91.9(a) requires operating within the flight manual's limits, and under 31.81 the maximum envelope temperature is one of them.",
+   "No rule allows a brief excursion over the limit for a heavy load. The fix is a lighter load or a cooler day."
+  ],
+  "idea": "Flight manual limitations are binding through 91.9; exceeding one is a violation even if nothing breaks.",
   "ref": "14 CFR 91.9(a); 14 CFR 31.81",
   "figure": null,
   "difficulty": 2,
@@ -657,6 +861,12 @@
   ],
   "answer": 0,
   "explanation": "Over sparsely populated areas, 91.119(c) says the aircraft may not be operated closer than 500 feet to any person, vessel, vehicle, or structure, so the 500 feet is a distance in any direction, not just height. The 1,000-foot rule applies over congested areas and open-air assemblies (91.119(b)). The handbook pictures it as a 1,000-foot-wide clear hemisphere over the building.",
+  "reasons": [
+   "91.119(c) keeps the balloon at least 500 feet from any structure over sparsely populated areas, measured in any direction.",
+   "Not passing overhead isn't enough. The 500 feet is a distance in any direction, sideways included.",
+   "1,000 feet is the rule over congested areas and open-air assemblies (91.119(b)). An isolated farmhouse uses 500 feet."
+  ],
+  "idea": "Over sparse areas, picture a 500-foot bubble around every person, vessel, vehicle and structure.",
   "ref": "14 CFR 91.119(c); FAA-H-8083-11B Ch. 7 (Minimum Safe Altitude Requirements, Fig. 7-9)",
   "figure": null,
   "difficulty": 2,
@@ -676,6 +886,12 @@
   ],
   "answer": 1,
   "explanation": "91.203(b) requires the airworthiness certificate to be displayed at the cabin or cockpit entrance so that it is legible to passengers or crew. The registration certificate must be aboard (91.203(a)(2)) but need not be displayed. Inspection records are kept by the owner under 91.417, not carried in the basket.",
+  "reasons": [
+   "The registration certificate must be aboard (91.203(a)(2)), but it need not be displayed.",
+   "91.203(b) requires the airworthiness certificate to be displayed so it is legible to passengers or crew.",
+   "Inspection records are kept by the owner under 91.417, not carried in the basket."
+  ],
+  "idea": "Aboard versus displayed: the registration rides along, the airworthiness certificate must be visible.",
   "ref": "14 CFR 91.203(a)-(b); 14 CFR 91.417; FAA-H-8083-11B Ch. 2 (Aircraft Documents)",
   "figure": null,
   "difficulty": 1,
@@ -695,6 +911,12 @@
   ],
   "answer": 0,
   "explanation": "91.205(a) applies to powered civil aircraft with standard airworthiness certificates, and 14 CFR 1.1 defines a balloon as not engine driven. A balloon's required instruments come from its type design under 14 CFR 31.85: an altimeter, a rate of climb indicator, and, for a hot air balloon, a fuel quantity gauge and an envelope temperature indicator, whatever the purpose of the flight. 91.205 contains no day-VFR balloon exemption.",
+  "reasons": [
+   "91.205(a) covers powered aircraft, and a balloon is not engine driven. Under 31.85 a hot air balloon needs an altimeter, a rate of climb indicator, a fuel quantity gauge and an envelope temperature indicator.",
+   "91.205 contains no day-VFR balloon exemption. It simply doesn't cover unpowered aircraft like balloons.",
+   "Purpose of flight doesn't matter here. The type-design instruments apply whatever the flight, and 91.205 doesn't cover balloons at all."
+  ],
+  "idea": "Balloon instrument requirements come from part 31 and the type design, not the powered-aircraft list in 91.205.",
   "ref": "14 CFR 91.205(a); 14 CFR 1.1 (Balloon); 14 CFR 31.85",
   "figure": null,
   "difficulty": 2,
@@ -714,6 +936,12 @@
   ],
   "answer": 2,
   "explanation": "91.207(a) applies to U.S.-registered civil airplanes, so a balloon is not required to carry an ELT, whether or not it flies for hire. The 50-nautical-mile figure is one of the 91.207(f) exceptions for airplanes on local training flights, not a balloon rule.",
+  "reasons": [
+   "91.207(a) applies to airplanes. Carrying passengers for hire does not make a balloon need an ELT.",
+   "The 50-nautical-mile figure is a 91.207(f) exception for airplanes on local training flights, not a balloon rule.",
+   "91.207(a) applies to U.S.-registered civil airplanes, so a balloon need not carry an ELT, for hire or not."
+  ],
+  "idea": "Check which aircraft a rule covers before applying it; some equipment rules name airplanes only.",
   "ref": "14 CFR 91.207(a), (f)",
   "figure": null,
   "difficulty": 1,
@@ -733,6 +961,12 @@
   ],
   "answer": 1,
   "explanation": "91.209(a)(1) prohibits operating an aircraft from sunset to sunrise unless it has lighted position lights. Civil twilight matters for the 14 CFR 1.1 definition of night used in logging and currency, not for 91.209. The anticollision light rule (91.209(b)) applies only to aircraft equipped with that system, and nothing in 91.209 exempts balloons.",
+  "reasons": [
+   "Nothing in 91.209 exempts balloons from position lights. The anticollision light rule applies only to aircraft equipped with that system.",
+   "91.209(a)(1) requires lighted position lights from sunset to sunrise, and a 0610 launch is before a 0640 sunrise.",
+   "Civil twilight matters for the 1.1 definition of night used in logging and currency, not for 91.209, which runs sunset to sunrise."
+  ],
+  "idea": "Position lights run from sunset to sunrise; 'night' for logging uses civil twilight. Keep the two clocks separate.",
   "ref": "14 CFR 91.209(a)-(b); 14 CFR 1.1 (Night)",
   "figure": null,
   "difficulty": 2,
@@ -752,6 +986,12 @@
   ],
   "answer": 2,
   "explanation": "91.211(a)(2) requires the required flight crew to use supplemental oxygen for the entire time above 14,000 feet MSL. The 30-minute allowance applies only between 12,500 and 14,000 feet (91.211(a)(1)), and passengers must be provided with oxygen only above 15,000 feet (91.211(a)(3)). For a balloon the required crew is the pilot.",
+  "reasons": [
+   "Passengers must be provided oxygen only above 15,000 feet. At 14,500 feet, only the required crew must use it.",
+   "The 30-minute allowance applies only between 12,500 and 14,000 feet. Above 14,000 feet, the crew uses oxygen the whole time.",
+   "91.211(a)(2) requires the required crew, the pilot, to use oxygen the whole time above 14,000 feet MSL; passengers get it only above 15,000."
+  ],
+  "idea": "Oxygen rules step at 12,500, 14,000 and 15,000 feet MSL, and each step covers different people.",
   "ref": "14 CFR 91.211(a)(1)-(3)",
   "figure": null,
   "difficulty": 2,
@@ -771,6 +1011,12 @@
   ],
   "answer": 2,
   "explanation": "91.409(a) requires an annual inspection for every aircraft. 91.409(b) adds the 100-hour limit both for carrying any person other than a crewmember for hire and for giving flight instruction for hire in an aircraft the instructor provides, so paid training in the pilot's own balloon triggers it. A 100-hour inspection replaces the annual only if a person authorized to do annuals performs it and records it as an annual.",
+  "reasons": [
+   "The 100-hour rule also covers flight instruction for hire in an aircraft the instructor provides, which is this case.",
+   "A 100-hour replaces the annual only if a person authorized to do annuals performs it and records it as an annual.",
+   "91.409(a) requires an annual for every aircraft, and 91.409(b) adds the 100-hour limit for paid instruction in the instructor's own aircraft."
+  ],
+  "idea": "The 100-hour inspection is triggered by carrying people for hire or by paid instruction in an aircraft the instructor provides.",
   "ref": "14 CFR 91.409(a)-(b); FAA-H-8083-11B Ch. 2 (100-Hour Inspection)",
   "figure": null,
   "difficulty": 2,
@@ -790,6 +1036,12 @@
   ],
   "answer": 0,
   "explanation": "91.417(a)(2)(v) requires the current status of applicable ADs, including for each the method of compliance, the AD number and revision date, and, for a recurring AD, the time and date the next action is required. These records are kept and transferred with the aircraft when it is sold (91.417(b)(2)). A recurring AD needs a fresh entry every time it is done.",
+  "reasons": [
+   "91.417(a)(2)(v) requires the AD number and revision date, the method of compliance, and, for a recurring AD, when the next action is due.",
+   "A first date and a signature don't show current status. The rule wants the method, AD number and revision date, and next due time.",
+   "A copy of the AD doesn't show its status, and a recurring AD needs a fresh entry every time it is done."
+  ],
+  "idea": "AD records must show current status, so a recurring AD keeps generating entries for as long as it applies.",
   "ref": "14 CFR 91.417(a)(2)(v), (b)(2)",
   "figure": null,
   "difficulty": 2,
@@ -809,6 +1061,12 @@
   ],
   "answer": 0,
   "explanation": "39.3 defines ADs as legally enforceable rules that apply to aircraft and appliances, and 39.7 makes anyone who operates a product that does not meet an applicable AD in violation. 91.403(a) puts the primary responsibility for airworthiness, including part 39 compliance, on the owner or operator, not the mechanic. ADs bind private and commercial operators alike.",
+  "reasons": [
+   "39.7 says anyone who operates a product that doesn't meet an applicable AD is in violation.",
+   "91.403(a) puts primary responsibility for airworthiness, including AD compliance, on the owner or operator, not the mechanic.",
+   "ADs are legally enforceable rules (39.3), not advice. They bind private and commercial operators alike."
+  ],
+  "idea": "ADs are mandatory, and the owner or operator carries the duty to comply.",
   "ref": "14 CFR 39.3, 39.7; 14 CFR 91.403(a)",
   "figure": null,
   "difficulty": 1,
@@ -828,6 +1086,12 @@
   ],
   "answer": 2,
   "explanation": "43.3(g) lets a certificated pilot perform preventive maintenance on an aircraft the pilot owns or operates that is not used under part 121, 129 or 135. Part 43, appendix A (c)(7), includes small fabric repairs to balloon envelopes, as defined in and done per the manufacturer's instructions, that do not require load tape repair or replacement. Load tape work and panel replacement fall outside preventive maintenance and go to a qualified repair station or mechanic.",
+  "reasons": [
+   "Load tape work is outside preventive maintenance. Appendix A (c)(7) covers only fabric repairs that need no load tape repair or replacement.",
+   "Panel replacement falls outside preventive maintenance and goes to a qualified repair station or mechanic. A later check doesn't change that.",
+   "Appendix A (c)(7) allows small fabric repairs, done per the manufacturer's instructions, that need no load tape repair or replacement."
+  ],
+  "idea": "Load tapes carry the structure, so any repair touching them is beyond preventive maintenance.",
   "ref": "14 CFR 43.3(g); 14 CFR part 43, appendix A (c)(7)",
   "figure": null,
   "difficulty": 2,
@@ -847,6 +1111,12 @@
   ],
   "answer": 2,
   "explanation": "Cleaning balloon burner pilot and main nozzles is preventive maintenance (part 43, appendix A (c)(25)). 43.7(f) lets a person holding at least a private pilot certificate approve the aircraft for return to service after preventive maintenance under 43.3(g), and 43.9(a) requires an entry with a description of the work, the date, and the signature, certificate number and kind of certificate of the person approving it. No mechanic's inspection is required.",
+  "reasons": [
+   "No mechanic's inspection is required. Under 43.7(f), a private pilot may approve her own preventive maintenance for return to service.",
+   "Preventive maintenance must be recorded. 43.9(a) requires a description, the date, and the approver's signature, certificate number and kind.",
+   "43.7(f) lets her approve the return to service, and 43.9(a) requires a signed record entry describing the work."
+  ],
+  "idea": "Pilot-performed preventive maintenance still needs a record entry signed by the pilot who approves it.",
   "ref": "14 CFR 43.3(g), 43.7(f), 43.9(a); 14 CFR part 43, appendix A (c)(25)",
   "figure": null,
   "difficulty": 2,
@@ -866,6 +1136,12 @@
   ],
   "answer": 2,
   "explanation": "Appendix A (c)(27) allows the interchange of balloon baskets and burners on envelopes when they are designated as interchangeable in the balloon type certificate data and are specifically designed for quick removal and installation. Same brand or similar size is not the test. Because it is preventive maintenance, the pilot can approve it for return to service himself (43.7(f)).",
+  "reasons": [
+   "No mechanic is needed. As preventive maintenance, the pilot can approve the interchange for return to service himself (43.7(f)).",
+   "Same brand or similar size is not the test. The parts must be designated interchangeable in the type certificate data.",
+   "Appendix A (c)(27) allows the swap when the type certificate data lists the parts as interchangeable and they are designed for quick removal."
+  ],
+  "idea": "Interchangeability is set by the type certificate data, not by brand, size or how well parts seem to fit.",
   "ref": "14 CFR part 43, appendix A (c)(27); 14 CFR 43.7(f)",
   "figure": null,
   "difficulty": 3,
@@ -885,6 +1161,12 @@
   ],
   "answer": 2,
   "explanation": "91.147(a) defines the Operator as one conducting nonstop passenger-carrying flights for compensation or hire in an airplane, powered-lift, or rotorcraft that begin and end at the same airport within 25 statute miles; 91.147(b) then requires part 136 subpart A compliance, a part 120 program and a Letter of Authorization. Balloons are not in that definition, and part 136 subpart A states that it does not apply to balloons (136.1(c)). Charitable event flights under 91.146 are expressly exempt from part 120 and are also limited to airplanes, powered-lift and rotorcraft.",
+  "reasons": [
+   "Charitable event flights under 91.146 are expressly exempt from part 120, and are limited to airplanes, powered-lift and rotorcraft anyway.",
+   "Balloons are not in the 91.147 definition, and part 136 subpart A says it does not apply to balloons (136.1(c)).",
+   "91.147(a) covers nonstop sightseeing flights for hire in an airplane, powered-lift or rotorcraft, beginning and ending at the same airport within 25 statute miles. Those operators need the Letter of Authorization and a part 120 program."
+  ],
+  "idea": "As currently written, the 91.147 air tour rules name airplanes, powered-lift and rotorcraft, not balloons.",
   "ref": "14 CFR 91.147(a)-(b); 14 CFR 120.1(a); 14 CFR 136.1(c); 14 CFR 91.146(b)",
   "figure": null,
   "difficulty": 3,
@@ -904,6 +1186,12 @@
   ],
   "answer": 2,
   "explanation": "91.13(a) prohibits operating an aircraft in a careless or reckless manner so as to endanger the life or property of another. The handbook calls flying low over a gathering to give people a thrill 'buzzing', which is illegal and can be hazardous. 91.3 gives the pilot authority to deviate in an emergency; it is not itself the rule broken. 91.103 concerns preflight information, not maneuvers flown in flight.",
+  "reasons": [
+   "91.103 concerns preflight information, not maneuvers flown in flight.",
+   "91.3 gives the pilot authority to deviate from rules in an emergency. It is not itself the rule broken here.",
+   "91.13(a) prohibits careless or reckless operation that endangers life or property. The handbook calls this 'buzzing' and says it is illegal."
+  ],
+  "idea": "Low passes to thrill people are buzzing; 91.13 covers careless or reckless flying beyond the altitude rules.",
   "ref": "14 CFR 91.13(a); 14 CFR 91.119(b); FAA-H-8083-11B Ch. 7 (Contour Flying Cautions)",
   "figure": null,
   "difficulty": 2,
@@ -923,6 +1211,12 @@
   ],
   "answer": 1,
   "explanation": "91.103(a) requires, for a flight not in the vicinity of an airport, weather reports and forecasts, fuel requirements, alternatives available if the planned flight cannot be completed, and any known ATC traffic delays. The runway information in 91.103(b) concerns airports of intended use, which a field launch does not involve. Part 91 requires no passenger manifest, though weights matter for the pilot's own load calculation.",
+  "reasons": [
+   "Part 91 requires no passenger manifest. Weights matter for the pilot's load calculation, but 91.103 doesn't list a manifest.",
+   "91.103(a) requires weather reports and forecasts, fuel requirements, alternatives, and known ATC traffic delays for flights away from airports.",
+   "The runway data in 91.103(b) is for airports of intended use, which a field launch does not involve."
+  ],
+  "idea": "Preflight action is about this flight's conditions: weather, fuel, and a plan B if it can't be completed.",
   "ref": "14 CFR 91.103(a)-(b)",
   "figure": null,
   "difficulty": 1,
@@ -942,6 +1236,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says to inflate as full as possible, and at a minimum to about 75 percent full of cold air. A well-packed envelope gives a tighter mouth, which keeps fabric away from the flame, and a round, tight envelope is less affected by a light wind. Starting the burner with a quarter- or half-full envelope invites burned fabric at the mouth.",
+  "reasons": [
+   "A quarter-full envelope invites burned fabric at the mouth. The handbook's minimum is about 75 percent full of cold air.",
+   "Half full is still too little and invites burned fabric at the mouth. The minimum is about 75 percent.",
+   "The handbook says inflate as full as possible, at least about 75 percent, for a tight mouth that keeps fabric away from the flame."
+  ],
+  "idea": "A fuller cold inflation gives a tighter mouth and a steadier envelope, which keeps fabric out of the flame.",
   "ref": "FAA-H-8083-11B Ch. 6 (Inflator Fan Placement; The Inflation)",
   "figure": null,
   "difficulty": 1,
@@ -961,6 +1261,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook has the mouth crew hold the mouth open as wide and tall as possible to keep fabric away from the flame, facing away from the burner. Before the first burn the pilot makes eye contact with each of them to confirm they are ready. A partly closed mouth puts fabric in the flame path, and letting go of the mouth before the envelope stands up leaves it to sag into the flame.",
+  "reasons": [
+   "Letting go before the envelope stands up leaves the mouth to sag into the flame. The crew must hold it open.",
+   "A partly closed mouth puts fabric in the flame path. The crew holds it wide and faces away from the burner.",
+   "The handbook has the mouth crew hold the mouth as wide and tall as possible, facing away from the burner, to keep fabric clear of the flame."
+  ],
+  "idea": "During hot inflation, every crew job aims to keep fabric out of the flame path.",
   "ref": "FAA-H-8083-11B Ch. 6 (The Inflation)",
   "figure": null,
   "difficulty": 1,
@@ -980,6 +1286,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook says the first burn should be short to confirm the flame's direction and the mouth crew's readiness; if they are startled and drop the fabric, a short burn prevents or limits damage. Inflation then continues with standard burns and 2 to 3 second pauses. The fan is throttled back to about one-half or two-thirds before hot inflation, not held at full throttle, and coil warm-up is not the handbook's reason.",
+  "reasons": [
+   "A short first burn confirms the flame's direction and the crew's readiness. If they flinch and drop the fabric, the damage is limited.",
+   "Coil warm-up is not the handbook's reason. The short burn checks flame direction and crew readiness.",
+   "The fan is throttled back to about one-half or two-thirds before hot inflation, not held at full throttle."
+  ],
+  "idea": "Start a risky step small, so a surprise costs little.",
   "ref": "FAA-H-8083-11B Ch. 6 (The Inflation)",
   "figure": null,
   "difficulty": 2,
@@ -999,6 +1311,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook describes this test: if every strip points into the envelope, the fan is well placed; strips fluttering back out mean air is entering and then escaping, so the fan should be adjusted to seal the throat. The fan sits to the side of the basket, aimed into the mouth and far enough back to seal it. The test is done without the burner, and it says nothing about how full the envelope is.",
+  "reasons": [
+   "This test checks fan placement, not how full the envelope is. It is done without the burner.",
+   "Strips fluttering back out mean air is entering and then escaping, so the fan should be adjusted to seal the throat.",
+   "A well-placed fan makes every strip point into the envelope. Strips fluttering outward show air escaping."
+  ],
+  "idea": "Good fan placement seals the throat so the air goes in and stays in.",
   "ref": "FAA-H-8083-11B Ch. 6 (Inflator Fan Placement, Fig. 6-14)",
   "figure": null,
   "difficulty": 2,
@@ -1018,6 +1336,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook describes cables (galvanized, stainless steel or Kevlar) that transfer the basket load to sewn-in horizontal and vertical load tapes, which run continuously to the load ring at the top center of the envelope. The fabric gores fill the spaces between tapes and hold the hot air; they are not the main load path. That is why small fabric repairs can be preventive maintenance while load tape repairs cannot.",
+  "reasons": [
+   "Cables pass the basket load to sewn-in load tapes, which run continuously up to the load ring at the top center.",
+   "The deflation panel is not the load path. The load tapes carry the basket load to the load ring at the top.",
+   "The fabric fills the spaces between the tapes and holds the hot air; it is not the main load path."
+  ],
+  "idea": "Load tapes are the envelope's structure; the fabric only holds the air.",
   "ref": "FAA-H-8083-11B Ch. 2 (Envelope, Fig. 2-3); 14 CFR part 43, appendix A (c)(7)",
   "figure": null,
   "difficulty": 1,
@@ -1037,6 +1361,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook has the crown line crewmember hold the end of the line, lean away from the envelope, and use body weight to steady it, letting the line pull them toward the basket as the envelope rises and releasing tension slowly once it is vertical. The sample crew briefing warns never to wrap a line around a hand, arm, or body. Tying the top to a vehicle prevents a controlled stand-up rather than steadying it.",
+  "reasons": [
+   "Tying the line to a vehicle prevents a controlled stand-up rather than steadying it.",
+   "The sample crew briefing warns never to wrap a line around a hand, arm or body.",
+   "The handbook has the crewmember lean away, use body weight, and let the line draw them toward the basket as the envelope rises."
+  ],
+  "idea": "Crown line work uses body weight that can give way smoothly, never a line fixed to a person or vehicle.",
   "ref": "FAA-H-8083-11B Ch. 6 (The Crown Line; The Crew Briefing)",
   "figure": null,
   "difficulty": 1,
@@ -1056,6 +1386,12 @@
   ],
   "answer": 0,
   "explanation": "Gross lift falls as the balloon climbs, so each higher altitude needs a hotter envelope. The handbook's performance chart finds the maximum altitude by extending the line to the maximum envelope temperature (250°F, the maximum continuous operating temperature for most balloons). Your own balloon's limit is whatever its flight manual states. Tank pressure depends on propane temperature, not altitude, and is far above outside air pressure.",
+  "reasons": [
+   "Gross lift falls as the balloon climbs, so each higher altitude needs a hotter envelope. The ceiling is where that reaches the maximum envelope temperature (250°F for most balloons; your flight manual sets yours).",
+   "Fuel pressure is not what sets the ceiling. The limit is the envelope temperature needed for equilibrium.",
+   "Tank pressure depends on propane temperature, not altitude, and is far above outside air pressure."
+  ],
+  "idea": "Higher altitude needs a hotter envelope, so the flight manual's maximum envelope temperature sets the ceiling.",
   "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning, Fig. 3-13)",
   "figure": null,
   "difficulty": 3,
@@ -1075,6 +1411,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook's Figure 6-6 says double crown lines forming a 90° or wider angle give the greatest inflation stability, provided the crew walk them directly upwind on stand-up. Lines held side by side add no sideways control. A line tied to the basket forms a large loop that can snag; the handbook says such a line needs a light breakaway tie.",
+  "reasons": [
+   "Lines held side by side add no sideways control. The best stability comes from lines at an angle of 90° or more.",
+   "Figure 6-6 says double crown lines at 90° or wider give the most stability, if the crew walk them directly upwind on stand-up.",
+   "A line tied to the basket forms a large loop that can snag. The handbook's best setup is two lines spread 90° or more."
+  ],
+  "idea": "Two lines spread at a wide angle control the envelope in more than one direction.",
   "ref": "FAA-H-8083-11B Ch. 6 (The Crown Line, Fig. 6-6)",
   "figure": null,
   "difficulty": 2,
@@ -1094,6 +1436,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says the restraint should be secured with little or no slack, to prevent damage or injury if it breaks or releases early, and tied off by the method each manufacturer specifies. Slack lets the balloon build up speed and then shock-load the line. Baskets, suspensions, load plates and burner supports have been destroyed by improper tie-off.",
+  "reasons": [
+   "Slack lets the balloon build up speed and then shock-load the line. The handbook wants little or no slack.",
+   "The tie-off must use the method the manufacturer specifies. Baskets, load plates and burner supports have been destroyed by improper tie-off.",
+   "The handbook says secure it with little or no slack, tied off by the manufacturer's method, to prevent damage or injury."
+  ],
+  "idea": "A restraint works best with no slack, so loads build gradually instead of arriving as a jolt.",
   "ref": "FAA-H-8083-11B Ch. 6 (Safety Restraint/Quick-Release); Ch. 2 (Quick/Safety Release)",
   "figure": null,
   "difficulty": 2,
@@ -1113,6 +1461,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says a balloon that is standing but not ready to fly leaves the pilot only one option if it starts to move horizontally: deflate. Only when the balloon is 5 or 10 seconds of heat from lifting off does the pilot have the choice of deflating or launching. False lift from wind vanishes once the balloon moves with the air, and crew trying to hold a moving balloon on the ground risk injury.",
+  "reasons": [
+   "Crew trying to hold a moving balloon on the ground risk injury. A balloon that is standing but not ready to fly should be deflated.",
+   "False lift from wind vanishes once the balloon moves with the air. Launching well short of equilibrium is not an option.",
+   "The handbook says a balloon standing but not ready to fly has one option if it starts to move sideways: deflate."
+  ],
+  "idea": "Launching is a choice only when the balloon is seconds of heat from flying; otherwise, a moving balloon gets deflated.",
   "ref": "FAA-H-8083-11B Ch. 6 (The Inflation; Uncommanded (False) Lift)",
   "figure": null,
   "difficulty": 2,
@@ -1132,6 +1486,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook's example checks each tank in turn, closing the first before opening the second, then tests the backup system. It warns that all tanks in a parallel-plumbed system should never be open at once, because a fuel leak or ruptured hose would then be fed by every tank; it calls this an extremely hazardous practice. Two open tanks still double the fuel feeding a leak.",
+  "reasons": [
+   "Two open tanks still double the fuel feeding any leak. The handbook opens one at a time.",
+   "The handbook checks each tank in turn, closing one before opening the next, then tests the backup system.",
+   "The handbook calls opening every tank in a parallel system extremely hazardous, because every tank would feed a leak."
+  ],
+  "idea": "In a parallel fuel system, keep one tank open at a time so a leak has only one source.",
   "ref": "FAA-H-8083-11B Ch. 6 (Burner Check)",
   "figure": null,
   "difficulty": 2,
@@ -1151,6 +1511,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook says a good fitting usually seals with little more than finger-tight force, and anything more may indicate corrosion or a damaged flange seal. It also recommends the correct open-end wrench over an adjustable one, which wears the fittings. Cold can make seals and O-rings shrink or turn brittle, but the answer to a cold-weather leak is inspection and repair, not extra torque.",
+  "reasons": [
+   "A good fitting usually seals with little more than finger-tight force. Needing a wrench is a warning sign, not normal wear.",
+   "The handbook says needing more than finger-tight force may indicate corrosion or a damaged flange seal.",
+   "Cold can shrink seals or make them brittle, but the answer to a leak is inspection and repair, not extra torque."
+  ],
+  "idea": "A fitting that needs force to seal is telling you something is damaged.",
   "ref": "FAA-H-8083-11B Ch. 6 (Burner and Fuel System); Ch. 3 (Cold Weather Flying)",
   "figure": null,
   "difficulty": 2,
@@ -1170,6 +1536,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says to set the altimeter to the barometric pressure from the weather briefing, or, in its absence, to the field elevation. Setting zero is appropriate only when flying from an ocean beach, where field elevation is zero; otherwise the altimeter would not show MSL altitude, which the pilot needs to avoid airspace problems. 29.92 is the standard setting at and above 18,000 feet MSL.",
+  "reasons": [
+   "Zero fits only an ocean beach, where field elevation is zero. Elsewhere the altimeter would not show MSL altitude.",
+   "29.92 is the standard setting at and above 18,000 feet MSL, not for this flight.",
+   "With no barometric setting from the briefing, the handbook says set the field elevation so the altimeter reads MSL altitude."
+  ],
+  "idea": "Pilots need MSL altitude to avoid airspace problems, so set the altimeter to read MSL.",
   "ref": "FAA-H-8083-11B Ch. 6 (Instrument Checks); 14 CFR 91.121",
   "figure": null,
   "difficulty": 1,
@@ -1189,6 +1561,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook says to handle only the load tapes, because pulling on the fabric can damage it; holding a load tape and flapping gently traps a bubble of air that floats the fabric instead of dragging it. It also warns not to drag the envelope bag along the ground, since many holes and tears come from sharp objects met that way.",
+  "reasons": [
+   "Dragging the bag along the ground causes many holes and tears from sharp objects.",
+   "Handle only the load tapes; flapping them gently traps a bubble of air that floats the fabric into place.",
+   "Pulling on the fabric can damage it. The handbook says handle only the load tapes."
+  ],
+  "idea": "Handle the envelope by its load tapes, never the fabric, and keep it from being dragged.",
   "ref": "FAA-H-8083-11B Ch. 6 (Layout; Spread Layout)",
   "figure": null,
   "difficulty": 1,
@@ -1208,6 +1586,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says cables should not be twisted and should be free of damage, kinks, loose wires, or missing sheathing (found on Kevlar cables), and that the attachment hardware be checked for security once the envelope is attached. Loose coiling in the bag is normal storage, and cables lie slack until the envelope is inflated and takes up the load.",
+  "reasons": [
+   "Cables lie slack until the envelope is inflated and takes up the load. That is normal.",
+   "Loose coiling in the bag is normal storage, not a defect.",
+   "The handbook says cables should not be twisted and should be free of kinks, loose wires, damage or missing sheathing."
+  ],
+  "idea": "Inspect suspension cables for physical damage, not for how they lie at rest.",
   "ref": "FAA-H-8083-11B Ch. 6 (Instrument Checks, attaching the envelope)",
   "figure": null,
   "difficulty": 2,
@@ -1227,6 +1611,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook's prelaunch check includes shutting off the tank used for inflation and opening the one to be used first in flight, stowing loose equipment, activating the top cap to release its tabs, setting the altimeter, checking the temperature system, turning on radios, noting the inflation time and checking fuel quantity. Opening every tank is the parallel-plumbing hazard, and the temperature gauge is a required instrument to watch in flight.",
+  "reasons": [
+   "The prelaunch check includes shutting off the inflation tank and opening the tank to be used first in flight.",
+   "Opening every tank is the parallel-plumbing hazard: a leak would be fed by every tank.",
+   "The temperature gauge is a required instrument to watch in flight. The prelaunch check confirms it works."
+  ],
+  "idea": "The prelaunch check sets the balloon up for flight: the right tank, working instruments, gear stowed.",
   "ref": "FAA-H-8083-11B Ch. 6 (Prelaunch Check); 14 CFR 31.85",
   "figure": null,
   "difficulty": 2,
@@ -1246,6 +1636,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook describes floating the top as air pressure created by an excessive climb pushing the top cap of the balloon down, causing an out-of-control descent; maximum climb rates are in the flight manual's operating limitations. A fast ascent is used only to clear ground obstacles or pass quickly through an adverse wind, and only when it is clear above. The handbook suggests about 20° above the neutral buoyancy temperature as a starting point.",
+  "reasons": [
+   "Floating the top has nothing to do with the crown line. It is the top cap pushed down by air pressure from an excessive climb.",
+   "Floating the top happens at the top cap, not the mouth: climb-induced air pressure pushes the top down.",
+   "Air pressure from an excessive climb pushes the top cap down and can cause an out-of-control descent."
+  ],
+  "idea": "Maximum climb rates are flight manual limits, because too fast a climb can push the top cap down.",
   "ref": "FAA-H-8083-11B Ch. 6 (Launch)",
   "figure": null,
   "difficulty": 3,
@@ -1265,6 +1661,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook has the pilot turn off the pilot light and the main fuel valves on the tanks and vent the fuel system first; once there is no risk of fire, the vent line is pulled to start the deflation. The crown line crewmember moves downwind and pulls to guide the envelope, and the handbook notes it is virtually impossible to lay a balloon down against the wind. Leaving fuel live while fabric collapses around the burner risks a fire.",
+  "reasons": [
+   "The pilot first turns off the pilot light and tank valves and vents the lines; only then is the deflation port opened.",
+   "Leaving fuel live while the fabric collapses around the burner risks a fire. The fuel goes off first.",
+   "The fuel system comes first. Shut it down and vent it before the envelope comes down."
+  ],
+  "idea": "Before fabric comes down near the burner, remove every chance of fire.",
   "ref": "FAA-H-8083-11B Ch. 8 (Packing the Balloon)",
   "figure": null,
   "difficulty": 2,
@@ -1284,6 +1686,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook says that with rocks, stubble and other sharp objects at the layout site, it is accepted practice to pack with the flap facing toward the balloon, so on the next layout the envelope passes over the flap before touching the ground. Flap away is normal for smooth, grassy fields. The crown line is secured in a separate bag or folded down the length of the envelope to prevent tangling.",
+  "reasons": [
+   "The crown line goes in a separate bag or is folded down the length of the envelope to prevent tangling.",
+   "With rocks and stubble, pack with the flap toward the balloon so the envelope passes over the flap before touching the ground.",
+   "Flap away is the normal choice for smooth, grassy fields, not rough ground."
+  ],
+  "idea": "Pack with the next layout site in mind, so the fabric touches as little sharp ground as possible.",
   "ref": "FAA-H-8083-11B Ch. 8 (Packing the Balloon)",
   "figure": null,
   "difficulty": 2,
@@ -1303,6 +1711,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says the crew should first try to find the landowner or resident to get permission to enter; if no one can be found, it may be necessary to carry the balloon and lift it over the fence. Cutting or knocking down fences is probably trespassing, and in some places even carrying fence-cutting tools can be treated as possessing burglary tools. The crew should always get permission before a vehicle enters private property.",
+  "reasons": [
+   "Cutting a fence is probably trespassing, and in some places even carrying fence-cutting tools can count as having burglary tools.",
+   "The crew should always get permission before a vehicle enters private property.",
+   "The handbook says first try to find the landowner or resident and ask permission to enter."
+  ],
+  "idea": "Permission comes before entry; if no one can be found, the crew may have to carry the balloon over the fence.",
   "ref": "FAA-H-8083-11B Ch. 8 (Landowner Relations)",
   "figure": null,
   "difficulty": 1,
@@ -1322,6 +1736,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook lists them in this order: the safety of passengers and of persons and property on the ground, then landowner relations, then ease of recovery. It also says accessibility and possible damage to the balloon never override preventing injury to the occupants. A convenient road-side field is worth nothing if the approach is unsafe.",
+  "reasons": [
+   "The handbook's order: safety of passengers and people on the ground, then landowner relations, then ease of recovery.",
+   "Safety always comes first. Landowner relations come second.",
+   "This reverses the order. Safety comes first and ease of recovery last."
+  ],
+  "idea": "When choosing where to land, safety comes first, landowners next, convenience last.",
   "ref": "FAA-H-8083-11B Ch. 8 (Landing Considerations; Introduction)",
   "figure": null,
   "difficulty": 1,
@@ -1341,6 +1761,12 @@
   ],
   "answer": 2,
   "explanation": "Of the three safe choices the handbook lists, dropping in from altitude is the most difficult, rejecting the site is the most conservative, and flying low to the obstacle and clearing it with plenty of room is preferable. Flying low lets the pilot check the surface wind, and clearing an obstacle while ascending is always the safest option. Aiming to miss the trees by a few feet invites overcontrol and a landing long or hard.",
+  "reasons": [
+   "Aiming to clear the trees by a few feet invites overcontrol and a long or hard landing.",
+   "Dropping in from altitude is the most difficult of the handbook's three safe choices, not the preferred one.",
+   "The handbook calls flying low and clearing the trees with plenty of room while ascending preferable. Flying low also shows the surface wind."
+  ],
+  "idea": "Clear obstacles while climbing, with room to spare.",
   "ref": "FAA-H-8083-11B Ch. 8 (Obstacles and Approach Angles)",
   "figure": null,
   "difficulty": 2,
@@ -1360,6 +1786,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says that when several sites lie in a row along the path, the pilot should take the first one and save the others for a miscalculation, because unless a 180° turn is available, every site behind the balloon is lost. Aiming for the middle site is the advice when three sites lie side by side across the track, to allow for an error in the surface wind estimate.",
+  "reasons": [
+   "Fields behind the balloon are lost unless a 180° turn is available. Saving the last one leaves no backup.",
+   "The middle site is the advice for three fields side by side across the track, not one after another along it.",
+   "The handbook says take the first and save the others in case of a miscalculation."
+  ],
+  "idea": "Keep your options in front of you: a field you pass is usually gone for good.",
   "ref": "FAA-H-8083-11B Ch. 8 (Some Basic Rules of Landing)",
   "figure": null,
   "difficulty": 2,
@@ -1379,6 +1811,12 @@
   ],
   "answer": 0,
   "explanation": "For a high-wind landing the handbook places passengers in the front of the basket: if it tips, they fall a shorter distance within the basket and are not pitched forward. Standing in the rear is the normal-landing advice, because it lifts the leading edge so the basket slides and loses speed before tipping. The landing posture itself stays the same: facing the direction of travel, feet and knees together, knees bent, holding on.",
+  "reasons": [
+   "In a high-wind landing, passengers stand in the front so they fall a shorter distance within the basket if it tips.",
+   "The handbook gives a specific spot for high winds, the front, so passengers aren't pitched forward if the basket tips.",
+   "The rear is the normal-landing spot, to lift the leading edge so the basket slides. High winds call for the front."
+  ],
+  "idea": "Where passengers stand depends on the landing: rear for a normal landing, front for high wind.",
   "ref": "FAA-H-8083-11B Ch. 8 (Stand in the Appropriate Area of the Basket)",
   "figure": null,
   "difficulty": 2,
@@ -1398,6 +1836,12 @@
   ],
   "answer": 2,
   "explanation": "10 mph is about 14.7 feet per second (10 x 5,280 / 3,600), so 10 seconds covers about 147 feet. The handbook gives the same calculation at 5 mph (about 73 feet) and 15 mph (about 220 feet) to show why options shrink quickly in a high-wind landing. 50 feet is roughly the 3.4 mph case, and 100 feet roughly 7 mph.",
+  "reasons": [
+   "50 feet is roughly the 3.4 mph case. At 10 mph, about 14.7 feet per second for 10 seconds is about 147 feet.",
+   "100 feet is roughly the 7 mph case. 10 mph is about 14.7 feet per second, so 10 seconds is about 147 feet.",
+   "10 mph is about 14.7 feet per second (10 x 5,280 / 3,600), so 10 seconds covers about 147 feet."
+  ],
+  "idea": "Multiply ground speed by response time to see how much ground you cover before a burn takes effect.",
   "ref": "FAA-H-8083-11B Ch. 8 (High-Wind Landing)",
   "figure": null,
   "difficulty": 2,
@@ -1417,6 +1861,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says descending over an obstacle gives the greatest chance to misjudge clearance, level flight reduces the danger, and climbing minimizes it, so most instructors teach climbing when approaching an obstacle to leave room to coast over in case of a burner malfunction. This fits 91.119(a), which requires an altitude allowing an emergency landing without undue hazard if a power unit fails.",
+  "reasons": [
+   "Descending over an obstacle gives the greatest chance of misjudging the clearance.",
+   "Level flight reduces the danger, but climbing minimizes it.",
+   "Climbing leaves room to coast over if the burner fails, which fits 91.119(a)."
+  ],
+  "idea": "Approach obstacles climbing, so a burner failure still leaves room to coast over.",
   "ref": "FAA-H-8083-11B Ch. 7 (Minimum Safe Altitude Requirements); 14 CFR 91.119(a)",
   "figure": null,
   "difficulty": 1,
@@ -1436,6 +1886,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook explains that if the wires move up in the pilot's field of vision, or stay stationary, the balloon is descending in a way that may put the occupants at risk; if they move down, the balloon is level or climbing and able to clear them. The pilot should face the direction of travel and rely on these sight pictures rather than the instruments, which lag at low altitude.",
+  "reasons": [
+   "Wires moving up in the field of view, or staying still, mean the balloon is descending in a way that may not clear them.",
+   "A balloon that is level or climbing sees the wires move down in its field of view, not up.",
+   "Wires moving up show a descent, not wind. A level or climbing balloon sees them move down."
+  ],
+  "idea": "Watch an obstacle against its background: if it rises or stays still, you are descending toward it.",
   "ref": "FAA-H-8083-11B Ch. 7 (Contour Flying Techniques, Fig. 7-10)",
   "figure": null,
   "difficulty": 2,
@@ -1455,6 +1911,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook says that for a smooth transition the rate of ascent should not exceed the distance to the new altitude: 300 feet below means no more than 300 fpm, slowing to about 100 fpm at 100 feet below so the balloon coasts up and rounds out. 100 fpm now would be slower than needed, and 600 fpm would overshoot or force a vent, and each manufacturer limits how long the vent may be held open.",
+  "reasons": [
+   "100 fpm is the rate for 100 feet below the new altitude. With 300 feet to go, it is slower than needed.",
+   "The climb rate should not exceed the distance to the new altitude: 300 feet away means no more than 300 fpm.",
+   "600 fpm would overshoot or force a vent. Keep the rate to the remaining distance, 300 fpm."
+  ],
+  "idea": "Keep feet per minute no greater than the feet remaining, so the balloon rounds out smoothly.",
   "ref": "FAA-H-8083-11B Ch. 7 (Ascents, Fig. 7-4)",
   "figure": null,
   "difficulty": 2,
@@ -1474,6 +1936,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook's classic flare matches the vertical speed indicator to the altimeter: 500 fpm from 500 feet AGL, 400 fpm from 400 feet AGL, and so on, slowing to about 100 fpm before rounding out with one or two standard burns. Below 200 feet the pilot should stop using instruments and look out for obstacles, especially power lines.",
+  "reasons": [
+   "200 fpm is the classic-flare rate at 200 feet AGL, not at 400 feet.",
+   "The classic flare matches the vertical speed indicator to the altimeter: 400 fpm at 400 feet AGL. Below 200 feet, stop using instruments and look out for obstacles, especially power lines.",
+   "800 fpm is twice the height-matched rate. At 400 feet AGL, the flare calls for 400 fpm."
+  ],
+  "idea": "The classic flare keeps descent rate in fpm equal to height AGL, slowing as the ground nears.",
   "ref": "FAA-H-8083-11B Ch. 7 (Descents, Fig. 7-5)",
   "figure": null,
   "difficulty": 2,
@@ -1493,6 +1961,12 @@
   ],
   "answer": 1,
   "explanation": "In the handbook's six-line method, three vertical bridles run from the top of the balloon to the top of the basket's superstructure and three laterals attach to the bridles; it is preferable in windier conditions because it keeps the balloon upright within a small area. In the three-line method, laterals attach at the top of the basket to the suspension so loads bypass the basket superstructure, not to the burner frame. The handbook calls for at least two or three tether lines, securely attached.",
+  "reasons": [
+   "In the three-line method, laterals attach at the top of the basket to the suspension, not to the burner frame.",
+   "The six-line method, three bridles plus three laterals, keeps the balloon upright within a small area, which suits windier conditions.",
+   "The handbook calls for at least two or three securely attached tether lines, not a single line."
+  ],
+  "idea": "Tether lines exist to keep the balloon upright and in a small area; more well-attached lines do that better in wind.",
   "ref": "FAA-H-8083-11B Ch. 7 (Tethering/Mooring, Fig. 7-12)",
   "figure": null,
   "difficulty": 2,
@@ -1512,6 +1986,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says that in a ditching, passengers should get clear of the basket in case it inverts because of where the tanks are placed, and keep a strong grip on it because it becomes a flotation device. A deflated envelope sinks because it is heavier than water, while the fuel tanks float even when full, so the advice about tanks sinking has it backward.",
+  "reasons": [
+   "This has it backward: the fuel tanks float even when full, and a deflated envelope sinks.",
+   "Staying inside risks being caught if the basket inverts, and swimming away gives up the basket as a float.",
+   "The handbook says get clear of the basket in case it inverts, and keep a strong grip on it as a flotation device."
+  ],
+  "idea": "In water, the basket floats and the envelope sinks: stay with the basket but clear of it.",
   "ref": "FAA-H-8083-11B Ch. 8 (Water Landings); FAA-S-8081-18A Area of Operation X (Emergency Operations)",
   "figure": null,
   "difficulty": 2,
@@ -1531,6 +2011,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook says that on a river the balloon may be dragged downstream, and staying with the basket is generally best unless it has landed close to the bank and those aboard are strong swimmers. The basket is the flotation device; a deflated envelope sinks and can trap or tangle a swimmer.",
+  "reasons": [
+   "A deflated envelope sinks, and it can trap or tangle a swimmer.",
+   "Swimming for the bank is advised only when the basket is close to it and those aboard are strong swimmers.",
+   "The handbook says staying with the basket is generally best unless it is near the bank and they swim well."
+  ],
+  "idea": "The basket is the flotation device; leave it only when shore is close and you are a strong swimmer.",
   "ref": "FAA-H-8083-11B Ch. 8 (Water Landings)",
   "figure": null,
   "difficulty": 2,
@@ -1550,6 +2036,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook suggests water, additional warm clothing or a sleeping bag, a strobe, a radio, a compass, a lightweight shelter and good maps, because the crew may take a long time to find a balloon in mountain terrain. It strongly discourages temporarily plumbed extra (pony) tanks, and a tether kit does nothing for survival after an outlanding.",
+  "reasons": [
+   "The handbook strongly discourages temporarily plumbed extra (pony) tanks.",
+   "A tether kit does nothing for survival after an outlanding.",
+   "The crew may take a long time to find a balloon in the mountains, so the handbook suggests water, warm clothing, a strobe, a compass and a light shelter."
+  ],
+  "idea": "Plan a mountain flight expecting a long wait for the crew after landing.",
   "ref": "FAA-H-8083-11B Ch. 3 (Mountain Flying); Ch. 6 (Burner Check, inflation tanks); FAA-S-8081-18A Area of Operation X",
   "figure": null,
   "difficulty": 1,
@@ -1569,6 +2061,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook gives two rules: keep flying the balloon, holding the envelope at or above the temperature noted at equilibrium because it is cooling faster than normal, and remember that 'altitude is your friend'. Thermals are short-lived and usually release the balloon higher up. Venting or letting it cool can drop the balloon out of the thermal into the sinking air around it without enough height to recover.",
+  "reasons": [
+   "The envelope is already cooling faster than normal. Letting it cool can drop the balloon into the sinking air around the thermal.",
+   "Venting can drop the balloon out of the thermal into sinking air without enough height to recover.",
+   "Keep flying the balloon at or above the equilibrium temperature; thermals are short-lived and usually release the balloon higher up."
+  ],
+  "idea": "In a thermal, altitude is your friend: keep the envelope hot and accept the climb.",
   "ref": "FAA-H-8083-11B Ch. 8 (Thermal Flight); FAA-S-8081-18A Area of Operation X",
   "figure": null,
   "difficulty": 2,
@@ -1588,6 +2086,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook says that if the flight is canceled after pressurization and the temperature is expected to rise more than 30°, the pressure must be bled off using the fixed liquid level gauge. As the propane warms, its own vapor pressure rises on top of the nitrogen. Relying on the relief valve means venting propane, which is a hazard, and adding nitrogen makes the problem worse.",
+  "reasons": [
+   "If the flight is canceled after pressurizing and the temperature will rise over 30°, bleed off pressure through the fixed liquid level gauge.",
+   "Relying on the relief valve means venting propane, which is a hazard.",
+   "More nitrogen makes it worse, because the propane's own vapor pressure rises on top of the nitrogen as it warms."
+  ],
+  "idea": "Nitrogen pressure adds to propane's vapor pressure, so tanks that will warm up need the extra bled off.",
   "ref": "FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
   "figure": null,
   "difficulty": 2,
@@ -1607,6 +2111,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook warns that seals and O-rings may shrink or become brittle in cold weather and cause leaks, so the equipment preflight needs extra care; it also says tank heaters must not be used within 50 feet of an open flame. The envelope limit does not change with the weather. The 4 percent figure is the burner output loss per 1,000 feet of altitude, not per 10°F of temperature.",
+  "reasons": [
+   "The handbook warns that seals and O-rings may shrink or turn brittle in the cold, so check closely for leaks.",
+   "The envelope temperature limit does not change with the weather.",
+   "The 4 percent figure is burner loss per 1,000 feet of altitude, not per 10°F of temperature."
+  ],
+  "idea": "In the cold, the fuel system needs extra preflight care, because seals can leak.",
   "ref": "FAA-H-8083-11B Ch. 3 (Cold Weather Flying); Ch. 2 (Heater System)",
   "figure": null,
   "difficulty": 2,
@@ -1626,6 +2136,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook notes that most radios used by balloonists are line of sight and may not work in hilly or mountainous terrain, and cell coverage may be poor, so a common contact (a person at home, or a voicemail box) helps pilot and crew find each other. No FCC rule bans crew radios in the mountains, and no flight plan is required for a balloon flight.",
+  "reasons": [
+   "No flight plan is required for a balloon flight.",
+   "No FCC rule bans crew radios in the mountains.",
+   "Most balloon radios are line of sight and may fail in mountains, and cell coverage may be poor, so a shared contact helps."
+  ],
+  "idea": "Terrain blocks line-of-sight radios, so plan a backup way for pilot and crew to find each other.",
   "ref": "FAA-H-8083-11B Ch. 3 (Mountain Flying)",
   "figure": null,
   "difficulty": 1,
@@ -1645,6 +2161,12 @@
   ],
   "answer": 1,
   "explanation": "The PHAK says the rods can take about 30 minutes to fully adapt to darkness and that a bright light can completely destroy night adaptation, leaving night vision badly compromised while the process repeats. The cones adapt quickly, but they are not what a pilot relies on in the dark. Avoid looking at the flame, and use off-center viewing to pick out dim objects such as unlit wires.",
+  "reasons": [
+   "Night vision can be lost too. The PHAK says bright light can completely destroy night adaptation.",
+   "The PHAK says bright light can destroy night adaptation, and the rods take about 30 minutes to fully readapt.",
+   "The cones readapt quickly, but the rods a pilot relies on in the dark take about 30 minutes."
+  ],
+  "idea": "Protect night vision before dawn flights: one look at a bright light can cost about 30 minutes of adaptation.",
   "ref": "FAA-H-8083-25C Ch. 17 (Dark Adaptation; Night Vision Protection)",
   "figure": null,
   "difficulty": 2,
@@ -1664,6 +2186,12 @@
   ],
   "answer": 1,
   "explanation": "The PHAK encourages supplemental oxygen above 10,000 feet cabin altitude during the day and above 5,000 feet at night, because some people feel the effects of reduced oxygen well below the regulatory altitudes. 14,000 feet is where 91.211(a)(2) requires the crew to use oxygen at all times, which is a legal minimum, not a recommendation.",
+  "reasons": [
+   "5,000 feet is the PHAK's recommendation for night, not day.",
+   "The PHAK encourages oxygen above 10,000 feet cabin altitude during the day and above 5,000 feet at night.",
+   "14,000 feet is where 91.211(a)(2) requires crew oxygen at all times. That is a legal minimum, not a recommendation."
+  ],
+  "idea": "Regulatory oxygen altitudes are minimums; the PHAK recommends oxygen well below them.",
   "ref": "FAA-H-8083-25C Ch. 7 (Oxygen Systems); 14 CFR 91.211(a)",
   "figure": null,
   "difficulty": 2,
@@ -1683,6 +2211,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook says heater performance falls about 4 percent per 1,000 feet of altitude, because the partial pressure of oxygen needed for combustion drops. At 5,000 feet that is a 20 percent loss, leaving about 80 percent. The envelope also lifts less as the air thins, so a mountain flight needs a lighter load and more fuel.",
+  "reasons": [
+   "60 percent would mean a 40 percent loss. At 4 percent per 1,000 feet, 5,000 feet costs 20 percent.",
+   "Heater output falls about 4 percent per 1,000 feet, so 5,000 feet costs 20 percent, leaving about 80 percent.",
+   "95 percent understates the loss. At 4 percent per 1,000 feet, 5,000 feet costs about 20 percent."
+  ],
+  "idea": "Burner output and envelope lift both fall with altitude, so high flights need lighter loads and more fuel.",
   "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); Ch. 2 (Heater System)",
   "figure": null,
   "difficulty": 2,
@@ -1702,6 +2236,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook says the float gauges are mechanical, sometimes inaccurate, and in most configurations do not read from 0 to 100 percent, so this must be allowed for in flight planning. Their reading depends on the float, not on tank pressure. The 80 percent mark relates to the fixed maximum liquid level gauge used when filling, not to how the float gauge reads in flight.",
+  "reasons": [
+   "The handbook says float gauges are mechanical, sometimes inaccurate, and in most setups don't read 0 to 100 percent.",
+   "The reading depends on the float, not on tank pressure.",
+   "The 80 percent mark belongs to the fixed maximum liquid level gauge used when filling, not to the float gauge in flight."
+  ],
+  "idea": "Treat fuel gauges as approximate and plan fuel with that in mind.",
   "ref": "FAA-H-8083-11B Ch. 2 (Instruments; Fuel Tanks)",
   "figure": null,
   "difficulty": 2,
@@ -1721,6 +2261,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook says wireless systems send the temperature signal by radio or infrared, which removes the wire in the envelope, but they have reliability issues because radio interference or the burner's thermal plume can degrade the signal. Air density does not stop radio signals at balloon altitudes, and the handbook does not name dew as a problem. The temperature reading is one of the items in the prelaunch check.",
+  "reasons": [
+   "The handbook doesn't name dew as a problem. It names radio interference and the burner's thermal plume.",
+   "The handbook says radio interference or the burner's thermal plume can degrade a wireless temperature signal.",
+   "Air density does not stop radio signals at balloon altitudes."
+  ],
+  "idea": "Wireless instruments remove the wire but add signal issues, so watch for unreliable readings.",
   "ref": "FAA-H-8083-11B Ch. 2 (Instruments); Ch. 6 (Prelaunch Check)",
   "figure": null,
   "difficulty": 2,
@@ -1740,6 +2286,12 @@
   ],
   "answer": 0,
   "explanation": "The variometer (rate of climb indicator) shows the rate and trend of vertical motion, so it shows a descent slowing before the altimeter shows much change in height. The pyrometer shows envelope temperature rising after the burn, not what the balloon is doing vertically. Even so, the handbook notes mechanical instruments lag several seconds, so at low altitude the pilot also watches outside references.",
+  "reasons": [
+   "The variometer shows the rate and trend of vertical motion, so it shows the descent slowing before the altimeter does.",
+   "The altimeter shows height, which changes little at first. The variometer shows the trend sooner.",
+   "The pyrometer shows envelope temperature rising after the burn, not what the balloon is doing vertically."
+  ],
+  "idea": "Rate instruments show change before position instruments do, but all of them lag, so look outside too.",
   "ref": "FAA-H-8083-11B Ch. 2 (Instruments); Ch. 7 (Descents; Use of Instruments)",
   "figure": null,
   "difficulty": 1,
@@ -1759,6 +2311,12 @@
   ],
   "answer": 0,
   "explanation": "Appendix A gives propane vapor pressure as about 25 psi at 0°F, 93 psi at 60°F and 150 psi at 90°F. Tank pressure depends on the liquid's temperature, so very cold mornings can leave too little pressure for proper burner operation. That is why manufacturers may call for nitrogen pressurization or tank heating, following the flight manual.",
+  "reasons": [
+   "Appendix A gives propane vapor pressure as about 25 psi at 0°F.",
+   "About 93 psi is the vapor pressure at 60°F, not 0°F.",
+   "About 150 psi is the vapor pressure at 90°F, not 0°F."
+  ],
+  "idea": "Tank pressure follows the propane's temperature, so cold mornings can mean too little burner pressure.",
   "ref": "FAA-H-8083-11B Appendix A (Vapor Pressures of LP Gases); Ch. 3 (Cold Weather Flying)",
   "figure": null,
   "difficulty": 2,
@@ -1778,6 +2336,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook says the fixed maximum liquid level gauge shows that the tank is filled to its maximum design quantity, 80 percent of its total capacity. The remaining space holds vapor, which matters because liquid propane is practically incompressible and expands as it warms. If pressure ever exceeds the tank's design limit, the pressure relief valve opens (the handbook cites about 375 psi as normal).",
+  "reasons": [
+   "The fixed maximum liquid level gauge shows the tank is at its maximum design quantity, 80 percent of total capacity.",
+   "Tanks are filled only to 80 percent, which leaves vapor space for the liquid to expand as it warms.",
+   "Liquid propane is practically incompressible and expands as it warms, so tanks are never filled full; the gauge marks 80 percent."
+  ],
+  "idea": "Vapor space protects the tank: liquid propane expands as it warms and can't be compressed.",
   "ref": "FAA-H-8083-11B Ch. 2 (Fuel Tanks; Propane Primer)",
   "figure": null,
   "difficulty": 1,
@@ -1797,6 +2361,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook says liquid propane is drawn from the bottom of the tank through a withdrawal (dip) tube on the liquid valve and fed to the burner, where the coil vaporizes it. In a vapor pilot system, a second hose takes vapor from the pilot light valve on top of the tank through a regulator. In a liquid pilot system, by contrast, liquid is diverted at the burner and passes through a vapor converter and regulator.",
+  "reasons": [
+   "Liquid comes through the dip tube to the burner, where the coil vaporizes it; a vapor pilot takes regulated vapor from the top of the tank.",
+   "Only the main burner draws liquid through the dip tube. In a vapor pilot system, the pilot light takes vapor from the top.",
+   "The main burner takes liquid from the bottom through the dip tube, not vapor from the top."
+  ],
+  "idea": "Know which part of the tank feeds each system: liquid from the bottom, vapor from the top.",
   "ref": "FAA-H-8083-11B Ch. 2 (Heater System, Fig. 2-8; Fuel Tanks)",
   "figure": null,
   "difficulty": 2,
@@ -1816,6 +2386,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook's propane primer says a butane-propane mixture produces a more yellow, sooty flame, may tend to go out when the blast valve is pulled, and gives less pressure for a given temperature. Butane boils at about 32°F compared with propane's -44°F, which is why propane is preferred for balloons.",
+  "reasons": [
+   "Butane boils at about 32°F and propane at -44°F, so they behave very differently.",
+   "A butane-propane mix gives a more yellow, sooty flame and less pressure for a given temperature.",
+   "Butane gives less pressure, not more, and a more yellow flame, not a bluer one."
+  ],
+  "idea": "Butane's higher boiling point means less pressure, which is why propane is preferred for balloons.",
   "ref": "FAA-H-8083-11B Ch. 2 (Fig. 2-11 Propane Primer)",
   "figure": null,
   "difficulty": 2,
@@ -1835,6 +2411,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook says propane vapor is heavier than air, collects in low areas, and in concentration is an explosive hazard; tanks should never be stored in an enclosed area or near a heater or anything with a pilot light. An odorant (ethyl mercaptan) is added so that even small leaks can be smelled. Storage indoors does not drain tank pressure.",
+  "reasons": [
+   "Propane vapor is heavier than air, not lighter. It collects in low places.",
+   "Propane vapor is heavier than air, collects in low areas, and in concentration is an explosive hazard.",
+   "Indoor storage doesn't drain tank pressure. The danger is leaked vapor collecting in low places."
+  ],
+  "idea": "Leaked propane sinks and pools, so store and refuel tanks only where vapor can spread out.",
   "ref": "FAA-H-8083-11B Ch. 2 (Fig. 2-11 Propane Primer)",
   "figure": null,
   "difficulty": 1,
@@ -1854,6 +2436,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook's general sequence is: shut off the main tank valve first, then close the spit valve, then close the main supply line, and then bleed the lines. Closing the spit valve or supply first would leave the tank still taking fuel past the full mark. This is a generalized description, and the balloon's own flight manual procedure always governs.",
+  "reasons": [
+   "The supply line closes third, after the main tank valve and the spit valve.",
+   "Closing the spit valve first leaves the tank still taking fuel past the full mark. The main tank valve comes first.",
+   "The handbook's sequence: main tank valve first, then the spit valve, then the supply line, then bleed the lines."
+  ],
+  "idea": "When a tank is full, stop the fuel at the tank first; the balloon's own flight manual procedure always governs.",
   "ref": "FAA-H-8083-11B Ch. 8 (Refueling)",
   "figure": null,
   "difficulty": 2,
@@ -1873,6 +2461,12 @@
   ],
   "answer": 0,
   "explanation": "The handbook's rules include no smoking, never refueling from inside the basket, disabling strikers and turning off phones, shutting off the chase vehicle (and any RV water heater pilot lights), wearing gloves, and never refueling inside a closed trailer or van, moving the basket to open air because propane vapor is heavier than air. A running engine is an ignition source.",
+  "reasons": [
+   "The handbook says refuel in open air, because propane vapor is heavier than air, and disable the strikers.",
+   "The handbook says never refuel from inside the basket.",
+   "A running engine is an ignition source. The handbook says shut off the chase vehicle."
+  ],
+  "idea": "Refueling safety means open air and no ignition sources nearby.",
   "ref": "FAA-H-8083-11B Ch. 8 (Refueling)",
   "figure": null,
   "difficulty": 1,

@@ -11,6 +11,12 @@
   ],
   "answer": 2,
   "explanation": "The buoyant force equals the weight of the air the envelope displaces; heating makes the inside air less dense, so the displaced air outweighs the whole system. The envelope is open at the mouth, so its air is at nearly the same pressure as the outside air; lift comes from the density difference, not from pressure.",
+  "reasons": [
+   "The burner only heats the air; it doesn't push the envelope. Lift comes from heated inside air being less dense than the air the envelope displaces.",
+   "The envelope is open at the mouth, so the air inside is at nearly the same pressure as outside. Lift comes from density, not pressure.",
+   "The buoyant force equals the weight of the air displaced. Heating makes the inside air less dense, so the displaced air outweighs the whole system."
+  ],
+  "idea": "Balloon lift is buoyancy from a density difference: heat makes the inside air lighter than the outside air it displaces.",
   "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
   "figure": null,
   "difficulty": 1,
@@ -30,6 +36,12 @@
   ],
   "answer": 0,
   "explanation": "Lift depends on the density difference between the air inside and outside the envelope. Warmer outside air is less dense, so the envelope must be heated more, and more fuel burned, for the same lift; this is why cold-weather flights use less fuel.",
+  "reasons": [
+   "Lift depends on the inside-outside density difference. Warmer outside air is less dense, so the envelope must be heated more for the same lift.",
+   "Warm outside air does the opposite. It is less dense, which shrinks the difference and takes more heat, not less.",
+   "Lift depends on the density difference between inside and outside air, not on how hot the envelope is by itself."
+  ],
+  "idea": "What matters is the gap between envelope and outside air; hotter days need a hotter envelope and more fuel.",
   "ref": "FAA-H-8083-11B Ch. 2 (Why Do Balloons Fly?); Ch. 3 (Cold Weather Flying); Ch. 7 (Straight & Level Flight)",
   "figure": null,
   "difficulty": 1,
@@ -49,6 +61,12 @@
   ],
   "answer": 0,
   "explanation": "A balloon loses lifting capacity as it gains altitude because each cubic foot of displaced air weighs less. Colder air aloft helps slightly, but in a normal atmosphere the drop in density outweighs it, so more heat is needed to stay level higher up.",
+  "reasons": [
+   "Each cubic foot of displaced air weighs less as the balloon climbs, so the same envelope temperature lifts less.",
+   "Colder air aloft helps slightly, but in a normal atmosphere the drop in density outweighs it.",
+   "Gross lift doesn't hold steady. Thinner air aloft means each cubic foot displaced weighs less, so lift falls."
+  ],
+  "idea": "Higher means thinner air and less lift at the same heat, so holding a higher altitude takes more heat.",
   "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
   "figure": null,
   "difficulty": 2,
@@ -68,6 +86,12 @@
   ],
   "answer": 1,
   "explanation": "Density altitude affects a balloon in two ways: less lifting capacity and less burner output, about 4 percent per 1,000 feet. The envelope's volume is fixed, so thinner air simply means less weight of air displaced.",
+  "reasons": [
+   "The envelope's volume is fixed, so it can't expand further. Thinner air simply means less weight of air displaced.",
+   "High density altitude cuts lifting capacity at a given envelope temperature, and burner output drops too, about 4 percent per 1,000 feet.",
+   "Density altitude affects the balloon itself, not just the altimeter: it reduces both lifting capacity and burner output."
+  ],
+  "idea": "Thin air hurts a balloon twice: less weight of air displaced and a weaker burner.",
   "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); FAA-H-8083-25C Ch. 4 (Density Altitude)",
   "figure": null,
   "difficulty": 2,
@@ -87,6 +111,12 @@
   ],
   "answer": 2,
   "explanation": "Burner performance drops about 4 percent per 1,000 feet because the partial pressure of oxygen is lower; at 3,000 feet a burner works at roughly 88 percent of its sea-level output. Tank pressure is set by the temperature of the liquid propane, not by outside air pressure.",
+  "reasons": [
+   "Boiling point isn't the cause. Output drops about 4 percent per 1,000 feet because the partial pressure of oxygen is lower.",
+   "Tank pressure is set by the temperature of the liquid propane, not by outside air pressure.",
+   "The partial pressure of oxygen is lower in thin air, so output drops about 4 percent per 1,000 feet, to roughly 88 percent at 3,000 feet."
+  ],
+  "idea": "Burner output follows the oxygen supply, while tank pressure follows propane temperature; keep those two causes separate.",
   "ref": "FAA-H-8083-11B Ch. 2 (Heater System; Fig. 2-11 Propane Primer); Ch. 3 (Performance Planning)",
   "figure": null,
   "difficulty": 2,
@@ -106,6 +136,12 @@
   ],
   "answer": 0,
   "explanation": "Useful load is 1,600 − 590 = 1,010 pounds, and the fuel takes 3 × 15 × 4.2 = 189 pounds of it, leaving 821 pounds for the occupants. 1,010 pounds is the whole useful load, which forgets that fuel counts against it; 947 pounds counts the fuel in only one tank.",
+  "reasons": [
+   "Useful load is 1,600 − 590 = 1,010 pounds. Fuel takes 3 × 15 × 4.2 = 189 pounds of it, leaving 821 pounds for the occupants.",
+   "947 pounds counts the fuel in only one tank. All three tanks together weigh 189 pounds.",
+   "1,010 pounds is the whole useful load. It forgets that the fuel counts against it."
+  ],
+  "idea": "Occupant weight equals maximum gross weight minus empty weight minus all the fuel aboard.",
   "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning: Maximum Allowable Gross Weight, Useful Lift)",
   "figure": null,
   "difficulty": 3,
@@ -125,6 +161,12 @@
   ],
   "answer": 2,
   "explanation": "Maximum weight is set at type certification and appears as an operating limitation in the flight manual, and 14 CFR 91.9 requires compliance with it. Extra lift on a cold day is a margin (and saves fuel), not permission to load beyond the certificated maximum.",
+  "reasons": [
+   "The chart shows what the balloon can lift, not what is allowed. Maximum weight is a certificated operating limitation, and 91.9 requires compliance.",
+   "Cold-day lift is extra margin, not permission. The 1,500-pound maximum is an operating limitation in the flight manual whatever the temperature.",
+   "Maximum weight is set at type certification as an operating limitation in the flight manual, and 14 CFR 91.9 requires compliance with it."
+  ],
+  "idea": "Performance charts tell you what the balloon can lift; the flight manual's limits tell you what it may lift.",
   "ref": "14 CFR 31.14 and 31.81; 14 CFR 91.9; FAA-H-8083-11B Ch. 3 (Performance Planning)",
   "figure": null,
   "difficulty": 2,
@@ -144,6 +186,12 @@
   ],
   "answer": 0,
   "explanation": "Envelope temperature limits depend on the fabric and design, so each manufacturer sets them as operating limitations in the flight manual; 250°F is a common maximum continuous temperature but is not universal. Part 91 sets no envelope temperature, and the burner rating has nothing to do with what the fabric can tolerate.",
+  "reasons": [
+   "Envelope temperature limits depend on the fabric and design, so each manufacturer sets them as operating limitations in the flight manual.",
+   "Part 91 sets no envelope temperature. 250°F is a common maximum continuous temperature but not a universal one.",
+   "The burner rating has nothing to do with what the envelope fabric can tolerate."
+  ],
+  "idea": "Limits tied to a specific balloon's design live in that balloon's flight manual, not in the regulations.",
   "ref": "14 CFR 31.81; FAA-H-8083-11B Ch. 3 (Performance Planning)",
   "figure": null,
   "difficulty": 1,
@@ -163,6 +211,12 @@
   ],
   "answer": 2,
   "explanation": "The temperature flag (streamer) is a simple backup that releases at a set temperature, so a dropped flag means the crown has been overheated and the envelope needs an overheat inspection before further flight. It says nothing about the electronic sensor, which should be cross-checked, not ignored. CHECK: no FAA handbook describes the flag; the answer rests on manufacturer documents (e.g., Kubicek service bulletin bb55).",
+  "reasons": [
+   "A dropped flag says nothing about the electronic sensor. That reading should be cross-checked, not ignored.",
+   "The flag isn't a climb-rate signal. It releases at a set temperature, so a dropped flag means the crown has been overheated.",
+   "The flag releases at a set temperature, so a dropped flag means the crown overheated and the envelope needs an overheat inspection before further flight."
+  ],
+  "idea": "A dropped temperature flag is evidence of overheating; reduce heat and have the envelope inspected before it flies again.",
   "ref": "14 CFR 31.49(e); balloon flight manual / manufacturer maintenance manual (envelope overheat inspection)",
   "figure": null,
   "difficulty": 2,
@@ -182,6 +236,12 @@
   ],
   "answer": 2,
   "explanation": "Every altitude has its own equilibrium temperature, and the higher altitude needs a higher one; extra heat is also needed at first to overcome the balloon's inertia. Returning to the old temperature would bring the balloon back down toward 500 feet.",
+  "reasons": [
+   "Returning to the old temperature would bring the balloon back down toward 500 feet.",
+   "Every altitude has its own equilibrium temperature. Without more heat the balloon won't hold the higher altitude.",
+   "The higher altitude needs a higher equilibrium temperature, plus extra heat at first to overcome the balloon's inertia."
+  ],
+  "idea": "Equilibrium is tied to altitude: each altitude has its own envelope temperature, higher for higher altitudes.",
   "ref": "FAA-H-8083-11B Ch. 7 (Straight & Level Flight; Ascents & Descents)",
   "figure": null,
   "difficulty": 2,
@@ -201,6 +261,12 @@
   ],
   "answer": 1,
   "explanation": "On the ground, air moving over the curved top creates a low-pressure area and real lift, called false lift because heat did not create it. Once the balloon moves with the air mass, that lift is gone, so a pilot launching from equilibrium in wind must add heat and keep a positive climb.",
+  "reasons": [
+   "The wind didn't compress the inside air. Air moving over the curved top made lift that vanished once the balloon moved with the wind.",
+   "Air over the curved top made a low-pressure area and real lift, called false lift; once the balloon moved with the air mass, it was gone.",
+   "Inside air pressure isn't what holds a balloon up. The lift lost here was false lift, made by wind flowing over the curved top."
+  ],
+  "idea": "Lift from wind on the ground disappears once you move with the air, so launch from equilibrium in wind with extra heat.",
   "ref": "FAA-H-8083-11B Ch. 6 (Uncommanded (False) Lift; False Lift)",
   "figure": null,
   "difficulty": 2,
@@ -220,6 +286,12 @@
   ],
   "answer": 0,
   "explanation": "When the lower half of the envelope enters faster air, lift generated below the equator points downward (false heavy), and the shear can push in the side of the envelope and spill hot air (diminished capacity). Any false lift over the top is momentary and can mask the heat loss until the balloon drops sharply.",
+  "reasons": [
+   "Faster air on the lower envelope makes downward lift (false heavy) and can push in the side, spilling hot air; expect to sink faster.",
+   "Any false lift over the top is brief and can hide the heat loss until the balloon drops sharply. Expect a faster descent, not a slower one.",
+   "The shear does affect vertical speed: lift below the equator points downward, and a pushed-in envelope spills hot air."
+  ],
+  "idea": "Descending into faster wind can cause false heavy and lost hot air, so add heat promptly rather than trust brief false lift.",
   "ref": "FAA-H-8083-11B Ch. 6 (False Heavy; Diminished Capacity)",
   "figure": null,
   "difficulty": 3,
@@ -239,6 +311,12 @@
   ],
   "answer": 2,
   "explanation": "In a heavily loaded balloon the hot air reaches close to the mouth, so a dish pushes out lifting heat, and a standard burn adds only a small percentage of the heat required. In a lightly loaded balloon the heat is mostly redistributed inside the envelope, and each burn makes a bigger difference.",
+  "reasons": [
+   "In a lightly loaded balloon, dishing mostly moves heat around inside the envelope, and each burn makes a bigger difference.",
+   "The effect depends on load. A heavily loaded balloon loses lifting heat out the mouth, while a light one mostly redistributes it.",
+   "In a heavily loaded balloon hot air reaches near the mouth, so a dish pushes out lifting heat and each burn replaces only a small part."
+  ],
+  "idea": "The heavier the load, the smaller the margin: hot air sits lower and each burn recovers a smaller share of lost heat.",
   "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
   "figure": null,
   "difficulty": 3,
@@ -258,6 +336,12 @@
   ],
   "answer": 1,
   "explanation": "Total fuel is 45 gallons; holding 30 percent (13.5 gallons) in reserve leaves 31.5 gallons, and 31.5 ÷ 18 = 1.75 hours. Two and a half hours would burn every gallon, leaving nothing for a missed first approach, and balloon fuel gauges often do not read accurately across their full range.",
+  "reasons": [
+   "45 minutes is only what the 13.5-gallon reserve itself would last. The 31.5 usable gallons give 1.75 hours.",
+   "Total fuel is 45 gallons. Keeping 30 percent (13.5 gallons) leaves 31.5 gallons, and 31.5 ÷ 18 = 1.75 hours.",
+   "Two and a half hours burns every gallon (45 ÷ 18), leaving nothing for a missed first approach. Balloon fuel gauges often aren't accurate across their full range, either."
+  ],
+  "idea": "Plan endurance from usable fuel only: subtract the reserve first, then divide by the burn rate.",
   "ref": "FAA-H-8083-11B Ch. 6 (Performance Planning/Fuel Planning); Ch. 8 (Some Basic Rules of Landing); Ch. 2 (Instruments)",
   "figure": null,
   "difficulty": 3,
@@ -277,6 +361,12 @@
   ],
   "answer": 1,
   "explanation": "Standard sea-level temperature is 15°C, decreasing about 2°C per 1,000 feet: 15 − 12 = 3°C (about 37°F). −3°C comes from using the dry adiabatic rate of 3°C per 1,000 feet, which describes a rising parcel of air, not the standard atmosphere.",
+  "reasons": [
+   "−3°C uses the dry adiabatic rate of 3°C per 1,000 feet, which describes a rising parcel of air, not the standard atmosphere.",
+   "Standard sea-level temperature is 15°C, dropping about 2°C per 1,000 feet: 15 − 12 = 3°C (about 37°F).",
+   "9°C drops only 1°C per 1,000 feet. The standard rate is about 2°C per 1,000 feet, which gives 3°C."
+  ],
+  "idea": "Standard temperature is 15°C at sea level, minus about 2°C per 1,000 feet.",
   "ref": "FAA-H-8083-11B Ch. 4 (The Standard Atmosphere); FAA-H-8083-25C Ch. 12",
   "figure": null,
   "difficulty": 1,
@@ -296,6 +386,12 @@
   ],
   "answer": 2,
   "explanation": "Dark envelopes can gain heat from the sun, so part of the heat holding the balloon level was solar; once shaded, the envelope cools and the balloon sinks unless the pilot burns more. The surrounding air does not cool appreciably in the few minutes a cloud takes to pass.",
+  "reasons": [
+   "The surrounding air doesn't cool much in the few minutes a cloud takes to pass, so there's no reason to climb.",
+   "Dark envelopes can gain heat from the sun, so solar heat was helping hold the balloon level.",
+   "Part of the heat holding the balloon level was solar. Once shaded, the envelope cools and the balloon sinks unless the pilot burns more."
+  ],
+  "idea": "Sun on a dark envelope is hidden heat; when it goes away, so does some of your lift.",
   "ref": "FAA-H-8083-11B Ch. 2, Physics (dark envelopes may gain heat from the sun)",
   "figure": null,
   "difficulty": 2,
@@ -315,6 +411,12 @@
   ],
   "answer": 1,
   "explanation": "Lift comes from the temperature difference between the envelope and the outside air, so climbing into warmer air shrinks that difference and takes more heat. Descending back into the cold air under the inversion has the opposite effect: extra lift that can make the balloon reluctant to come down.",
+  "reasons": [
+   "Warmer outside air shrinks the temperature difference that makes lift, so it takes more heat, not less.",
+   "Lift comes from the envelope-to-outside temperature difference, so warmer outside air takes more heat to hold altitude.",
+   "The layer above the inversion is much warmer, which shrinks the temperature difference, so the envelope needs more heat."
+  ],
+  "idea": "Inversions change lift with altitude: the warm layer above needs more heat, and the cold air below gives extra lift.",
   "ref": "FAA-H-8083-11B Ch. 2 (Why Do Balloons Fly?); Ch. 4 (Temperature Variation with Altitude)",
   "figure": null,
   "difficulty": 3,
@@ -334,6 +436,12 @@
   ],
   "answer": 2,
   "explanation": "In a fast descent, airflow over the fabric speeds up cooling; a standard burn keeps the envelope warm enough for control without stopping the descent. The longer burns that actually arrest the descent come later, about halfway between that point and the ground.",
+  "reasons": [
+   "The burn isn't about the parachute top. Fast airflow cools the envelope, and the burn keeps enough heat in it for control.",
+   "The burn isn't to protect the pilot light. Fast airflow over the fabric speeds cooling, and the burn keeps the envelope warm enough for control.",
+   "In a fast descent, airflow over the fabric speeds cooling; a standard burn keeps enough heat for control without stopping the descent."
+  ],
+  "idea": "In fast descents, burn early to keep control heat, then use longer burns about halfway down to arrest the descent.",
   "ref": "FAA-H-8083-11B Ch. 7 (Rapid/Steep Descents)",
   "figure": null,
   "difficulty": 2,
@@ -353,6 +461,12 @@
   ],
   "answer": 2,
   "explanation": "Shortly after sunrise the ground has not heated enough to drive convection, and late in the day thermal effects are calming and winds usually decrease. Midday heating brings thermals and gusty, unstable air that is hazardous to balloons; a wet envelope is heavier and harder on the fabric, not better.",
+  "reasons": [
+   "Air pressure isn't the reason. Early and late in the day, weak surface heating means few thermals and usually light winds.",
+   "Dew doesn't help. A wet envelope is heavier and harder on the fabric.",
+   "After sunrise the ground hasn't heated enough to drive convection, and late in the day thermals calm down and winds usually drop."
+  ],
+  "idea": "Balloon flying windows follow surface heating: fly when the ground is too cool to make thermals.",
   "ref": "FAA-H-8083-11B Ch. 3 (Weather)",
   "figure": null,
   "difficulty": 1,
@@ -372,6 +486,12 @@
   ],
   "answer": 0,
   "explanation": "On clear, calm nights the ground cools by radiation faster than the air above it, so temperature increases with height near the surface. Wind and cloud cover limit that cooling, and afternoon heating produces the opposite, a steep lapse rate.",
+  "reasons": [
+   "On clear, calm nights the ground cools by radiation faster than the air above it, so temperature increases with height near the surface.",
+   "Wind and cloud cover limit the ground's cooling, which works against a surface inversion.",
+   "Afternoon heating produces the opposite: a steep lapse rate, not an inversion."
+  ],
+  "idea": "Clear skies and calm wind at night build surface inversions; wind, clouds and daytime heat work against them.",
   "ref": "FAA-H-8083-11B Ch. 4 (Temperature Variation with Altitude); FAA-H-8083-28B Ch. 5 (5.8.3 Temperature Inversion)",
   "figure": null,
   "difficulty": 1,
@@ -391,6 +511,12 @@
   ],
   "answer": 1,
   "explanation": "Calm, cold air trapped near the ground is often overlain by faster-moving warmer air, with a narrow turbulent shear zone between them. A balloon climbing or descending through that zone can meet sudden wind changes as well as changes in lift.",
+  "reasons": [
+   "Air above a valley inversion is often moving faster, not calm.",
+   "Calm, cold surface air is often overlain by faster, warmer air, with a narrow turbulent shear zone that brings sudden wind and lift changes.",
+   "The hazard at the top of the inversion is wind shear and turbulence, not fog."
+  ],
+  "idea": "The top of a surface inversion is a shear zone; expect wind, turbulence and lift changes passing through it.",
   "ref": "FAA-H-8083-11B Ch. 4 (Turbulence: Wind Shear); FAA-H-8083-28B Ch. 19 (19.2.3.1 Temperature Inversion)",
   "figure": null,
   "difficulty": 2,
@@ -410,6 +536,12 @@
   ],
   "answer": 0,
   "explanation": "When the air cools with height more slowly than even a saturated rising parcel would, any lifted parcel becomes colder than its surroundings and sinks back, whatever its moisture content. Conditional instability is a lapse rate between the moist and dry adiabatic rates; absolute instability is a lapse rate greater than the dry rate.",
+  "reasons": [
+   "If air cools with height more slowly than even a saturated rising parcel, any lifted parcel ends up colder than its surroundings and sinks back.",
+   "Absolute instability is a lapse rate greater than the dry adiabatic rate, the opposite end of the scale.",
+   "Conditional instability is a lapse rate between the moist and dry adiabatic rates, not one below the moist rate."
+  ],
+  "idea": "Compare the actual lapse rate to the two adiabatic rates: below moist is stable, between is conditional, above dry is unstable.",
   "ref": "FAA-H-8083-11B Ch. 4 (Types of Stability); FAA-H-8083-28B Ch. 13 (13.3 Stability Types)",
   "figure": null,
   "difficulty": 3,
@@ -429,6 +561,12 @@
   ],
   "answer": 2,
   "explanation": "Radiation fog forms over land on clear nights when light wind and moist air let radiational cooling bring the temperature down to the dew point. Warm, moist air moving over a colder surface describes advection fog instead.",
+  "reasons": [
+   "Overcast skies, strong wind and a wide spread all work against radiation fog, which needs clear skies, light wind and moist air.",
+   "Warm, moist air moving over a colder surface describes advection fog, not radiation fog.",
+   "Radiation fog forms on clear nights when light wind and moist air let radiational cooling bring the temperature down to the dew point."
+  ],
+  "idea": "Name fog by how the air cools: radiation fog cools in place overnight; advection fog cools by moving over a cold surface.",
   "ref": "FAA-H-8083-11B Ch. 4 (Fog: Radiation Fog); FAA-H-8083-28B Ch. 18 (18.1.1.1.1 Radiation Fog)",
   "figure": null,
   "difficulty": 1,
@@ -448,6 +586,12 @@
   ],
   "answer": 1,
   "explanation": "Advection fog depends on moist air moving horizontally over colder ground or water, so it forms with moderate wind and may last all day. Radiation fog needs light wind and usually burns off after sunrise, and steam fog is cold air moving over warmer water.",
+  "reasons": [
+   "Radiation fog needs light wind and usually burns off after sunrise.",
+   "Advection fog depends on moist air moving horizontally over colder ground or water, so it forms with moderate wind and may last all day.",
+   "Steam fog is cold air moving over warmer water, the reverse of this situation."
+  ],
+  "idea": "Fog that forms or holds in a breeze is advection fog; radiation fog needs light wind.",
   "ref": "FAA-H-8083-11B Ch. 4 (Fog: Advection Fog); FAA-H-8083-28B Ch. 18 (18.1.1.1.2 Advection Fog)",
   "figure": null,
   "difficulty": 2,
@@ -467,6 +611,12 @@
   ],
   "answer": 0,
   "explanation": "Fog is most frequent when the temperature–dew point spread is less than about 1°C (2°F), and the day's minimum temperature usually occurs shortly after sunrise, which is why fog sometimes forms just after the sun rises. A small spread shows moisture, not instability.",
+  "reasons": [
+   "With a 1°C spread and the day's low usually coming shortly after sunrise, fog may form just after the sun rises.",
+   "The temperature usually keeps falling until shortly after sunrise, so the spread may shrink, not widen.",
+   "A small spread shows moisture, not instability, so it doesn't point to thunderstorms."
+  ],
+  "idea": "A spread near 1°C before dawn is a fog warning, because the coldest moment usually comes just after sunrise.",
   "ref": "FAA-H-8083-11B Ch. 4 (Temperature/Dew Point Relationship; Fog Formation); FAA-H-8083-28B Ch. 5 (diurnal temperature: minimum shortly after sunrise)",
   "figure": null,
   "difficulty": 2,
@@ -486,6 +636,12 @@
   ],
   "answer": 1,
   "explanation": "The cumulus stage is dominated by updrafts; the mature stage begins with falling rain and downdrafts alongside the updrafts, and its hazards peak late in this stage. In the dissipating stage, downdrafts take over the whole cell.",
+  "reasons": [
+   "The cumulus stage is dominated by updrafts; rain and downdrafts haven't started yet.",
+   "The mature stage begins when rain starts falling and downdrafts develop beside the updrafts; its hazards peak late in this stage.",
+   "In the dissipating stage, downdrafts take over the whole cell rather than developing beside the updrafts."
+  ],
+  "idea": "Track a thunderstorm by its drafts: updrafts only, then up and down together, then downdrafts only.",
   "ref": "FAA-H-8083-11B Ch. 4 (Stages in Thunderstorm Development); FAA-H-8083-28B Ch. 22 (22.3 Thunderstorm Cell Life Cycle)",
   "figure": null,
   "difficulty": 1,
@@ -505,6 +661,12 @@
   ],
   "answer": 2,
   "explanation": "The storm's cool downdraft spreads along the surface as a gust front that can run up to 15 miles ahead of the rain, often marked by a line of dust. First gusts can exceed 75 knots and shift as much as 180°, so the flight should be cancelled or ended.",
+  "reasons": [
+   "A line of dust running ahead of a nearby thunderstorm marks the storm's gust front, not a steady sea breeze.",
+   "A dust devil is a small whirlwind. A line of dust moving ahead of a storm marks its gust front.",
+   "The storm's cool downdraft spreads out as a gust front up to 15 miles ahead of the rain, often marked by dust, with gusts that can exceed 75 knots."
+  ],
+  "idea": "A storm's winds arrive well before its rain; a dust line ahead of a nearby storm means cancel or end the flight.",
   "ref": "FAA-H-8083-28B Ch. 19 (19.2.1.1 Thunderstorms) and Ch. 22 (22.3); FAA-H-8083-11B Ch. 4 (Thunderstorms)",
   "figure": null,
   "difficulty": 2,
@@ -524,6 +686,12 @@
   ],
   "answer": 2,
   "explanation": "During cold front passage, winds become variable and gusty, temperature and dew point drop rapidly, and pressure bottoms out and then rises. A gradual rise in temperature and dew point is more typical of a warm front.",
+  "reasons": [
+   "A gradual rise in temperature and dew point is more typical of a warm front.",
+   "After a cold front passes, pressure rises rather than keeps falling, and winds turn gusty and variable.",
+   "As a cold front passes, winds go variable and gusty, temperature and dew point drop fast, and pressure bottoms out, then rises."
+  ],
+  "idea": "Cold front passage brings gusty, shifting winds, a quick drop in temperature and dew point, and rising pressure afterward.",
   "ref": "FAA-H-8083-11B Ch. 4 (Types of Fronts)",
   "figure": null,
   "difficulty": 2,
@@ -543,6 +711,12 @@
   ],
   "answer": 0,
   "explanation": "Air in a high flows out and down and circulates clockwise in the Northern Hemisphere, bringing light winds and fewer clouds, though early morning fog or haze can still occur. Counterclockwise, converging, rising air describes a low.",
+  "reasons": [
+   "Air in a high flows out and down, circulating clockwise in the Northern Hemisphere, bringing light winds and fewer clouds, though early morning fog or haze can still occur.",
+   "Counterclockwise, converging, rising air describes a low, not a high.",
+   "Air converging toward the center and rising describes a low, not a high."
+  ],
+  "idea": "Highs sink and spread clockwise for calmer weather; lows converge and rise counterclockwise.",
   "ref": "FAA-H-8083-11B Ch. 4 (Pressure Systems; Wind Patterns)",
   "figure": null,
   "difficulty": 1,
@@ -562,6 +736,12 @@
   ],
   "answer": 1,
   "explanation": "Friction acts up to about 2,000 feet AGL; slower wind means less Coriolis deflection, so surface wind blows across the isobars at 10° to more than 45° and backs (turns counterclockwise) from the wind aloft. Above the friction layer the wind blows roughly parallel to the isobars, so it is the surface wind, not the wind aloft, that crosses them.",
+  "reasons": [
+   "Coriolis deflection is weaker near the ground, not stronger, because friction slows the wind.",
+   "Friction up to about 2,000 feet AGL slows the wind and cuts Coriolis deflection, so the surface wind crosses the isobars and backs (turns counterclockwise) from the wind aloft.",
+   "This is reversed. The wind aloft blows roughly parallel to the isobars; it's the surface wind that crosses them."
+  ],
+  "idea": "Surface wind is slower and backed from the wind aloft because friction weakens Coriolis deflection below about 2,000 feet.",
   "ref": "FAA-H-8083-11B Ch. 4 (Atmospheric Circulation: Surface Friction); FAA-H-8083-28B Ch. 10 (10.3.3 Friction Force)",
   "figure": null,
   "difficulty": 3,
@@ -581,6 +761,12 @@
   ],
   "answer": 1,
   "explanation": "Daytime heating warms the land more than the water, so air rises over land and cooler air flows in from the water (a sea or lake breeze). At night the pattern reverses into an offshore land breeze.",
+  "reasons": [
+   "The direction is reversed. With land heating faster, air rises over land and flows in from the water: onshore.",
+   "Daytime heating warms land more than water, so air rises over land and cooler air flows in from the water as a lake breeze.",
+   "Surface heating drives these local circulations; it doesn't stop them."
+  ],
+  "idea": "Uneven heating drives local winds: onshore by day as the land warms, offshore at night when the pattern reverses.",
   "ref": "FAA-H-8083-11B Ch. 4 (Convective Currents); FAA-H-8083-28B Ch. 10 (10.6.1–10.6.3)",
   "figure": null,
   "difficulty": 1,
@@ -600,6 +786,12 @@
   ],
   "answer": 2,
   "explanation": "At night, air over the slopes cools faster than air over the valley and drains downhill (a katabatic or mountain breeze). Upslope (anabatic, valley breeze) flow develops in daytime once the sun heats the slopes; drainage winds can push an envelope out of position during inflation.",
+  "reasons": [
+   "Upslope flow develops in daytime once the sun heats the slopes, not before sunrise.",
+   "Cold air does move: at night it drains downhill from the slopes as a katabatic, or mountain, breeze.",
+   "At night air over the slopes cools faster and drains downhill (katabatic flow), which can push an envelope out of position during inflation."
+  ],
+  "idea": "Valley winds follow the sun: downslope drainage at night and early morning, upslope once the slopes heat up.",
   "ref": "FAA-H-8083-11B Ch. 4 (Katabatic Winds) and Ch. 3 (Mountain Flying); FAA-H-8083-28B Ch. 10 (10.6.4, 10.6.6)",
   "figure": null,
   "difficulty": 2,
@@ -619,6 +811,12 @@
   ],
   "answer": 2,
   "explanation": "A climb with no burner input, or sudden changes in drift and a curving track, are the first signs of convection and mean the flight should end soon. Smoke flattening under a layer and thickening fog are signs of stable air.",
+  "reasons": [
+   "Smoke flattening out under a layer is a sign of stable air, not thermals.",
+   "Thickening ground fog is a sign of stable air, not thermals.",
+   "A climb with no burner input, or sudden changes in drift and a curving track, are the first signs of convection; the flight should end soon."
+  ],
+  "idea": "When the balloon moves without your input, the air has started moving on its own: plan to land.",
   "ref": "FAA-H-8083-11B Ch. 4 (Turbulence: thermals) and Ch. 8 (Thermal Flight); FAA-P-8740-34 (Summer Safety in the Storm and Thermal Season)",
   "figure": null,
   "difficulty": 2,
@@ -638,6 +836,12 @@
   ],
   "answer": 1,
   "explanation": "As long as a tank holds both liquid and vapor and no air, its pressure is set by the liquid's temperature. That is why cold weather, not low fuel quantity, is what reduces burner pressure.",
+  "reasons": [
+   "Fuel quantity doesn't set pressure. With both liquid and vapor present, the liquid's temperature does.",
+   "With both liquid and vapor and no air, tank pressure is set by the liquid's temperature, so equal temperatures mean about equal pressure.",
+   "More vapor space doesn't raise the pressure. Pressure follows the liquid's temperature, not the amount of fuel."
+  ],
+  "idea": "Propane tank pressure tracks temperature, not fuel level; cold weather, not a low tank, is what drops burner pressure.",
   "ref": "FAA-H-8083-11B Ch. 2 (Fig. 2-11 Propane Primer; Appendix A)",
   "figure": null,
   "difficulty": 2,
@@ -657,6 +861,12 @@
   ],
   "answer": 1,
   "explanation": "A common misconception is that stored propane is always at −44°F; in fact it is at ambient temperature, kept liquid by the pressure in the tank. Propane turns cold only as it vaporizes, which is why a leaking fitting can frost over.",
+  "reasons": [
+   "Stored propane isn't at −44°F, its boiling point; that is a common misconception. In the tank it sits at ambient temperature, kept liquid by the tank's pressure.",
+   "Stored propane sits at ambient temperature, kept liquid by the pressure in the tank.",
+   "Pressurized propane isn't held near freezing. It is at the surrounding temperature and turns cold only as it vaporizes."
+  ],
+  "idea": "Propane gets cold only as it vaporizes, which is why a leaking fitting can frost; in the tank it matches the surrounding air.",
   "ref": "FAA-H-8083-11B Ch. 2 (Fig. 2-11 Propane Primer)",
   "figure": null,
   "difficulty": 1,
@@ -676,6 +886,12 @@
   ],
   "answer": 0,
   "explanation": "Cold propane produces less pressure, and an inert gas such as nitrogen, added through a regulator, makes up the difference. It does not warm the fuel, and in vapor-fed pilot systems nitrogen can make the pilot light unreliable, so those balloons often use heat tapes or tank heaters instead.",
+  "reasons": [
+   "Cold propane produces less pressure, and an inert gas such as nitrogen, added through a regulator, makes up the difference.",
+   "Nitrogen does not warm the fuel; it only adds pressure.",
+   "In vapor-fed pilot systems nitrogen can make the pilot light unreliable, so those balloons often use heat tapes or tank heaters instead."
+  ],
+  "idea": "Cold weather lowers tank pressure; nitrogen restores pressure, never heat, and only as the flight manual allows.",
   "ref": "FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
   "figure": null,
   "difficulty": 2,
@@ -695,6 +911,12 @@
   ],
   "answer": 1,
   "explanation": "Burners are designed to run with the blast valve fully open for short periods; a partial opening yields an unknown fraction of the heat and a flame that can scorch the mouth fabric. Burns should start and end briskly, and even then four 1-second burns give less heat than one 4-second burn.",
+  "reasons": [
+   "The real problem with a partial opening is an unknown heat output and a flame that can scorch the mouth fabric.",
+   "Burners are designed to run fully open for short periods; a partial opening gives an unknown fraction of the heat and can scorch the mouth fabric.",
+   "Fuel use per second isn't the issue. A partial opening gives an unknown fraction of the heat and a flame that can scorch the mouth fabric."
+  ],
+  "idea": "Control heat with burn length at a fully open valve; even then, four 1-second burns give less heat than one 4-second burn.",
   "ref": "FAA-H-8083-11B Ch. 7 (The Standard Burn)",
   "figure": null,
   "difficulty": 2,
@@ -714,6 +936,12 @@
   ],
   "answer": 0,
   "explanation": "The liquid-fire valve burns liquid propane without passing it through the coil, giving a softer, quieter, less efficient flame. Pilots use it near livestock and houses, and it doubles as a backup to the main blast valve. CHECK: the coil-bypass detail comes from manufacturer manuals (e.g., Cameron burner supplement); the FAA handbook only names the system and says backups run at reduced efficiency.",
+  "reasons": [
+   "The liquid-fire valve burns liquid propane without passing it through the coil, giving a softer, quieter, less efficient flame.",
+   "It burns liquid propane, not vapor, and it backs up the main blast valve, not the pilot light.",
+   "It skips the coil rather than passing fuel through it twice, so the flame is less efficient, not hotter."
+  ],
+  "idea": "The whisper valve trades efficiency for quiet, which makes it useful near livestock and houses and as a backup.",
   "ref": "FAA-H-8083-11B Ch. 2 (Heater System, Fig. 2-7; backup systems p. 2-8) and Ch. 6 (Burner Check); burner manufacturer flight manual supplement",
   "figure": null,
   "difficulty": 2,
@@ -733,6 +961,12 @@
   ],
   "answer": 0,
   "explanation": "The Balloon Flying Handbook lists these items for every flight; the briefing can be shorter for a regular crew, but it is never skipped. The crew is the pilot's representative on the ground, and the pilot remains responsible for the whole operation.",
+  "reasons": [
+   "The Balloon Flying Handbook lists flight length and direction, inflation positions and duties, and duties after equilibrium for every flight.",
+   "The briefing can be shorter for a regular crew, but it is never skipped or cut down to a radio channel and meeting point.",
+   "These aren't the items the handbook lists. The crew briefing covers flight length and direction, inflation positions and duties, and duties after equilibrium."
+  ],
+  "idea": "Brief the crew every flight, even a regular one; the crew is the pilot's representative on the ground.",
   "ref": "FAA-H-8083-11B Ch. 6 (The Crew Briefing)",
   "figure": null,
   "difficulty": 1,
@@ -752,6 +986,12 @@
   ],
   "answer": 1,
   "explanation": "With a single burner, the pilot should relight using another ignition source, or light a slightly cracked blast valve or the backup system, and land soon. Opening the valve fully with no flame only sprays unburned propane, and shutting everything down gives up the one control the pilot still has.",
+  "reasons": [
+   "Opening the valve fully with no flame only sprays unburned propane.",
+   "With a single burner, relight with another ignition source, or light a slightly cracked blast valve or the backup system, then land soon.",
+   "Shutting everything down gives up the one control the pilot still has."
+  ],
+  "idea": "With one burner, get a flame back by any safe ignition method, then land soon.",
   "ref": "FAA-H-8083-11B Ch. 7 (Loss/Malfunction of Pilot Light)",
   "figure": null,
   "difficulty": 3,
@@ -771,6 +1011,12 @@
   ],
   "answer": 0,
   "explanation": "Virtually all in-flight fuel leaks, and the fires they feed, are handled by shutting off the fuel source; a small flame at a fitting can then be smothered with a gloved hand. Basket extinguishers are small, and reaching for one first wastes time while the leak keeps feeding the fire.",
+  "reasons": [
+   "Shutting off the fuel source handles virtually all in-flight leaks and fires; a small flame can then be smothered with a gloved hand.",
+   "Basket extinguishers are small, and reaching for one first wastes time while the leak keeps feeding the fire.",
+   "A climb doesn't stop the leak feeding the fire. Shutting off the fuel source does."
+  ],
+  "idea": "Stop a fuel fire at its source: cut the fuel first, then deal with whatever flame is left.",
   "ref": "FAA-H-8083-11B Ch. 7 (Fuel Leak) and Ch. 2 (Miscellaneous Items: Fire extinguisher)",
   "figure": null,
   "difficulty": 1,
@@ -790,6 +1036,12 @@
   ],
   "answer": 0,
   "explanation": "Contact at the suspension cables or basket can sever the cables, rupture fuel lines, or electrocute occupants touching metal, while contact high on the envelope is far less hazardous. The FAA's balloon safety pamphlet calls venting the safer decision, because a pilot can rarely be certain that a climb will clear the wires.",
+  "reasons": [
+   "Venting puts any contact high on the envelope, which is far less hazardous than contact at the cables or basket.",
+   "A pilot can rarely be certain a climb will clear the wires, which is why the FAA's balloon safety pamphlet calls venting the safer decision.",
+   "Basket or cable contact is the worst case: it can sever the cables, rupture fuel lines, or electrocute occupants touching metal."
+  ],
+  "idea": "If wire contact can't be avoided, make the envelope the part that meets the wires, with fuel and pilot lights off.",
   "ref": "FAA-P-8740-34 (Powerlines and Thunderstorms); balloon flight manual emergency procedures",
   "figure": null,
   "difficulty": 3,
@@ -809,6 +1061,12 @@
   ],
   "answer": 2,
   "explanation": "The guideline is at least 100 feet of clearance for each knot of wind, so 6 knots calls for 600 feet or more. This leaves time to climb well above the wires; the FAA's safety pamphlet also recommends crossing power lines while climbing, with several hundred feet of vertical clearance.",
+  "reasons": [
+   "60 feet is only 10 feet per knot. The guideline is at least 100 feet per knot, so 600 feet here.",
+   "300 feet is only 50 feet per knot. The guideline is at least 100 feet per knot, so 600 feet here.",
+   "The guideline is at least 100 feet of clearance for each knot of wind: 6 knots calls for 600 feet or more."
+  ],
+  "idea": "Launch at least 100 feet upwind of a power line for each knot of wind, and cross lines while climbing.",
   "ref": "FAA-H-8083-11B Ch. 6 (Launch Site: Location and Obstacles); FAA-P-8740-34",
   "figure": null,
   "difficulty": 1,
@@ -828,6 +1086,12 @@
   ],
   "answer": 1,
   "explanation": "Feet together and knees bent let the legs act as springs in every direction, and facing forward avoids sideways strain on knees and hips. One foot forward tends to lock the front knee, and the word 'brace' is avoided because it suggests stiff, locked legs.",
+  "reasons": [
+   "Facing sideways puts sideways strain on knees and hips, and locked knees can't act as springs.",
+   "Feet together and knees bent let the legs act as springs in every direction, and facing forward avoids sideways strain on knees and hips.",
+   "One foot forward tends to lock the front knee, and 'brace' is avoided because it suggests stiff, locked legs."
+  ],
+  "idea": "The landing position lets the legs absorb impact: face forward, feet together, knees bent, hold on.",
   "ref": "FAA-H-8083-11B Ch. 8 (Passenger Briefings & Management); Ch. 6 (Passenger Briefing)",
   "figure": null,
   "difficulty": 1,
@@ -847,6 +1111,12 @@
   ],
   "answer": 2,
   "explanation": "The handbook calls for a low approach to the near end of a large field, a second passenger briefing, fuel valves off, lines drained, pilot lights out, and timely use of the deflation vent. At 15 mph a balloon covers about 220 feet in the 10 seconds it takes to respond to a burn, so landing long leaves little room for error.",
+  "reasons": [
+   "Landing long leaves little room for error: at 15 mph a balloon covers about 220 feet in the 10 seconds a burn takes to act.",
+   "The handbook calls for a second passenger briefing before a high-wind landing, not after touchdown.",
+   "The handbook calls for a low approach to the near end of a large field, fuel off and lines drained, and timely use of the deflation vent."
+  ],
+  "idea": "High-wind landings need room and preparation: near end of a big field, passengers re-briefed, fuel off, vent ready.",
   "ref": "FAA-H-8083-11B Ch. 8 (High-Wind Landing)",
   "figure": null,
   "difficulty": 2,
@@ -866,6 +1136,12 @@
   ],
   "answer": 0,
   "explanation": "Each manufacturer publishes the maximum damage with which its balloon remains airworthy, and the pilot checks the envelope against those limits during the preflight inspection. Rules of thumb about a tear's size or location are no substitute for the flight manual.",
+  "reasons": [
+   "Each manufacturer publishes the maximum damage with which its balloon remains airworthy, and the pilot checks against it in the preflight.",
+   "Where the tear sits is only a rule of thumb. The manufacturer's allowable damage limits in the flight manual decide whether the balloon may fly.",
+   "A hand-size rule of thumb is no substitute for the manufacturer's allowable damage limits in the flight manual."
+  ],
+  "idea": "Whether damaged fabric is airworthy is decided by the manufacturer's published limits, not by pilot rules of thumb.",
   "ref": "FAA-H-8083-11B Ch. 6 (Preflight Inspection Checklist; The Inflation)",
   "figure": null,
   "difficulty": 2,
@@ -885,6 +1161,12 @@
   ],
   "answer": 1,
   "explanation": "The handbook calls the belief that tethers fall under part 101 a popular misconception: part 91 applies, and a certificated pilot is required. Tethering puts loads on the balloon it was not designed to carry in free flight and can demand hours of precise flying in changing wind.",
+  "reasons": [
+   "The handbook calls the part 101 belief a popular misconception: part 91 applies, and a certificated pilot is required.",
+   "Part 91 applies and a certificated pilot is required, and tethering can demand hours of precise flying in changing wind.",
+   "Tethering isn't low-workload: it puts loads on the balloon it wasn't designed for and can demand hours of precise flying."
+  ],
+  "idea": "A tethered type-certificated balloon is still flown under part 91 by a certificated pilot, often with more work than free flight.",
   "ref": "FAA-H-8083-11B Ch. 7 (Tethering/Mooring)",
   "figure": null,
   "difficulty": 2,
@@ -904,6 +1186,12 @@
   ],
   "answer": 0,
   "explanation": "A pilot and crew should never assume the right to use private property; doing so exposes everyone to trespass laws and harms relations with landowners. If no one can be found, the handbook advises choosing another site or asking neighbors.",
+  "reasons": [
+   "The handbook advises choosing another site or asking neighbors when the landowner can't be found.",
+   "Launching without permission exposes everyone to trespass laws and harms relations with landowners, whatever the damage.",
+   "A card left afterward still means using the property without permission, which risks trespass and harms landowner relations."
+  ],
+  "idea": "Never assume the right to use private land; permission comes before the launch, not after.",
   "ref": "FAA-H-8083-11B Ch. 6 (Landowner Relations)",
   "figure": null,
   "difficulty": 1,
@@ -923,6 +1211,12 @@
   ],
   "answer": 1,
   "explanation": "Pressure altitude is 2,600 + 205 = 2,805 feet. On the chart, go up from 32°C to the 2,805-foot pressure altitude line, then straight across: about 5,400 feet. Standard temperature at 2,805 feet is about 9°C, so the air is about 23° warmer than standard, which is why the density altitude is above the pressure altitude. 2,800 feet is the pressure altitude alone, with no temperature correction. 6,400 feet treats the whole 32°C as the amount above standard, instead of the 23° difference.",
+  "reasons": [
+   "2,800 feet is the pressure altitude alone, with no correction for the air being about 23° warmer than standard.",
+   "Pressure altitude is 2,600 + 205 = 2,805 feet. Going up from 32°C to that line and straight across, the chart gives about 5,400 feet.",
+   "6,400 feet treats the whole 32°C as the amount above standard, instead of the 23° difference."
+  ],
+  "idea": "Find pressure altitude first, then correct for how far the temperature is from standard; warmer than standard raises density altitude.",
   "ref": "FAA-H-8083-25C Ch. 11 (Density Altitude; Density Altitude Charts); FAA-H-8083-11B Ch. 3 (Performance Planning)",
   "figure": "density-altitude",
   "difficulty": 2,
@@ -945,6 +1239,12 @@
   ],
   "answer": 0,
   "explanation": "Pressure altitude is 4,800 − 348 = 4,452 feet. On the chart, go up from −10°C to the 4,452-foot pressure altitude line, then straight across: about 2,500 feet. Standard temperature at 4,452 feet is about 6°C, so the air is about 16° colder than standard, which is why the density altitude is below the pressure altitude. 4,500 feet is the pressure altitude alone, with no temperature correction. 6,400 feet puts the correction on the wrong side: the air is colder than standard, so density altitude is below pressure altitude, not above it.",
+  "reasons": [
+   "Pressure altitude is 4,800 − 348 = 4,452 feet. Going up from −10°C to that line and straight across, the chart gives about 2,500 feet.",
+   "4,500 feet is the pressure altitude alone, with no correction for the air being about 16° colder than standard.",
+   "6,400 feet puts the correction on the wrong side. Air colder than standard puts density altitude below pressure altitude."
+  ],
+  "idea": "Colder than standard pulls density altitude below pressure altitude; warmer than standard pushes it above.",
   "ref": "FAA-H-8083-25C Ch. 11 (Density Altitude; Density Altitude Charts); FAA-H-8083-11B Ch. 3 (Performance Planning)",
   "figure": "density-altitude",
   "difficulty": 2,
@@ -967,6 +1267,12 @@
   ],
   "answer": 2,
   "explanation": "Pressure altitude is 7,200 + 392 = 7,592 feet. On the chart, go up from 25°C to the 7,592-foot pressure altitude line, then straight across: about 10,400 feet. Standard temperature at 7,592 feet is about −0°C, so the air is about 25° warmer than standard, which is why the density altitude is above the pressure altitude. 7,600 feet is the pressure altitude alone, with no temperature correction. 9,500 feet applies the altimeter conversion factor with the wrong sign (7,200 − 392 = 6,808 feet).",
+  "reasons": [
+   "7,600 feet is the pressure altitude alone, with no correction for the air being about 25° warmer than standard.",
+   "9,500 feet applies the altimeter conversion with the wrong sign (7,200 − 392 = 6,808 feet). With 29.50, the 392 feet is added.",
+   "Pressure altitude is 7,200 + 392 = 7,592 feet. Going up from 25°C to that line and straight across, the chart gives about 10,400 feet."
+  ],
+  "idea": "Get the altimeter conversion's sign right first; an error there throws off pressure altitude and everything read from the chart.",
   "ref": "FAA-H-8083-25C Ch. 11 (Density Altitude; Density Altitude Charts); FAA-H-8083-11B Ch. 3 (Performance Planning)",
   "figure": "density-altitude",
   "difficulty": 3,

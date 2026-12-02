@@ -11,6 +11,12 @@
     ],
     "answer": 2,
     "explanation": "Runway numbers are read from the approach direction and are the nearest one-tenth of the runway's magnetic azimuth, so moving from the 27 end toward the far end is a track of about 270° magnetic. With 12° east variation the true track is about 282°, so 270° true is wrong. About 090° is the reciprocal, the direction of Runway 9 at the other end.",
+    "reasons": [
+      "With 12° east variation, the true track is about 282°, not 270°.",
+      "About 090° is the reciprocal, the direction of Runway 9 at the other end.",
+      "Runway numbers come from the magnetic azimuth seen from the approach end, so moving from the 27 end along the runway is about 270° magnetic."
+    ],
+    "idea": "A runway number is its magnetic direction divided by ten, read from the end where the number is painted.",
     "ref": "AIM 2-3-3 (Runway Designators); AIM 4-3-6",
     "figure": null,
     "difficulty": 2,
@@ -30,6 +36,12 @@
     ],
     "answer": 0,
     "explanation": "The runway number is the whole number nearest one-tenth of the magnetic azimuth: 7.6 rounds to 8, just as the AIM's example of 87° becomes Runway 9. Runway 7 comes from dropping the last digit instead of rounding. Runway 26 is the opposite end, whose azimuth is 256°.",
+    "reasons": [
+      "The number is the whole number nearest one-tenth of the azimuth, and 7.6 rounds to 8.",
+      "Runway 7 comes from dropping the last digit instead of rounding.",
+      "Runway 26 is the opposite end, whose azimuth is 256°."
+    ],
+    "idea": "Round, don't cut off, the magnetic azimuth divided by ten to get the runway number.",
     "ref": "AIM 2-3-3 (Runway Designators); AIM 4-3-6",
     "figure": null,
     "difficulty": 1,
@@ -49,6 +61,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-3-2: runway markings are white, but markings for taxiways, closed and hazardous areas, and holding positions are yellow, even when they lie on a runway. White applies to the runway's own markings such as numbers and centerline. Red is the background of the mandatory sign beside the marking, not the color of the painted lines.",
+    "reasons": [
+      "A runway's own markings, such as numbers and centerline, are white, but holding position markings are yellow even on a runway.",
+      "Red is the background of the mandatory sign beside the marking, not the color of the painted lines.",
+      "Holding position markings are yellow, even where they lie on runway pavement."
+    ],
+    "idea": "Paint color tells the job: white for the runway itself, yellow for taxiways, holding positions and hazardous areas.",
     "ref": "AIM 2-3-2 (Marking Colors); AIM 2-3-5",
     "figure": null,
     "difficulty": 1,
@@ -68,6 +86,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-3-3: the portion behind a displaced threshold is available for takeoffs in either direction and for landings from the opposite direction; only landing in the arrows' direction may not touch down there. Taxi-only use describes the closed part of a relocated threshold, which is a different marking. Landing over the arrows short of the bar is exactly what the displacement prohibits.",
+    "reasons": [
+      "Pavement behind a displaced threshold is available for takeoffs in either direction and for landings from the opposite direction.",
+      "Taxi-only use describes the closed part of a relocated threshold, which is a different marking.",
+      "Takeoffs in either direction are allowed there. Only a landing in the arrows' direction may not touch down short of the bar."
+    ],
+    "idea": "A displaced threshold only moves where landings in the arrows' direction may touch down; the pavement keeps its other uses.",
     "ref": "AIM 2-3-3 (Displaced Threshold); FAA-H-8083-25C Ch. 14 (Displaced Threshold)",
     "figure": null,
     "difficulty": 2,
@@ -87,6 +111,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-3-3: relocating a threshold closes a set portion of the approach end of one runway and also shortens the opposite-direction runway; the AIM uses this very NOTAM as its example. Unlike a displaced threshold, the closed part of a relocated threshold is not available for takeoff or landing in either direction (the PHAK notes it may still be used to taxi). So neither 'unaffected' nor 'roll out onto it' is right.",
+    "reasons": [
+      "Relocating a threshold also shortens the opposite-direction runway, so Runway 28 loses length too.",
+      "The closed part of a relocated threshold is not available for takeoff or landing in either direction, though the PHAK notes it may still be used to taxi.",
+      "Closing 900 feet at the Runway 10 end shortens Runway 28 too, because that closed part is Runway 28's far end."
+    ],
+    "idea": "A relocated threshold closes pavement in both directions; a displaced threshold leaves it partly usable.",
     "ref": "AIM 2-3-3 (Relocation of a Threshold); FAA-H-8083-25C Ch. 14 (Relocated Runway Threshold)",
     "figure": null,
     "difficulty": 3,
@@ -106,6 +136,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-3-3: yellow chevrons mark pavement aligned with the runway, such as a blast pad or stopway, that is unusable for landing, takeoff and taxiing. Takeoff use belongs to the area behind a displaced threshold, which is marked with white arrows instead. Taxi-only use describes the closed part of a relocated threshold, not chevrons.",
+    "reasons": [
+      "Takeoff use belongs to the area behind a displaced threshold, which is marked with white arrows, not chevrons.",
+      "Taxi-only use describes the closed part of a relocated threshold, not chevrons.",
+      "Yellow chevrons mark pavement in line with the runway, such as a blast pad or stopway, that is unusable for landing, takeoff and taxiing."
+    ],
+    "idea": "Yellow chevrons mean no aircraft use at all; white arrows mean the pavement is partly usable.",
     "ref": "AIM 2-3-3 (Chevrons; FIG 2-3-7)",
     "figure": null,
     "difficulty": 1,
@@ -125,6 +161,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-3-6: a permanently closed runway has its lights disconnected, its threshold, designation and touchdown markings obliterated, and yellow crosses at each end and at 1,000-foot intervals. A temporarily closed runway has crosses only at each end, or a raised lighted yellow cross, and may show no marking at all, which is why NOTAMs and ATIS must be checked. There is no runway marking for 'daylight only'.",
+    "reasons": [
+      "A temporarily closed runway has crosses only at each end, or a raised lighted yellow cross, and may show no marking at all.",
+      "Crosses at each end and every 1,000 feet, with the numbers and threshold markings removed, mean the runway is permanently closed.",
+      "There is no runway marking for 'daylight only.'"
+    ],
+    "idea": "Markings can't show every closure, so always check NOTAMs and ATIS as well.",
     "ref": "AIM 2-3-6 (Closed Runways and Taxiways; FIG 2-3-22)",
     "figure": null,
     "difficulty": 2,
@@ -144,6 +186,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-3-5: the solid lines are always on the side where the aircraft must hold, so an aircraft approaching the runway on the solid side stops there. An aircraft leaving the runway meets the dashed side first and keeps going until it has crossed the whole marking. The marking's orientation has nothing to do with the tower's location.",
+    "reasons": [
+      "An aircraft on the dashed side is leaving the runway and keeps going until it has crossed the whole marking.",
+      "Only the solid-line side must stop, and the marking's orientation has nothing to do with where the tower is.",
+      "The solid lines are always on the side where the aircraft must hold, so an aircraft approaching the runway stops there."
+    ],
+    "idea": "Solid lines mean stop here; dashed lines mean keep going until you've crossed.",
     "ref": "AIM 2-3-5 (Runway Holding Position Markings)",
     "figure": null,
     "difficulty": 1,
@@ -163,6 +211,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-3-5: an aircraft exiting a runway is not clear until all parts of it have crossed the applicable holding position marking; the yellow runway boundary sign facing the runway is a cue for that point. Wheels off the pavement can still leave the tail inside the runway safety area. A location sign only names the taxiway the aircraft is on.",
+    "reasons": [
+      "Wheels off the pavement can still leave the tail inside the runway safety area.",
+      "An aircraft is clear only when all of it has crossed the holding position marking; the runway boundary sign is the cue for that point.",
+      "A location sign only names the taxiway the aircraft is on. It doesn't mark being clear."
+    ],
+    "idea": "Clear of the runway means the whole aircraft is past the hold line, not just the wheels.",
     "ref": "AIM 2-3-5; AIM 2-3-9 (Runway Boundary Sign)",
     "figure": null,
     "difficulty": 2,
@@ -182,6 +236,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-3-5 and 2-3-8: this is the holding position for the ILS critical area. When ATC says to hold short of it, no part of the aircraft may extend beyond the marking, and a pilot approaching it must not cross without a clearance. It is a mandatory marking, not an advisory one, and it is separate from the runway holding position, which uses two solid and two dashed lines.",
+    "reasons": [
+      "This is the ILS critical area holding position. When told to hold short, stay behind it, and don't cross without an ATC clearance.",
+      "It is a mandatory marking, not an advisory one, so a pilot may not simply taxi past it.",
+      "The runway holding position uses two solid and two dashed lines. This ladder marking is the separate ILS critical area hold."
+    ],
+    "idea": "Red signs with white letters and their markings are mandatory; learn which hold line protects which area.",
     "ref": "AIM 2-3-5 (Holding Position Markings for ILS); AIM 2-3-8 (ILS Critical Area Holding Position Sign)",
     "figure": null,
     "difficulty": 2,
@@ -201,6 +261,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-3-8: mandatory instruction signs are red with white letters and mark an entrance to a runway or critical area, or a place aircraft are prohibited from entering, such as the No Entry sign. Location signs, which say where you are, are black with yellow letters. Direction and destination signs, which say where to turn, are yellow with black letters.",
+    "reasons": [
+      "Mandatory instruction signs are red with white letters and mark runway or critical area entrances, or places aircraft may not enter.",
+      "Location signs, which say where you are, are black with yellow letters.",
+      "Direction and destination signs, which say where to turn, are yellow with black letters."
+    ],
+    "idea": "Sign colors sort by purpose: red means must obey, black says where you are, yellow says where to go.",
     "ref": "AIM 2-3-8; AIM 2-3-9; AIM 2-3-10; AIM 2-3-11",
     "figure": null,
     "difficulty": 1,
@@ -220,6 +286,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-3-9: a taxiway location sign is black with a yellow inscription and border and names the taxiway the aircraft is on. A sign pointing the way to Taxiway B would be a direction sign, yellow with black letters and an arrow. Holding short of a taxiway is an ATC instruction tied to a dashed yellow line across the taxiway, not to this sign.",
+    "reasons": [
+      "A sign pointing the way to Taxiway B would be a direction sign, yellow with black letters and an arrow.",
+      "Holding short of a taxiway is an ATC instruction tied to a dashed yellow line across the taxiway, not to this sign.",
+      "A taxiway location sign is black with a yellow inscription and border, and names the taxiway the aircraft is on."
+    ],
+    "idea": "A black sign with yellow letters always answers the question 'where am I?'",
     "ref": "AIM 2-3-9 (Taxiway Location Sign); AIM 2-3-10; AIM 2-3-5",
     "figure": null,
     "difficulty": 1,
@@ -239,6 +311,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-3-11: destination signs are yellow with black letters, always carry an arrow, and show a taxi route to a place on the airport; FUEL is one of the AIM's listed legends. Information signs are also yellow and black but give facts such as radio frequencies or noise abatement, without a route arrow. Mandatory signs are red with white letters.",
+    "reasons": [
+      "Information signs are also yellow and black, but they give facts such as radio frequencies, with no route arrow.",
+      "Destination signs are yellow with black letters, always carry an arrow, and show the taxi route to a place such as FUEL.",
+      "Mandatory signs are red with white letters, not yellow with black."
+    ],
+    "idea": "A yellow sign with an arrow shows the way to go; without an arrow, it is just information.",
     "ref": "AIM 2-3-11 (Destination Signs); AIM 2-3-12",
     "figure": null,
     "difficulty": 1,
@@ -258,6 +336,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-3-13: runway distance remaining signs are black with a white numeral giving the landing runway left, in thousands of feet; the sign showing 1 sits at least 950 feet from the end. They count down along the runway, so they don't state its total length. Taxiways are named with letters, and their location signs are black with yellow letters.",
+    "reasons": [
+      "Distance remaining signs are black with a white numeral giving the runway left in thousands of feet, so 3 means about 3,000 feet.",
+      "These signs count down along the runway, so they don't state its total length.",
+      "Taxiways are named with letters, and their location signs are black with yellow letters."
+    ],
+    "idea": "White numbers on black beside a runway count down the length remaining, in thousands of feet.",
     "ref": "AIM 2-3-13 (Runway Distance Remaining Signs)",
     "figure": null,
     "difficulty": 1,
@@ -277,6 +361,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-3-8: the numbers on a runway holding position sign are arranged to match the thresholds, so 15-33 means the Runway 15 threshold is to the left and the Runway 33 threshold is to the right. 15 and 33 are the two ends of one runway, not two runways. The sign never says which end is in use; ATIS or ATC does.",
+    "reasons": [
+      "The numbers match the thresholds: 15-33 means the Runway 15 threshold is to the left and the Runway 33 threshold is to the right.",
+      "15 and 33 are the two ends of one runway, not two separate runways.",
+      "The sign never says which end is in use. ATIS or ATC does."
+    ],
+    "idea": "A runway holding position sign is laid out like a map, each number on the side of its own threshold.",
     "ref": "AIM 2-3-8 (Runway Holding Position Sign; FIG 2-3-24)",
     "figure": null,
     "difficulty": 2,
@@ -296,6 +386,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-3-4: a continuous double yellow edge line separates the taxiway from a shoulder or other paved surface not intended for aircraft. Where the neighboring pavement is meant for aircraft, such as an apron, the edge is a dashed double yellow line instead. Runway entrances are marked by holding position markings, not edge lines.",
+    "reasons": [
+      "Next to pavement meant for aircraft, such as an apron, the edge is a dashed double yellow line, not a continuous one.",
+      "Runway entrances are marked by holding position markings, not edge lines.",
+      "A continuous double yellow edge separates the taxiway from a shoulder or other paved surface not meant for aircraft."
+    ],
+    "idea": "A continuous double edge line marks pavement not meant for aircraft; a dashed one means usable pavement lies beyond.",
     "ref": "AIM 2-3-4 (Taxiway Edge Markings; FIG 2-3-9)",
     "figure": null,
     "difficulty": 2,
@@ -315,6 +411,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-3-6: nonmovement area boundary markings show the edge of the movement area, the area under ATC. The solid line is on the nonmovement side and the dashed line is on the movement side, so the crew should stay on the solid-line side unless cleared. The lines are not a vehicle roadway, which is marked with white lines.",
+    "reasons": [
+      "This swaps the sides. The solid line is on the nonmovement side, not the movement side.",
+      "The dashed line is on the movement area side, under ATC; the solid line is the nonmovement side, where the crew stays unless cleared.",
+      "A vehicle roadway is marked with white lines, not this yellow boundary."
+    ],
+    "idea": "At a towered airport, know where the movement area begins; going into it needs ATC clearance.",
     "ref": "AIM 2-3-6 (Nonmovement Area Boundary Markings; Vehicle Roadway Markings)",
     "figure": null,
     "difficulty": 2,
@@ -334,6 +436,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-1-10: taxiway edge lights are blue, and taxiway centerline lights are steady green. Runway edge lights are white (yellow over the last part of instrument runways), and runway centerline lights are white, then alternating red and white, then red near the end. Threshold lights show green to landing aircraft; no runway light is blue.",
+    "reasons": [
+      "Taxiway edge lights are blue, and taxiway centerline lights are steady green.",
+      "Runway edge lights are white (yellow near the end of instrument runways), and runway centerline lights are white, then red-and-white, then red.",
+      "Threshold lights show green to landing aircraft, and no runway light is blue."
+    ],
+    "idea": "Blue lights mean taxiway edges; runway lights are never blue.",
     "ref": "AIM 2-1-10 (Taxiway Lights); AIM 2-1-4; AIM 2-1-5",
     "figure": null,
     "difficulty": 1,
@@ -353,6 +461,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-1-4: runway edge lights are white, except that on instrument runways yellow replaces white on the last 2,000 feet or half the runway length, whichever is less, as a caution zone for landings. A displaced threshold is shown by markings, not yellow edge lights. A closed section would be unlighted and marked with yellow crosses.",
+    "reasons": [
+      "A displaced threshold is shown by markings, not by yellow edge lights.",
+      "On instrument runways, yellow replaces white on the last 2,000 feet or half the runway, whichever is less, as a caution zone.",
+      "A closed section would be unlighted and marked with yellow crosses."
+    ],
+    "idea": "Yellow edge lights warn that the end of the runway is getting close.",
     "ref": "AIM 2-1-4 (Runway Edge Light Systems)",
     "figure": null,
     "difficulty": 2,
@@ -372,6 +486,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-1-4: the lights marking each end of the runway emit green outward, so landing aircraft see the threshold in green, and red toward the runway, so a departing aircraft sees the end of the runway in red. The reversed pair has the meanings backward. White and yellow are runway edge colors, not end lights.",
+    "reasons": [
+      "End lights show green outward to landing aircraft and red toward the runway, so a departing aircraft sees red at the end.",
+      "This has the pair backward: landing aircraft see green, and departing aircraft see red.",
+      "White and yellow are runway edge light colors, not end light colors."
+    ],
+    "idea": "Green marks where the runway begins for a landing aircraft; red marks where it ends for a departing one.",
     "ref": "AIM 2-1-4 (Runway Edge Light Systems)",
     "figure": null,
     "difficulty": 2,
@@ -391,6 +511,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-1-9: military airport beacons flash white and green like civil land airports, but are told apart by the dual-peaked (two quick) white flashes between the greens. A civil land airport flashes single white and green, a water airport white and yellow, and a heliport green, yellow and white.",
+    "reasons": [
+      "A civil land airport flashes single white and green, without the two quick white flashes.",
+      "Military beacons flash white and green like civil ones, but are told apart by the dual-peaked white flashes between the greens.",
+      "A heliport beacon flashes green, yellow and white, and a water airport's beacon flashes white and yellow."
+    ],
+    "idea": "Beacon colors show the airport type, and the white flash pattern separates military from civil.",
     "ref": "AIM 2-1-9 (Airport/Heliport Beacons); FAA-H-8083-25C Ch. 14 (Airport Beacon)",
     "figure": null,
     "difficulty": 2,
@@ -410,6 +536,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-1-9: in a Class B, C, D or E surface area, a beacon on in daylight often indicates ground visibility under 3 miles and/or a ceiling under 1,000 feet, but there is no regulatory requirement for daylight operation, so it proves nothing by itself. Under 91.155(c) and (d), VFR flight under a ceiling below 1,000 feet, or a takeoff with less than 3 miles visibility, is not allowed in that surface area. So the pilot should get the official weather before launching.",
+    "reasons": [
+      "A daytime beacon often signals low ceiling or visibility, so it shouldn't be ignored.",
+      "There is no regulatory requirement for daylight operation, so a lit beacon proves nothing by itself.",
+      "In a surface area, a daylight beacon often means a ceiling under 1,000 feet or visibility under 3 miles, conditions in which 91.155(c) and (d) bar a VFR launch there. Get the official weather."
+    ],
+    "idea": "A clue like a daytime beacon is a reason to check the official weather, not proof either way.",
     "ref": "AIM 2-1-9; 14 CFR 91.155(c)-(d)",
     "figure": null,
     "difficulty": 2,
@@ -429,6 +561,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-1-8: keying the mike 7 times within 5 seconds gives the highest intensity available, and the AIM suggests always keying 7 times first, then stepping down if wanted. Keying 5 times gives medium or lower intensity, and 3 times the lowest. Every step uses a 5-second window, not 10.",
+    "reasons": [
+      "Keying 3 times gives the lowest intensity, not full brightness.",
+      "Keying 7 times within 5 seconds gives the highest intensity; the AIM suggests always keying 7 times first, then stepping down.",
+      "Keying 5 times gives medium or lower intensity, and every step uses a 5-second window, not 10."
+    ],
+    "idea": "For pilot-controlled lighting, start with 7 clicks in 5 seconds, then step down if wanted.",
     "ref": "AIM 2-1-8 (Pilot Control of Airport Lighting; TBL 2-1-3); FAA-H-8083-25C Ch. 14 (Figure 14-34)",
     "figure": null,
     "difficulty": 1,
@@ -448,6 +586,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 2-1-8: all lighting stays on for 15 minutes from the most recent time it was activated, so keying again restarts the period. It may not be turned off early, except for 1-step and 2-step REILs. Keying 3 times sets the lowest intensity (or turns REILs off); it does not turn the runway lights off.",
+    "reasons": [
+      "All lighting stays on for 15 minutes from the most recent activation, and keying again restarts the period.",
+      "The period is 15 minutes, and it runs from the most recent activation, not the first.",
+      "Keying 3 times sets the lowest intensity; it doesn't turn the runway lights off."
+    ],
+    "idea": "Each new keying restarts the 15-minute timer on radio-controlled lights.",
     "ref": "AIM 2-1-8 (Pilot Control of Airport Lighting)",
     "figure": null,
     "difficulty": 2,
@@ -467,6 +611,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-1-3: runway end identifier lights (REIL) are a pair of synchronized flashing lights beside the threshold, used to identify the approach end of a runway, especially among other lights or in poor visibility. A closed runway is shown by yellow crosses or a lighted yellow cross. Touchdown zone lights are steady white bars in the runway pavement, starting 100 feet past the threshold.",
+    "reasons": [
+      "A closed runway is shown by yellow crosses or a lighted yellow cross, not by flashing lights.",
+      "Touchdown zone lights are steady white bars in the runway pavement, starting 100 feet past the threshold.",
+      "Runway end identifier lights (REIL) are synchronized flashing lights beside the threshold that identify the approach end of the runway."
+    ],
+    "idea": "REILs help a pilot pick out the runway end among other lights or in poor visibility.",
     "ref": "AIM 2-1-3 (REIL); AIM 2-1-5 (Touchdown Zone Lights); AIM 2-3-6",
     "figure": null,
     "difficulty": 1,
@@ -486,6 +636,12 @@
     ],
     "answer": 2,
     "explanation": "Each VASI light unit sends white in the upper part of its beam and red in the lower part. On the glide path the pilot is above the near bar's beam split and below the far bar's, so the far bar shows red and the near bar white. Both bars white means above the glide path, and both red means below it.",
+    "reasons": [
+      "Above the glide path, both bars appear white.",
+      "Below the glide path, both bars appear red.",
+      "On the glide path the pilot is above the near bar's beam split and below the far bar's, so the far bar is red and the near bar white."
+    ],
+    "idea": "On a two-bar VASI, red over white means on path; all white is high and all red is low.",
     "ref": "AIM 2-1-2 (VASI; FIG 2-1-2); FAA-H-8083-25C Ch. 14 (Figure 14-29)",
     "figure": null,
     "difficulty": 1,
@@ -505,6 +661,12 @@
     ],
     "answer": 0,
     "explanation": "Seeing the red, lower part of both beams means the aircraft is below the glide path, the indication that calls for a correction. On the glide path the far bar is red and the near bar white. Above the glide path both bars appear white.",
+    "reasons": [
+      "Seeing the red, lower part of both beams means the aircraft is below the glide path.",
+      "On the glide path, the far bar is red and the near bar is white.",
+      "Above the glide path, both bars appear white."
+    ],
+    "idea": "Red in a visual glide slope system means low, the indication that calls for a correction.",
     "ref": "AIM 2-1-2 (VASI; FIG 2-1-2); FAA-H-8083-25C Ch. 14 (Figure 14-29)",
     "figure": null,
     "difficulty": 1,
@@ -524,6 +686,12 @@
     ],
     "answer": 2,
     "explanation": "On a typical 3° PAPI, two white and two red mean on the glide path. Three white and one red mean slightly high (about 3.2°), and four white mean high (more than 3.5°). One white and three red mean slightly low (about 2.8°), and four red mean low (less than 2.5°).",
+    "reasons": [
+      "Three white and one red means slightly high, about 3.2°.",
+      "Four white means high, more than 3.5°.",
+      "Two white and two red means on the glide path of a typical 3° PAPI."
+    ],
+    "idea": "On a PAPI, more white means higher and more red means lower; two of each is on path.",
     "ref": "AIM 2-1-2 (PAPI; FIG 2-1-5); FAA-H-8083-25C Ch. 14 (Figure 14-30)",
     "figure": null,
     "difficulty": 1,
@@ -543,6 +711,12 @@
     ],
     "answer": 2,
     "explanation": "Four red lights mean low, under about 2.5°. One white and three red is the slightly low (about 2.8°) indication, and three white and one red is slightly high (about 3.2°). Two of each is on the glide path.",
+    "reasons": [
+      "Slightly low, about 2.8°, is one white and three red.",
+      "Slightly high, about 3.2°, is three white and one red.",
+      "Four red lights mean low, under about 2.5°."
+    ],
+    "idea": "Each added red PAPI light means the aircraft is farther below the glide path.",
     "ref": "AIM 2-1-2 (PAPI; FIG 2-1-5); FAA-H-8083-25C Ch. 14 (Figure 14-30)",
     "figure": null,
     "difficulty": 2,
@@ -562,6 +736,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-1-2: a tri-color system shows red below the glide path, green on it and amber above it, and when an aircraft descends from green to red the pilot may see a dark amber during the transition. The PHAK warns not to mistake that dark amber for the above-glide-path indication. It is not a failure signal.",
+    "reasons": [
+      "Dark amber seen while descending from green is a transition, and the PHAK warns not to mistake it for the above-path amber.",
+      "Descending from green to red, a pilot may see dark amber during the transition. It doesn't mean above the glide path.",
+      "It is a normal transition color, not a failure signal."
+    ],
+    "idea": "On a tri-color system red is low, green on path, amber high; a dark amber between green and red is only a transition.",
     "ref": "AIM 2-1-2 (Tri-color Systems); FAA-H-8083-25C Ch. 14 (Figure 14-31)",
     "figure": null,
     "difficulty": 2,
@@ -581,6 +761,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 2-1-2: on a pulsating system, pulsating white means above the glide path. On the glide path the light is steady white (or alternating red and white), slightly below it is steady red, and further below the red begins to pulsate. The pulse rate increases the farther the aircraft is from the glide path.",
+    "reasons": [
+      "On the glide path the light is steady white, or alternating red and white, not pulsating white.",
+      "Slightly below the glide path is steady red.",
+      "On a pulsating system, pulsating white means above the glide path."
+    ],
+    "idea": "On a pulsating system, steady means near the path and pulsing means off it, faster the farther away.",
     "ref": "AIM 2-1-2 (Pulsating Systems); FAA-H-8083-25C Ch. 14 (Pulsating VASIs)",
     "figure": null,
     "difficulty": 2,
@@ -600,6 +786,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 2-1-2: a VASI provides safe obstruction clearance within plus or minus 10° of the extended runway centerline and out to 4 NM from the threshold, and descent on it should not start until the aircraft is aligned with the runway. The lights can be seen up to 20 miles or more at night, but being able to see them promises no clearance that far out. A PAPI's clearance area reaches 3.4 NM.",
+    "reasons": [
+      "VASI clearance is within 10° of the centerline and out to 4 NM, not 30° and 10 NM.",
+      "A VASI provides safe obstruction clearance within plus or minus 10° of the extended centerline, out to 4 NM from the threshold. A PAPI's clearance area reaches 3.4 NM.",
+      "The lights can be seen 20 miles or more at night, but seeing them promises no obstruction clearance that far out."
+    ],
+    "idea": "Seeing a glide path light doesn't guarantee obstacle clearance; that holds only inside its stated area.",
     "ref": "AIM 2-1-2 (VASI; PAPI); FAA-H-8083-25C Ch. 14 (VASI)",
     "figure": null,
     "difficulty": 2,
@@ -619,6 +811,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 4-3-4: the large end of a wind cone or wind sock points into the wind, so a large end pointing west means a west wind, and the balloon drifts east near the surface. The sock's small end, not its large end, points downwind. A sock shows both direction and, by how far it extends, an idea of strength; winds aloft may still differ.",
+    "reasons": [
+      "The large end points into the wind, so pointing west means a west wind, and the balloon drifts east near the surface.",
+      "It is the sock's small end, not its large end, that points downwind.",
+      "A sock shows direction, and how far it extends gives an idea of the wind's strength."
+    ],
+    "idea": "A wind sock's large end faces where the wind comes from; a balloon near the surface drifts the other way.",
     "ref": "AIM 4-3-4 (Wind Direction Indicator); FAA-H-8083-25C Ch. 14 (Wind Direction Indicators)",
     "figure": null,
     "difficulty": 1,
@@ -638,6 +836,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 4-3-4: a tetrahedron is a landing direction indicator whose small end points in the direction of landing, and pilots are cautioned against using it for any other purpose, including wind direction. In light or calm wind it may not even match the calm-wind runway. At a towered airport it applies only when the tower is closed.",
+    "reasons": [
+      "The small end points the landing direction, not into the wind, and the AIM cautions against using a tetrahedron for wind.",
+      "A tetrahedron's small end points the direction of landing, and pilots are cautioned not to use it for anything else, wind included.",
+      "The small end, not the large end, points the landing direction, and a tetrahedron doesn't show wind speed."
+    ],
+    "idea": "Landing direction indicators show which way to land, not the wind; read the wind from a sock or cone.",
     "ref": "AIM 4-3-4 (Landing Direction Indicator); FAA-H-8083-25C Ch. 14 (Traffic Patterns)",
     "figure": null,
     "difficulty": 2,
@@ -657,6 +861,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 4-3-4: where a wind sock is collocated with a wind tee, the tee may be manually aligned with the runway in use to show the landing direction. The PHAK adds that because a tee or tetrahedron can be set by hand, the pilot should also look at the wind sock. Both devices sit at the surface; neither measures wind aloft.",
+    "reasons": [
+      "The tee is the device that may not show the wind, since it can be set by hand to the runway in use.",
+      "A tee next to a sock may be aligned by hand with the runway in use, so the sock is the one to trust for wind.",
+      "Both devices sit at the surface; neither one measures wind at pattern altitude."
+    ],
+    "idea": "Devices that can be set by hand show landing direction; a wind sock shows the wind itself.",
     "ref": "AIM 4-3-4; FAA-H-8083-25C Ch. 14 (Wind Direction Indicators)",
     "figure": null,
     "difficulty": 2,
@@ -676,6 +886,12 @@
     ],
     "answer": 2,
     "explanation": "The PHAK says the wind sock is a good source of information because it shows direction and lets the pilot estimate speed and gust factor: it extends straighter in strong wind and tends to move back and forth when the wind is gusting. A steady light wind leaves it partly extended and still. A calm wind leaves it hanging limp.",
+    "reasons": [
+      "A steady light wind leaves the sock partly extended and still.",
+      "A calm wind leaves the sock hanging limp.",
+      "A sock that swings back and forth, stretching out and drooping, shows gusting wind."
+    ],
+    "idea": "A wind sock shows direction, strength and gustiness, all worth reading before a balloon launch.",
     "ref": "FAA-H-8083-25C Ch. 14 (Wind Direction Indicators)",
     "figure": null,
     "difficulty": 1,
@@ -695,6 +911,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 4-3-4: traffic pattern indicators are installed in pairs with the landing strip indicators and show the direction of turns when there is a variation from the normal left traffic pattern. The landing strip indicators show the runway alignment, and the tetrahedron, if installed, shows the landing direction. Wind comes from the wind cone, sock or tee, never from pattern indicators.",
+    "reasons": [
+      "Traffic pattern indicators show the direction of turns where the pattern differs from the normal left-hand pattern.",
+      "Landing strip indicators show runway alignment, and the tetrahedron shows landing direction; pattern indicators show turns.",
+      "Wind comes from the wind cone, sock or tee, never from pattern indicators."
+    ],
+    "idea": "Each part of a segmented circle has one job: runway alignment, turn direction, landing direction or wind.",
     "ref": "AIM 4-3-4 (Traffic Pattern Indicators); FAA-H-8083-25C Ch. 14 (Figure 14-38)",
     "figure": null,
     "difficulty": 2,
@@ -714,6 +936,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 4-3-4 says to mentally enlarge the indicator for the runway in use: base and final then appear. Here base is on the east side, so the downwind leg runs south on the east side, and every turn toward final is to the right. A left-hand pattern for Runway 36 would lie west of the runway.",
+    "reasons": [
+      "With base on the east side, every turn toward final is to the right, not the left.",
+      "A left-hand pattern for Runway 36 would lie west of the runway, but this indicator puts base on the east.",
+      "Mentally enlarged, the indicator becomes the base leg on the east side, so downwind runs south on the east side and every turn is to the right."
+    ],
+    "idea": "Picture the pattern indicator as the base leg and build the rest of the pattern from it.",
     "ref": "AIM 4-3-4 (Segmented circle); FAA-H-8083-25C Ch. 14 (Figure 14-38)",
     "figure": null,
     "difficulty": 3,
@@ -733,6 +961,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 4-3-3 and the Chart Users' Guide: right traffic patterns are shown with RP followed by the runway numbers; all other turns are to the left. An asterisk, *RP, sends the pilot to the Chart Supplement for special conditions, and right patterns are not shown at airports with full-time towers. Private use and pilot-controlled lighting have their own symbols.",
+    "reasons": [
+      "Private use has its own symbol, not RP.",
+      "RP followed by runway numbers means right traffic patterns for those runways; all other turns are to the left.",
+      "Pilot-controlled lighting has its own symbol, not RP."
+    ],
+    "idea": "Traffic patterns are left-hand unless charted otherwise, and RP on a sectional marks the right-hand ones.",
     "ref": "AIM 4-3-3; FAA Chart Users' Guide (VFR Terms: Right Traffic Patterns)",
     "figure": null,
     "difficulty": 1,
@@ -752,6 +986,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 4-3-3: propeller-driven aircraft enter the pattern at 1,000 feet AGL unless another altitude is published. 1,500 feet AGL is for large and turbine aircraft, and 500 feet AGL is the helicopter pattern. A balloon crossing at about 1,000 feet AGL is right at pattern altitude, so it should announce on the CTAF and keep looking.",
+    "reasons": [
+      "1,500 feet AGL is for large and turbine aircraft, not propeller airplanes.",
+      "500 feet AGL is the helicopter pattern, not the propeller airplane pattern.",
+      "Propeller-driven aircraft fly the pattern at 1,000 feet AGL unless another altitude is published."
+    ],
+    "idea": "Know common pattern altitudes, so a balloon crossing an airport knows where traffic will be and announces on the CTAF.",
     "ref": "AIM 4-3-3 (Traffic Patterns); FAA-H-8083-25C Ch. 14 (Traffic Patterns)",
     "figure": null,
     "difficulty": 1,
@@ -771,6 +1011,12 @@
     ],
     "answer": 1,
     "explanation": "The PHAK says nontowered patterns are always entered at pattern altitude, and the preferred entry from the downwind side is on a course 45° to the downwind leg, joining at midfield. Straight-in approaches are allowed but are not the standard entry and must not disrupt the flow. Aircraft coming from the other side cross midfield at least 500 feet above pattern altitude, descend well clear, then turn to the 45° entry; descending entries should be avoided.",
+    "reasons": [
+      "Straight-in approaches are allowed but aren't the standard entry, and they must not disrupt the flow.",
+      "The PHAK's preferred entry from the downwind side is at pattern altitude, on a course 45° to the downwind leg, joining at midfield.",
+      "Descending entries should be avoided; nontowered patterns are entered at pattern altitude."
+    ],
+    "idea": "Knowing the standard pattern entries tells a balloon pilot where to look for arriving airplanes.",
     "ref": "FAA-H-8083-25C Ch. 14 (Nontowered Airport; Figure 14-2; Clearing Procedures); AIM 4-3-3",
     "figure": null,
     "difficulty": 2,
@@ -790,6 +1036,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 4-3-2: the downwind leg is a flight path parallel to the landing runway in the opposite direction of landing. The base leg is at right angles to the runway off its approach end, and the crosswind leg is at right angles off its takeoff end.",
+    "reasons": [
+      "The downwind leg is parallel to the landing runway, flown opposite to the direction of landing.",
+      "The base leg is at right angles to the runway, off its approach end.",
+      "The crosswind leg is at right angles to the runway, off its takeoff end."
+    ],
+    "idea": "Name pattern legs by how they lie against the runway: parallel is downwind, at right angles off each end is base or crosswind.",
     "ref": "AIM 4-3-2 (FIG 4-3-1, components of a traffic pattern)",
     "figure": null,
     "difficulty": 1,
@@ -809,6 +1061,12 @@
     ],
     "answer": 2,
     "explanation": "91.126(b)(1) applies the left-turn rule to powered fixed-wing aircraft, and (b)(2) tells pilots of other powered aircraft to avoid their flow. A balloon is not engine driven (14 CFR 1.1), so neither paragraph names it, though the AIM asks en route pilots to stay alert for and avoid pattern traffic. Nothing in the rule limits it to large or turbine aircraft.",
+    "reasons": [
+      "A balloon is not engine driven (14 CFR 1.1), so neither paragraph of 91.126(b) names it, though pilots should still avoid pattern traffic.",
+      "Nothing in the rule limits it to large or turbine aircraft.",
+      "91.126(b)(1) applies the left-turn rule to powered fixed-wing aircraft, and (b)(2) tells other powered aircraft to avoid their flow."
+    ],
+    "idea": "Check exactly whom a regulation names; a balloon outside a rule still has to watch for the traffic that follows it.",
     "ref": "14 CFR 91.126(b); 14 CFR 1.1 (Balloon); AIM 4-3-3",
     "figure": null,
     "difficulty": 2,
@@ -828,6 +1086,12 @@
     ],
     "answer": 0,
     "explanation": "91.113(g): when two or more aircraft are approaching an airport to land, the aircraft at the lower altitude has the right-of-way, but it may not use that to cut in front of or overtake an aircraft on final. An aircraft on final or landing also has the right-of-way over other aircraft in flight or on the surface. Altitude to lose and speed earn no right-of-way.",
+    "reasons": [
+      "Under 91.113(g), the lower aircraft approaching to land has the right-of-way, but it may not cut in front of or overtake one on final.",
+      "Having more altitude to lose earns no right-of-way; the lower aircraft has it.",
+      "Speed earns no right-of-way; the lower aircraft has it."
+    ],
+    "idea": "When aircraft converge to land, right-of-way goes to the lower one, and an aircraft on final is never cut off.",
     "ref": "14 CFR 91.113(g); AIM 4-3-4",
     "figure": null,
     "difficulty": 2,
@@ -847,6 +1111,12 @@
     ],
     "answer": 1,
     "explanation": "The BFH notes that balloons do have the right-of-way over powered aircraft under 91.113, but says pilots near an airport should use discretion and would cause less disruption by landing well short of it, calling this common courtesy and common sense. Right-of-way does not make landing on the airport, or crossing it low, the better choice. In Class D the balloon also needs two-way radio contact before entering (91.129).",
+    "reasons": [
+      "Balloons do have the right-of-way over powered aircraft, but that doesn't make landing on the airport the better choice.",
+      "The handbook says landing well short of the airport causes less disruption, calling it common courtesy and common sense.",
+      "Having the right-of-way doesn't make crossing low the better choice, and in Class D the balloon needs two-way radio contact before entering."
+    ],
+    "idea": "Having the right-of-way doesn't mean using it; near airports, pick the option that least disrupts others.",
     "ref": "FAA-H-8083-11B Ch. 5 (Class D Airspace); 14 CFR 91.113; 14 CFR 91.129(c)",
     "figure": null,
     "difficulty": 1,
@@ -866,6 +1136,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 4-1-9: when the tower is not in operation, pilots self-announce on the CTAF, which may be a UNICOM, MULTICOM, FSS or tower frequency and is listed in the Chart Supplement. MULTICOM 122.9 is for airports with no tower, FSS or UNICOM. Ground control handles taxi traffic only while the tower is open.",
+    "reasons": [
+      "MULTICOM 122.9 is for airports with no tower, FSS or UNICOM, and this airport has a CTAF.",
+      "Ground control handles taxi traffic only while the tower is open.",
+      "With the tower closed, self-announce on the CTAF listed in the Chart Supplement, which may be the tower frequency."
+    ],
+    "idea": "When a tower is closed, everyone uses the CTAF; look it up in the Chart Supplement before the flight.",
     "ref": "AIM 4-1-9 (TBL 4-1-1); FAA-H-8083-25C Ch. 14 (Figure 14-1)",
     "figure": null,
     "difficulty": 2,
@@ -885,6 +1161,12 @@
     ],
     "answer": 1,
     "explanation": "The PHAK describes UNICOM as a nongovernment air/ground radio station at public-use airports without a tower or FSS; on request it may give weather, wind direction, the recommended runway or other information. No one separates traffic at a nontowered airport; pilots self-announce and see and avoid. Flight service is an FAA service, and UNICOM is not part of it.",
+    "reasons": [
+      "No one separates traffic at a nontowered airport. Pilots self-announce and see and avoid.",
+      "UNICOM is a nongovernment station at airports without a tower or FSS that may give weather, wind and runway information on request.",
+      "Flight service is an FAA service, and UNICOM isn't part of it."
+    ],
+    "idea": "At a nontowered airport, UNICOM can give information, but keeping clear of other traffic is up to the pilots.",
     "ref": "FAA-H-8083-25C Ch. 14 (Nontowered Airport; Figure 14-1); AIM 4-1-9",
     "figure": null,
     "difficulty": 1,
@@ -904,6 +1186,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 4-1-13: pilots should tell the controller on initial contact that they have the ATIS by repeating its code word, and the controller may then omit those items. ATIS exists to relieve frequency congestion, so reading the weather back or asking for it again defeats its purpose.",
+    "reasons": [
+      "On first contact, tell the controller you have the ATIS by repeating its code word; the controller may then leave those items out.",
+      "ATIS exists to relieve frequency congestion, so reading the weather back defeats its purpose.",
+      "Asking for the weather again defeats ATIS's purpose of relieving frequency congestion."
+    ],
+    "idea": "Saying the ATIS code word shows you have current information and keeps the frequency clear.",
     "ref": "AIM 4-1-13 (ATIS); FAA-H-8083-25C Ch. 14 (ATIS)",
     "figure": null,
     "difficulty": 1,
@@ -923,6 +1211,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 4-1-13: ceiling, sky condition, visibility and obstructions to vision may be left out of the ATIS when the ceiling is above 5,000 feet and the visibility is more than 5 miles, and their absence means 5,000 and 5 or better. 3,000 and 3 is not the ATIS standard. The omission is deliberate, not a missing report.",
+    "reasons": [
+      "3,000 and 3 isn't the ATIS standard. The omission means 5,000 and 5 or better.",
+      "Sky condition and visibility may be left out when the ceiling is above 5,000 feet and visibility is more than 5 miles.",
+      "The omission is deliberate and means 5,000 and 5 or better, not a missing report."
+    ],
+    "idea": "In an ATIS, silence about sky and visibility is itself information: the weather is good.",
     "ref": "AIM 4-1-13 (ATIS, NOTE)",
     "figure": null,
     "difficulty": 2,
@@ -942,6 +1236,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 4-3-2: initial callup should be made about 15 miles from the airport. 91.129(c) requires two-way radio communications to be established before entering Class D, so waiting until the boundary, or until 3 miles out (inside a typical Class D), is too late. The BFH notes a balloon's first call is often made about 5 statute miles out, but that is not the AIM's figure.",
+    "reasons": [
+      "AIM 4-3-2 says to make the initial callup about 15 miles from the airport. The handbook's note that a balloon often calls about 5 statute miles out isn't the AIM figure.",
+      "Three miles out is inside a typical Class D, which is too late, since 91.129(c) requires contact before entering.",
+      "Waiting until the boundary is too late. Two-way radio contact must be established before entering Class D."
+    ],
+    "idea": "Call early enough that contact is established before you reach the airspace, not as you cross into it.",
     "ref": "AIM 4-3-2; 14 CFR 91.129(c)",
     "figure": null,
     "difficulty": 2,
@@ -961,6 +1261,12 @@
     ],
     "answer": 1,
     "explanation": "91.126(d) applies to anyone operating to, from, through or on an airport with an operating tower in Class G, and requires contact before 4 NM, up to and including 2,500 feet AGL; so passing through counts, not just landing. The AIM notes that some towered airports have no Class D because they lack weather reporting. Ten miles is the AIM's CTAF guidance for nontowered airports, not this rule.",
+    "reasons": [
+      "The rule covers anyone operating to, from, through or on the airport, so passing through counts.",
+      "91.126(d) requires contact before 4 NM, up to and including 2,500 feet AGL, for anyone operating to, from, through or on the airport.",
+      "Ten miles is the AIM's CTAF guidance for nontowered airports, not this rule."
+    ],
+    "idea": "An operating tower brings radio requirements even in Class G airspace; know the 4 NM, 2,500-foot area.",
     "ref": "14 CFR 91.126(d); AIM 4-3-2",
     "figure": null,
     "difficulty": 3,
@@ -980,6 +1286,12 @@
     ],
     "answer": 1,
     "explanation": "91.125 and AIM 4-3-13: steady green to an aircraft in flight means cleared to land, the clearance a pilot with a failed radio needs before landing at a towered airport (91.129(d)(2) in Class D, 91.126(d) in Class G). 'Return for landing' is flashing green, which is followed by steady green at the proper time. There is no light signal that grants a transit.",
+    "reasons": [
+      "'Return for landing' is flashing green, followed by steady green at the proper time.",
+      "Steady green to an aircraft in flight means cleared to land, the clearance a pilot with a failed radio needs at a towered airport.",
+      "There is no light signal that grants a transit."
+    ],
+    "idea": "Learn light signals by color, steady or flashing, and whether the aircraft is in flight or on the ground.",
     "ref": "14 CFR 91.125; AIM 4-3-13 (TBL 4-3-1); 14 CFR 91.129(d)(2); 14 CFR 91.126(d)",
     "figure": null,
     "difficulty": 1,
@@ -999,6 +1311,12 @@
     ],
     "answer": 0,
     "explanation": "91.125: flashing green to an aircraft in flight means return for landing, to be followed by steady green at the proper time. Flashing green to an aircraft on the ground means cleared to taxi, and 'taxi clear of the runway in use' is the ground meaning of flashing red. Cleared to land is steady green.",
+    "reasons": [
+      "Flashing green to an aircraft in flight means return for landing, with steady green to follow at the proper time.",
+      "'Taxi clear of the runway in use' is flashing red on the ground; flashing green on the ground means cleared to taxi.",
+      "Cleared to land is steady green, not flashing green."
+    ],
+    "idea": "The same light signal can mean different things in the air and on the ground.",
     "ref": "14 CFR 91.125; AIM 4-3-13 (TBL 4-3-1)",
     "figure": null,
     "difficulty": 2,
@@ -1018,6 +1336,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 7-4-4: trailing vortices are a by-product of wing lift, so an aircraft generates them from the moment it rotates on takeoff until it touches down; pilots should note the rotation point of a departing aircraft. Engine power during the takeoff roll makes jet blast or prop wash, not wingtip vortices. Vortices already exist well before climb speed.",
+    "reasons": [
+      "Vortices are a by-product of wing lift, so they begin when the aircraft rotates and continue until it touches down.",
+      "Engine power on the takeoff roll makes jet blast or prop wash, not wingtip vortices.",
+      "Vortices exist well before climb speed, from the moment the aircraft rotates."
+    ],
+    "idea": "Wake turbulence comes from lift, so note where an aircraft rotates and where it touches down.",
     "ref": "AIM 7-4-4 (Vortex Behavior); FAA-H-8083-25C Ch. 14 (Vortex Behavior)",
     "figure": null,
     "difficulty": 1,
@@ -1037,6 +1361,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 7-4-3: vortex strength increases with operating weight and with a decrease in speed, and a 'dirty' configuration (flaps and gear extended) hastens wake decay, so the strongest wake comes from an aircraft that is heavy, clean and slow. A light, fast aircraft makes a weaker wake, and extended flaps weaken it further.",
+    "reasons": [
+      "A light, fast aircraft makes a weaker wake, not a stronger one.",
+      "Extended flaps hasten wake decay, and higher speed weakens vortices, so this mix isn't the strongest.",
+      "Vortex strength grows with weight and as speed drops, and a clean configuration doesn't speed decay: heavy, clean and slow."
+    ],
+    "idea": "Weight and low speed make vortices strongest, and flaps up keeps them from decaying quickly.",
     "ref": "AIM 7-4-3 (Vortex Strength); FAA-H-8083-25C Ch. 14 (Vortex Strength)",
     "figure": null,
     "difficulty": 1,
@@ -1056,6 +1386,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 7-4-4: vortices from larger aircraft sink at several hundred feet per minute, slowing and weakening with time and distance, so the area below and behind the generating aircraft is where they go. AIM 7-4-5 says to avoid that area, especially at low altitude, where even a momentary encounter could be catastrophic. Jet blast is a hazard behind the engines near the ground, but it is the wingtip vortices that descend; a balloon can't climb or turn away quickly, so it should not drift under such a path.",
+    "reasons": [
+      "Vortices don't stay at the jet's altitude. They sink at several hundred feet per minute.",
+      "Vortices from larger aircraft sink at several hundred feet per minute, so the area below and behind the jet is where they go.",
+      "Jet blast is a hazard behind the engines near the ground, but the wingtip vortices descend and can reach the balloon."
+    ],
+    "idea": "Stay out of the area below and behind a large aircraft's path; a balloon can't climb or turn away from a sinking vortex quickly.",
     "ref": "AIM 7-4-4; AIM 7-4-5",
     "figure": null,
     "difficulty": 2,
@@ -1075,6 +1411,12 @@
     ],
     "answer": 2,
     "explanation": "AIM 7-4-4: vortices that sink within 100 to 200 feet of the ground spread sideways at 2 or 3 knots, and a crosswind slows the upwind vortex while speeding the downwind one; a light quartering tailwind calls for maximum caution. Touchdown only ends the making of new vortices; the ones already shed remain for a time. The crosswind moves the downwind vortex toward the field, not away from it.",
+    "reasons": [
+      "Touchdown only ends the making of new vortices. The ones already shed remain for a time.",
+      "A crosswind slows the upwind vortex but speeds the downwind one, which moves toward the field, not away.",
+      "Near the ground, vortices spread sideways at 2 or 3 knots, and the crosswind speeds the downwind one off the runway toward the field."
+    ],
+    "idea": "Near the ground, vortices drift sideways, and a light crosswind can carry one off the runway toward you.",
     "ref": "AIM 7-4-4 (Vortex Behavior); FAA-H-8083-25C Ch. 14 (Vortex Behavior)",
     "figure": null,
     "difficulty": 3,
@@ -1094,6 +1436,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 7-4-6: because vortices settle and move sideways near the ground, the hazard may linger along the runway after a larger aircraft's low approach, missed approach or touch-and-go, so ensure at least 2 minutes have passed before taking off or landing, especially in a light quartering wind. Thirty seconds is far short of it, and 10 minutes is not the AIM figure. Treat 2 minutes as a minimum: a balloon rising slowly beside the runway can't climb or turn away from a vortex.",
+    "reasons": [
+      "AIM 7-4-6 says to ensure at least 2 minutes have passed after a larger aircraft's low approach, missed approach or touch-and-go.",
+      "Thirty seconds is far short of the AIM's 2-minute minimum.",
+      "Ten minutes is not the AIM figure. The minimum is 2 minutes."
+    ],
+    "idea": "Wake turbulence can linger along a runway, so treat the 2-minute wait as a minimum, especially in a slow-climbing balloon.",
     "ref": "AIM 7-4-6 (Departing or landing after a larger aircraft executing a low approach)",
     "figure": null,
     "difficulty": 2,
@@ -1113,6 +1461,12 @@
     ],
     "answer": 0,
     "explanation": "AIM 7-4-7: a hovering or slow hover-taxiing helicopter's downwash produces high-velocity outwash vortices out to about three rotor diameters, so small aircraft should avoid operating within three rotor diameters. One diameter is well inside that outwash, and the AIM gives no fixed distance in feet. An inflated envelope catches outwash easily, so the crew should ask for more room.",
+    "reasons": [
+      "A hovering helicopter's outwash reaches about three rotor diameters, so small aircraft should stay at least that far away.",
+      "One rotor diameter is well inside the outwash, which reaches about three diameters.",
+      "The AIM gives no fixed distance in feet. It uses three rotor diameters."
+    ],
+    "idea": "Helicopter downwash spreads outward along the ground, and an inflated envelope catches it easily.",
     "ref": "AIM 7-4-7 (Helicopters)",
     "figure": null,
     "difficulty": 2,
@@ -1132,6 +1486,12 @@
     ],
     "answer": 1,
     "explanation": "AIM 7-4-6: whether or not a warning or information has been given, the pilot is expected to adjust operations and flight path as needed to avoid serious wake encounters. The controller's caution is information, not separation. Pilots of larger aircraft are asked to minimize vortex exposure when possible, but that does not move the responsibility off the following pilot.",
+    "reasons": [
+      "A controller's wake caution is information, not separation, and the responsibility stays with the pilot.",
+      "Whether or not a warning is given, the pilot is expected to adjust operations and flight path to avoid wake encounters.",
+      "Pilots of larger aircraft are asked to minimize vortex exposure, but that doesn't move the responsibility off the following pilot."
+    ],
+    "idea": "Avoiding wake turbulence is always the following pilot's job, warning or not.",
     "ref": "AIM 7-4-6 (Vortex Avoidance Procedures); AIM 7-4-5; AIM 7-4-8",
     "figure": null,
     "difficulty": 2,
