@@ -11,6 +11,12 @@
   ],
   "answer": 0,
   "explanation": "The Chart Users' Guide symbolizes a Class E surface area with a dashed magenta line. Class D is drawn with a dashed blue line and surrounds an airport with an operating tower, and Class E that begins at 700 feet AGL is shown by a shaded magenta vignette, not a dashed line. Inside a Class E surface area, 91.155(c) and (d) add a 1,000-foot ceiling and 3-mile ground visibility minimum for VFR.",
+  "reasons": [
+   "The Chart Users' Guide shows a Class E surface area with a dashed magenta line. Inside it, VFR needs at least a 1,000-foot ceiling and 3 miles ground visibility (91.155(c)-(d)).",
+   "Class D is drawn with a dashed blue line and surrounds an airport with an operating tower, which this airport lacks.",
+   "Class E that begins at 700 feet AGL is shown by a shaded magenta vignette, not a dashed line."
+  ],
+  "idea": "On sectionals, line style and color code the airspace: dashed magenta for Class E to the surface, dashed blue for Class D.",
   "ref": "FAA Chart Users' Guide (VFR Terms and Symbols: Controlled Airspace); 14 CFR 91.155(c)-(d)",
   "figure": null,
   "difficulty": 1,
@@ -30,6 +36,12 @@
   ],
   "answer": 0,
   "explanation": "Class D ceilings are charted in hundreds of feet MSL (AIM 3-2-5: surface to 2,500 feet above the airport, charted in MSL), and the Chart Users' Guide says a minus sign in front of the figure means 'from surface to, but not including' that altitude. The figure is MSL, not AGL, and it says nothing about tower hours; part-time status is shown by a chart note and the Chart Supplement.",
+  "reasons": [
+   "Class D ceilings are charted in hundreds of feet MSL, and a minus sign means 'from surface to, but not including' that altitude.",
+   "Two errors: the figure is MSL, not AGL, and the minus sign means up to but not including 3,000 feet.",
+   "The figure says nothing about tower hours; part-time status is shown by a chart note and the Chart Supplement."
+  ],
+  "idea": "Charted airspace altitudes are MSL in hundreds of feet; a minus sign means up to, but not including, that altitude.",
   "ref": "FAA Chart Users' Guide (Controlled Airspace: Class D); AIM 3-2-5",
   "figure": null,
   "difficulty": 2,
@@ -49,6 +61,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 3-2-6 and the Chart Users' Guide: a magenta vignette marks Class E transition airspace with a floor of 700 feet AGL. A blue vignette is used for a 1,200-foot AGL floor, and Class E that starts at the surface is a dashed magenta line. Below 700 feet in that area the balloon is in Class G, which sets its weather minimums low over the fields.",
+  "reasons": [
+   "A 1,200-foot AGL floor is shown by a blue vignette, not a magenta one.",
+   "A magenta vignette marks Class E transition airspace with a floor of 700 feet AGL (AIM 3-2-6).",
+   "Class E that starts at the surface is drawn as a dashed magenta line, not a shaded band."
+  ],
+  "idea": "Magenta shading means Class E from 700 feet AGL; below it the balloon is in Class G, with its low weather minimums.",
   "ref": "AIM 3-2-6; FAA Chart Users' Guide (Controlled Airspace)",
   "figure": null,
   "difficulty": 2,
@@ -68,6 +86,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 3-2-6 says 1,200-foot AGL Class E is shown by a blue vignette, and the Chart Users' Guide adds that the blue vignette marks floors other than 700 feet where they abut uncontrolled (Class G) airspace. Beyond it, Class G may reach up to 14,500 feet MSL. A Class E surface area is a dashed magenta line, and the Mode C veil is a thin solid magenta circle.",
+  "reasons": [
+   "A Class E surface area is a dashed magenta line, not a shaded blue band.",
+   "The Mode C veil is a thin, solid magenta circle, not a shaded blue band.",
+   "A blue vignette marks Class E starting at 1,200 feet AGL where it abuts Class G, which beyond it may reach 14,500 feet MSL."
+  ],
+  "idea": "A blue vignette marks where Class E with a 1,200-foot floor meets Class G, which can rise much higher beyond it.",
   "ref": "AIM 3-2-6; FAA Chart Users' Guide (Controlled Airspace)",
   "figure": null,
   "difficulty": 2,
@@ -87,6 +111,12 @@
   ],
   "answer": 2,
   "explanation": "The Chart Users' Guide says Mode C required airspace, surface to 10,000 feet MSL within 30 NM of a Class B primary airport, is drawn with a solid magenta line (14 CFR 91.215(b)(2), 91.225(d)(2)). The Class C outer area is normally 20 NM and is not charted (AIM 3-2-4), and Class B boundaries are solid blue. A balloon with no engine-driven electrical system has an exception inside the veil only while outside Class B and C and below the lower of their ceilings or 10,000 feet MSL.",
+  "reasons": [
+   "The Class C outer area is normally 20 NM and is not charted (AIM 3-2-4), so it can't be this 30 NM magenta circle.",
+   "Class B boundaries are drawn in solid blue, not a thin magenta circle.",
+   "Mode C required airspace, surface to 10,000 feet MSL within 30 NM of a Class B primary airport, is drawn as a solid magenta line."
+  ],
+  "idea": "The 30 NM veil is a magenta circle around Class B; balloons are excepted inside it only while outside and below Class B and C.",
   "ref": "FAA Chart Users' Guide (Other Airspace Areas); 14 CFR 91.215(b)(2)-(3); 14 CFR 91.225(d)(2), (e)",
   "figure": null,
   "difficulty": 1,
@@ -106,6 +136,12 @@
   ],
   "answer": 0,
   "explanation": "Class B sector altitudes are MSL in solid blue with the last two zeros omitted, so 100 over 40 means a 10,000-foot MSL ceiling and a 4,000-foot MSL floor. At 4,500 feet MSL the balloon is inside and 91.131(a)(1) requires a clearance. Reading the floor as AGL (5,000 feet MSL here) or taking the lower figure as the ceiling are the usual misreadings.",
+  "reasons": [
+   "100 over 40 means a 10,000-foot MSL ceiling and a 4,000-foot MSL floor, so at 4,500 MSL the balloon is inside and needs a clearance.",
+   "Class B altitudes are MSL, not AGL. Read as AGL, the floor would sit at 5,000 feet MSL here, which is one of the usual misreadings.",
+   "The lower figure is the floor, not the ceiling. This sector runs from 4,000 to 10,000 feet MSL."
+  ],
+  "idea": "Class B and C sector labels are ceiling over floor, in hundreds of feet MSL; compare them to your MSL altitude.",
   "ref": "FAA Chart Users' Guide (Controlled Airspace: Class B); 14 CFR 91.131(a)(1)",
   "figure": null,
   "difficulty": 2,
@@ -125,6 +161,12 @@
   ],
   "answer": 0,
   "explanation": "Class C sector altitudes are MSL in magenta with the last two zeros omitted: here the shelf runs from 2,500 to 4,800 feet MSL, so a balloon at 2,000 feet MSL is under it. Only the 5 NM core reaches the surface, and the outer area (normally 20 NM) is not Class C; participation there is voluntary (AIM 3-2-4). The BFH notes flying under the shelf is legal but advises staying well clear as a courtesy.",
+  "reasons": [
+   "48 over 25 is a shelf from 2,500 to 4,800 feet MSL, so a balloon at 2,000 feet MSL is below it.",
+   "Only the 5 NM core of Class C reaches the surface, not 10 NM.",
+   "The outer area (normally 20 NM) is not Class C, and participation there is voluntary (AIM 3-2-4)."
+  ],
+  "idea": "Flying under a Class C shelf is legal; only the 5 NM core reaches the surface, though staying well clear is a courtesy.",
   "ref": "FAA Chart Users' Guide (Controlled Airspace: Class C); AIM 3-2-4; FAA-H-8083-11B Ch. 5 (Class C Airspace)",
   "figure": null,
   "difficulty": 2,
@@ -144,6 +186,12 @@
   ],
   "answer": 2,
   "explanation": "The Chart Users' Guide prints airports with control towers, and their data, in blue; all other airports are magenta. Private airports carry their own marking (an R in the symbol or 'Pvt'), and Class C is shown by solid magenta boundary lines, not by the airport's color. With no tower, a pilot flying close should self-announce on the CTAF.",
+  "reasons": [
+   "Private airports carry their own marking, an R in the symbol or 'Pvt', not a color change.",
+   "Class C is shown by solid magenta boundary lines, not by the airport's color.",
+   "The Chart Users' Guide prints towered airports and their data in blue; all other airports are magenta."
+  ],
+  "idea": "Blue airport symbols have towers and magenta ones don't, so near a magenta airport self-announce on the CTAF.",
   "ref": "FAA Chart Users' Guide (Airports)",
   "figure": null,
   "difficulty": 1,
@@ -163,6 +211,12 @@
   ],
   "answer": 1,
   "explanation": "The Chart Users' Guide: a star after the CT frequency indicates part-time operation, with hours in the chart's tower tabulation and the Chart Supplement. A rotating beacon is shown by a star above the airport symbol itself, and ATIS has its own label in the data block. When the tower is closed, the Class D usually becomes Class E or G and the CTAF is used.",
+  "reasons": [
+   "A rotating beacon is shown by a star above the airport symbol itself, not after the tower frequency.",
+   "A star after the CT frequency means a part-time tower, with hours in the chart's tower tabulation and the Chart Supplement. When it's closed, the Class D usually becomes Class E or G and the CTAF is used.",
+   "ATIS has its own label in the data block; the star after CT means a part-time tower."
+  ],
+  "idea": "Where the star sits matters: after the tower frequency it means a part-time tower, above the airport symbol a beacon.",
   "ref": "FAA Chart Users' Guide (Airports: airport data); AIM 3-2-5",
   "figure": null,
   "difficulty": 2,
@@ -182,6 +236,12 @@
   ],
   "answer": 2,
   "explanation": "The Chart Users' Guide places the MSL elevation of the obstacle's top above, with its height above ground in parentheses below, so the ground there is about 937 feet MSL. Neither figure is a recommended altitude. Guy wires can extend well out from a tower, so a balloon low in the area needs wide lateral clearance.",
+  "reasons": [
+   "The upper figure is the top's MSL elevation and the one in parentheses is height above ground, not a base elevation.",
+   "Neither figure is a recommended altitude, and 412 is the tower's height above ground, not the top.",
+   "The top's MSL elevation is printed above and its height above ground in parentheses, so the ground there is about 937 feet MSL."
+  ],
+  "idea": "Obstacle labels give top MSL over height AGL; subtract to find the ground, and remember guy wires reach out wide.",
   "ref": "FAA Chart Users' Guide (Land Features and Obstructions)",
   "figure": null,
   "difficulty": 1,
@@ -201,6 +261,12 @@
   ],
   "answer": 0,
   "explanation": "The Chart Users' Guide: the MEF is the highest elevation in the quadrangle (bounded by the 30-minute ticked lines), including terrain and obstacles, with allowances added and rounded up to the next 100 feet; the last two digits are not shown. It is an MSL figure, it includes man-made obstacles, and it is not a recommended altitude.",
+  "reasons": [
+   "The MEF is the highest terrain or obstacle in the quadrangle, with allowances, rounded up to the next 100 feet: here about 3,500 MSL.",
+   "The MEF is an MSL figure, not AGL, and it is not a recommended altitude.",
+   "The MEF includes man-made obstacles, and the last two digits are not shown, so this is about 3,500 feet, not 350."
+  ],
+  "idea": "An MEF is the quadrangle's highest point, obstacles included, in feet MSL with the last two digits dropped; it is not a recommended altitude.",
   "ref": "FAA Chart Users' Guide (Maximum Elevation Figure)",
   "figure": null,
   "difficulty": 1,
@@ -220,6 +286,12 @@
   ],
   "answer": 2,
   "explanation": "The Chart Users' Guide presents prohibited, restricted and warning areas in blue, and MOAs and alert areas in magenta. Controlled firing areas are not charted at all, because their activity stops when an aircraft approaches (AIM 3-4-7). Entering an active restricted area needs the using or controlling agency's permission under 91.133(a).",
+  "reasons": [
+   "MOAs and alert areas are charted in magenta, not blue.",
+   "Alert areas are charted in magenta, and controlled firing areas are not charted at all (AIM 3-4-7).",
+   "The Chart Users' Guide presents prohibited, restricted and warning areas in blue. Entering an active restricted area needs the using or controlling agency's permission (91.133(a))."
+  ],
+  "idea": "Special use airspace color sorts the areas: blue for prohibited, restricted and warning; magenta for MOAs and alert areas.",
   "ref": "FAA Chart Users' Guide (Special Use Airspace); AIM 3-4-1, 3-4-7",
   "figure": null,
   "difficulty": 2,
@@ -239,6 +311,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 3-4-8: pilots are requested to voluntarily avoid flying through a depicted NSA, and when more security is needed the FAA can temporarily prohibit flight there under 14 CFR 99.7, issued by NOTAM. Permission from the using agency is the rule for prohibited and restricted areas (91.133), and NSAs carry no standing equipment requirement.",
+  "reasons": [
+   "Permission from the using agency is the rule for prohibited and restricted areas (91.133), not for an NSA.",
+   "NSAs carry no standing equipment requirement.",
+   "AIM 3-4-8 asks pilots to voluntarily avoid a charted NSA, and the FAA can temporarily prohibit flight there by NOTAM under 14 CFR 99.7."
+  ],
+  "idea": "An NSA is a voluntary avoid until a NOTAM makes it mandatory, so check NOTAMs before crossing one.",
   "ref": "AIM 3-4-8; FAA Chart Users' Guide (Other Airspace Areas)",
   "figure": null,
   "difficulty": 2,
@@ -258,6 +336,12 @@
   ],
   "answer": 1,
   "explanation": "The Chart Users' Guide says only TFRs relating to national security are charted; the rest exist only as NOTAMs, and AIM 3-5-3 tells pilots to check the appropriate NOTAMs during flight planning. Terminal Area Charts follow the same rule. TFR rules such as 91.137, 91.141 and 91.145 apply to all aircraft, balloons included.",
+  "reasons": [
+   "Terminal Area Charts follow the same rule: only security-related TFRs are charted.",
+   "Only TFRs relating to national security are charted; the rest exist only as NOTAMs, which AIM 3-5-3 says to check in planning.",
+   "TFR rules such as 91.137, 91.141 and 91.145 apply to all aircraft, balloons included."
+  ],
+  "idea": "Charts can't show most temporary restrictions; NOTAMs are the only complete source for TFRs.",
   "ref": "FAA Chart Users' Guide (Other Airspace Areas: TFR); AIM 3-5-3; AIM 5-1-3",
   "figure": null,
   "difficulty": 1,
@@ -277,6 +361,12 @@
   ],
   "answer": 1,
   "explanation": "West variation is added to a true direction ('west is best'): 270° + 8° = 278°. Subtracting is correct only for east variation. Variation applies to any direction measured from true north, courses included; it does not depend on heading.",
+  "reasons": [
+   "262° subtracts the variation, which is correct only for east variation.",
+   "West variation is added to a true direction ('west is best'): 270° + 8° = 278°.",
+   "Variation applies to any direction measured from true north, courses included; it does not depend on heading."
+  ],
+  "idea": "To go from true to magnetic, add west variation and subtract east, for any direction measured from true north.",
   "ref": "FAA-H-8083-25C Ch. 16 (Variation); FAA-H-8083-25C Ch. 8 (Magnetic Compass Induced Errors)",
   "figure": null,
   "difficulty": 2,
@@ -296,6 +386,12 @@
   ],
   "answer": 1,
   "explanation": "The PHAK calls the error produced by magnetic fields near the compass (electrical current, magnetized or iron parts) deviation; it depends on heading, not location. Variation is the angle between true and magnetic north and depends only on where the aircraft is. Dip errors come from the vertical pull of the earth's field when the card tilts in turns or speed changes. Keep a sighting compass away from tanks, radios and metal fittings.",
+  "reasons": [
+   "Variation is the angle between true and magnetic north and depends only on location, not on nearby metal.",
+   "The PHAK calls error produced by magnetic fields near the compass, such as iron or magnetized parts, deviation.",
+   "Dip errors come from the vertical pull of the earth's field when the card tilts in turns or speed changes."
+  ],
+  "idea": "Location causes variation; nearby metal and electrics cause deviation, so keep a sighting compass away from tanks and radios.",
   "ref": "FAA-H-8083-25C Ch. 8 (Magnetic Compass Induced Errors: Deviation)",
   "figure": null,
   "difficulty": 2,
@@ -315,6 +411,12 @@
   ],
   "answer": 2,
   "explanation": "The PHAK: variation is the angular difference between true and magnetic north; it is the same anywhere along an isogonic line and does not change with heading. The heading-dependent error on the compass correction card is deviation, and swinging the compass reduces deviation; nothing can remove variation.",
+  "reasons": [
+   "The heading-dependent error on a compass correction card is deviation, not variation.",
+   "Swinging the compass reduces deviation; nothing can remove variation.",
+   "Variation is the angle between true and magnetic north; it is the same along an isogonic line and does not change with heading."
+  ],
+  "idea": "Variation depends on where you are; deviation depends on which way you point and what is near the compass.",
   "ref": "FAA-H-8083-25C Ch. 8 (Magnetic Compass Induced Errors)",
   "figure": null,
   "difficulty": 1,
@@ -334,6 +436,12 @@
   ],
   "answer": 2,
   "explanation": "Winds aloft forecasts give the direction the wind blows from, referenced to true north, so 2410 is from 240° true at 10 knots. The balloon moves downwind toward 060° true, and east variation is subtracted: 060° - 10° = 050° magnetic. 070° adds the variation instead, and 230° applies it to the 'from' direction, forgetting that the balloon travels the other way.",
+  "reasons": [
+   "070° adds the east variation instead of subtracting it.",
+   "230° applies the variation to the 'from' direction, forgetting that the balloon travels the other way.",
+   "2410 is from 240° true, so the balloon drifts toward 060° true; subtracting 10° east variation gives 050° magnetic."
+  ],
+  "idea": "For a drift track, reverse the 'from' wind direction first, then convert true to magnetic.",
   "ref": "FAA-H-8083-28B 3.4.2.2 (Products with Wind Information); FAA-H-8083-25C Ch. 16 (Variation)",
   "figure": null,
   "difficulty": 3,
@@ -353,6 +461,12 @@
   ],
   "answer": 2,
   "explanation": "The Aviation Weather Handbook: wind direction is magnetic in ATIS and in ASOS/AWOS radio (voice) broadcasts, and true in METARs, TAFs and winds aloft forecasts. (PIREP winds are also given relative to magnetic north.) Where variation is 12° E, an ATIS wind of 260° matches a METAR wind of about 270° true. AIM 4-2-10 likewise says directions spoken by ATC are magnetic unless 'true' is added.",
+  "reasons": [
+   "METAR wind direction is referenced to true north.",
+   "TAF wind direction is referenced to true north.",
+   "Wind direction is magnetic in ATIS and in ASOS/AWOS voice broadcasts, while METARs and TAFs give true."
+  ],
+  "idea": "METARs, TAFs and winds aloft give wind direction from true north; ATIS, ASOS/AWOS voice broadcasts, ATC and PIREPs give it from magnetic.",
   "ref": "FAA-H-8083-28B 3.4.2.2 (Table 3-5), 24.5.1.9; AIM 4-2-10, 7-1-18",
   "figure": null,
   "difficulty": 2,
@@ -372,6 +486,12 @@
   ],
   "answer": 0,
   "explanation": "The time between checkpoints is 30 minutes, or 0.5 hour. GS = D ÷ T = 4.5 ÷ 0.5 = 9 knots. 4.5 knots treats the 30 minutes as a full hour, and 6.7 comes from dividing the minutes by the distance (30 ÷ 4.5).",
+  "reasons": [
+   "0712 to 0742 is 30 minutes, or 0.5 hour, and 4.5 ÷ 0.5 = 9 knots.",
+   "4.5 knots treats the 30 minutes as a full hour.",
+   "6.7 comes from dividing the minutes by the distance (30 ÷ 4.5), which turns the formula upside down."
+  ],
+  "idea": "Ground speed is distance divided by time in hours, so convert minutes to hours first.",
   "ref": "FAA-H-8083-25C Ch. 16 (Basic Calculations)",
   "figure": null,
   "difficulty": 1,
@@ -391,6 +511,12 @@
   ],
   "answer": 1,
   "explanation": "T = D ÷ GS = 7.5 ÷ 6 = 1.25 hours, and 0.25 hour × 60 = 15 minutes, so 1 hour 15 minutes. 1 hour 25 minutes misreads the decimal .25 as minutes. 48 minutes comes from dividing speed by distance (6 ÷ 7.5 = 0.8 hour).",
+  "reasons": [
+   "This reads the decimal .25 as 25 minutes. 0.25 hour is 15 minutes.",
+   "T = D ÷ GS = 7.5 ÷ 6 = 1.25 hours, and 0.25 hour × 60 = 15 minutes.",
+   "48 minutes divides speed by distance (6 ÷ 7.5 = 0.8 hour), which turns the formula upside down."
+  ],
+  "idea": "Time equals distance divided by speed, and decimal hours must be multiplied by 60 to get minutes.",
   "ref": "FAA-H-8083-25C Ch. 16 (Basic Calculations)",
   "figure": null,
   "difficulty": 1,
@@ -410,6 +536,12 @@
   ],
   "answer": 0,
   "explanation": "D = GS × T = 12 × (40 ÷ 60) = 12 × 0.667 = 8 NM. 4.8 NM treats 40 minutes as 0.4 hour, and 3.3 NM divides the minutes by the speed (40 ÷ 12).",
+  "reasons": [
+   "D = GS × T = 12 × (40 ÷ 60) = 8 NM.",
+   "4.8 NM treats 40 minutes as 0.4 hour. 40 minutes is 40 ÷ 60, about 0.667 hour.",
+   "3.3 NM divides the minutes by the speed (40 ÷ 12) instead of multiplying speed by time."
+  ],
+  "idea": "Distance is speed times time in hours; turn minutes into hours by dividing by 60, never by 100.",
   "ref": "FAA-H-8083-25C Ch. 16 (Basic Calculations)",
   "figure": null,
   "difficulty": 1,
@@ -429,6 +561,12 @@
   ],
   "answer": 1,
   "explanation": "Endurance is 30 ÷ 20 = 1.5 hours. Keeping a 0.5-hour reserve leaves 1.0 hour of flying, and D = GS × T = 10 × 1.0 = 10 NM. 15 NM uses all the fuel with no reserve, and 5 NM uses only the reserve time. Real burn rates change with temperature and load, so the plan needs checking in flight.",
+  "reasons": [
+   "15 NM uses all 1.5 hours of fuel and leaves no reserve.",
+   "Endurance is 30 ÷ 20 = 1.5 hours; keeping 0.5 hour in reserve leaves 1.0 hour, and 10 × 1.0 = 10 NM.",
+   "5 NM uses only the 0.5-hour reserve time instead of the flying time."
+  ],
+  "idea": "Find endurance, subtract the reserve, then multiply the remaining time by ground speed; recheck in flight, since burn rates vary.",
   "ref": "FAA-H-8083-25C Ch. 16 (Basic Calculations)",
   "figure": null,
   "difficulty": 2,
@@ -448,6 +586,12 @@
   ],
   "answer": 2,
   "explanation": "On a sectional 1 inch = 6.86 NM (about 8 statute miles), so 1.5 × 6.86 = 10.3 NM, or about 12 statute miles. 12 NM applies the statute-mile figure as if it were nautical, and 5.1 NM uses the Terminal Area Chart scale of 3.43 NM per inch (1.5 × 3.43).",
+  "reasons": [
+   "12 is the statute-mile distance (about 8 statute miles per inch), labeled as if it were nautical miles.",
+   "5.1 NM uses the Terminal Area Chart scale of 3.43 NM per inch, not the sectional scale.",
+   "On a sectional 1 inch = 6.86 NM, so 1.5 × 6.86 = 10.3 NM."
+  ],
+  "idea": "Sectional scale is about 6.86 NM per inch; Terminal Area Charts use 3.43 NM per inch.",
   "ref": "AIM 9-1-5 (Sectional Aeronautical Charts); FAA-H-8083-25C Ch. 16 (Sectional Charts)",
   "figure": null,
   "difficulty": 2,
@@ -467,6 +611,12 @@
   ],
   "answer": 2,
   "explanation": "Each degree of latitude spans about 60 NM, so each minute of latitude is about 1 NM, and 12 minutes is about 12 NM (roughly 13.8 statute miles). 7.2 NM treats the 12 minutes as 0.12 degree. A minute of latitude is a nautical mile, not a statute mile. CHECK: the arithmetic and key are correct, but no FAA source stating that one minute of latitude equals one nautical mile was found (searched 2026-10-20: PHAK 25C full text, BFH 11B all chapters and glossary, AIM ch. 1 and 9, AWH 28B, IFH 8083-15B, IPH 8083-16B ch. 2, Chart Users' Guide, and a faa.gov web search). Brian to decide whether a standard navigation fact without an FAA citation is acceptable.",
+  "reasons": [
+   "7.2 NM treats the 12 minutes as 0.12 degree. 12 minutes is 12/60 of a degree.",
+   "A minute of latitude is about a nautical mile, not a statute mile; 12 NM is roughly 13.8 statute miles.",
+   "Each degree of latitude spans about 60 NM, so each minute is about 1 NM, and 12 minutes is about 12 NM."
+  ],
+  "idea": "Along a north-south line, minutes of latitude convert directly to nautical miles, one for one.",
   "ref": "FAA-H-8083-25C Ch. 16 (Latitude and Longitude)",
   "figure": null,
   "difficulty": 2,
@@ -486,6 +636,12 @@
   ],
   "answer": 1,
   "explanation": "Work each leg separately: 6 × (20 ÷ 60) = 2 NM, and 15 × (20 ÷ 60) = 5 NM, for 7 NM total. 10.5 NM averages the speeds and multiplies by a full hour, and 3.5 NM multiplies the average speed by only one 20-minute leg.",
+  "reasons": [
+   "10.5 NM averages the speeds and multiplies by a full hour, but the flight lasted only 40 minutes.",
+   "Work each leg separately: 6 × (20 ÷ 60) = 2 NM and 15 × (20 ÷ 60) = 5 NM, for 7 NM total.",
+   "3.5 NM multiplies the average speed by only one 20-minute leg."
+  ],
+  "idea": "When speed changes, figure each leg's distance separately and add them up.",
   "ref": "FAA-H-8083-25C Ch. 16 (Basic Calculations)",
   "figure": null,
   "difficulty": 2,
@@ -505,6 +661,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 5-1-3 says pilots can access NOTAMs online through NOTAM Search or from Flight Service, and 91.103 requires the pilot to become familiar with all available information, which includes NOTAMs. Charts and the Chart Supplement are revised on a cycle; NOTAMs carry the temporary changes between editions.",
+  "reasons": [
+   "Charts are revised on a cycle; NOTAMs carry the temporary changes between editions, so a sectional can't show them.",
+   "AIM 5-1-3 says pilots can get NOTAMs online through NOTAM Search or from Flight Service.",
+   "The Chart Supplement is also revised on a cycle; NOTAMs carry the temporary changes between its editions."
+  ],
+  "idea": "Published charts are snapshots; current temporary changes come only from NOTAMs, which 91.103 expects you to check.",
   "ref": "AIM 5-1-3; 14 CFR 91.103",
   "figure": null,
   "difficulty": 1,
@@ -524,6 +686,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 5-1-3: FDC NOTAMs carry regulatory information, and TFRs are listed among them. NOTAM (D)s cover items like aerodrome conditions, taxiway and runway closures and NAVAID status, and Military NOTAMs concern military or joint-use facilities.",
+  "reasons": [
+   "NOTAM (D)s cover items like aerodrome conditions, runway closures and NAVAID status, not regulatory TFRs.",
+   "FDC NOTAMs carry regulatory information, and AIM 5-1-3 lists TFRs among them.",
+   "Military NOTAMs concern military or joint-use facilities; a TFR is regulatory and goes out as an FDC NOTAM."
+  ],
+  "idea": "Anything regulatory, like a TFR, comes as an FDC NOTAM; facility conditions come as NOTAM (D)s.",
   "ref": "AIM 5-1-3 (NOTAM Classification)",
   "figure": null,
   "difficulty": 2,
@@ -543,6 +711,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 5-1-3: the NOTAM is canceled when its information is published on the chart or when the temporary condition returns to normal. There is no automatic 56-day or 24-hour expiry; the NOTAM's own effective times govern, and NOTAMs may be issued up to 7 days before the activity starts.",
+  "reasons": [
+   "AIM 5-1-3: a NOTAM is canceled when its information is published on the chart or when the condition returns to normal.",
+   "There is no automatic 56-day expiry; the NOTAM's own effective times govern.",
+   "There is no automatic 24-hour expiry; the NOTAM's own effective times govern."
+  ],
+  "idea": "A NOTAM lasts until the condition ends or the chart catches up; read its effective times rather than assume an expiry.",
   "ref": "AIM 5-1-3 (General)",
   "figure": null,
   "difficulty": 2,
@@ -562,6 +736,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 5-1-3 tells pilots to also review NOTAMs for the ARTCC area they will fly in, which can cover special use airspace, TFRs, GPS, FDC route changes, wind turbines and UAS activity. A search for the local airport alone can miss all of these. International NOTAMs do not replace domestic ones.",
+  "reasons": [
+   "A search for the local airport alone can miss special use airspace, TFRs, GPS outages and more listed for the ARTCC area.",
+   "AIM 5-1-3 says to also review ARTCC-area NOTAMs, which can cover special use airspace, TFRs, GPS, route changes, wind turbines and UAS activity.",
+   "International NOTAMs do not replace domestic ones."
+  ],
+  "idea": "Check NOTAMs for the whole area you will fly through, not just the nearest airport.",
   "ref": "AIM 5-1-3 (ARTCC NOTAMs)",
   "figure": null,
   "difficulty": 2,
@@ -581,6 +761,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 3-2-5 says the airport listing in the Chart Supplement states the part-time status, for example 'other times CLASS E' or 'other times CLASS G.' The sectional's tower tabulation gives tower hours and frequencies, and the Chart Users' Guide only explains symbols. AIM 9-1-5 describes the Chart Supplement as the place for data that cannot be shown graphically, such as hours of operation.",
+  "reasons": [
+   "The Chart Supplement's airport listing states the part-time status, for example 'other times CLASS E' or 'other times CLASS G.'",
+   "The sectional's tower tabulation gives tower hours and frequencies, not what the airspace becomes.",
+   "The Chart Users' Guide only explains chart symbols."
+  ],
+  "idea": "Information that can't be drawn, like hours and part-time airspace status, lives in the Chart Supplement.",
   "ref": "AIM 3-2-5; AIM 9-1-5 (Chart Supplement U.S.)",
   "figure": null,
   "difficulty": 2,
@@ -600,6 +786,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 3-2-5: when a part-time Class D surface area changes to Class G, it becomes Class G up to, but not including, the overlying controlled airspace (usually Class E at 700 or 1,200 feet AGL), and there is no tower to contact. The Class E surface area rules apply only where the listing says 'other times CLASS E.' Self-announcing on the CTAF is still good practice (AIM 4-1-9).",
+  "reasons": [
+   "With the tower closed, the surface area is no longer Class D; this listing says it becomes Class G.",
+   "Class E surface area rules apply only where the listing says 'other times CLASS E.' This one says Class G.",
+   "A part-time Class D that becomes Class G is Class G up to the overlying controlled airspace (usually Class E at 700 or 1,200 feet AGL), with no tower to contact."
+  ],
+  "idea": "When a tower closes, the Chart Supplement decides what the airspace becomes; self-announcing on the CTAF is still good practice.",
   "ref": "AIM 3-2-5; AIM 4-1-9",
   "figure": null,
   "difficulty": 3,
@@ -619,6 +811,12 @@
   ],
   "answer": 2,
   "explanation": "A radial is a magnetic bearing from the station, so the 090° radial runs east from the VOR. Being on the 270° radial would put the balloon west. VOR position does not depend on heading, which is handy in a balloon that slowly turns. The compass roses printed around VORs on a sectional are oriented to magnetic north.",
+  "reasons": [
+   "West of the station would be the 270° radial. A radial is a bearing from the station.",
+   "VOR position does not depend on heading, which is handy in a balloon that slowly turns.",
+   "A radial is a magnetic bearing from the station, so the 090° radial runs east from the VOR."
+  ],
+  "idea": "Radials point outward from the VOR, so the radial number tells you which side of the station you are on.",
   "ref": "AIM 1-1-3; FAA-H-8083-25C Ch. 16 (VHF Omnidirectional Range); FAA Chart Users' Guide (Radio Aids to Navigation)",
   "figure": null,
   "difficulty": 2,
@@ -638,6 +836,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 1-1-3: VORs are subject to line-of-sight restrictions, and their range varies with the altitude of the receiving equipment, so a balloon low over the fields can lose a station it received higher up. There is no minimum-altitude transmission rule, and the receiver measures the radial regardless of speed.",
+  "reasons": [
+   "There is no minimum-altitude transmission rule for VORs.",
+   "The receiver measures the radial regardless of speed.",
+   "VOR signals are line-of-sight, so range varies with the receiver's altitude, and a low balloon can lose a station."
+  ],
+  "idea": "VOR reception depends on line of sight, so expect much shorter range low over the fields.",
   "ref": "AIM 1-1-3",
   "figure": null,
   "difficulty": 1,
@@ -657,6 +861,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 1-1-17: VFR panel-mount and handheld receivers have no RAIM alerting, so pilots should cross-check with other navigation, and should not rely solely on GPS for VFR navigation. There is no requirement to update the database for VFR, though an outdated one should not be trusted near critical airspace. The BFH adds that GPS units break, fall overboard and lose battery power, so pilots should keep the 'old-school' methods.",
+  "reasons": [
+   "AIM 1-1-17: handheld receivers have no RAIM alerting, so cross-check the GPS position with other navigation such as pilotage.",
+   "There is no requirement to update the database for VFR, though an outdated one shouldn't be trusted near critical airspace.",
+   "AIM 1-1-17 says not to rely solely on GPS for VFR navigation, whatever the database date."
+  ],
+  "idea": "Treat a handheld GPS as one aid among several: it can't warn you of bad data, and it can fail.",
   "ref": "AIM 1-1-17 (VFR Operations); FAA-H-8083-11B Ch. 7 (Direction)",
   "figure": null,
   "difficulty": 2,
@@ -676,6 +886,12 @@
   ],
   "answer": 0,
   "explanation": "The PHAK's wind triangle makes ground track and ground speed the sum of the aircraft's motion through the air and the wind. A free balloon has essentially no motion through the air mass, so its track and ground speed at a steady altitude are the wind's; the BFH has the pilot read the ground track at a constant altitude for exactly this reason, since a new altitude may mean a different wind. Winds are named for the direction they blow from, so a track toward 075° means a wind from about 255°, and the 11-knot ground speed is the wind speed.",
+  "reasons": [
+   "A free balloon moves with the air, so its track and ground speed are the wind's: toward 075° means from about 255°, at 11 knots.",
+   "Winds are named for the direction they blow from. Moving toward 075° means a wind from about 255°.",
+   "The speed is known. With no motion through the air mass, the 11-knot ground speed is the wind speed."
+  ],
+  "idea": "A balloon's track and ground speed at a steady altitude are the wind at that altitude, with the direction reversed.",
   "ref": "FAA-H-8083-11B Ch. 7 (Direction); FAA-H-8083-25C Ch. 16 (Dead Reckoning: Wind Triangle or Vector Analysis)",
   "figure": null,
   "difficulty": 2,
@@ -695,6 +911,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 3-2-4: Class C usually has a 5 NM radius core from the surface to 4,000 feet above the airport and a 10 NM shelf from no lower than 1,200 feet up to 4,000 feet above the airport, charted in MSL. The 20 NM figure is the uncharted outer area, and surface to 2,500 feet above the airport describes typical Class D.",
+  "reasons": [
+   "The 20 NM figure is the uncharted outer area, and the surface core is 5 NM, not 10.",
+   "AIM 3-2-4: a 5 NM core from the surface and a 10 NM shelf from 1,200 feet, both up to 4,000 feet above the airport.",
+   "Surface to 2,500 feet above the airport describes typical Class D, not Class C."
+  ],
+  "idea": "Class C is typically a 5 NM core and 10 NM shelf, up to 4,000 feet above the airport; Class D, about 2,500 feet.",
   "ref": "AIM 3-2-4; FAA-H-8083-11B Ch. 5 (Class C Airspace)",
   "figure": null,
   "difficulty": 1,
@@ -714,6 +936,12 @@
   ],
   "answer": 2,
   "explanation": "91.130(c)(1) requires two-way radio communications to be established before entering Class C. AIM 3-2-4 explains that if the controller answers without using the aircraft's call sign, communications have not been established and the pilot may not enter; had the controller said the balloon's call sign followed by 'standby,' entry would be allowed. The BFH stresses calling early enough to land outside if entry is refused, since a balloon usually cannot turn around.",
+  "reasons": [
+   "When the controller answers without the aircraft's call sign, communication has not been established, so entry isn't allowed.",
+   "Waiting doesn't establish communication. Entry needs a reply that uses the balloon's call sign.",
+   "91.130(c)(1) requires two-way communication before entry, and a reply without the aircraft's call sign doesn't establish it. Call early enough to land outside if entry is refused."
+  ],
+  "idea": "Hearing your own call sign from ATC is what establishes communication; 'aircraft calling, standby' keeps you out.",
   "ref": "AIM 3-2-4; 14 CFR 91.130(c)(1); FAA-H-8083-11B Ch. 5 (Radio Procedures)",
   "figure": null,
   "difficulty": 2,
@@ -733,6 +961,12 @@
   ],
   "answer": 0,
   "explanation": "Class A runs from 18,000 feet MSL up to and including FL 600 (AIM 3-2-2), and 91.135 requires IFR and an ATC clearance there unless ATC authorizes a deviation. The BFH notes that balloons do not use Class A unless operating on a waiver or a special operation such as a record attempt. Class E with 5-mile, 1,000/1,000/1-mile minimums applies below 18,000 feet. Oxygen rules under 91.211 also apply long before 19,000 feet.",
+  "reasons": [
+   "Class A runs from 18,000 feet MSL up to FL 600, and 91.135 requires IFR and a clearance there unless ATC authorizes a deviation. Oxygen rules (91.211) apply well below that.",
+   "Class E with 5-mile, 1,000/1,000/1-mile minimums applies below 18,000 feet, not at 19,000.",
+   "19,000 feet MSL is Class A, not Class E, and balloons use it only on a waiver or a special operation such as a record attempt."
+  ],
+  "idea": "At and above 18,000 feet MSL is Class A, IFR only, so a balloon needs ATC authorization to go there.",
   "ref": "14 CFR 91.135; AIM 3-2-2; FAA-H-8083-11B Ch. 5 (Class A Airspace)",
   "figure": null,
   "difficulty": 2,
@@ -752,6 +986,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 71.71(a): Class E extends upward from 14,500 feet MSL to, but not including, 18,000 feet MSL, excluding airspace less than 1,500 feet above the surface. The 1,200-foot AGL floor exists only where Class E is designated, such as along airways. At 18,000 feet MSL Class A begins. The BFH notes that much of the West is Class G up to 14,500 feet.",
+  "reasons": [
+   "The 1,200-foot AGL floor exists only where Class E is designated, such as along airways.",
+   "14 CFR 71.71(a): Class E extends up from 14,500 feet MSL, excluding airspace less than 1,500 feet above the surface.",
+   "18,000 feet MSL is where Class A begins. Class E already exists from 14,500 feet MSL."
+  ],
+  "idea": "Where nothing lower is designated, Class G reaches up to 14,500 feet MSL, where Class E begins.",
   "ref": "14 CFR 71.71(a); AIM 3-2-6; FAA-H-8083-11B Ch. 5 (Class G Airspace)",
   "figure": null,
   "difficulty": 2,
@@ -771,6 +1011,12 @@
   ],
   "answer": 0,
   "explanation": "91.155(a) requires 5 statute miles and 1,000 feet below, 1,000 feet above and 1 statute mile horizontal in Class E at or above 10,000 feet MSL. The 3-mile, 500/1,000/2,000 minimum applies below 10,000 feet MSL, and the third choice mixes the lower visibility with the higher cloud clearances.",
+  "reasons": [
+   "91.155(a) requires 5 statute miles and 1,000 below, 1,000 above and 1 mile horizontal in Class E at or above 10,000 feet MSL.",
+   "3 miles with 500/1,000/2,000 is the Class E minimum below 10,000 feet MSL.",
+   "This mixes the lower 3-mile visibility with the higher cloud clearances."
+  ],
+  "idea": "In Class E, crossing 10,000 feet MSL raises visibility to 5 miles and cloud clearances to 1,000/1,000/1 mile.",
   "ref": "14 CFR 91.155(a)",
   "figure": null,
   "difficulty": 2,
@@ -790,6 +1036,12 @@
   ],
   "answer": 0,
   "explanation": "14 CFR 1.1 defines night as the time between the end of evening civil twilight and the beginning of morning civil twilight, so this flight starts at night. 91.155(a) then requires 3 statute miles and 500/1,000/2,000 in Class G at or below 1,200 feet AGL. The 1-mile, clear-of-clouds minimum is for day, and the 91.155(b) relief at night applies only to helicopters and certain airplanes in a traffic pattern, not balloons.",
+  "reasons": [
+   "Before morning civil twilight it is night (14 CFR 1.1), and 91.155(a) then requires 3 miles and 500/1,000/2,000 in Class G.",
+   "1 mile and clear of clouds is the day minimum. The 91.155(b) night relief covers only helicopters and certain airplanes in a traffic pattern.",
+   "This keeps the day visibility. At night in Class G at or below 1,200 feet AGL, 91.155(a) requires 3 statute miles."
+  ],
+  "idea": "Night runs from evening to morning civil twilight, and in Class G it raises minimums to 3 miles and 500/1,000/2,000.",
   "ref": "14 CFR 91.155(a)-(b); 14 CFR 1.1 (Night)",
   "figure": null,
   "difficulty": 3,
@@ -809,6 +1061,12 @@
   ],
   "answer": 0,
   "explanation": "91.155(c) bars VFR beneath the ceiling within the lateral boundaries of controlled airspace designated to the surface for an airport when the ceiling is less than 1,000 feet. Visibility alone is not enough, and the rule applies to all aircraft. The only VFR option is a special VFR clearance from ATC under 91.157.",
+  "reasons": [
+   "91.155(c) bars VFR beneath a ceiling under 1,000 feet inside a surface area; the only VFR option is a special VFR clearance (91.157).",
+   "Visibility alone isn't enough. 91.155(c) also needs a ceiling of at least 1,000 feet to fly VFR beneath it in a surface area.",
+   "The 1,000-foot ceiling rule applies to all aircraft, not just airplanes in the traffic pattern."
+  ],
+  "idea": "Inside a surface area, VFR beneath a ceiling needs at least 1,000 feet of ceiling, or a special VFR clearance.",
   "ref": "14 CFR 91.155(c); 14 CFR 91.157",
   "figure": null,
   "difficulty": 3,
@@ -828,6 +1086,12 @@
   ],
   "answer": 1,
   "explanation": "91.157 allows special VFR only below 10,000 feet MSL within the surface-area airspace of an airport, with an ATC clearance, clear of clouds and at least 1 statute mile flight visibility. Between sunset and sunrise it also needs an instrument-qualified pilot and an aircraft equipped for IFR under 91.205(d), which a balloon is not, so for a balloon it is limited to between sunrise and sunset (91.157(b)(4)). It does not apply in Class G, where there is no clearance to grant.",
+  "reasons": [
+   "Special VFR doesn't apply in Class G, where there is no clearance to grant; it is only for an airport's surface-area airspace.",
+   "91.157 requires an ATC clearance, clear of clouds and 1 mile flight visibility. At night it also needs an instrument-rated pilot and an IFR-equipped aircraft, which a balloon isn't, so sunrise to sunset.",
+   "Special VFR always requires an ATC clearance under 91.157, along with clear of clouds and 1 mile visibility."
+  ],
+  "idea": "Special VFR is an ATC clearance within surface areas only, and for a balloon only between sunrise and sunset.",
   "ref": "14 CFR 91.157(a)-(b)",
   "figure": null,
   "difficulty": 2,
@@ -847,6 +1111,12 @@
   ],
   "answer": 0,
   "explanation": "14 CFR 91.145 lists the World Series among the events for which the FAA may issue a TFR NOTAM, and 91.145(d) bars flight inside it except as the NOTAM allows or under ATC authorization or a Certificate of Waiver or Authorization. The BFH says balloon operations inside such a TFR must be conducted under a waiver, coordinated with the FSDO well in advance. Right-of-way rules do not override airspace restrictions, and the 1,000-foot congested-area minimum of 91.119 is a separate rule that grants no access.",
+  "reasons": [
+   "91.145 lists the World Series among events that may get a TFR, and balloon flight inside one needs a waiver coordinated well in advance.",
+   "Having the right-of-way doesn't override airspace restrictions; a TFR still bars the flight without a waiver.",
+   "The 1,000-foot congested-area minimum of 91.119 is a separate rule and grants no access to a TFR."
+  ],
+  "idea": "Major-event TFRs exclude everyone without prior authorization; right-of-way and altitude rules don't grant entry.",
   "ref": "14 CFR 91.145(a), (d); FAA-H-8083-11B Ch. 5 (Temporary Flight Restrictions)",
   "figure": null,
   "difficulty": 2,
@@ -866,6 +1136,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 3-5-2: nonparticipating aircraft are not prohibited from MTRs, but extreme vigilance is needed, and pilots should contact a Flight Service station within 100 NM for current route use. VR routes carry high-speed traffic, generally above 250 knots, and routes with three-digit numbers have segments above 1,500 feet AGL.",
+  "reasons": [
+   "Nonparticipating aircraft are not prohibited from MTRs, though extreme vigilance is needed.",
+   "AIM 3-5-2: MTRs are not prohibited, but use extreme vigilance and contact Flight Service within 100 NM for current route use.",
+   "Routes with three-digit numbers have segments above 1,500 feet AGL, so crossing higher isn't automatically clear."
+  ],
+  "idea": "MTRs are open to you, but check their status with Flight Service and keep a close watch for fast, low traffic.",
   "ref": "AIM 3-5-2",
   "figure": null,
   "difficulty": 2,
@@ -885,6 +1161,12 @@
   ],
   "answer": 1,
   "explanation": "91.215(b)(4) requires a Mode C transponder for all aircraft in the airspace above the ceiling and within the lateral boundaries of Class B or C, up to 10,000 feet MSL. The balloon exceptions cover only the Mode C veil outside and below Class B and C (91.215(b)(3)) and the airspace at and above 10,000 feet (91.215(b)(5)); the Chart Users' Guide adds that Mode C is required, though not charted, within and above Class C up to 10,000 feet. 91.225(d)(3) sets the same boundary for ADS-B Out, and 91.225(e) names only the (d)(2) and (d)(4) airspace for these aircraft, as AIM 4-1-20 summarizes. So the flight needs an ATC-authorized deviation, requested at least 1 hour ahead (91.215(d)(3), 91.225(g)(2)).",
+  "reasons": [
+   "The balloon exceptions cover only the veil outside and below Class B and C, and the airspace at and above 10,000 feet.",
+   "91.215(b)(4) requires Mode C above Class C up to 10,000 feet MSL, and no balloon exception covers it. An ATC deviation is needed, requested at least 1 hour ahead (91.215(d)(3)).",
+   "The requirement extends above the Class C ceiling, within its lateral boundaries, up to 10,000 feet MSL."
+  ],
+  "idea": "Equipment rules cover the column above Class B and C up to 10,000 feet MSL, and the balloon exceptions don't reach it.",
   "ref": "14 CFR 91.215(b)(3)-(5), (d)(3); 14 CFR 91.225(d)(3), (e), (g)(2); AIM 4-1-20; FAA Chart Users' Guide (Other Airspace Areas)",
   "figure": null,
   "difficulty": 3,
@@ -904,6 +1186,12 @@
   ],
   "answer": 0,
   "explanation": "91.215(b)(5) excepts balloons and aircraft without an engine-driven electrical system from the transponder rule at and above 10,000 feet MSL, and 91.225(e) lets the same aircraft operate without ADS-B Out in the 91.225(d)(4) airspace. At 12,000 feet the pilot must still plan for the supplemental oxygen rules of 91.211.",
+  "reasons": [
+   "91.215(b)(5) excepts balloons from the transponder rule at and above 10,000 feet MSL, and 91.225(e) does the same for ADS-B Out.",
+   "Balloons without an engine-driven electrical system are excepted from both rules at and above 10,000 feet MSL.",
+   "91.225(e) also lets these aircraft operate without ADS-B Out in that airspace, so neither is required."
+  ],
+  "idea": "High up and away from Class B and C, balloons are excepted from both equipment rules, but oxygen rules still apply.",
   "ref": "14 CFR 91.215(b)(5); 14 CFR 91.225(d)(4), (e)",
   "figure": null,
   "difficulty": 2,
@@ -923,6 +1211,12 @@
   ],
   "answer": 0,
   "explanation": "91.225(f) requires installed ADS-B Out to transmit at all times unless the FAA or ATC directs otherwise, and 91.215(c) requires an operable transponder to be operated in all controlled airspace and in the 91.215(b) airspace, replying on the assigned code (1200 for VFR, AIM 4-1-20). The AIM also says it should be on in uncontrolled airspace when practicable.",
+  "reasons": [
+   "91.225(f) requires installed ADS-B Out to transmit at all times, and 91.215(c) requires the transponder in all controlled airspace.",
+   "Installed equipment must operate beyond Class B and C: ADS-B Out at all times, and the transponder in all controlled airspace.",
+   "No ATC request is needed. Installed ADS-B Out must transmit at all times unless the FAA or ATC directs otherwise."
+  ],
+  "idea": "Equipment you carry must be used: ADS-B Out always, the transponder in controlled airspace and whenever practicable elsewhere.",
   "ref": "14 CFR 91.215(c); 14 CFR 91.225(f); AIM 4-1-20",
   "figure": null,
   "difficulty": 2,
@@ -942,6 +1236,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 4-1-11 lists 123.300 and 123.500 for aviation instruction, gliders and hot air balloons, not to be used for advisory service. 122.750 is fixed-wing air-to-air and 123.025 is helicopter air-to-air; 121.500 is the emergency frequency and 122.900 is MULTICOM. The BFH also warns that idle chatter to a chase crew can block another pilot's transmission miles away.",
+  "reasons": [
+   "122.750 is fixed-wing air-to-air and 123.025 is helicopter air-to-air.",
+   "AIM 4-1-11 lists 123.300 and 123.500 for aviation instruction, gliders and hot air balloons, not to be used for advisory service.",
+   "121.500 is the emergency frequency and 122.900 is MULTICOM."
+  ],
+  "idea": "Balloon chase radio belongs on 123.300 or 123.500, kept short so other pilots can transmit.",
   "ref": "AIM 4-1-11; FAA-H-8083-11B Ch. 5 (Radio Communications)",
   "figure": null,
   "difficulty": 2,
@@ -961,6 +1261,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 4-2-9: below 18,000 feet MSL, state the separate digits of the thousands plus the hundreds, so 12,500 is 'one two thousand five hundred.' Group form ('twelve') is not used for altitudes, and 'flight level' is used only at and above 18,000 feet MSL.",
+  "reasons": [
+   "Group form ('twelve') is not used for altitudes; say the separate digits of the thousands.",
+   "'Flight level' is used only at and above 18,000 feet MSL.",
+   "Below 18,000 feet MSL, state the separate digits of the thousands plus the hundreds: 'one two thousand five hundred.'"
+  ],
+  "idea": "Radio altitudes below 18,000 feet use separate digits for the thousands plus the hundreds; flight levels start at 18,000.",
   "ref": "AIM 4-2-9",
   "figure": null,
   "difficulty": 1,
@@ -980,6 +1286,12 @@
   ],
   "answer": 1,
   "explanation": "A self-announce names the airport's traffic, identifies the aircraft, and gives position, altitude and intentions, as in the BFH example of a balloon transiting a nontowered field. AIM 4-1-9 says 'Traffic in the area, please advise' is not a recognized phrase and should not be used under any condition. A radio check and a request for others to report your position give no one your intentions.",
+  "reasons": [
+   "AIM 4-1-9 says 'Traffic in the area, please advise' is not a recognized phrase and should not be used under any condition.",
+   "It names the airport's traffic, identifies the balloon, and gives altitude, position and intentions, as in the BFH's transit example.",
+   "A radio check and a request for others to report your position tell no one your intentions."
+  ],
+  "idea": "A self-announce tells others who you are, where you are, how high, and what you will do; it doesn't ask them.",
   "ref": "AIM 4-1-9 (Self-Announce Position and/or Intentions); FAA-H-8083-11B Ch. 5 (Radio Procedures)",
   "figure": null,
   "difficulty": 2,
@@ -999,6 +1311,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 4-2-12: add 8 hours to Pacific Standard Time and subtract 1 hour for daylight time, so add 7 to PDT: 0630 + 7 = 1330Z. 1430Z adds the standard-time 8 hours, and 2330Z subtracts instead of adding.",
+  "reasons": [
+   "Add 8 hours to Pacific Standard Time and subtract 1 for daylight time, so add 7 to PDT: 0630 + 7 = 1330Z.",
+   "1430Z adds the standard-time 8 hours and forgets the daylight-time hour.",
+   "2330Z subtracts the hours instead of adding them."
+  ],
+  "idea": "Pacific time to Zulu: add 8 hours in standard time, 7 in daylight time.",
   "ref": "AIM 4-2-12",
   "figure": null,
   "difficulty": 2,
@@ -1018,6 +1336,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 4-1-9: where there is no tower, FSS or UNICOM, pilots self-announce on MULTICOM 122.9. AIM 4-1-11 assigns 122.950 to UNICOM at airports with a tower or FSS, and 123.300 is not for advisory use. The CTAF for any airport is listed in the Chart Supplement.",
+  "reasons": [
+   "AIM 4-1-11 assigns 122.950 to UNICOM at airports with a tower or FSS, which this airport lacks.",
+   "123.300 is a balloon and instruction frequency, not for advisory use.",
+   "AIM 4-1-9: where there is no tower, FSS or UNICOM, pilots self-announce on MULTICOM 122.9."
+  ],
+  "idea": "With no tower, FSS or UNICOM, self-announce on MULTICOM 122.9, and confirm any airport's CTAF in the Chart Supplement.",
   "ref": "AIM 4-1-9; AIM 4-1-11",
   "figure": null,
   "difficulty": 2,
@@ -1037,6 +1361,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 4-1-9 asks pilots conducting other than arriving or departing operations at altitudes used by airport traffic to monitor and communicate on the CTAF while within 10 miles of the airport. The 4 NM and 2,500-foot figures come from the towered-airport communication rule in 91.126(d) and 91.127(c). The BFH shows a sample transit call for exactly this case.",
+  "reasons": [
+   "The 4 NM and 2,500-foot figures come from the towered-airport communication rule in 91.126(d) and 91.127(c).",
+   "The AIM asks aircraft passing at altitudes used by airport traffic to use the CTAF too, not only those landing.",
+   "AIM 4-1-9 asks pilots at altitudes used by airport traffic to monitor and communicate on the CTAF while within 10 miles of the airport."
+  ],
+  "idea": "Passing a nontowered airport at traffic-pattern altitudes, monitor and announce on the CTAF within about 10 miles.",
   "ref": "AIM 4-1-9; FAA-H-8083-11B Ch. 5 (When Transiting a Non-towered Facility)",
   "figure": null,
   "difficulty": 2,
@@ -1056,6 +1386,12 @@
   ],
   "answer": 1,
   "explanation": "91.125: to an aircraft in flight, flashing red means 'airport unsafe, do not land.' Steady red means give way and continue circling, and flashing green means return for landing, to be followed by a steady green.",
+  "reasons": [
+   "Give way and continue circling is steady red, not flashing red.",
+   "Under 91.125, flashing red to an aircraft in flight means 'airport unsafe, do not land.'",
+   "Return for landing is flashing green, to be followed by a steady green."
+  ],
+  "idea": "Learn light signals in pairs: steady versus flashing changes the meaning, and in-flight meanings differ from ground ones.",
   "ref": "14 CFR 91.125; AIM 4-3-13",
   "figure": null,
   "difficulty": 1,
@@ -1075,6 +1411,12 @@
   ],
   "answer": 2,
   "explanation": "91.125: steady red to an aircraft in flight means give way to other aircraft and continue circling. A balloon cannot circle, so in practice it should hold off and not land at the airport; the BFH reminds pilots that, absent an emergency, there is no absolute requirement to land at the airport associated with Class D airspace, and 91.129(d)(2) lets a pilot whose radio has failed land there only after receiving a clearance. 'Stop' is the meaning for an aircraft on the ground, and 'exercise extreme caution' is alternating red and green.",
+  "reasons": [
+   "'Stop' is what steady red means to an aircraft on the ground, not one in flight.",
+   "'Exercise extreme caution' is alternating red and green, not steady red.",
+   "Steady red in flight means give way and continue circling; a balloon can't circle, so it should hold off. With a failed radio, 91.129(d)(2) allows landing there only after a clearance."
+  ],
+  "idea": "A balloon can't circle, so a steady red means stay clear and land elsewhere; nothing requires landing at that airport.",
   "ref": "14 CFR 91.125; 14 CFR 91.129(d)(2); FAA-H-8083-11B Ch. 5 (Class D Airspace)",
   "figure": null,
   "difficulty": 2,
@@ -1094,6 +1436,12 @@
   ],
   "answer": 2,
   "explanation": "AIM 8-1-6: only the small foveal area sees sharply, so scan with short, regularly spaced eye movements that bring successive areas into central vision, each movement no more than 10° and each area observed for at least 1 second. A continuous sweep never lets the eyes focus, and peripheral vision detects detail poorly.",
+  "reasons": [
+   "A continuous sweep never lets the eyes focus, so detail is missed.",
+   "Peripheral vision detects detail poorly; only the small central (foveal) area sees sharply.",
+   "Short, regularly spaced eye movements of no more than 10°, each area held at least 1 second, bring each area into sharp central vision."
+  ],
+  "idea": "The eye sees sharply only in a small central area, so scan in short stops rather than sweeps or stares.",
   "ref": "AIM 8-1-6 (Scanning for Other Aircraft)",
   "figure": null,
   "difficulty": 1,
@@ -1113,6 +1461,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 8-1-8: an aircraft that shows no relative motion and stays in one scan quadrant is likely on a collision course, and one that grows larger without moving laterally or vertically calls for evasive action. The balloon has the right-of-way, but 91.113(b) still requires every pilot to see and avoid, so the balloon pilot should act, for example by changing altitude, and keep the airplane in sight.",
+  "reasons": [
+   "Showing no motion across the sky is the danger sign, not a sign it is clear.",
+   "No relative motion while growing larger means a likely collision course. Even with the right-of-way, 91.113(b) requires see and avoid: act, for example by changing altitude, and keep the airplane in sight.",
+   "An airplane flying away would shrink, not grow larger."
+  ],
+  "idea": "Steady position plus growing size means a collision course; even with the right-of-way, act early to see and avoid.",
   "ref": "AIM 8-1-8; 14 CFR 91.113(b)",
   "figure": null,
   "difficulty": 1,
@@ -1132,6 +1486,12 @@
   ],
   "answer": 0,
   "explanation": "91.113(d): when aircraft of the same category converge at about the same altitude (except head-on), the aircraft to the other's right has the right-of-way. The balloon-first rule in 91.113(d)(1) applies only between different categories. The landing rule in 91.113(g) favors the lower aircraft only when both are approaching to land.",
+  "reasons": [
+   "91.113(d): when aircraft of the same category converge at about the same altitude, the one on the other's right has the right-of-way.",
+   "The balloon-first rule in 91.113(d)(1) applies only between different categories, not between two balloons.",
+   "The lower aircraft is favored only when both are approaching to land, under 91.113(g)."
+  ],
+  "idea": "Balloon-first applies between categories; between two balloons, the normal right-hand rule decides.",
   "ref": "14 CFR 91.113(d), (g)",
   "figure": null,
   "difficulty": 2,
@@ -1151,6 +1511,12 @@
   ],
   "answer": 0,
   "explanation": "Acting on the first idea without weighing the options is impulsivity, and its antidote is 'Not so fast. Think first.' The BFH's impulsivity example is a pilot who suddenly descends to rooftop level and narrowly misses a power line. Macho is taking risks to impress others, and resignation is believing one's actions make no difference; this pilot is acting too fast, not giving up.",
+  "reasons": [
+   "Acting on the first idea without weighing the options is impulsivity, answered by 'Not so fast. Think first.'",
+   "Macho is taking risks to impress others; this pilot is acting too fast, not showing off.",
+   "Resignation is believing your actions make no difference; this pilot is acting too fast, not giving up."
+  ],
+  "idea": "A snap decision with no look at the options is impulsivity; the fix is a deliberate pause to think.",
   "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-5)",
   "figure": null,
   "difficulty": 2,
@@ -1170,6 +1536,12 @@
   ],
   "answer": 2,
   "explanation": "Believing accidents happen only to others is invulnerability, answered by 'It could happen to me.' Anti-authority is resentment of rules and instructions, and impulsivity is acting without thinking; neither describes a belief that one is immune.",
+  "reasons": [
+   "Anti-authority is resentment of rules and instructions, not a belief that one is immune.",
+   "Impulsivity is acting without thinking, not a belief that one is immune.",
+   "Believing accidents happen only to others is invulnerability, answered by 'It could happen to me.'"
+  ],
+  "idea": "'It won't happen to me' is invulnerability; every accident report is a reminder that it could.",
   "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-5); FAA-H-8083-25C Ch. 2",
   "figure": null,
   "difficulty": 1,
@@ -1189,6 +1561,12 @@
   ],
   "answer": 2,
   "explanation": "Taking a risk to prove oneself to others is the macho attitude, and its antidote is 'Taking chances is foolish.' The situation also shows the operational pitfall of peer pressure. Invulnerability is the belief that an accident cannot happen to you, and anti-authority is resentment of rules; the trigger here is the wish to look capable.",
+  "reasons": [
+   "Invulnerability is believing an accident can't happen to you; the trigger here is the wish to look capable.",
+   "Anti-authority is resentment of rules; this pilot is reacting to a peer's joke, not a rule.",
+   "Taking a risk to prove oneself to others is the macho attitude, answered by 'Taking chances is foolish.'"
+  ],
+  "idea": "Risk taken to impress others is macho, often fed by peer pressure; the antidote is 'Taking chances is foolish.'",
   "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-5); FAA-H-8083-25C Ch. 2 (Operational Pitfalls)",
   "figure": null,
   "difficulty": 2,
@@ -1208,6 +1586,12 @@
   ],
   "answer": 1,
   "explanation": "Dismissing a published limit because one resents being told what to do is anti-authority, answered by 'Follow the rules. They are usually right.' Resignation is a sense of helplessness, and impulsivity is a snap decision; this is a deliberate, repeated choice to ignore a limit.",
+  "reasons": [
+   "Resignation is a sense of helplessness; this pilot is choosing to ignore a limit.",
+   "Dismissing a published limit out of resentment at being told what to do is anti-authority, answered by 'Follow the rules. They are usually right.'",
+   "Impulsivity is a snap decision; this is a deliberate, repeated choice to ignore a limit."
+  ],
+  "idea": "Habitually overriding published limits out of resentment is anti-authority, however experienced the pilot feels.",
   "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-5); FAA-H-8083-25C Ch. 2",
   "figure": null,
   "difficulty": 1,
@@ -1227,6 +1611,12 @@
   ],
   "answer": 0,
   "explanation": "The BFH says recognizing a hazardous thought is the first step; the pilot should then label it as hazardous and state the corresponding antidote, which should be memorized so it comes to mind at once. Waiting until after landing leaves the attitude acting on the flight, and the handbook treats attitudes as central to judgment, not secondary to skill.",
+  "reasons": [
+   "The BFH says to label the thought as hazardous, then state the matching antidote, which should be memorized so it comes to mind at once.",
+   "Waiting until after landing leaves the attitude acting on the flight.",
+   "The handbook treats attitudes as central to judgment, not secondary to flying skill."
+  ],
+  "idea": "Recognize, label, and answer a hazardous thought on the spot with its memorized antidote.",
   "ref": "FAA-H-8083-11B Ch. 1 (Hazardous Attitudes & Antidotes)",
   "figure": null,
   "difficulty": 1,
@@ -1246,6 +1636,12 @@
   ],
   "answer": 2,
   "explanation": "The PHAK defines get-there-itis as a fixation on the original goal or destination combined with a disregard for any alternative, and here it also leads to operating without adequate fuel reserves. Scud running is staying low to keep sight of the ground in poor weather, and duck-under syndrome is descending below minimums to complete an approach.",
+  "reasons": [
+   "Scud running is staying low to keep sight of the ground in poor weather.",
+   "Duck-under syndrome is descending below minimums to complete an approach.",
+   "Get-there-itis is fixation on the original goal with disregard for alternatives, here leading her past good fields on reserve fuel."
+  ],
+  "idea": "Passing good options to reach a planned destination is get-there-itis; the alternatives are your safety margin.",
   "ref": "FAA-H-8083-25C Ch. 2 (Operational Pitfalls, Fig. 2-15)",
   "figure": null,
   "difficulty": 1,
@@ -1265,6 +1661,12 @@
   ],
   "answer": 0,
   "explanation": "The PHAK describes peer pressure as poor decision-making based on an emotional response to peers rather than an objective look at the situation. Get-there-itis is fixation on reaching a destination, and mind set is an inability to recognize and cope with changes once a plan is formed.",
+  "reasons": [
+   "The PHAK describes peer pressure as deciding on an emotional response to peers rather than an objective look at the situation.",
+   "Get-there-itis is fixation on reaching a destination, not following what others do.",
+   "Mind set is an inability to recognize and cope with changes once a plan is formed."
+  ],
+  "idea": "Other pilots launching is not evidence about your own flight; judge the conditions yourself, not by the crowd.",
   "ref": "FAA-H-8083-25C Ch. 2 (Operational Pitfalls, Fig. 2-15)",
   "figure": null,
   "difficulty": 1,
@@ -1284,6 +1686,12 @@
   ],
   "answer": 2,
   "explanation": "The BFH lists the pilot, the aircraft, the environment and the operation, and says the purpose of each flight is the operation element: why it is being made, how critical the original intent is, and whether continuing is worth the risk. The environment covers weather, terrain and landing areas, and the pilot element covers fitness, currency and experience.",
+  "reasons": [
+   "The environment element covers weather, terrain and landing areas, not the flight's purpose.",
+   "The pilot element covers fitness, currency and experience, not the flight's purpose.",
+   "The BFH says the operation element covers why the flight is made, how critical its intent is, and whether continuing is worth the risk."
+  ],
+  "idea": "Weigh the purpose too: the operation element asks whether the reason for flying justifies the risk.",
   "ref": "FAA-H-8083-11B Ch. 1 (Risk Management, Fig. 1-8)",
   "figure": null,
   "difficulty": 2,
@@ -1303,6 +1711,12 @@
   ],
   "answer": 2,
   "explanation": "The PHAK: Perceive the circumstances (using PAVE to find hazards), Process them by evaluating their impact on flight safety (using CARE), and Perform by carrying out the best course of action (using TEAM). Identifying hazards is the Perceive step, and acting to eliminate or reduce risk is Perform.",
+  "reasons": [
+   "Identifying hazards is the Perceive step, using PAVE.",
+   "Acting to eliminate or reduce risk is the Perform step, using TEAM.",
+   "In the Process step the pilot evaluates how the hazards affect flight safety, using CARE."
+  ],
+  "idea": "3P runs in order: Perceive the hazards (PAVE), Process their impact (CARE), Perform the best action (TEAM).",
   "ref": "FAA-H-8083-25C Ch. 2 (Perceive, Process, Perform (3P) Model); FAA-H-8083-11B Ch. 1 (Risk Management)",
   "figure": null,
   "difficulty": 1,
@@ -1322,6 +1736,12 @@
   ],
   "answer": 2,
   "explanation": "TEAM stands for Transfer, Eliminate, Accept and Mitigate. The BFH frames Transfer as 'can someone be consulted?', and the PHAK as handing the risk decision to someone else, such as a chief instructor. Accept means deciding the benefits outweigh the risk, and Mitigate means taking steps to reduce it.",
+  "reasons": [
+   "Accept means deciding the benefits outweigh the risk, not asking someone else.",
+   "Mitigate means taking steps to reduce the risk.",
+   "The BFH frames Transfer as 'can someone be consulted?', and the PHAK as handing the risk decision to someone else."
+  ],
+  "idea": "TEAM gives four ways to handle a risk: Transfer (consult someone or hand off the decision), Eliminate, Accept, or Mitigate.",
   "ref": "FAA-H-8083-11B Ch. 1 (Risk Management); FAA-H-8083-25C Ch. 2 (TEAM Checklist)",
   "figure": null,
   "difficulty": 2,
@@ -1341,6 +1761,12 @@
   ],
   "answer": 0,
   "explanation": "The PHAK's rule of thumb for the CARE step (Consequences, Alternatives, Reality, External factors) is that saying it will 'probably' be okay means it is definitely time for a solid reality check. Accepting risk is a deliberate TEAM choice made after evaluation, not wishful thinking, and identifying hazards is the earlier PAVE step.",
+  "reasons": [
+   "The PHAK's rule of thumb: saying it will 'probably' be okay means it is definitely time for a solid reality check.",
+   "Accepting risk is a deliberate TEAM choice made after evaluation, not wishful thinking.",
+   "Identifying hazards is the earlier PAVE step; 'probably okay' is a warning about the evaluation, not proof of a complete list."
+  ],
+  "idea": "In the CARE step (Consequences, Alternatives, Reality, External factors), hearing yourself say 'probably okay' means stop and check reality.",
   "ref": "FAA-H-8083-25C Ch. 2 (CARE Checklist)",
   "figure": null,
   "difficulty": 2,
@@ -1360,6 +1786,12 @@
   ],
   "answer": 0,
   "explanation": "The DECIDE model begins with Detect, recognizing that a change has occurred. Estimate is judging the need to react to it, and Evaluate is the last step, checking the effect of the action taken. The BFH uses this same frosted-fitting example in its OODA-loop figure, where the pilot shuts off fuel to that side, vents the line and lands as soon as practicable.",
+  "reasons": [
+   "DECIDE begins with Detect: recognizing that a change has occurred, like frost on a fitting. The BFH's response: shut off fuel to that side, vent the line and land as soon as practicable.",
+   "Estimate is judging the need to react to the change, which comes after detecting it.",
+   "Evaluate is the last step, checking the effect of the action taken."
+  ],
+  "idea": "DECIDE starts with noticing a change; every later step depends on that first detection.",
   "ref": "FAA-H-8083-11B Ch. 1 (The DECIDE Model, Fig. 1-9; The OODA Loop)",
   "figure": null,
   "difficulty": 1,
@@ -1379,6 +1811,12 @@
   ],
   "answer": 1,
   "explanation": "Evaluate, the sixth step, is checking the effect of the action. Do is carrying out the action itself (shutting the valve and venting), and Identify is listing the actions that could control the change before choosing one.",
+  "reasons": [
+   "Do is carrying out the action itself: shutting the valve and venting.",
+   "Evaluate, the sixth step, is checking the effect of the action taken.",
+   "Identify is listing the actions that could control the change, before choosing one."
+  ],
+  "idea": "DECIDE closes the loop with Evaluate: after acting, confirm the action actually worked.",
   "ref": "FAA-H-8083-11B Ch. 1 (The DECIDE Model, Fig. 1-9)",
   "figure": null,
   "difficulty": 1,
@@ -1398,6 +1836,12 @@
   ],
   "answer": 0,
   "explanation": "In the BFH's version of the OODA loop, Observe is continuous monitoring of wind, track and balloon response; Orient focuses attention on a specific discrepancy and considers the options, which is the handbook's own tree-line example; Decide picks the action; and Act is the physical input, such as a burn. Simply watching is Observe, and the burn would come later as Act.",
+  "reasons": [
+   "Orient focuses attention on a specific discrepancy and weighs the options, which is the handbook's own tree-line example.",
+   "Observe is continuous monitoring; this pilot has moved on to a specific change and the options.",
+   "Act is the physical input, such as a burn, which comes later."
+  ],
+  "idea": "OODA moves from general watching (Observe) to focusing on a change (Orient), choosing (Decide), then doing (Act).",
   "ref": "FAA-H-8083-11B Ch. 1 (The OODA Loop, Fig. 1-11)",
   "figure": null,
   "difficulty": 3,
@@ -1417,6 +1861,12 @@
   ],
   "answer": 2,
   "explanation": "The PHAK describes the risk matrix as assessing the likelihood of an event (probable, occasional, remote, improbable) and its consequence or severity (catastrophic, critical, marginal, negligible). Experience and weather are inputs to judging those two factors, not the axes of the matrix.",
+  "reasons": [
+   "Total and recent hours are inputs to judging risk, not the axes of the matrix.",
+   "Wind and visibility are inputs to judging risk, not the axes of the matrix.",
+   "The PHAK's risk matrix combines the likelihood of an event with the severity of its outcome."
+  ],
+  "idea": "A hazard's risk comes from two questions: how likely is it, and how bad would it be?",
   "ref": "FAA-H-8083-25C Ch. 2 (Risk Matrix, Fig. 2-5)",
   "figure": null,
   "difficulty": 1,
@@ -1436,6 +1886,12 @@
   ],
   "answer": 1,
   "explanation": "The BFH says crew can access real-time information before the pilot: rain is often visible on the chase vehicles first, and crew can warn of power lines or report changed surface winds. Legally the pilot alone is the final authority (91.3), and crew members need no FAA certificate; the handbook calls them an integral yet 'legally invisible' team.",
+  "reasons": [
+   "Legally the pilot alone is the final authority (91.3); the crew doesn't share that responsibility.",
+   "The BFH says crew can get real-time information first, like rain on the chase vehicles, nearby power lines or changed surface winds.",
+   "Crew members need no FAA certificate; the handbook calls them an integral yet 'legally invisible' team."
+  ],
+  "idea": "The crew is a source of information the pilot can't see, while authority stays with the pilot.",
   "ref": "FAA-H-8083-11B Ch. 1 (Single-Pilot Resource Management: Human Resources)",
   "figure": null,
   "difficulty": 1,
@@ -1455,6 +1911,12 @@
   ],
   "answer": 2,
   "explanation": "14 CFR 91.3(a) makes the pilot in command directly responsible for, and the final authority as to, the operation of the aircraft. The BFH stresses using the crew's information, but it says all final decisions and responsibility for safety still rest with the pilot.",
+  "reasons": [
+   "The crew's view is useful information, but 91.3(a) makes the pilot in command the final authority.",
+   "Local experience doesn't transfer authority. 91.3(a) makes the pilot in command the final authority.",
+   "14 CFR 91.3(a) makes the pilot in command directly responsible for, and the final authority as to, the operation of the aircraft."
+  ],
+  "idea": "Use the crew's information, but the pilot in command makes the final call.",
   "ref": "14 CFR 91.3(a); FAA-H-8083-11B Ch. 1 (Human Resources)",
   "figure": null,
   "difficulty": 1,
@@ -1474,6 +1936,12 @@
   ],
   "answer": 1,
   "explanation": "The BFH recommends a three-step exchange: the instructor says 'You have the flight controls,' the student answers 'I have the flight controls,' and the instructor confirms 'You have the flight controls,' with both making a visual check. Informal acknowledgments leave room for doubt about who is flying, which the procedure exists to remove.",
+  "reasons": [
+   "'Roger' and letting go on the next burn is informal and leaves doubt about who is flying.",
+   "The BFH's three-step exchange: instructor offers, student says 'I have the flight controls,' instructor confirms, with a visual check by both.",
+   "A nod is an informal acknowledgment that leaves doubt about who is flying."
+  ],
+  "idea": "Control handovers use a spoken three-step exchange so there is never doubt about who is flying.",
   "ref": "FAA-H-8083-11B Ch. 1 (Positive Transfer of Controls)",
   "figure": null,
   "difficulty": 2,
@@ -1493,6 +1961,12 @@
   ],
   "answer": 2,
   "explanation": "Lack of sleep is fatigue, and the BFH pictures this exact case, a pilot who drove all night to an event, as one who 'still will not be able to fly.' Coffee may hide the tiredness but does not remove it. Stress and alcohol are separate checklist items and are not the problem described here.",
+  "reasons": [
+   "Stress is a separate checklist item and isn't the problem described here.",
+   "Alcohol is a separate checklist item and isn't the problem described here.",
+   "Lack of sleep is fatigue, and the BFH pictures this exact case as a pilot who 'still will not be able to fly.' Coffee only hides it."
+  ],
+  "idea": "Caffeine can hide fatigue but doesn't remove it; a sleepless night grounds a pilot.",
   "ref": "FAA-H-8083-11B Ch. 1 (Fig. 1-6) and Ch. 9 (Fatigue, Fig. 9-3)",
   "figure": null,
   "difficulty": 1,
@@ -1512,6 +1986,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 8-1-1 lists the death of a family member among events that can make a pilot unable to fly safely, and says a pilot who experiences an emotionally upsetting event should not fly until satisfactorily recovered. The 8-hour figure is the alcohol rule, and the AIM warns that anger, depression and anxiety reduce alertness and can lead to risk taking.",
+  "reasons": [
+   "AIM 8-1-1 says a pilot who has had an emotionally upsetting event, such as a family death, shouldn't fly until satisfactorily recovered.",
+   "The 8-hour figure is the alcohol rule; it has nothing to do with emotional recovery.",
+   "The AIM warns that anger, depression and anxiety reduce alertness and can lead to risk taking."
+  ],
+  "idea": "Emotional upset is impairment; recovery, not a clock, decides when it is safe to fly.",
   "ref": "AIM 8-1-1 (Emotion)",
   "figure": null,
   "difficulty": 1,
@@ -1531,6 +2011,12 @@
   ],
   "answer": 1,
   "explanation": "The BFH says chronic stress from unrelenting pressures such as financial worries or difficult relationships can make performance fall sharply; pilots at that level are not safe, should not exercise their privileges, and should consult a physician. The PHAK notes stress is not on the regulatory list of grounding conditions, but that is no reason to fly, and a shorter flight does not remove the impairment.",
+  "reasons": [
+   "Stress isn't on the regulatory grounding list, but the BFH says pilots this impaired are not safe and should not fly.",
+   "The BFH says chronic stress can make performance fall sharply; such pilots shouldn't exercise privileges and should consult a physician.",
+   "A shorter flight does not remove the impairment."
+  ],
+  "idea": "Missing from the grounding list doesn't make a condition safe; chronic stress can ground a pilot.",
   "ref": "FAA-H-8083-11B Ch. 9 (Stress); FAA-H-8083-25C Ch. 2 (IMSAFE)",
   "figure": null,
   "difficulty": 2,
@@ -1550,6 +2036,12 @@
   ],
   "answer": 1,
   "explanation": "The BFH names two effects of skill fatigue: timing disruption, where each part of a task is slightly off and the operation loses its smoothness, and disruption of the perceptual field, where attention fixes on the center of vision and neglects the periphery. Euphoria and cyanosis point to hypoxia, and tingling with muscle spasms and pallor points to hyperventilation.",
+  "reasons": [
+   "Euphoria and blue lips and fingernails (cyanosis) point to hypoxia, not fatigue.",
+   "The BFH names timing disruption and a narrowed perceptual field, with attention fixed on central vision, as the effects of skill fatigue.",
+   "Tingling, muscle spasms and pallor point to hyperventilation, not fatigue."
+  ],
+  "idea": "Skill fatigue shows as slightly-off timing and narrowed attention; learn each condition's signature symptoms.",
   "ref": "FAA-H-8083-11B Ch. 9 (Fatigue)",
   "figure": null,
   "difficulty": 2,
@@ -1569,6 +2061,12 @@
   ],
   "answer": 1,
   "explanation": "The BFH says alcohol interferes with the brain's ability to use oxygen, producing histotoxic hypoxia, and that one ounce of alcohol can equal about 2,000 feet of extra physiological altitude; altitude in turn multiplies alcohol's effects. Alcohol does not change the air, and stagnant hypoxia comes from poor circulation, such as cold or a limb 'going to sleep.'",
+  "reasons": [
+   "Alcohol does not change the air; it changes how the brain uses oxygen.",
+   "The BFH says alcohol interferes with the brain's use of oxygen (histotoxic hypoxia); one ounce can equal about 2,000 feet of extra altitude.",
+   "Stagnant hypoxia comes from poor circulation, such as cold or a limb 'going to sleep,' not from alcohol."
+  ],
+  "idea": "Alcohol and altitude multiply each other: alcohol blocks oxygen use, adding about 2,000 feet of physiological altitude per ounce.",
   "ref": "FAA-H-8083-11B Ch. 9 (Histotoxic Hypoxia; Alcohol)",
   "figure": null,
   "difficulty": 2,
@@ -1588,6 +2086,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 8-1-2: a deterioration in night vision occurs at a cabin pressure altitude as low as 5,000 feet, although other significant hypoxia effects usually do not appear in a healthy pilot below 12,000 feet. That matters for a balloon flying in dim light before sunrise or after sunset from a high launch site. The 10,000 and 12,500-foot figures relate to oxygen recommendations and requirements, not to the onset of night-vision loss.",
+  "reasons": [
+   "AIM 8-1-2: night vision can deteriorate at a cabin pressure altitude as low as 5,000 feet.",
+   "10,000 feet relates to oxygen recommendations, not the onset of night-vision loss.",
+   "12,500 feet relates to oxygen requirements, not the onset of night-vision loss."
+  ],
+  "idea": "Night vision is among the first things hypoxia takes, as low as 5,000 feet, which matters for dim-light flights from high sites.",
   "ref": "AIM 8-1-2 (Hypoxia); AIM 8-1-6",
   "figure": null,
   "difficulty": 1,
@@ -1607,6 +2111,12 @@
   ],
   "answer": 0,
   "explanation": "91.211(a)(1) requires the required minimum flight crew (in a balloon, the pilot) to be provided with and use supplemental oxygen for the part of the flight above 12,500 feet up to and including 14,000 feet that lasts more than 30 minutes, so here the last 15 minutes. Oxygen for the whole time applies above 14,000 feet (91.211(a)(2)), and above 15,000 feet every occupant must be provided with it (91.211(a)(3)). The AIM recommends oxygen above 10,000 feet in the daytime.",
+  "reasons": [
+   "91.211(a)(1) requires oxygen for the part of the flight above 12,500 up to 14,000 feet that lasts beyond 30 minutes: here the last 15.",
+   "Oxygen for the entire time applies above 14,000 feet (91.211(a)(2)), not between 12,500 and 14,000.",
+   "Oxygen is required between 12,500 and 14,000 feet after 30 minutes, not only above 14,000."
+  ],
+  "idea": "Oxygen rules step up: after 30 minutes above 12,500 feet, all the time above 14,000, and for everyone above 15,000.",
   "ref": "14 CFR 91.211(a); AIM 8-1-2",
   "figure": null,
   "difficulty": 2,
@@ -1626,6 +2136,12 @@
   ],
   "answer": 2,
   "explanation": "Rapid breathing from fright or stress blows off too much carbon dioxide; the BFH lists light-headedness and tingling among the symptoms and says slowing the breathing rate, breathing into a paper bag or talking aloud brings recovery, usually quickly. A normal balloon flight is far too low for altitude hypoxia, and motion sickness causes nausea and sweating rather than tingling from overbreathing.",
+  "reasons": [
+   "A normal balloon flight is far too low for altitude hypoxia.",
+   "Motion sickness causes nausea and sweating, not tingling from overbreathing.",
+   "Rapid breathing from fright blows off too much carbon dioxide; slowing the breathing, a paper bag or talking aloud brings recovery."
+  ],
+  "idea": "A frightened passenger with tingling and light-headedness is likely hyperventilating; help them slow their breathing.",
   "ref": "FAA-H-8083-11B Ch. 9 (Hyperventilation); AIM 8-1-3",
   "figure": null,
   "difficulty": 1,
@@ -1645,6 +2161,12 @@
   ],
   "answer": 2,
   "explanation": "The BFH notes the two share many symptoms, but hyperventilation may produce a pale, clammy appearance and muscle spasms, while hypoxia brings cyanosis (blue nails and lips) and limp muscles. AIM 8-1-2 describes tunnel vision above 15,000 feet as a hypoxia effect. If oxygen is in use when symptoms appear, check the oxygen system first.",
+  "reasons": [
+   "Blue fingernails and lips (cyanosis) with limp muscles point to hypoxia.",
+   "AIM 8-1-2 describes tunnel vision above 15,000 feet as a hypoxia effect.",
+   "The BFH says hyperventilation may produce a pale, clammy appearance and muscle spasms, unlike hypoxia. If oxygen is in use when symptoms appear, check the oxygen system first."
+  ],
+  "idea": "Muscle tone separates them: spasms and pallor suggest hyperventilation; limp muscles and blue lips suggest hypoxia.",
   "ref": "FAA-H-8083-11B Ch. 9 (Hyperventilation); AIM 8-1-2, 8-1-3",
   "figure": null,
   "difficulty": 2,
@@ -1664,6 +2186,12 @@
   ],
   "answer": 0,
   "explanation": "The PHAK says carbon monoxide attaches to hemoglobin about 200 times more easily than oxygen, causing hypemic hypoxia, and the body needs up to 48 hours to dispose of it. CO is colorless and odorless and can be dangerous even when no exhaust is smelled. Headache, drowsiness and dizziness are classic signs, and medical care is advised if they are severe or persist after landing (AIM 8-1-4).",
+  "reasons": [
+   "The PHAK says CO attaches to hemoglobin about 200 times more easily than oxygen and takes up to 48 hours to clear. Severe or lingering symptoms after landing call for medical care (AIM 8-1-4).",
+   "CO is colorless and odorless and can be dangerous even when no exhaust is smelled.",
+   "CO doesn't clear in minutes; the body needs up to 48 hours to dispose of it."
+  ],
+  "idea": "Carbon monoxide can't be seen or smelled and lingers up to 48 hours, so avoid exhaust rather than rely on your senses.",
   "ref": "FAA-H-8083-25C Ch. 17 (Carbon Monoxide (CO) Poisoning); AIM 8-1-4",
   "figure": null,
   "difficulty": 2,
@@ -1683,6 +2211,12 @@
   ],
   "answer": 1,
   "explanation": "The PHAK says CO is a colorless and odorless gas produced by all internal combustion engines, so the inflator fan's engine and the chase vehicle are both sources, whatever their fuel. AIM 8-1-4 adds that it is carried in exhaust fumes and, breathed even in minute quantities over time, can significantly reduce the blood's ability to carry oxygen. Crew should keep out of fan and vehicle exhaust, especially in still air or enclosed spaces.",
+  "reasons": [
+   "The PHAK says all internal combustion engines produce CO, so the inflator fan's engine is a source too.",
+   "The PHAK says CO is produced by all internal combustion engines, so the inflator fan and chase vehicle are both sources.",
+   "Fuel type doesn't matter: all internal combustion engines produce CO, gasoline ones included."
+  ],
+  "idea": "Any running engine is a CO source, so keep crew out of fan and vehicle exhaust, especially in still air.",
   "ref": "FAA-H-8083-25C Ch. 17 (Carbon Monoxide (CO) Poisoning); AIM 8-1-4",
   "figure": null,
   "difficulty": 2,
@@ -1702,6 +2236,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 8-1-5 says spatial disorientation can be prevented only by visual reference to reliable, fixed points on the ground or to flight instruments. The BFH notes balloon pilots rarely meet it because they fly VFR, but names inadvertent fog as the exception, when vestibular and postural senses become unreliable. Body sensations and basket motion are exactly the cues that mislead.",
+  "reasons": [
+   "AIM 8-1-5 says spatial disorientation is prevented only by reference to reliable, fixed points on the ground or to flight instruments.",
+   "Body sensations are the cues that mislead; in fog, the inner ear and postural senses become unreliable.",
+   "Basket sway is a body-motion cue, exactly the kind that misleads when the ground disappears."
+  ],
+  "idea": "When outside references vanish, trust instruments and fixed references, never body sensations.",
   "ref": "AIM 8-1-5; FAA-H-8083-11B Ch. 9 (Spatial Disorientation & Illusions)",
   "figure": null,
   "difficulty": 2,
@@ -1721,6 +2261,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 8-1-5: in the dark, a static light appears to move about when stared at for many seconds; this is autokinesis. Empty-field myopia is the eyes relaxing to a short focal distance when there is nothing to focus on, and a false horizon comes from sloping clouds or confusing ground-light patterns.",
+  "reasons": [
+   "Empty-field myopia is the eyes relaxing to a short focal distance when there is nothing to focus on.",
+   "AIM 8-1-5: in the dark, a static light stared at for many seconds appears to move about; this is autokinesis.",
+   "A false horizon comes from sloping clouds or confusing ground-light patterns."
+  ],
+  "idea": "Staring at a lone light in the dark makes it seem to move, so keep the eyes moving.",
   "ref": "AIM 8-1-5",
   "figure": null,
   "difficulty": 1,
@@ -1740,6 +2286,12 @@
   ],
   "answer": 1,
   "explanation": "The BFH warns that burner light can immediately destroy night vision during a glow or night tether, leaving the pilot unaware of the people nearby for several minutes, and recommends closing one eye during a burn and not looking at the flame. AIM 8-1-6 gives the same advice for any bright light. Dark glasses would cut night vision further, and staring at the flame makes the loss worse.",
+  "reasons": [
+   "Dark glasses would cut night vision further.",
+   "The BFH recommends closing one eye during each burn and not looking at the flame, to protect night vision.",
+   "Staring at the flame makes the loss of night vision worse."
+  ],
+  "idea": "Bright light destroys night vision in seconds, so close one eye and look away from the flame.",
   "ref": "FAA-H-8083-11B Ch. 9 (Night Vision); AIM 8-1-6",
   "figure": null,
   "difficulty": 2,
@@ -1759,6 +2311,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 8-1-6: complete dark adaptation needs at least 30 minutes in darkness, a moderate degree takes about 20 minutes under dim red light, and any degree of adaptation is lost within a few seconds of viewing a bright light. Closing one eye when using a light preserves some night vision.",
+  "reasons": [
+   "Full dark adaptation takes at least 30 minutes, and any bright light undoes it within a few seconds, not only light in the eyes.",
+   "AIM 8-1-6: complete dark adaptation needs at least 30 minutes, and any degree of it is lost within a few seconds of viewing a bright light.",
+   "Full adaptation takes at least 30 minutes, not 2 hours, and dim red light helps build it (a moderate degree in about 20 minutes)."
+  ],
+  "idea": "Night vision takes 30 minutes to build and seconds to lose; use dim red light and close one eye near bright light.",
   "ref": "AIM 8-1-6 (Vision Under Dim and Bright Illumination)",
   "figure": null,
   "difficulty": 2,
@@ -1778,6 +2336,12 @@
   ],
   "answer": 0,
   "explanation": "The BFH explains that the center of the eye is packed with cones that lose sensitivity in dim light, creating a night blind spot, while the rods around it see best in low light, so the pilot should look 5° to 10° off center. Looking straight at a dim object can make it fade. Neither the BFH nor the AIM offers a red lens as a way to see a faint object; the AIM mentions red light only for preserving dark adaptation inside the cockpit.",
+  "reasons": [
+   "The rods around the center of the eye see best in dim light, so the BFH says look 5° to 10° off center.",
+   "The center of the eye is packed with cones that lose sensitivity in dim light, so a dim object can fade when looked at directly.",
+   "Neither the BFH nor the AIM offers a red lens for seeing a faint object; red light is mentioned only for preserving dark adaptation."
+  ],
+  "idea": "In dim light, look slightly to one side of an object, because the rods there see better than central vision.",
   "ref": "FAA-H-8083-11B Ch. 9 (Night Vision, Fig. 9-8)",
   "figure": null,
   "difficulty": 2,
@@ -1797,6 +2361,12 @@
   ],
   "answer": 1,
   "explanation": "AIM 8-1-6 says empty-field myopia occurs above clouds or in haze with nothing to focus on, when the eyes relax to a focal distance of about 10 to 30 feet; effective scanning helps prevent it, and the BFH adds that searching out and focusing on distant objects, however dim, prevents its onset. Autokinesis is a stationary light seeming to move, and body sensations are unreliable cues.",
+  "reasons": [
+   "Autokinesis is a stationary light seeming to move, not eyes relaxing in haze.",
+   "With nothing to focus on, the eyes relax to about 10 to 30 feet; focusing on distant objects, however dim, prevents it.",
+   "This is a focusing problem, not disorientation, and body sensations are unreliable cues anyway."
+  ],
+  "idea": "With nothing to look at, the eyes focus close, so keep scanning and deliberately focus on distant objects.",
   "ref": "AIM 8-1-6; FAA-H-8083-11B Ch. 9 (Empty-Field Myopia)",
   "figure": null,
   "difficulty": 1,
@@ -1816,6 +2386,12 @@
   ],
   "answer": 1,
   "explanation": "91.17(b) says that, except in an emergency, no pilot of a civil aircraft may allow a person who appears to be intoxicated, or who shows by manner or physical signs that they are under the influence of drugs (except a medical patient under proper care), to be carried in that aircraft. There is no escort exception, and the rule reaches passengers, not only crewmembers.",
+  "reasons": [
+   "There is no escort exception in 91.17(b).",
+   "91.17(b) says that, except in an emergency, no pilot may allow a person who appears to be intoxicated to be carried.",
+   "91.17(b) reaches passengers, not only crewmembers."
+  ],
+  "idea": "The pilot must refuse to carry anyone who appears intoxicated, except in an emergency.",
   "ref": "14 CFR 91.17(b)",
   "figure": null,
   "difficulty": 1,
@@ -1835,6 +2411,12 @@
   ],
   "answer": 2,
   "explanation": "The BFH says a pilot with a hangover is still under the influence of alcohol. AIM 8-1-1 adds that a pilot can still be under the influence 8 hours after drinking and severely impaired for many hours by a hangover, recommends at least 12 to 24 hours between 'bottle and throttle,' and states there is no way to speed the destruction of alcohol. Meeting the 8-hour rule of 91.17(a)(1) does not satisfy 91.17(a)(2).",
+  "reasons": [
+   "Meeting the 8-hour rule of 91.17(a)(1) does not satisfy 91.17(a)(2); a pilot with a hangover is still under the influence.",
+   "AIM 8-1-1 says there is no way to speed the destruction of alcohol.",
+   "The BFH says a hangover means still under the influence, and AIM 8-1-1 recommends at least 12 to 24 hours between 'bottle and throttle.'"
+  ],
+  "idea": "The 8-hour rule is a minimum; still feeling the alcohol means still impaired, however long it has been.",
   "ref": "AIM 8-1-1 (Alcohol); 14 CFR 91.17(a)(1)-(2); FAA-H-8083-11B Ch. 9 (Alcohol)",
   "figure": null,
   "difficulty": 2,
@@ -1854,6 +2436,12 @@
   ],
   "answer": 2,
   "explanation": "The PHAK advises waiting at least 48 hours after the first dose of any new medication, over-the-counter or prescribed, to make sure there are no side effects that would make flying unsafe. The 8-hour rule applies only to alcohol, and labels do not settle the question: 91.17(a)(3) bars flying while using any drug that affects the faculties contrary to safety, and the AIM's safest rule is not to fly on any medication unless the FAA approves it.",
+  "reasons": [
+   "The 8-hour rule applies only to alcohol.",
+   "Labels don't settle it: 91.17(a)(3) bars flying on any drug that affects the faculties contrary to safety, and the AIM's safest rule is no medication unless the FAA approves it.",
+   "The PHAK advises waiting at least 48 hours after the first dose of any new medication to make sure there are no unsafe side effects."
+  ],
+  "idea": "A new medication means waiting 48 hours to learn how it affects you before you fly.",
   "ref": "FAA-H-8083-25C Ch. 17 (IMSAFE: Medication); 14 CFR 91.17(a)(3); AIM 8-1-1",
   "figure": null,
   "difficulty": 2,
@@ -1873,6 +2461,12 @@
   ],
   "answer": 0,
   "explanation": "The BFH and PHAK both say the first noticeable effect of dehydration is fatigue. Thirst is a late and unreliable signal: the PHAK says most people become thirsty only at about a 1.5-quart deficit, so pilots should drink at regular intervals whether thirsty or not. Cramps, dizziness and nausea come later if fluid is not replaced, and heatstroke may be recognized only by collapse.",
+  "reasons": [
+   "The BFH and PHAK both say the first noticeable effect of dehydration is fatigue.",
+   "Thirst is a late, unreliable signal; the PHAK says most people become thirsty only at about a 1.5-quart deficit.",
+   "Cramps come later, if fluid is not replaced."
+  ],
+  "idea": "Drink on a schedule, not on thirst; tiredness is the first sign you are already behind.",
   "ref": "FAA-H-8083-11B Ch. 9 (Dehydration & Heatstroke); FAA-H-8083-25C Ch. 17 (Dehydration and Heatstroke)",
   "figure": null,
   "difficulty": 2,
@@ -1892,6 +2486,12 @@
   ],
   "answer": 0,
   "explanation": "AIM 8-1-2 recommends waiting at least 12 hours after a non-decompression dive before flying to altitudes up to 8,000 feet MSL, so 0800 + 12 hours = 2000. The 24-hour wait applies after a dive that required a controlled ascent, or before any flight above 8,000 feet. There is no 3-hour figure; excess nitrogen can stay in the tissues for hours and cause the bends at altitude.",
+  "reasons": [
+   "AIM 8-1-2 recommends at least 12 hours after a non-decompression dive before flying up to 8,000 feet MSL: 0800 + 12 = 2000.",
+   "There is no 3-hour figure; excess nitrogen can stay in the tissues for hours and cause the bends at altitude.",
+   "The 24-hour wait applies after a dive that required a controlled ascent, or before any flight above 8,000 feet."
+  ],
+  "idea": "After diving, wait 12 hours to fly up to 8,000 feet; wait 24 after a controlled-ascent dive or before going higher.",
   "ref": "AIM 8-1-2 (Decompression Sickness After Scuba Diving); FAA-H-8083-11B Ch. 9 (Scuba Diving)",
   "figure": null,
   "difficulty": 2,
