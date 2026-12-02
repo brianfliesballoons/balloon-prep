@@ -3214,5 +3214,113 @@
  "REG-1015": {
   "kind": "test",
   "why": ""
+ },
+ "REG-201": {
+  "kind": "test",
+  "why": ""
+ },
+ "REG-202": {
+  "kind": "test",
+  "why": ""
+ },
+ "REG-203": {
+  "kind": "test",
+  "why": ""
+ },
+ "REG-204": {
+  "kind": "test",
+  "why": ""
+ },
+ "REG-205": {
+  "kind": "test",
+  "why": ""
+ },
+ "AIR-201": {
+  "kind": "test",
+  "why": ""
+ },
+ "WXS-201": {
+  "kind": "test",
+  "why": ""
+ },
+ "WXT-201": {
+  "kind": "test",
+  "why": ""
+ },
+ "WXT-202": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-201": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-202": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-203": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-204": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-205": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-206": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-207": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-208": {
+  "kind": "test",
+  "why": ""
+ },
+ "THY-209": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-201": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-202": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-203": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-204": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-205": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-206": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-207": {
+  "kind": "test",
+  "why": ""
+ },
+ "OPS-208": {
+  "kind": "test",
+  "why": ""
+ },
+ "ADM-201": {
+  "kind": "test",
+  "why": ""
  }
 }

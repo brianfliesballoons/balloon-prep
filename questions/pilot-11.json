@@ -1,0 +1,839 @@
+[
+ {
+  "id": "REG-201",
+  "area": "REG",
+  "topic": "Category and class (airmen)",
+  "stem": "With respect to the certification of airmen, which is a class of aircraft?",
+  "choices": [
+   "Airplane, rotorcraft, glider, lighter-than-air.",
+   "Single-engine land and sea, multiengine land and sea.",
+   "Lighter-than-air, airship, hot air balloon, gas balloon."
+  ],
+  "answer": 1,
+  "explanation": "For airman certification, 14 CFR 1.1 defines a class as a grouping within a category that has similar operating characteristics, such as single engine, multiengine, land, water, gyroplane, helicopter, airship and free balloon; 14 CFR 61.5(b)(2) lists the airplane class ratings as single-engine land, multiengine land, single-engine sea and multiengine sea. Airplane, rotorcraft, glider and lighter-than-air are the airman categories, one level up. The last list mixes the lighter-than-air category with the airship class and two kinds of balloon; under 61.5(b)(4) the lighter-than-air class ratings are just airship and balloon.",
+  "reasons": [
+   "Those four are the airman categories in 14 CFR 1.1, the broad level. Classes sit inside a category.",
+   "Single-engine and multiengine, land and sea, are the airplane class ratings in 14 CFR 61.5(b)(2): groupings inside the airplane category.",
+   "This mixes levels. Lighter-than-air is a category, and its only class ratings under 61.5(b)(4) are airship and balloon, not hot air and gas."
+  ],
+  "idea": "For pilots, category is the broad kind of aircraft; class is the grouping inside it. Balloon is a class in the lighter-than-air category.",
+  "ref": "14 CFR 1.1 (Class; Category); 14 CFR 61.5(b); FAA question bank 2008 #199",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 199,
+   "plt": "PLT371"
+  },
+  "adapted": null
+ },
+ {
+  "id": "REG-202",
+  "area": "REG",
+  "topic": "Category and class (airmen)",
+  "stem": "With respect to the certification of airmen, which is a category of aircraft?",
+  "choices": [
+   "Gyroplane, helicopter, airship, free balloon.",
+   "Airplane, rotorcraft, glider, lighter-than-air.",
+   "Single-engine land and sea, multiengine land and sea."
+  ],
+  "answer": 1,
+  "explanation": "14 CFR 1.1 defines category, for airman certification, as a broad classification of aircraft, with the examples airplane, rotorcraft, glider and lighter-than-air (also listed in 14 CFR 61.5(b)(1)). Gyroplane, helicopter, airship and free balloon are the examples 1.1 gives for class, the grouping inside a category. Single-engine and multiengine land and sea are airplane class ratings (61.5(b)(2)).",
+  "reasons": [
+   "Each of these is a class in 14 CFR 1.1: gyroplane and helicopter sit inside rotorcraft, airship and free balloon inside lighter-than-air.",
+   "14 CFR 1.1 gives exactly these as the examples of an airman category: the broad kinds of aircraft.",
+   "These are the airplane class ratings in 14 CFR 61.5(b)(2), one level below the airplane category."
+  ],
+  "idea": "Category answers 'what kind of aircraft'; class answers 'which type within that kind'. A balloon pilot holds lighter-than-air category, balloon class.",
+  "ref": "14 CFR 1.1 (Category; Class); 14 CFR 61.5(b)(1); FAA question bank 2008 #389",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 389,
+   "plt": "PLT371"
+  },
+  "adapted": null
+ },
+ {
+  "id": "REG-203",
+  "area": "REG",
+  "topic": "Category and class (aircraft)",
+  "stem": "With respect to the certification of aircraft, which is a class of aircraft?",
+  "choices": [
+   "Airplane, rotorcraft, glider, balloon.",
+   "Normal, utility, acrobatic, limited.",
+   "Transport, restricted, provisional."
+  ],
+  "answer": 0,
+  "explanation": "14 CFR 1.1 gives the words a second meaning for aircraft certification. There, class is a broad grouping of aircraft with similar propulsion, flight or landing characteristics, with the examples airplane, rotorcraft, glider, balloon, landplane and seaplane. Category, for aircraft certification, is a grouping by intended use or operating limits, with the examples transport, normal, utility, acrobatic, limited, restricted and provisional, so both of the other lists are aircraft categories.",
+  "reasons": [
+   "For aircraft certification, 14 CFR 1.1 lists airplane, rotorcraft, glider and balloon as examples of class: grouped by how they fly and land.",
+   "These are aircraft certification categories in 14 CFR 1.1, grouped by intended use or operating limits, not classes.",
+   "Transport, restricted and provisional are also aircraft certification categories in 14 CFR 1.1, not classes."
+  ],
+  "idea": "Category and class swap meanings between pilots and aircraft: for aircraft certification, 'balloon' is a class and 'normal' or 'restricted' is a category.",
+  "ref": "14 CFR 1.1 (Class; Category); FAA question bank 2008 #535",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 535,
+   "plt": "PLT371"
+  },
+  "adapted": null
+ },
+ {
+  "id": "REG-204",
+  "area": "REG",
+  "topic": "Medical certificates",
+  "stem": "Prior to becoming certified as a private pilot with a balloon rating, the pilot must have in his or her possession what class of medical?",
+  "choices": [
+   "A third-class medical certificate.",
+   "A statement from a designated medical examiner.",
+   "A medical certificate is not required."
+  ],
+  "answer": 2,
+  "explanation": "Under 14 CFR 61.23(b)(1), no medical certificate is needed by a student pilot seeking a pilot certificate with a balloon class rating, and under 61.23(b)(4) none is needed to use a private pilot certificate with a balloon rating in a balloon. No class of medical certificate and no examiner's statement is required. (Paid commercial balloon flying is different: since 2023 it needs a second-class medical.)",
+  "reasons": [
+   "14 CFR 61.23(b) lists balloon training and private balloon flying among the operations that need no medical certificate, so no third class is needed.",
+   "No examiner's statement is required either: 61.23(b) excuses balloon students and private balloon pilots from holding a medical certificate.",
+   "14 CFR 61.23(b)(1) covers a student seeking a balloon class rating, and 61.23(b)(4) a private pilot flying a balloon: neither needs a medical."
+  ],
+  "idea": "Balloon training and private balloon flying need no medical certificate; carrying people for hire in a balloon is what brings in the second-class medical.",
+  "ref": "14 CFR 61.23(b)(1), (b)(4); FAA question bank 2008 #393",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 393,
+   "plt": "PLT427"
+  },
+  "adapted": null
+ },
+ {
+  "id": "REG-205",
+  "area": "REG",
+  "topic": "Right-of-way",
+  "stem": "Which aircraft has the right-of-way over all other air traffic?",
+  "choices": [
+   "A balloon.",
+   "An aircraft in distress.",
+   "An aircraft on final approach to land."
+  ],
+  "answer": 1,
+  "explanation": "14 CFR 91.113(c): an aircraft in distress has the right-of-way over all other air traffic. A balloon has the right-of-way over other categories of aircraft only when converging (91.113(d)(1)), and that gives way to an aircraft in distress. Aircraft on final approach to land have the right-of-way over other aircraft in flight or on the surface (91.113(g)), but not over an aircraft in distress.",
+  "reasons": [
+   "A balloon's priority applies when aircraft of different categories are converging (91.113(d)(1)). It is not over all traffic: an aircraft in distress comes first.",
+   "14 CFR 91.113(c) says it word for word: an aircraft in distress has the right-of-way over all other air traffic.",
+   "Landing aircraft have priority over other aircraft in flight or on the surface (91.113(g)), but an aircraft in distress still outranks them."
+  ],
+  "idea": "Distress beats every other right-of-way rule; the balloon's priority only settles who gives way between converging aircraft.",
+  "ref": "14 CFR 91.113(c), (d)(1), (g); FAA question bank 2008 #430",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 430,
+   "plt": "PLT414"
+  },
+  "adapted": null
+ },
+ {
+  "id": "AIR-201",
+  "area": "AIR",
+  "topic": "Restricted areas",
+  "stem": "A balloon flight through a restricted area is",
+  "choices": [
+   "permitted at certain times, but only with prior permission by the appropriate authority.",
+   "permitted anytime, but caution should be exercised because of high-speed military aircraft.",
+   "never permitted."
+  ],
+  "answer": 0,
+  "explanation": "14 CFR 91.133(a) says no person may operate an aircraft within a restricted area contrary to the restrictions imposed unless that person has the permission of the using or controlling agency, as appropriate. So a balloon may go through only with permission from the right authority, and the area's restrictions apply only during its times of use. Flying through whenever you like ignores the rule; saying it is never permitted ignores the permission that 91.133(a) allows.",
+  "reasons": [
+   "14 CFR 91.133(a) allows operation in a restricted area with permission of the using or controlling agency, and the restrictions apply during the area's times of use.",
+   "Caution alone is not enough. 14 CFR 91.133(a) forbids operating contrary to the area's restrictions without the agency's permission.",
+   "Too strict. 14 CFR 91.133(a) lets a pilot operate there with permission of the using or controlling agency."
+  ],
+  "idea": "Restricted areas are not off-limits forever: check their times of use, and get the controlling agency's permission before entering when they apply.",
+  "ref": "14 CFR 91.133(a); FAA question bank 2008 #376",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 376,
+   "plt": "PLT393"
+  },
+  "adapted": null
+ },
+ {
+  "id": "WXS-201",
+  "area": "WXS",
+  "topic": "Weather for local flights",
+  "stem": "Which weather reports and forecasts are most important for local area balloon operations?",
+  "choices": [
+   "Winds Aloft Forecasts and Radar Summary Charts.",
+   "Winds Aloft Forecasts and Surface Analysis Charts.",
+   "Winds Aloft Forecasts and Aviation Routine Weather Reports."
+  ],
+  "answer": 2,
+  "explanation": "A local balloon flight turns on the winds at the surface and at flight altitudes. The Balloon Flying Handbook (Ch. 4) describes the METAR (aviation routine weather report) as an observation of current surface weather and the winds and temperatures aloft forecast as wind forecasts for specific locations aloft; Ch. 3 adds checking nearby automated reports for real-time conditions. The handbook calls surface analysis, weather depiction and radar summary charts 'big picture' charts and says knowledge of all of them may not be necessary for a pilot planning a local flight.",
+  "reasons": [
+   "Radar summary charts are 'big picture' charts in the handbook. For a local flight, nearby surface reports (METARs) matter more alongside winds aloft.",
+   "The surface analysis chart shows large weather systems, which the handbook calls 'big picture.' The local surface winds come from METARs.",
+   "METARs report current surface weather, including wind, at nearby airports, and the winds aloft forecast covers flight altitudes: the two wind pictures a local flight needs."
+  ],
+  "idea": "A balloon goes where the wind takes it, so local planning leans on the products that report or forecast wind near the flying area.",
+  "ref": "FAA-H-8083-11B Ch. 3 (weather sources); Ch. 4 (Weather Charts; METAR; Wind and Temperature Aloft Forecast); FAA question bank 2008 #395",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "medium",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 395,
+   "plt": "PLT515"
+  },
+  "adapted": null
+ },
+ {
+  "id": "WXT-201",
+  "area": "WXT",
+  "topic": "Morning sky clues",
+  "stem": "What early morning weather observations indicate the possibility of good weather conditions for balloon flight most of the day?",
+  "choices": [
+   "Clear skies and surface winds, 10 knots or less.",
+   "Low moving, scattered cumulus clouds and surface winds, 5 knots or less.",
+   "Overcast with stratus clouds and surface winds, 5 knots or less."
+  ],
+  "answer": 2,
+  "explanation": "The Balloon Flying Handbook (Ch. 4) says a stable air mass can produce low stratus clouds, while moist, unstable air produces cumulus clouds, showers and turbulence; thermals form when the ground is strongly heated by the sun. A stratus overcast with light wind points to stable air with the sun's heating held back, so calm conditions can last. Clear skies let the sun heat the ground and start thermals, and 10 knots is already above the under-7-knot winds most pilots prefer (Ch. 3). Cumulus early in the morning already shows unstable, convective air.",
+  "reasons": [
+   "Clear skies let the sun heat the ground and start thermals as the day warms, and 10 knots is above the under-7-knot winds most balloon pilots prefer.",
+   "Cumulus clouds mark unstable, convective air. Seeing them early in the morning means bumpy, changing conditions are already starting.",
+   "Stratus forms in stable air, and the overcast keeps the sun from heating the ground into thermals. With light wind, calm conditions can last."
+  ],
+  "idea": "Read the sky for stability: stratus means stable and smooth, cumulus means convection and turbulence, and sun on bare ground builds thermals.",
+  "ref": "FAA-H-8083-11B Ch. 4 (Air Masses; Thermal); Ch. 3 (weather tips); FAA question bank 2008 #441",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "medium",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 441,
+   "plt": "PLT173"
+  },
+  "adapted": null
+ },
+ {
+  "id": "WXT-202",
+  "area": "WXT",
+  "topic": "Pressure trends",
+  "stem": "What condition does a rising barometer indicate for balloon operations?",
+  "choices": [
+   "Decreasing clouds and wind.",
+   "Chances of thunderstorms.",
+   "Approaching frontal activity."
+  ],
+  "answer": 0,
+  "explanation": "The Balloon Flying Handbook (Ch. 4) says rising pressure at a station generally indicates the approach of fair weather, while falling pressure usually indicates approaching bad weather and possible severe storms. It adds that highs give more favorable flying because of fewer clouds, light or calm winds and less turbulence. Thunderstorms and approaching fronts go with falling pressure, not rising.",
+  "reasons": [
+   "Rising pressure signals fair weather moving in, and high pressure brings fewer clouds and light or calm winds, per the Balloon Flying Handbook.",
+   "Thunderstorm risk goes with falling pressure. The handbook ties decreasing pressure to approaching bad weather and possible severe storms.",
+   "An approaching front usually brings falling pressure and worsening weather, the opposite of a rising barometer."
+  ],
+  "idea": "Watch the pressure trend: rising means fair weather building in; falling means bad weather coming.",
+  "ref": "FAA-H-8083-11B Ch. 4 (Atmospheric Pressure; High and Low Pressure Systems); FAA question bank 2008 #442",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 442,
+   "plt": "PLT516"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-201",
+  "area": "THY",
+  "topic": "Buoyancy",
+  "stem": "The lifting forces which act on a hot air balloon are primarily the result of the interior air temperature being",
+  "choices": [
+   "greater than ambient temperature.",
+   "less than ambient temperature.",
+   "equal to ambient temperature."
+  ],
+  "answer": 0,
+  "explanation": "The Balloon Flying Handbook (Ch. 2) explains that heating the air inside the envelope makes it expand and become less dense. Once the interior air weighs less than the unheated ambient air around the balloon, the balloon rises. Air cooler than ambient is denser and gives no lift; air at ambient temperature weighs the same as the air it displaces, so it gives no net lift either.",
+  "reasons": [
+   "Hotter air inside is less dense, so it weighs less than the ambient air it displaces. That difference is the lift.",
+   "Air cooler than ambient is denser than the air outside, so it would make the balloon heavier, not lift it.",
+   "At ambient temperature the inside air weighs the same as the air it displaces, so there is no net lift."
+  ],
+  "idea": "A hot air balloon's lift comes from the temperature difference between inside and outside air: the bigger the difference, the more lift.",
+  "ref": "FAA-H-8083-11B Ch. 2 (Basic Theory); FAA question bank 2008 #399",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 399,
+   "plt": "PLT237"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-202",
+  "area": "THY",
+  "topic": "False lift",
+  "stem": "What is the relationship of false lift with the wind?",
+  "choices": [
+   "False lift increases as the wind accelerates the balloon.",
+   "False lift does not exist if the surface winds are calm.",
+   "False lift decreases as the wind accelerates the balloon."
+  ],
+  "answer": 2,
+  "explanation": "False lift is lift made by air flowing over the top of the envelope, creating a low pressure area as a wing does. The Balloon Flying Handbook (Ch. 6) says it lasts only while the speed of the airflow and the balloon remain sufficiently different: as the balloon accelerates to the speed of the air mass, the flow over the top diminishes and that lift is lost, so more heat is needed. The handbook also describes false lift when descending through a low-level wind shear, so calm surface winds do not rule it out.",
+  "reasons": [
+   "The opposite happens. As the balloon speeds up toward the wind's speed, less air flows over the top, so false lift shrinks.",
+   "Calm surface winds don't rule it out. The handbook describes false lift when descending through a low-level wind shear or jet.",
+   "As the balloon accelerates to the speed of the air mass, airflow over the top diminishes and the lift it made is lost."
+  ],
+  "idea": "False lift depends on the difference between wind speed and balloon speed; when the balloon catches up with the wind, it disappears.",
+  "ref": "FAA-H-8083-11B Ch. 6 (False Lift); FAA question bank 2008 #380",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 380,
+   "plt": "PLT237"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-203",
+  "area": "THY",
+  "topic": "Burner performance and altitude",
+  "stem": "Burner efficiency of a hot air balloon decreases approximately what percent for each 1,000 feet above MSL?",
+  "choices": [
+   "4 percent.",
+   "8 percent.",
+   "15 percent."
+  ],
+  "answer": 0,
+  "explanation": "The Balloon Flying Handbook says heater performance is degraded at a rate of 4 percent per 1,000 feet of altitude (Ch. 3; Ch. 2 calls it generally considered to be four percent per thousand feet). On a standard day a heater has lost 12 percent at 3,000 feet and performs at 88 percent. The cause is the lower partial pressure of oxygen needed for combustion. 8 and 15 percent are not the handbook's figure.",
+  "reasons": [
+   "The handbook gives 4 percent per 1,000 feet: a heater at 3,000 feet runs at about 88 percent of its capability.",
+   "8 percent is double the handbook's rate of 4 percent per 1,000 feet.",
+   "15 percent per 1,000 feet is far too high; the handbook rate is 4 percent per 1,000 feet."
+  ],
+  "idea": "Thinner air means less oxygen for the flame, so plan for weaker burner output as launch or flight altitude rises.",
+  "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); Ch. 2 (Heater System); FAA question bank 2008 #413",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 413,
+   "plt": "PLT177"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-204",
+  "area": "THY",
+  "topic": "Payload",
+  "stem": "What constitutes the payload of a balloon?",
+  "choices": [
+   "Total gross weight.",
+   "Total weight of occupants, cargo, and baggage.",
+   "Weight of the aircraft and equipment."
+  ],
+  "answer": 1,
+  "explanation": "The Balloon Flying Handbook (Ch. 3) says payload in aviation is defined as the weight of occupants, cargo, and baggage. It warns that payload is often confused with useful load, which is the potential weight of the pilot, passengers, equipment and fuel: the maximum allowable gross weight minus the basic empty weight. Gross weight is the whole loaded balloon, and the aircraft and equipment make up the empty weight, not the payload. The 2008 FAA choice read 'passengers, cargo, and fuel'; it was updated to the current handbook definition.",
+  "reasons": [
+   "Gross weight is the whole loaded balloon: aircraft, fuel and everyone aboard. Payload is only part of it.",
+   "The handbook defines payload as the weight of occupants, cargo, and baggage. The 2008 FAA wording listed fuel here; today fuel counts in useful load.",
+   "The aircraft and its equipment make up the empty weight. Payload is what is carried on top of that."
+  ],
+  "idea": "Keep the weight terms apart: empty weight plus useful load equals gross weight, and payload is just the occupants, cargo and baggage.",
+  "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); FAA question bank 2008 #445",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 445,
+   "plt": "PLT177"
+  },
+  "adapted": "Choice B changed from 'Total weight of passengers, cargo, and fuel' to 'Total weight of occupants, cargo, and baggage': the current Balloon Flying Handbook (FAA-H-8083-11B Ch. 3) defines payload as occupants, cargo, and baggage, and puts fuel in useful load."
+ },
+ {
+  "id": "THY-205",
+  "area": "THY",
+  "topic": "Performance chart: maximum temperature",
+  "stem": "(Refer to figure 56.) The gross weight of the balloon is 1,200 pounds and the maximum height the pilot needs to attain is 5,000 feet. The maximum temperature to achieve this performance is",
+  "choices": [
+   "+37 °F.",
+   "+70 °F.",
+   "+97 °F."
+  ],
+  "answer": 2,
+  "explanation": "On Figure 56, find 1,200 pounds on the gross weight scale and go straight up to the 5,000-foot line. It crosses at about +97 °F (about +36 °C). Any warmer and the 5,000-foot line moves to a lighter weight, so 1,200 pounds could no longer reach 5,000 feet. +70 °F and +37 °F are cooler than the limit: they would also work, but they are not the maximum.",
+  "reasons": [
+   "+37 °F is well below the limit. On Figure 56, going up from 1,200 pounds, the 5,000-foot line crosses at about +97 °F.",
+   "+70 °F would work but is not the maximum. The 5,000-foot line meets 1,200 pounds higher up, at about +97 °F.",
+   "Going straight up from 1,200 pounds, the 5,000-foot line crosses at about +97 °F. Warmer than that, the balloon can't reach 5,000 feet."
+  ],
+  "idea": "On this chart a hotter day moves every altitude line to a lighter weight, so the crossing point gives the hottest workable temperature.",
+  "ref": "FAA-CT-8080-2H Figure 56; FAA question bank 2008 #400",
+  "figure": "faa-56",
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 400,
+   "plt": "PLT057"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-206",
+  "area": "THY",
+  "topic": "Performance chart: maximum height",
+  "stem": "(Refer to figure 56.) The gross weight of the balloon is 1,350 pounds and the outside air temperature (OAT) is +51°F. The maximum height would be",
+  "choices": [
+   "5,000 feet.",
+   "8,000 feet.",
+   "10,000 feet."
+  ],
+  "answer": 2,
+  "explanation": "On Figure 56, go across from +51 °F (about +10.5 °C) and up from 1,350 pounds. The point sits right on the 10,000-foot line, which crosses +51 °F at about 1,345 to 1,350 pounds; the 5,000-foot line is far to the right, near 1,600 pounds. So the balloon can reach about 10,000 feet. 5,000 feet sells it short, and 8,000 feet would put the point well between the 5,000- and 10,000-foot lines, which it is not.",
+  "reasons": [
+   "Too low. At +51 °F the 5,000-foot line sits near 1,600 pounds, far heavier than 1,350, so the balloon can climb much higher.",
+   "The 1,350-pound point is not between the 5,000- and 10,000-foot lines; it sits right at the 10,000-foot line.",
+   "At +51 °F the 10,000-foot line crosses at about 1,345 to 1,350 pounds, so a 1,350-pound balloon reaches about 10,000 feet."
+  ],
+  "idea": "Plot weight and temperature, then read the altitude line the point falls on; heavier or hotter pushes the ceiling lower.",
+  "ref": "FAA-CT-8080-2H Figure 56; FAA question bank 2008 #403",
+  "figure": "faa-56",
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 403,
+   "plt": "PLT057"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-207",
+  "area": "THY",
+  "topic": "Performance chart: standard temperature",
+  "stem": "(Refer to figure 57.) What is the maximum altitude for the balloon if the gross weight is 1,100 pounds and standard temperature exists at all altitudes?",
+  "choices": [
+   "1,000 feet.",
+   "4,000 feet.",
+   "5,500 feet."
+  ],
+  "answer": 1,
+  "explanation": "On Figure 57, use the dashed standard-temperature line, which joins each altitude line at that altitude's standard temperature. It meets the sea-level line at about 1,150 pounds (59 °F) and the 5,000-foot line at about 1,095 pounds (about 41 °F). 1,100 pounds meets the dashed line just above the 5,000-foot point, at roughly 4,400 to 4,500 feet. 5,500 feet is out of reach: at standard temperature even 5,000 feet allows only about 1,095 pounds. 1,000 feet would go with about 1,140 pounds. So 4,000 feet is the answer: reachable, and the closest choice.",
+  "reasons": [
+   "Too low. Along the dashed standard-temperature line, 1,000 feet goes with about 1,140 pounds; 1,100 pounds can climb much higher.",
+   "Along the dashed standard-temperature line, 1,100 pounds falls just short of the 5,000-foot point (about 1,095 pounds), near 4,400 feet. 4,000 feet is the closest reachable choice.",
+   "Out of reach. At standard temperature, 5,000 feet already limits the balloon to about 1,095 pounds, so 5,500 feet needs less than 1,100."
+  ],
+  "idea": "With standard temperature at every level, slide along the dashed line: heavier balloons meet it at lower altitude lines.",
+  "ref": "FAA-CT-8080-2H Figure 57; FAA question bank 2008 #401",
+  "figure": "faa-57",
+  "difficulty": 3,
+  "status": "draft",
+  "confidence": "medium",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 401,
+   "plt": "PLT057"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-208",
+  "area": "THY",
+  "topic": "Performance chart: standard temperature",
+  "stem": "(Refer to figure 57.) What is the maximum altitude for the balloon if the gross weight is 1,000 pounds and standard temperature exists at all altitudes?",
+  "choices": [
+   "4,000 feet.",
+   "5,500 feet.",
+   "11,000 feet."
+  ],
+  "answer": 2,
+  "explanation": "On Figure 57, follow 1,000 pounds across to the dashed standard-temperature line. It meets it at about 18 °F, between the 10,000-foot line (crossed at about 1,040 pounds, 23 °F) and the 15,000-foot line (about 920 pounds, 5 °F). That is roughly 11,500 feet, and 11,000 feet is the only choice in that range. 4,000 and 5,500 feet are near the 1,100-pound part of the dashed line, where the balloon is heavier.",
+  "reasons": [
+   "Too low. 4,000 feet along the dashed line goes with about 1,100 pounds, not 1,000.",
+   "Too low. At standard temperature, 5,000 feet already limits the balloon to about 1,095 pounds; at 1,000 pounds it goes much higher.",
+   "1,000 pounds meets the dashed standard-temperature line a little above the 10,000-foot point (about 1,040 pounds), at roughly 11,000 to 11,500 feet."
+  ],
+  "idea": "Lighter balloons meet the standard-temperature line at higher altitude lines: every pound saved raises the ceiling.",
+  "ref": "FAA-CT-8080-2H Figure 57; FAA question bank 2008 #402",
+  "figure": "faa-57",
+  "difficulty": 3,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 402,
+   "plt": "PLT057"
+  },
+  "adapted": null
+ },
+ {
+  "id": "THY-209",
+  "area": "THY",
+  "topic": "Performance chart: useful load",
+  "stem": "(Refer to figure 57.) Determine the maximum useful load for a balloon flying at 2,500 feet at an ambient temperature of 91 °F.",
+  "choices": [
+   "420 pounds.",
+   "465 pounds.",
+   "505 pounds."
+  ],
+  "answer": 2,
+  "explanation": "On Figure 57, go up from 91 °F. The sea-level line crosses at about 920 pounds and the 5,000-foot line at about 760 pounds, so halfway between, at 2,500 feet, the maximum gross weight is about 840 pounds. Useful load is the maximum gross weight minus the empty weight (Balloon Flying Handbook Ch. 3), and the chart gives an approximate empty weight of 335 pounds with two tanks: 840 - 335 = about 505 pounds. 465 and 420 pounds would mean reading the gross weight about 40 to 85 pounds too low, near the 5,000-foot line.",
+  "reasons": [
+   "Too low. 420 + 335 = 755 pounds, which is the limit near 5,000 feet, not 2,500 feet.",
+   "Too low. 465 + 335 = 800 pounds, below the roughly 840-pound limit halfway between the sea-level and 5,000-foot lines at 91 °F.",
+   "At 91 °F, halfway between sea level (about 920 pounds) and 5,000 feet (about 760) gives about 840 pounds. Minus the 335-pound empty weight leaves about 505."
+  ],
+  "idea": "Read the maximum gross weight off the chart first, interpolating between altitude lines, then subtract the empty weight to get what you can carry.",
+  "ref": "FAA-CT-8080-2H Figure 57; FAA-H-8083-11B Ch. 3 (useful load); FAA question bank 2008 #444",
+  "figure": "faa-57",
+  "difficulty": 3,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 444,
+   "plt": "PLT057"
+  },
+  "adapted": "Stem changed from 'maximum payload' to 'maximum useful load': the answer is maximum gross weight minus empty weight, which the current Balloon Flying Handbook (FAA-H-8083-11B Ch. 3) calls useful load; it defines payload as occupants, cargo, and baggage only. Figure number updated from 58 to today's 57."
+ },
+ {
+  "id": "OPS-201",
+  "area": "OPS",
+  "topic": "Weigh-off",
+  "stem": "The term 'weigh-off' means to determine the",
+  "choices": [
+   "static equilibrium of the balloon as loaded for flight.",
+   "amount of gas required for an ascent to a preselected altitude.",
+   "standard weight and balance of the balloon."
+  ],
+  "answer": 0,
+  "explanation": "Weigh-off is a gas balloon launch step. The Balloon Flying Handbook (Ch. 11) describes the launch master directing removal of excess inflation ballast until the system, fully loaded with pilots and equipment, is neutrally buoyant, testing it by letting the balloon rise a few feet several times; then more ballast comes off for the wanted ascent rate. It finds the balloon's static equilibrium as loaded, not an amount of gas for a target altitude, and the system weight and ballast calculation is done earlier, in planning.",
+  "reasons": [
+   "Weigh-off removes ballast until the loaded balloon is neutrally buoyant, in static equilibrium, and tests it by letting it rise a few feet.",
+   "Weigh-off adjusts ballast to find neutral buoyancy at launch. It does not set an amount of gas for reaching a chosen altitude.",
+   "The weight and ballast calculation is a planning step done before launch. Weigh-off is the hands-on check of the loaded balloon's buoyancy."
+  ],
+  "idea": "In a gas balloon, ballast trims lift: weigh-off finds neutral buoyancy first, then sheds a little more to climb.",
+  "ref": "FAA-H-8083-11B Ch. 11 (Launch; Figure 11-10); FAA question bank 2008 #373",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 373,
+   "plt": "PLT123"
+  },
+  "adapted": null
+ },
+ {
+  "id": "OPS-202",
+  "area": "OPS",
+  "topic": "Fuel leak check",
+  "stem": "How should a balloon fuel system be checked for leaks prior to flight?",
+  "choices": [
+   "Listen and smell.",
+   "Check all connections with a lighted match.",
+   "Cover all connections and tubing with soapy water."
+  ],
+  "answer": 0,
+  "explanation": "The Balloon Flying Handbook (Ch. 6) makes the leak check a checklist item: with the tank valves open, the pilot checks each connection at both tank and burner with a 'sniff test.' Propane's odorant, ethyl mercaptan, has a very distinctive smell and is relatively easy to detect (Ch. 2). A lighted match brings an open flame to a possible propane leak. Coating every connection and hose with soapy water is not the handbook's preflight method.",
+  "reasons": [
+   "The handbook's preflight check is a 'sniff test' at every connection, tank and burner: propane's added odorant makes even small leaks easy to detect.",
+   "An open flame at a possible propane leak could ignite it. The handbook's check is a sniff test, not a flame test.",
+   "Soapy water is not the handbook's preflight leak check. It calls for checking each connection by smell, the 'sniff test.'"
+  ],
+  "idea": "Propane is given a strong smell so leaks give themselves away: check every fitting with your senses, never with a flame.",
+  "ref": "FAA-H-8083-11B Ch. 6 (fuel system leak check); Ch. 2 (Propane Primer); FAA question bank 2008 #374",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "medium",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 374,
+   "plt": "PLT251"
+  },
+  "adapted": null
+ },
+ {
+  "id": "OPS-203",
+  "area": "OPS",
+  "topic": "Launch site size",
+  "stem": "The minimum size a launch site should be is at least",
+  "choices": [
+   "twice the height of the balloon.",
+   "100 feet for every 1 knot of wind.",
+   "500 feet on the downwind side."
+  ],
+  "answer": 1,
+  "explanation": "The Balloon Flying Handbook (Ch. 6) says the launch site should ideally be a large, open grassy area, with the balloon placed as far as possible upwind of any obstructions (power lines, trees, buildings), using a minimum of 100 feet of clearance for each knot of wind. The needed space grows with the wind. Twice the balloon's height and a fixed 500 feet are not the handbook's guidance, and neither allows for wind speed.",
+  "reasons": [
+   "Not the handbook's guidance. The space a launch needs depends on the wind: at least 100 feet of clearance for each knot.",
+   "The handbook says to place the balloon upwind of obstructions with a minimum of 100 feet of clearance for each knot of wind.",
+   "A fixed 500 feet ignores wind speed. The handbook rule scales with the wind: 100 feet for each knot."
+  ],
+  "idea": "The stronger the wind, the farther the balloon travels before it climbs clear, so launch room grows with every knot.",
+  "ref": "FAA-H-8083-11B Ch. 6 (Location and Obstacles); FAA question bank 2008 #379",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 379,
+   "plt": "PLT389"
+  },
+  "adapted": null
+ },
+ {
+  "id": "OPS-204",
+  "area": "OPS",
+  "topic": "Propane",
+  "stem": "In hot air balloons, propane is preferred to butane or other hydrocarbons because it",
+  "choices": [
+   "is less volatile.",
+   "is slower to vaporize.",
+   "has a lower boiling point."
+  ],
+  "answer": 2,
+  "explanation": "The Balloon Flying Handbook (Ch. 2, Propane Primer) says propane is preferred over butane and other hydrocarbons because it has a lower boiling point (propane -44 °F, butane 32 °F) and therefore a consistently higher vapor pressure at a given temperature. That higher vapor pressure is what pushes fuel to the burner. A lower boiling point means propane vaporizes more readily, so it is more volatile and quicker to vaporize, not less.",
+  "reasons": [
+   "Backwards. Propane boils at -44 °F, far below butane's 32 °F, so it is more volatile, which is why it keeps pressure in cool weather.",
+   "Backwards. Its low boiling point makes propane vaporize readily and keeps its vapor pressure high.",
+   "Propane boils at -44 °F versus butane's 32 °F, giving it a consistently higher vapor pressure at a given temperature."
+  ],
+  "idea": "Tank pressure comes from the fuel's vapor pressure, so a fuel that boils at a lower temperature keeps pushing fuel even on cold days.",
+  "ref": "FAA-H-8083-11B Ch. 2 (Propane Primer); FAA question bank 2008 #409",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 409,
+   "plt": "PLT253"
+  },
+  "adapted": null
+ },
+ {
+  "id": "OPS-205",
+  "area": "OPS",
+  "topic": "Blast valve",
+  "stem": "On a balloon equipped with a blast valve, the blast valve is used for",
+  "choices": [
+   "climbs and descents only.",
+   "altitude control.",
+   "emergencies only."
+  ],
+  "answer": 1,
+  "explanation": "The Balloon Flying Handbook (Ch. 2) says the blast valve controls fuel flow at the heater: opening it sends liquid propane into the coil to be burned. Every burn is made with it (Ch. 7, Standard Burn), whether to hold level flight with a steady rhythm of burns, to climb with extra burns, or to slow a descent. That is altitude control in all phases, not only climbs and descents and not only emergencies.",
+  "reasons": [
+   "Too narrow. The blast valve makes every burn, including the steady rhythm of burns that holds level flight.",
+   "The blast valve controls fuel flow to the burner, so every burn, to hold level, climb or slow a descent, controls altitude.",
+   "The blast valve is the main burner control used throughout every flight, not an emergency-only device."
+  ],
+  "idea": "The burner adds heat and heat sets altitude, so the valve that fires the burner is the pilot's main altitude control.",
+  "ref": "FAA-H-8083-11B Ch. 2 (Heater System); Ch. 7 (Standard Burn); FAA question bank 2008 #414",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 414,
+   "plt": "PLT177"
+  },
+  "adapted": null
+ },
+ {
+  "id": "OPS-206",
+  "area": "OPS",
+  "topic": "Landing in turbulence",
+  "stem": "Which precaution should be exercised if confronted with the necessity of having to land a balloon when the air is turbulent?",
+  "choices": [
+   "Land in any available lake close to the upwind shore.",
+   "Land in the center of the largest available field.",
+   "Land in the trees to absorb shock forces, thus cushioning the landing."
+  ],
+  "answer": 1,
+  "explanation": "The Balloon Flying Handbook (Ch. 4) notes that buildings and other obstructions near a landing field cause eddies and other irregular air movements, and convective downdrafts often occur over water or areas of trees. For difficult landings it calls for a large field (Ch. 8, high-wind landing) and landing in the largest area possible (Ch. 7). The center of the largest field gives the most room for gusts and drift, away from the obstructions that stir up turbulence. A water landing risks the basket inverting (Ch. 8), and trees are obstructions.",
+  "reasons": [
+   "Water is a hazard, not a cushion: the handbook warns the basket can invert, and downdrafts often occur over water.",
+   "A large field gives room for gusts and drift, and its center keeps the balloon away from obstructions that cause eddies near the edges.",
+   "Trees are obstructions that stir up turbulence near the surface, and landing in them risks damage and injury."
+  ],
+  "idea": "When the air is rough, give yourself margin: more open space, farther from the obstacles that make the turbulence.",
+  "ref": "FAA-H-8083-11B Ch. 4 (Mechanical turbulence, Fig. 4-21; Convective Currents); Ch. 8 (High-Wind Landing; Water Landings); FAA question bank 2008 #418",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "medium",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 418,
+   "plt": "PLT486"
+  },
+  "adapted": null
+ },
+ {
+  "id": "OPS-207",
+  "area": "OPS",
+  "topic": "Leveling off",
+  "stem": "How should a roundout from a moderate-rate ascent to level flight be made?",
+  "choices": [
+   "Reduce the amount of heat gradually as the balloon is approaching altitude.",
+   "Cool the envelope by venting and add heat just before arriving at altitude.",
+   "Vent at altitude and add heat upon settling back down to altitude."
+  ],
+  "answer": 0,
+  "explanation": "The Balloon Flying Handbook (Ch. 7, Ascents) says the move from climbing to level flight involves estimating momentum and coasting up to the desired altitude: adjust burns to slow to about 100 fpm by 100 feet below the target, and the balloon coasts the rest and rounds out. The vent may be used briefly, with care not to start a descent, but with practice the pilot learns to level off without it, saving fuel and flying a more controlled flight. Venting then reheating, before or at altitude, wastes heat and fuel.",
+  "reasons": [
+   "The handbook has the pilot slow the climb ahead of time, about 100 fpm by 100 feet below, then coast up and round out.",
+   "Venting and then reheating throws away heat and fuel. The handbook aims to level off without the vent by easing off the burns early.",
+   "Waiting until altitude to vent means overshooting and correcting, which wastes fuel and risks starting a descent."
+  ],
+  "idea": "A balloon has momentum and reacts slowly, so start leveling off before the target altitude, not at it.",
+  "ref": "FAA-H-8083-11B Ch. 7 (Ascents, Fig. 7-4); FAA question bank 2008 #421",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 421,
+   "plt": "PLT219"
+  },
+  "adapted": null
+ },
+ {
+  "id": "OPS-208",
+  "area": "OPS",
+  "topic": "Steering by altitude",
+  "stem": "It may be possible to make changes in the direction of flight in a hot air balloon by",
+  "choices": [
+   "flying a constant atmospheric pressure gradient.",
+   "operating at different flight altitudes.",
+   "operating above the friction level, if there is no gradient wind."
+  ],
+  "answer": 1,
+  "explanation": "The Balloon Flying Handbook (Ch. 7) says the balloon is officially a nonsteerable aircraft; maneuvering, or steering, comes indirectly from varying one's time at different altitudes and different wind directions. Wind usually changes direction with height, so climbing or descending into another layer changes the track. Holding a constant pressure gradient keeps the balloon in the same flow, and with no gradient wind above the friction level there is no wind there to use.",
+  "reasons": [
+   "Not a way to turn. A balloon goes where the wind at its altitude goes, so direction changes come from moving to other altitudes.",
+   "Winds change direction with height. The handbook says steering comes from spending time at different altitudes with different wind directions.",
+   "If there is no gradient wind above the friction layer, there is no wind up there to carry the balloon in a new direction."
+  ],
+  "idea": "A balloon steers by changing altitude to find winds blowing the way it wants to go.",
+  "ref": "FAA-H-8083-11B Ch. 7 (Maneuvering); Ch. 3 (steerage); FAA question bank 2008 #423",
+  "figure": null,
+  "difficulty": 1,
+  "status": "draft",
+  "confidence": "high",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 423,
+   "plt": "PLT219"
+  },
+  "adapted": null
+ },
+ {
+  "id": "ADM-201",
+  "area": "ADM",
+  "topic": "Thunderstorm wind shift",
+  "stem": "What action should be taken if a balloon encounters unforecast weather and shifts direction abruptly while in the vicinity of a thunderstorm?",
+  "choices": [
+   "Land immediately.",
+   "Descend to and maintain the lowest altitude possible.",
+   "Ascend to an altitude which will ensure adequate obstacle clearance in all directions."
+  ],
+  "answer": 0,
+  "explanation": "The Balloon Flying Handbook (Ch. 4) warns that a rapid change in wind direction and speed just before a thunderstorm passes is the storm's downdraft spreading out at the surface, the 'first gust', which can exceed 75 knots and swing up to 180°. An abrupt direction change near a thunderstorm is that warning, so the balloon should be on the ground before the gust arrives. Staying low but airborne leaves the balloon in the path of the first gust, and climbing moves it toward the storm's updrafts and downdrafts.",
+  "reasons": [
+   "An abrupt wind shift near a thunderstorm can signal the first gust, which can exceed 75 knots. Get on the ground before it arrives.",
+   "Staying airborne near the surface still leaves the balloon in the path of the storm's first gust. The safe move is to land.",
+   "Climbing keeps the balloon airborne near a storm with strong updrafts and downdrafts, and delays landing."
+  ],
+  "idea": "Near a thunderstorm, a sudden wind shift is the warning, not something to fly through: land before the gust front arrives.",
+  "ref": "FAA-H-8083-11B Ch. 4 (Thunderstorms: first gust); Ch. 3 (weather tips); FAA question bank 2008 #378",
+  "figure": null,
+  "difficulty": 2,
+  "status": "draft",
+  "confidence": "medium",
+  "checked": "faa2008",
+  "source": "FAA 2008",
+  "faa": {
+   "no": 378,
+   "plt": "PLT208"
+  },
+  "adapted": null
+ }
+]
