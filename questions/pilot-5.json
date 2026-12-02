@@ -11,6 +11,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook defines buoyancy as the upward force from the surrounding fluid, due to its pressure difference between the top and bottom of the object; that net force equals the weight of the air displaced. The flame only heats the air and gives no useful thrust. The heated air is lighter than the outside air, not held at a higher pressure; the mouth is open to the outside.",
+    "reasons": [
+      "The flame only heats the air. It gives no useful thrust against the crown.",
+      "Buoyancy comes from the surrounding air's pressure difference between top and bottom; the net upward force equals the weight of the air displaced.",
+      "The heated air is lighter than the outside air, not held at a higher pressure; the mouth is open to the outside."
+    ],
+    "idea": "Buoyancy is the outside air pushing up harder than down; heating only makes the inside air lighter.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
     "figure": null,
     "difficulty": 1,
@@ -30,6 +36,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says in-flight weight includes the weight of the air within the inflated envelope as well as the components, equipment, pilot and passengers. Counting only the empty weight and people leaves out fuel, gear and the air mass. Heated air is lighter than outside air, but it still has weight, which is why the balloon is slow to respond.",
+    "reasons": [
+      "That leaves out the fuel, the gear and the mass of air inside the envelope.",
+      "The handbook says in-flight weight includes the air inside the inflated envelope, plus components, equipment, pilot and passengers.",
+      "Heated air is lighter than outside air, but it still has weight. That mass is why the balloon is slow to respond."
+    ],
+    "idea": "The air inside the envelope is part of what the balloon must move, which explains its slow responses.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
     "figure": null,
     "difficulty": 2,
@@ -49,6 +61,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook points to the air mass (over 3,000 pounds in a 77,000-cubic-foot envelope) and the balloon's sheer momentum as the reason a pilot cannot make rapid changes. A burn does not act at once; the balloon takes several seconds to respond. The burner heats the air, which is what makes lift; the fabric only contains it.",
+    "reasons": [
+      "Over 3,000 pounds of air, plus the balloon's sheer momentum, is why a pilot cannot make rapid changes.",
+      "The burner heats the air, which is what makes lift; the fabric only contains it.",
+      "A burn does not act at once; the balloon takes several seconds to respond."
+    ],
+    "idea": "A balloon is a heavy mass of air, so plan changes early and expect slow responses.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
     "figure": null,
     "difficulty": 1,
@@ -68,6 +86,12 @@
     ],
     "answer": 0,
     "explanation": "90,000 ÷ 1,000 = 90, and 90 × 20 = 1,800 pounds. 6,885 pounds is 90 × 76.5, the weight of the outside air the envelope displaces, not the lift it gives. 18,000 pounds comes from dividing by 100 instead of 1,000.",
+    "reasons": [
+      "90,000 ÷ 1,000 = 90, and 90 × 20 = 1,800 pounds.",
+      "6,885 pounds is 90 × 76.5, the weight of the outside air the envelope displaces, not the lift it gives.",
+      "18,000 pounds comes from dividing by 100 instead of 1,000. The answer is 90 × 20 = 1,800 pounds."
+    ],
+    "idea": "With the handbook's average, divide envelope volume by 1,000 and multiply by 20 pounds.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); FAA-H-8083-11B Ch. 11 (Lift at Sea Level: weight of air)",
     "figure": null,
     "difficulty": 1,
@@ -87,6 +111,12 @@
     ],
     "answer": 2,
     "explanation": "1,500 ÷ 20 = 75 thousands of cubic feet, or 75,000 cubic feet. 30,000 comes from multiplying 1,500 by 20 instead of dividing. 19,600 comes from dividing by 76.5, the weight of 1,000 cubic feet of outside air, which is not the lift that air gives when heated.",
+    "reasons": [
+      "19,600 comes from dividing by 76.5, the weight of 1,000 cubic feet of outside air, not the lift that air gives when heated.",
+      "30,000 comes from multiplying 1,500 by 20 instead of dividing.",
+      "1,500 ÷ 20 = 75 thousands of cubic feet, or 75,000 cubic feet."
+    ],
+    "idea": "To size an envelope, divide the needed lift by about 20 pounds per 1,000 cubic feet.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -106,6 +136,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook states that the greater the heat differential between the air inside the envelope and the ambient air, the faster the balloon rises. A bigger envelope holds more air, but without enough heat it will not rise at all. Time since the last burn works the other way: the envelope cools and the balloon tends to descend.",
+    "reasons": [
+      "A bigger envelope holds more air, but without enough heat it will not rise at all.",
+      "Time since the last burn works the other way: the envelope cools and the balloon tends to descend.",
+      "The handbook says the greater the temperature difference between envelope air and outside air, the faster the balloon rises."
+    ],
+    "idea": "Lift comes from the temperature difference between the air inside and the air outside.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
     "figure": null,
     "difficulty": 1,
@@ -125,6 +161,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says hot air is always lost through the fabric, seams and deflation port, and that some fabrics become more porous with age, which means more fuel to hold altitude. Envelope volume is set by the gores and load tapes; a small stretch would not explain a steady rise in fuel use. Sagging tapes are an airworthiness problem, but the crown does not gain heat by sitting higher or lower.",
+    "reasons": [
+      "Envelope volume is set by the gores and load tapes. A small stretch would not explain a steady rise in fuel use.",
+      "Hot air always escapes through fabric, seams and the deflation port, and some fabrics grow more porous with age, so more fuel is needed.",
+      "Sagging tapes are an airworthiness problem, but the crown does not gain heat by sitting higher or lower."
+    ],
+    "idea": "Rising fuel use with the same load and weather points to heat loss, and aging fabric is a common source.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
     "figure": null,
     "difficulty": 2,
@@ -144,6 +186,12 @@
     ],
     "answer": 1,
     "explanation": "Level flight happens when lift exactly matches weight, so the balloon neither climbs nor descends. The envelope must be far hotter than the outside air to make that lift. The envelope air is always cooling, so burns are still needed to stay at equilibrium.",
+    "reasons": [
+      "The envelope air is always cooling, so burns are still needed to stay at equilibrium.",
+      "Level flight happens when lift exactly matches weight, so the balloon neither climbs nor descends.",
+      "The envelope must be far hotter than the outside air to make the lift that matches the weight."
+    ],
+    "idea": "Equilibrium is a balance of lift and weight, kept only by replacing the heat the envelope keeps losing.",
     "ref": "FAA-H-8083-11B Ch. 7 (Straight & Level Flight)",
     "figure": null,
     "difficulty": 1,
@@ -163,6 +211,12 @@
     ],
     "answer": 2,
     "explanation": "There is no practical way to hold envelope temperature constant: each burn makes the balloon tend to climb, and the always-cooling air makes it tend to descend, so well-timed burns trace shallow sine waves. The envelope's volume stays essentially fixed; lift changes with temperature, not size. Thermals are a separate weather hazard, not the cause of the normal wave.",
+    "reasons": [
+      "Thermals are a separate weather hazard, not the cause of the normal level-flight wave.",
+      "The envelope's volume stays essentially fixed; lift changes with temperature, not size.",
+      "Each burn makes the balloon tend to climb, and the always-cooling air makes it tend to descend, tracing shallow waves."
+    ],
+    "idea": "Level flight is never perfectly level: heat comes in pulses and leaves steadily.",
     "ref": "FAA-H-8083-11B Ch. 7 (Straight & Level Flight)",
     "figure": null,
     "difficulty": 2,
@@ -182,6 +236,12 @@
     ],
     "answer": 2,
     "explanation": "Flying heavy describes a level-flight wave that sits mostly on the low side of the desired altitude; left alone the balloon tends to fall, and the handbook warns it can be hazardous when contour flying. It is a burn-timing pattern, not an overload. Flying near the temperature limit is a loading issue, also not what the term means.",
+    "reasons": [
+      "Flying heavy is a burn-timing pattern, not an overload.",
+      "Flying near the temperature limit is a loading issue, not what flying heavy means.",
+      "Flying heavy is a wave that sits mostly below the target altitude. Left alone the balloon tends to fall, which is hazardous when contour flying."
+    ],
+    "idea": "Heavy and light describe where the level-flight wave sits: mostly below or mostly above the target.",
     "ref": "FAA-H-8083-11B Ch. 7 (Straight & Level Flight)",
     "figure": null,
     "difficulty": 2,
@@ -201,6 +261,12 @@
     ],
     "answer": 2,
     "explanation": "A wave mostly on the high side of the desired altitude is flying light, which the handbook says is common in new pilots; using the vent to correct it can become a constant overcontrolling exercise. Flying heavy is the opposite, a wave mostly below the target. False lift comes from wind over the top of a balloon on the ground, not from burn timing.",
+    "reasons": [
+      "False lift comes from wind over the top of a balloon on the ground, not from burn timing.",
+      "Flying heavy is the opposite pattern, a wave mostly below the target.",
+      "A wave mostly above the target is flying light, common in new pilots. Correcting it with the vent can become constant overcontrolling."
+    ],
+    "idea": "Correct a wave that sits high with burn timing; leaning on the vent can turn into constant overcontrolling.",
     "ref": "FAA-H-8083-11B Ch. 7 (Straight & Level Flight)",
     "figure": null,
     "difficulty": 2,
@@ -220,6 +286,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says the air inside the envelope keeps moving as it equalizes, and a pilot input can take 6 to 15 seconds to show as a reaction. 1 to 2 seconds is far too quick for an air mass of several thousand pounds. 30 to 45 seconds is closer to the interval between level-flight burns than to the response time.",
+    "reasons": [
+      "1 to 2 seconds is far too quick for an air mass of several thousand pounds.",
+      "The air inside keeps moving as it equalizes, so a pilot input can take 6 to 15 seconds to show.",
+      "30 to 45 seconds is closer to the interval between level-flight burns than to the response time."
+    ],
+    "idea": "Expect a delay of several seconds between any burn and the balloon's response, and judge it only after that.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents & Descents); FAA-H-8083-11B Ch. 7 (Contour Flying Techniques)",
     "figure": null,
     "difficulty": 1,
@@ -239,6 +311,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook warns that a series of small burns can add heat before the effect of the last burn has been judged, since the balloon responds 6 to 15 seconds after the burner is used. Any burn adds heat; none of them cools the envelope. Short burns do lose track of how much heat was added, but the propane still burns.",
+    "reasons": [
+      "Any burn adds heat; none of them cools the envelope.",
+      "The propane in short burns still burns. The real problem is losing track of how much heat was added.",
+      "The balloon responds 6 to 15 seconds after a burn, so quick extra burns add heat before the first one's effect shows."
+    ],
+    "idea": "Wait out the response delay before adding more heat, or the heat stacks up.",
     "ref": "FAA-H-8083-11B Ch. 7 (Contour Flying Techniques)",
     "figure": null,
     "difficulty": 2,
@@ -258,6 +336,12 @@
     ],
     "answer": 1,
     "explanation": "Leveling off means estimating the momentum and coasting up to the target, so the climb must be slowed before arriving; the last burns also take seconds to act. A climbing balloon does not stop the instant heat stops. It will not reverse at once either, because it still carries extra heat and upward momentum.",
+    "reasons": [
+      "A climbing balloon does not stop the instant heat stops; it still carries extra heat and upward momentum.",
+      "Momentum and the last burns, which take seconds to act, carry it past the target. The climb should be slowed before arriving.",
+      "It will not reverse at once, because it still carries extra heat and upward momentum."
+    ],
+    "idea": "Level off by slowing the climb early and coasting up to the target, not by stopping the heat at it.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents & Descents) (Ascents)",
     "figure": null,
     "difficulty": 2,
@@ -277,6 +361,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook notes that the pilot must not only restore neutral buoyancy but add more heat to stop the downward momentum. Bringing the envelope only to equilibrium temperature leaves the balloon still moving down. Denser air lower down helps a little, but it will not reliably stop a 400-foot-per-minute descent.",
+    "reasons": [
+      "Denser air lower down helps a little, but it will not reliably stop a 400-foot-per-minute descent.",
+      "Bringing the envelope only to equilibrium temperature leaves the balloon still moving down.",
+      "The pilot must restore neutral buoyancy and add more heat to stop the downward momentum, then return to the normal rhythm."
+    ],
+    "idea": "Stopping a climb or descent takes more than equilibrium heat, because momentum must be overcome too.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity); FAA-H-8083-11B Ch. 7 (Ascents & Descents)",
     "figure": null,
     "difficulty": 2,
@@ -296,6 +386,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook defines the standard burn as four seconds and suggests one about every 25 to 40 seconds as the starting rhythm for level flight. Long burns with long gaps make large swings in altitude. Very short, frequent burns lose track of the heat added, and four 1-second burns make less heat than one 4-second burn.",
+    "reasons": [
+      "Long burns with long gaps make large swings in altitude.",
+      "Very short, frequent burns lose track of the heat added, and four 1-second burns make less heat than one 4-second burn.",
+      "The standard burn is four seconds, and the suggested starting rhythm for level flight is one about every 25 to 40 seconds."
+    ],
+    "idea": "A consistent standard burn makes the heat added predictable, so timing becomes the control.",
     "ref": "FAA-H-8083-11B Ch. 7 (The Standard Burn)",
     "figure": null,
     "difficulty": 1,
@@ -315,6 +411,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook gives a burn every 15 to 20 seconds at 5,000 feet against every 30 to 40 seconds at sea level for the same 500-foot-per-minute climb: the higher the altitude, the shorter the interval. 30 to 40 seconds is the sea-level figure. 45 to 60 seconds assumes the colder air aloft helps, but the thinner air means less lift for each burn.",
+    "reasons": [
+      "The handbook gives a burn every 15 to 20 seconds at 5,000 feet for the same 500-foot-per-minute climb.",
+      "30 to 40 seconds is the sea-level figure. At higher altitude the interval gets shorter.",
+      "Colder air aloft does not make up for the thinner air: each burn gives less lift, so the interval shortens."
+    ],
+    "idea": "The higher the altitude, the more often a balloon needs heat for the same performance.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents & Descents) (Ascents)",
     "figure": null,
     "difficulty": 2,
@@ -334,6 +436,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says a heavier basket load or higher ambient temperature calls for more fuel, by shortening the interval between burns. A lighter load lengthens the interval, so that pair works against itself. Colder outside air means a bigger temperature difference and less fuel, so that pair is mixed too.",
+    "reasons": [
+      "Colder outside air means a bigger temperature difference and less fuel, so this pair is mixed.",
+      "The handbook says a heavier load or warmer outside air both call for more fuel, shortening the interval between burns.",
+      "A lighter load lengthens the interval, so this pair works against itself."
+    ],
+    "idea": "Anything that raises the heat needed, such as more weight or warmer air, means more frequent burns.",
     "ref": "FAA-H-8083-11B Ch. 7 (Straight & Level Flight); FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
     "figure": null,
     "difficulty": 2,
@@ -353,6 +461,12 @@
     ],
     "answer": 2,
     "explanation": "The heated air weighs 76.5 × 519 ÷ 672 = 59.1 pounds, so each 1,000 cubic feet lifts 76.5 − 59.1 = 17.4 pounds. 59.1 pounds is the weight of the hot air itself, not the difference. 55.2 pounds comes from using the Fahrenheit numbers (59 ÷ 212) instead of absolute temperatures. CHECK: physics and numbers verified in round 2 (76.5 lb matches BFH Ch. 11's 2.702 lb per cubic meter; the gas law is AWH 8.3.2); Brian to rule whether absolute-temperature lift arithmetic belongs in the bank, since no FAA handbook works a hot air example.",
+    "reasons": [
+      "59.1 pounds is the weight of the hot air itself, not the difference that gives lift.",
+      "55.2 pounds comes from using the Fahrenheit numbers (59 ÷ 212) instead of absolute temperatures.",
+      "The hot air weighs 76.5 × 519 ÷ 672 = 59.1 pounds, so each 1,000 cubic feet lifts 76.5 − 59.1 = 17.4 pounds."
+    ],
+    "idea": "Lift is the outside air's weight minus the inside air's weight, worked with absolute temperatures.",
     "ref": "FAA-H-8083-28 Ch. 8 (8.3 Density; 8.3.2 Changes in Density); FAA-H-8083-11B Ch. 11 (Lift at Sea Level: weight of air); FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?)",
     "figure": null,
     "difficulty": 3,
@@ -372,6 +486,12 @@
     ],
     "answer": 2,
     "explanation": "At 59°F each 1,000 cubic feet lifts 76.5 − 59.1 = 17.4 pounds. At 100°F the outside air weighs 76.5 × 519 ÷ 560 = 70.9 pounds, so the lift is 70.9 − 59.1 = 11.8 pounds, a loss of about 32 percent. 7 percent is only the drop in outside air weight; the lift is a small difference between two weights, so it falls much faster. 27 percent scales the lift by the temperature difference alone (112° instead of 153°), forgetting that the hotter outside air is also thinner. CHECK: physics and numbers verified in round 2; Brian to rule whether absolute-temperature lift arithmetic belongs in the bank (no FAA handbook works a hot air example).",
+    "reasons": [
+      "7 percent is only the drop in outside air weight. Lift is a small difference between two weights, so it falls much faster.",
+      "27 percent scales lift by the temperature difference alone (112° instead of 153°), forgetting that hotter outside air is also thinner.",
+      "At 100°F the outside air weighs 70.9 pounds, so lift is 70.9 − 59.1 = 11.8 pounds against 17.4, a loss of about 32 percent."
+    ],
+    "idea": "Because lift is a small difference between two large weights, warmer outside air cuts lift sharply.",
     "ref": "FAA-H-8083-28 Ch. 8 (8.3 Density; 8.3.2 Changes in Density); FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?); FAA-H-8083-11B Ch. 3 (Cold Weather Flying)",
     "figure": null,
     "difficulty": 3,
@@ -391,6 +511,12 @@
     ],
     "answer": 1,
     "explanation": "In the gas law the Aviation Weather Handbook gives (density = MP ÷ RT), T is the absolute temperature, so ratios must use an absolute scale. A good thermometer reads Fahrenheit accurately at 250°F; the problem is the scale's zero point, not accuracy. Humidity is a separate effect on density and has nothing to do with the temperature scale.",
+    "reasons": [
+      "A good thermometer reads Fahrenheit accurately at 250°F. The problem is where the scale's zero sits, not accuracy.",
+      "In the gas law the Aviation Weather Handbook gives (density = MP ÷ RT), T is absolute temperature, so ratios need an absolute scale.",
+      "Humidity is a separate effect on density and has nothing to do with the temperature scale."
+    ],
+    "idea": "Density ratios only work when temperature is measured from absolute zero.",
     "ref": "FAA-H-8083-28 Ch. 8 (8.3 Density; 8.3.2 Changes in Density)",
     "figure": null,
     "difficulty": 2,
@@ -410,6 +536,12 @@
     ],
     "answer": 1,
     "explanation": "The heated air must weigh 76.5 − 20 = 56.5 pounds, so absolute envelope temperature = 519 × 76.5 ÷ 56.5 = 703°R, or 243°F, close to the 250°F maximum continuous temperature of most balloons. 703°F forgets to subtract 460 to convert back from Rankine. 177°F adds 273 (the Kelvin offset) to a Fahrenheit temperature. CHECK: physics and numbers verified in round 2; Brian to rule whether absolute-temperature lift arithmetic belongs in the bank (same as THY-519).",
+    "reasons": [
+      "177°F comes from adding 273, the Kelvin offset, to a Fahrenheit temperature. The Rankine offset is 460.",
+      "The hot air must weigh 76.5 − 20 = 56.5 pounds, so 519 × 76.5 ÷ 56.5 = 703°R, which is 243°F, close to most balloons' 250°F limit.",
+      "703 is the answer in Rankine. Subtracting 460 to convert back gives 243°F."
+    ],
+    "idea": "Do the math on an absolute scale, then convert back before reading the answer.",
     "ref": "FAA-H-8083-28 Ch. 8 (8.3 Density; 8.3.2 Changes in Density); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 3,
@@ -429,6 +561,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says pressure has the greatest effect on density vertically, because pressure falls quickly with height, and temperature has the greatest effect horizontally, as between New York and Miami. That vertical pressure effect is why a balloon loses lift as it climbs even though the air aloft is colder. The first choice reverses the two, and humidity is a smaller effect in either direction.",
+    "reasons": [
+      "This reverses the two: pressure dominates vertically and temperature horizontally.",
+      "Pressure falls quickly with height, so it dominates vertically; temperature dominates horizontally, as between New York and Miami.",
+      "Humidity has a smaller effect in either direction. The handbook names pressure as the main vertical factor and temperature as the main horizontal one."
+    ],
+    "idea": "A balloon loses lift as it climbs mainly because pressure drops, even though the air aloft is colder.",
     "ref": "FAA-H-8083-28 Ch. 8 (8.3.3 Density's Effects on Pressure; 8.3.4 Temperature's Effects on Density); FAA-H-8083-25C Ch. 4 (Effect of Pressure, Temperature and Humidity on Density)",
     "figure": null,
     "difficulty": 2,
@@ -448,6 +586,12 @@
     ],
     "answer": 0,
     "explanation": "A lighter balloon needs a lower envelope temperature at every altitude, so it can climb higher before reaching the limit. Extra weight raises the temperature needed and lowers the ceiling; momentum does not add lift. The temperature limit sets the ceiling only together with the load and the day's air.",
+    "reasons": [
+      "A lighter balloon needs a lower envelope temperature at every altitude, so it can climb higher before reaching the limit.",
+      "Momentum adds no lift. Extra weight raises the temperature needed and lowers the ceiling.",
+      "The temperature limit sets the ceiling only together with the load and the day's air."
+    ],
+    "idea": "The ceiling depends on load, outside air and the temperature limit together; more weight means a lower ceiling.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning) (Fig. 3-13)",
     "figure": null,
     "difficulty": 2,
@@ -467,6 +611,12 @@
     ],
     "answer": 1,
     "explanation": "Warmer air is less dense, so the same envelope temperature gives less lift at every level and the limit is reached lower down. Warm outside air does not add lift; it shrinks the temperature difference that makes lift. Pressure matters, but temperature also changes density, which is the point of density altitude.",
+    "reasons": [
+      "Warm outside air does not add lift; it shrinks the temperature difference that makes lift.",
+      "Warmer air is less dense, so the same envelope temperature gives less lift at every level and the limit is reached lower.",
+      "Pressure matters, but temperature also changes density, which is the whole point of density altitude."
+    ],
+    "idea": "Warmer air means less lift at every level, so hot days lower both the ceiling and the load.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); FAA-H-8083-25C Ch. 4 (Pressure Altitude; Density Altitude; Effect of Pressure, Temperature and Humidity on Density)",
     "figure": null,
     "difficulty": 2,
@@ -486,6 +636,12 @@
     ],
     "answer": 0,
     "explanation": "The example extends the ambient-temperature line to the 250°F diagonal, which the handbook calls the maximum continuous operating temperature for most balloons, and reads the altitude where it meets the gross lift line (10,000 feet in the example). The 190°F line was the pilot's own planning limit for the first part of the example. 212°F has no special meaning for envelope limits.",
+    "reasons": [
+      "The example extends to the 250°F line, which the handbook calls the maximum continuous operating temperature for most balloons.",
+      "190°F was the pilot's own planning limit in the first part of the example, not the maximum.",
+      "212°F has no special meaning for envelope limits."
+    ],
+    "idea": "On the performance chart, maximum altitude is read where the gross lift meets the maximum envelope temperature line.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning) (Fig. 3-13)",
     "figure": null,
     "difficulty": 2,
@@ -505,6 +661,12 @@
     ],
     "answer": 1,
     "explanation": "At 4,000 feet the example balloon lifts 1,150 pounds or less, and 1,350 − 1,150 = 200 pounds too much. The sea level figure does not apply at a higher site, because capacity falls with altitude. 50 pounds is the margin under the sea level figure (1,400 − 1,350), which is the wrong comparison.",
+    "reasons": [
+      "50 pounds is the margin under the sea-level figure, which is the wrong comparison at 4,000 feet.",
+      "At 4,000 feet the example balloon lifts 1,150 pounds or less, so 1,350 − 1,150 = 200 pounds too much, or more.",
+      "The sea-level figure does not apply at a higher site, because lifting capacity falls with altitude."
+    ],
+    "idea": "Load limits learned at home don't travel: work them again for the launch site's altitude.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -524,6 +686,12 @@
     ],
     "answer": 0,
     "explanation": "Water vapor is lighter than air, so moist air is less dense than dry air; that raises density altitude and lowers performance. Liquid water is heavy, but water vapor mixed into the air is lighter than the air it replaces. The effect can be small, but the Pilot's Handbook says humidity can become an important factor.",
+    "reasons": [
+      "Water vapor is lighter than air, so humid air is less dense; density altitude rises and lift drops a little.",
+      "Liquid water is heavy, but water vapor mixed into air is lighter than the air it replaces.",
+      "The Pilot's Handbook says humidity can become an important factor, even though the effect can be small."
+    ],
+    "idea": "Humid air is thinner air, so humidity raises density altitude and trims lift a little.",
     "ref": "FAA-H-8083-25C Ch. 4 (Pressure Altitude; Density Altitude; Effect of Pressure, Temperature and Humidity on Density)",
     "figure": null,
     "difficulty": 2,
@@ -543,6 +711,12 @@
     ],
     "answer": 0,
     "explanation": "Colder outside air widens the inside-outside temperature difference, so the same envelope temperature gives more lift and can slow or stall a descent. Dense cold air pushes the balloon up, not down. Lift depends on the outside air as well as the envelope, so the change in outside temperature matters.",
+    "reasons": [
+      "Colder outside air widens the inside-outside temperature difference, so the same envelope temperature gives more lift and can slow or stop the descent.",
+      "Dense cold air pushes the balloon up, not down.",
+      "Lift depends on the outside air as well as the envelope, so a change in outside temperature matters."
+    ],
+    "idea": "Lift responds to the outside air as well as the envelope; colder outside air means more lift.",
     "ref": "FAA-H-8083-11B Ch. 2 (Physics: Why Do Balloons Fly?); FAA-H-8083-11B Ch. 4 (Temperature Variation with Altitude: inversions)",
     "figure": null,
     "difficulty": 2,
@@ -562,6 +736,12 @@
     ],
     "answer": 1,
     "explanation": "The handbook says a balloon at neutral buoyancy on the ground has two lift forces: heated-air buoyancy and the low pressure made by air flowing over the top. The flame heats the air but gives no useful thrust. Rising warm air is a thermal effect later in the day, not the second lift component the handbook describes.",
+    "reasons": [
+      "Rising warm air is a thermal effect later in the day, not the second lift component the handbook describes.",
+      "The handbook names two lifts at neutral buoyancy on the ground: heated-air buoyancy and the low pressure from air flowing over the top.",
+      "The flame heats the air but gives no useful thrust."
+    ],
+    "idea": "Wind over a balloon on the ground adds lift that disappears once the balloon flies with the wind.",
     "ref": "FAA-H-8083-11B Ch. 6 (Uncommanded (False) Lift)",
     "figure": null,
     "difficulty": 2,
@@ -581,6 +761,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the first action is to keep flying the balloon and, at lift-off, to maintain a positive rate of climb until the false lift dissipates, because that airflow lift is lost as the balloon accelerates to the wind. Venting removes heat just as the airflow lift is about to vanish, which invites a sink back into the ground. Holding the burner off has the same effect, since heat is what must replace the lost airflow lift.",
+    "reasons": [
+      "The handbook says keep flying the balloon and hold a positive rate of climb until the false lift dissipates.",
+      "Venting removes heat just as the airflow lift is about to vanish, which invites a sink back into the ground.",
+      "Holding the burner off has the same effect, since heat is what must replace the airflow lift that is lost."
+    ],
+    "idea": "At lift-off in wind, replace false lift with real heat before it disappears.",
     "ref": "FAA-H-8083-11B Ch. 6 (Uncommanded (False) Lift) (False Lift; closing paragraphs)",
     "figure": null,
     "difficulty": 2,
@@ -600,6 +786,12 @@
     ],
     "answer": 2,
     "explanation": "With the top in faster air, airflow over it adds lift; when the top leaves that layer the extra lift disappears and the descent speeds up, and the handbook calls the false heavy label an incorrect perception. True false heavy happens when the lower half enters faster air and lift there points down. A thermal lifts the whole air mass and is not tied to crossing a wind layer.",
+    "reasons": [
+      "True false heavy happens when the lower half enters faster air. Here it was the top, losing its airflow lift.",
+      "A thermal lifts the whole air mass and is not tied to crossing a wind layer.",
+      "Faster air over the top added lift, and leaving that layer removed it. The handbook calls the false heavy label an incorrect perception."
+    ],
+    "idea": "Faster air over the top adds lift and faster air across the lower half pulls down; losing the top lift is not false heavy.",
     "ref": "FAA-H-8083-11B Ch. 6 (Uncommanded (False) Lift) (False Lift; False Heavy)",
     "figure": null,
     "difficulty": 3,
@@ -619,6 +811,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook explains it by skin tension: a lightly loaded balloon has slack fabric low on the envelope, while a heavily loaded one has taut fabric where a low-pressure area can develop. Descent rate affects when the shear is met, not how strong the downward lift is. Basket swing is not the mechanism described.",
+    "reasons": [
+      "A heavily loaded balloon has taut fabric low on the envelope, where a low-pressure area can develop.",
+      "Basket swing is not the mechanism described. The handbook explains it by skin tension.",
+      "Descent rate affects when the shear is met, not how strong the downward lift is."
+    ],
+    "idea": "False heavy depends on how taut the lower fabric is, so heavy loads make it worse.",
     "ref": "FAA-H-8083-11B Ch. 6 (Uncommanded (False) Lift) (False Heavy)",
     "figure": null,
     "difficulty": 2,
@@ -638,6 +836,12 @@
     ],
     "answer": 0,
     "explanation": "Fast air across the mouth creates a dynamic low pressure, like a venturi, that draws static air out of the envelope; the handbook says it has the least impact of the airflow effects but matters while standing after inflation. Air is pulled out, not forced in. The effect lowers pressure, so it does not push the top open.",
+    "reasons": [
+      "Fast air across the mouth makes a venturi-like low pressure that draws air out of the envelope.",
+      "Air is pulled out of the envelope, not forced up into it.",
+      "The effect lowers pressure, so it does not push the top open."
+    ],
+    "idea": "Wind across the mouth of a standing balloon draws air out, which matters most just after inflation.",
     "ref": "FAA-H-8083-11B Ch. 6 (Uncommanded (False) Lift) (False Heavy)",
     "figure": null,
     "difficulty": 2,
@@ -657,6 +861,12 @@
     ],
     "answer": 1,
     "explanation": "The balloon was moving with the 30 mph air, so slower 15 mph air passes it at 30 − 15 = 15 mph; the handbook says this strips the boundary layer, raises heat loss and can dish the envelope. 45 mph adds the speeds as if the layers moved in opposite directions. 0 mph assumes that air moving the same way has no effect, but the speeds differ.",
+    "reasons": [
+      "Air moving the same way still matters when the speeds differ: 30 − 15 = 15 mph across the envelope.",
+      "The balloon was moving with the 30 mph air, so 15 mph air passes it at 30 − 15 = 15 mph, stripping the boundary layer and raising heat loss.",
+      "45 mph adds the speeds as if the layers moved in opposite directions."
+    ],
+    "idea": "In a shear, the envelope feels the difference between its own speed and the new layer's speed.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 2,
@@ -676,6 +886,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the same burn adds only a small percentage of the heat a heavily loaded balloon needs, but a much larger percentage for a light one, which is a simple way to see responsiveness. Flame height depends on the burner, not the load. Envelope volume is the same whatever the load.",
+    "reasons": [
+      "The same burn adds a small share of the heat a heavy balloon needs, but a much larger share for a light one.",
+      "Flame height depends on the burner, not the load.",
+      "Envelope volume is the same whatever the load."
+    ],
+    "idea": "How much a burn changes the flight path depends on its size compared with the total heat the load needs.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 2,
@@ -695,6 +911,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook lists movement of crown lines, handling lines, throat ropes, the skirt or even the basket as signs of shear. A shear tends to cost heat, so a rising temperature reading is not the sign. A yellow pilot light points to a fuel or burner issue, not shear.",
+    "reasons": [
+      "A yellow pilot light points to a fuel or burner issue, not shear.",
+      "A shear tends to cost heat, so a rising temperature reading is not the sign.",
+      "The handbook lists movement of crown lines, handling lines, throat ropes, the skirt or even the basket as signs of shear."
+    ],
+    "idea": "Wind shear shows up as movement in the balloon's lines, fabric and basket.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 1,
@@ -714,6 +936,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says that as the balloon enters slower air and distorts, false lift exists for a moment and masks the heat loss; when the balloon slows and leaves the faster air, the false lift and dishing disappear and it can descend out of control. The surface layer need not be warmer. Basket swing is not the cause described.",
+    "reasons": [
+      "The surface layer need not be warmer. The delay comes from brief false lift hiding the heat loss.",
+      "Basket swing is not the cause the handbook describes.",
+      "Entering slower air, brief false lift masks the heat loss; when it and the dishing disappear, the balloon can descend out of control."
+    ],
+    "idea": "After descending into slower air, expect the extra lift to vanish moments later and have heat ready.",
     "ref": "FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 3,
@@ -733,6 +961,12 @@
     ],
     "answer": 0,
     "explanation": "In the handbook's approach example the balloon loses some lift from the cooling effect of the wind direction change, so the descent rate should be closely monitored during the turn. A wind shift does not change burner output. The turn cools the envelope rather than heating it.",
+    "reasons": [
+      "In the handbook's example, the wind direction change cools the envelope and costs some lift, so watch the descent rate.",
+      "A wind shift does not change burner output.",
+      "The turn cools the envelope rather than heating it."
+    ],
+    "idea": "A change in wind direction cools the envelope, so expect some lost lift during the turn.",
     "ref": "FAA-H-8083-11B Ch. 8 (The Approach)",
     "figure": null,
     "difficulty": 2,
@@ -752,6 +986,12 @@
     ],
     "answer": 2,
     "explanation": "The vent releases hot air from the envelope and draws cooler air in at the mouth, which lowers the overall temperature and lift. Outside air does not press down through the opening; the hot air is escaping upward. The envelope keeps its shape in normal venting, so its volume does not change.",
+    "reasons": [
+      "Outside air does not press down through the opening; the hot air is escaping upward.",
+      "The envelope keeps its shape in normal venting, so its volume does not change.",
+      "The vent releases hot air and draws cooler air in at the mouth, lowering the overall temperature and lift."
+    ],
+    "idea": "Venting works by swapping hot air for cool air, not by changing the envelope's size.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents & Descents) (Descents)",
     "figure": null,
     "difficulty": 1,
@@ -771,6 +1011,12 @@
     ],
     "answer": 0,
     "explanation": "To start a descent from level flight the handbook says to skip one burn, then return to the level-flight routine to hold a constant rate. Stopping all burns lets the balloon keep cooling and the descent keep speeding up. The vent should be used sparingly, not instead of patience, unless a rapid change is needed.",
+    "reasons": [
+      "The handbook says skip one burn, then return to the level-flight routine to hold a constant rate.",
+      "The vent should be used sparingly, mainly when a rapid change is needed.",
+      "Stopping all burns lets the balloon keep cooling, so the descent keeps speeding up."
+    ],
+    "idea": "Small changes to the burn rhythm give gentle, controlled vertical changes.",
     "ref": "FAA-H-8083-11B Ch. 7 (Ascents & Descents) (Descents)",
     "figure": null,
     "difficulty": 1,
@@ -790,6 +1036,12 @@
     ],
     "answer": 1,
     "explanation": "Density altitude measures air density for judging performance; the handbook quotes the AIM that it is not to be used as a height reference. It sets no altitude limit. An altimeter set to 29.92 shows pressure altitude, which does not include the temperature correction.",
+    "reasons": [
+      "Density altitude sets no altitude limit. It measures air density for judging performance.",
+      "Density altitude measures air density for performance: the balloon performs as it would at 7,500 feet in the standard atmosphere.",
+      "An altimeter set to 29.92 shows pressure altitude, which does not include the temperature correction."
+    ],
+    "idea": "Density altitude is a performance number, not a height; the AIM says not to use it as a height reference.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); FAA-H-8083-25C Ch. 4 (Pressure Altitude; Density Altitude; Effect of Pressure, Temperature and Humidity on Density)",
     "figure": null,
     "difficulty": 2,
@@ -809,6 +1061,12 @@
     ],
     "answer": 2,
     "explanation": "The Pilot's Handbook lists high elevation, low atmospheric pressure, high temperature and high humidity as the conditions that make a high density altitude. The second choice has high pressure, low temperature and dry air, all of which make the air denser. The first choice has the right pressure and temperature, but its low elevation and dry air both pull it back toward denser air.",
+    "reasons": [
+      "Low elevation and dry air both pull this set back toward denser air, even with low pressure and heat.",
+      "High pressure, low temperature and dry air all make the air denser, which lowers density altitude.",
+      "The Pilot's Handbook lists high elevation, low pressure, high temperature and high humidity as the conditions for high density altitude."
+    ],
+    "idea": "High elevation, low pressure, heat and humidity all thin the air and raise density altitude.",
     "ref": "FAA-H-8083-25C Ch. 4 (Pressure Altitude; Density Altitude; Effect of Pressure, Temperature and Humidity on Density)",
     "figure": null,
     "difficulty": 1,
@@ -828,6 +1086,12 @@
     ],
     "answer": 1,
     "explanation": "With 29.92 in the window the altimeter shows height above the standard datum plane, which is pressure altitude. With the local setting it shows indicated altitude, close to true elevation at the field. Zeroing it at the field gives height above the field, not pressure altitude.",
+    "reasons": [
+      "Zeroing the altimeter at the field gives height above the field, not pressure altitude.",
+      "With 29.92 in the window, the altimeter shows height above the standard datum plane, which is pressure altitude.",
+      "With the local setting, it shows indicated altitude, close to true elevation at the field."
+    ],
+    "idea": "Pressure altitude is what the altimeter reads with 29.92 set.",
     "ref": "FAA-H-8083-25C Ch. 4 (Pressure Altitude; Density Altitude; Effect of Pressure, Temperature and Humidity on Density)",
     "figure": null,
     "difficulty": 1,
@@ -847,6 +1111,12 @@
     ],
     "answer": 1,
     "explanation": "Density varies directly with pressure, so lower pressure means thinner air; the pressure altitude rises by about 460 feet (from −257 to +205 on the conversion table). Higher pressure, not lower, would make the air denser. Temperature is only one of the factors; pressure changes density on its own.",
+    "reasons": [
+      "Temperature is only one factor. Pressure changes density on its own.",
+      "Density varies directly with pressure, so lower pressure means thinner air; pressure altitude rises about 460 feet.",
+      "Higher pressure, not lower, would make the air denser."
+    ],
+    "idea": "A falling altimeter setting means thinner air and less lift, even at the same temperature.",
     "ref": "FAA-H-8083-25C Ch. 4 (Pressure Altitude; Density Altitude; Effect of Pressure, Temperature and Humidity on Density); FAA-H-8083-25C Ch. 11 (Fig. 11-3, altimeter conversion)",
     "figure": null,
     "difficulty": 2,
@@ -866,6 +1136,12 @@
     ],
     "answer": 0,
     "explanation": "The handbook says the figure is set in the design criteria, addressed in the Type Certificate Data Sheet, and found on the weight and balance page of that balloon's flight manual. Part 31 tells manufacturers how to establish weight limits but lists no weights. Pilot certificates carry no gross weight limits.",
+    "reasons": [
+      "The handbook says it is set in the design, addressed in the Type Certificate Data Sheet, and on the flight manual's weight and balance page.",
+      "Pilot certificates carry no gross weight limits.",
+      "Part 31 tells manufacturers how to establish weight limits, but it lists no weights."
+    ],
+    "idea": "Each balloon's weight limits come from its own certification data and flight manual.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); 14 CFR 31.14(c)",
     "figure": null,
     "difficulty": 1,
@@ -885,6 +1161,12 @@
     ],
     "answer": 0,
     "explanation": "Useful load is the pilot, passengers, equipment and fuel (maximum gross weight minus basic empty weight); payload in aviation is the weight of occupants, cargo and baggage, and the handbook notes the two are often confused. The second choice reverses the two terms. They are not the same, because fuel and equipment count only in useful load.",
+    "reasons": [
+      "Useful load is the pilot, passengers, equipment and fuel; payload is only occupants, cargo and baggage.",
+      "This reverses the two terms. Fuel counts in useful load, not payload.",
+      "They are not the same, because fuel and equipment count in useful load but not in payload."
+    ],
+    "idea": "Useful load is everything added to the empty balloon; payload is just the people and their things.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 1,
@@ -904,6 +1186,12 @@
     ],
     "answer": 0,
     "explanation": "Section 31.14 sets maximum weight as the highest weight at which compliance with each applicable requirement is shown, no more than the design maximum for structural loads or the highest weight meeting the flight requirements. It is not simply what the envelope can lift at a given temperature, which is why a cold day does not raise it. A pilot's chart work cannot change a certificated limit.",
+    "reasons": [
+      "31.14 sets maximum weight as the highest weight at which compliance with each applicable requirement is shown.",
+      "Maximum weight is not simply what the envelope can lift at a given temperature, which is why a cold day does not raise it.",
+      "A pilot's chart work cannot change a certificated limit."
+    ],
+    "idea": "Maximum weight is a certification limit: performance charts can lower your usable weight, never raise it.",
     "ref": "14 CFR 31.14(b); 14 CFR 91.9(a)",
     "figure": null,
     "difficulty": 2,
@@ -923,6 +1211,12 @@
     ],
     "answer": 1,
     "explanation": "Section 31.17 requires a climb of at least 300 feet in the first minute after takeoff at a steady rate, shown at maximum weight (with a +5 percent tolerance) at each altitude and temperature for which approval is sought. 100 feet is too low. 500 feet per minute is a fast climb the handbook mentions for maneuvering, not the certification standard.",
+    "reasons": [
+      "100 feet is too low. 31.17 requires at least 300 feet in the first minute.",
+      "31.17 requires a steady climb of at least 300 feet in the first minute after takeoff at maximum weight.",
+      "500 feet per minute is a fast climb the handbook mentions for maneuvering, not the certification standard."
+    ],
+    "idea": "Certification only guarantees a modest climb at maximum weight: at least 300 feet in the first minute.",
     "ref": "14 CFR 31.17",
     "figure": null,
     "difficulty": 2,
@@ -942,6 +1236,12 @@
     ],
     "answer": 0,
     "explanation": "Paragraphs (b)(6), (7) and (8) of 61.125 are weight and balance computations, use of performance charts, and the significance and effects of exceeding aircraft performance limitations. Propane repairs, fabric testing, load tape inspection and burner testing are maintenance subjects, not part of that list.",
+    "reasons": [
+      "Paragraphs (b)(6), (7) and (8) are weight and balance computations, use of performance charts, and effects of exceeding performance limits.",
+      "Propane system repair and fabric porosity testing are maintenance subjects, not on that 61.125(b) list.",
+      "Load tape inspection and burner testing are maintenance subjects, not part of that list."
+    ],
+    "idea": "The commercial loading knowledge is computing weight, reading performance charts, and knowing what exceeding limits does.",
     "ref": "14 CFR 61.125(b)(6)-(8)",
     "figure": null,
     "difficulty": 1,
@@ -961,6 +1261,12 @@
     ],
     "answer": 0,
     "explanation": "Fuel weighs 45 × 4.2 = 189 pounds. 1,700 − 640 − 189 − 185 − 25 = 661 pounds, and 661 ÷ 170 = 3.89, so 3 passengers; a fraction of a passenger cannot be rounded up. 4 rounds 3.89 up, which puts the balloon over its limit. 5 leaves out the 189 pounds of fuel (850 ÷ 170 = 5).",
+    "reasons": [
+      "Fuel is 45 × 4.2 = 189 pounds. 1,700 − 640 − 189 − 185 − 25 = 661, and 661 ÷ 170 = 3.89, so 3 passengers.",
+      "4 rounds 3.89 up, which puts the balloon over its limit. A fraction of a passenger cannot be rounded up.",
+      "5 leaves out the 189 pounds of fuel (850 ÷ 170 = 5)."
+    ],
+    "idea": "Subtract every item, fuel included, from the limit, and always round the passenger count down.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -980,6 +1286,12 @@
     ],
     "answer": 2,
     "explanation": "1,400 − 620 − 190 − 480 − 20 = 90 pounds for fuel, and 90 ÷ 4.2 = 21.4, so 21 gallons. 26 gallons leaves out the 20 pounds of equipment. 66 gallons leaves out the pilot. With so little fuel allowed, the better plan is likely one fewer passenger.",
+    "reasons": [
+      "66 gallons leaves out the pilot's 190 pounds.",
+      "26 gallons leaves out the 20 pounds of equipment.",
+      "1,400 − 620 − 190 − 480 − 20 = 90 pounds for fuel, and 90 ÷ 4.2 = 21.4, so 21 gallons."
+    ],
+    "idea": "Fuel gets only the weight left after everything else; if that is too little, carry one fewer passenger.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -999,6 +1311,12 @@
     ],
     "answer": 0,
     "explanation": "The smaller limit wins, so start from the chart's 1,520 pounds. Fuel is 40 × 4.2 = 168 pounds, and 1,520 − 650 − 168 − 175 = 527 pounds. 807 pounds starts from the 1,800-pound maximum, which today's air cannot lift. 695 pounds forgets the fuel.",
+    "reasons": [
+      "The chart's 1,520 is the smaller limit, so start there. Fuel is 168 pounds, and 1,520 − 650 − 168 − 175 = 527 pounds.",
+      "695 pounds forgets the 168 pounds of fuel.",
+      "807 pounds starts from the 1,800-pound maximum, which today's air cannot lift."
+    ],
+    "idea": "Use the smaller of the maximum gross weight and the day's chart lift.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); 14 CFR 91.9(a)",
     "figure": null,
     "difficulty": 2,
@@ -1018,6 +1336,12 @@
     ],
     "answer": 2,
     "explanation": "Fuel is 40 × 4.2 = 168 pounds, so 1,080 − 168 − 22 = 890 pounds of payload. 912 pounds forgets the equipment. 1,058 pounds forgets the fuel, treating useful load and payload as the same thing.",
+    "reasons": [
+      "1,058 pounds forgets the fuel, treating useful load and payload as the same thing.",
+      "912 pounds forgets the 22 pounds of equipment.",
+      "Fuel is 40 × 4.2 = 168 pounds, so 1,080 − 168 − 22 = 890 pounds of payload."
+    ],
+    "idea": "Payload is what remains of the useful load after fuel and equipment.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -1037,6 +1361,12 @@
     ],
     "answer": 1,
     "explanation": "Adding the missing 140 pounds to a figure that was 40 pounds under gives 140 − 40 = 100 pounds over. 140 pounds ignores the 40-pound margin the sum already had. 40 pounds repeats the old margin as if it were the overage.",
+    "reasons": [
+      "40 pounds repeats the old margin as if it were the overage.",
+      "Adding the missing 140 pounds to a sum that was 40 pounds under gives 140 − 40 = 100 pounds over.",
+      "140 pounds ignores the 40-pound margin the sum already had."
+    ],
+    "idea": "A forgotten item uses up the margin first; the overage is whatever is left after that.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 1,
@@ -1056,6 +1386,12 @@
     ],
     "answer": 2,
     "explanation": "The fuel is 15 × 4.2 = 63 pounds, plus the 32-pound tank, for 95 pounds. 63 pounds counts only the propane. 47 pounds adds 15 gallons as if they were 15 pounds. The pilot must still meet the fuel plan with the tanks that remain.",
+    "reasons": [
+      "47 pounds adds 15 gallons as if they were 15 pounds.",
+      "63 pounds counts only the propane, not the 32-pound tank.",
+      "The fuel is 15 × 4.2 = 63 pounds, plus the 32-pound tank, for 95 pounds."
+    ],
+    "idea": "A full tank weighs the tank plus its fuel, and the fuel plan must still work without it.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); FAA-H-8083-11B Ch. 6 (Performance Planning/Fuel Planning)",
     "figure": null,
     "difficulty": 1,
@@ -1075,6 +1411,12 @@
     ],
     "answer": 0,
     "explanation": "26 × 4.2 = 109.2 pounds of fuel burned, so 1,480 − 109.2 ≈ 1,371 pounds; the lighter balloon needs a slightly lower envelope temperature to hold level near landing. 1,454 pounds subtracts the gallons as if they were pounds. 1,480 pounds ignores that burned propane leaves the balloon as exhaust, so the gross weight falls during the flight.",
+    "reasons": [
+      "26 × 4.2 = 109.2 pounds of fuel burned, so 1,480 − 109.2 is about 1,371 pounds.",
+      "1,454 pounds subtracts the gallons as if they were pounds.",
+      "Burned propane leaves the balloon as exhaust, so gross weight falls during the flight."
+    ],
+    "idea": "A balloon gets lighter as it burns fuel, so it needs slightly less heat late in the flight.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 1,
@@ -1094,6 +1436,12 @@
     ],
     "answer": 1,
     "explanation": "Each passenger is 182 − 150 = 32 pounds heavier than planned, and 4 × 32 = 128 pounds over. 32 pounds is the error for one person only. 728 pounds is the passengers' actual total weight, not the overage. Ask for real weights rather than guessing.",
+    "reasons": [
+      "32 pounds is the error for one person only. With four passengers it is 4 × 32.",
+      "Each passenger is 182 − 150 = 32 pounds heavier than planned, so 4 × 32 = 128 pounds over.",
+      "728 pounds is the passengers' actual total weight, not the overage."
+    ],
+    "idea": "Small per-person weight errors multiply across the basket, so ask for real weights.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 1,
@@ -1113,6 +1461,12 @@
     ],
     "answer": 0,
     "explanation": "The planned 1,010 pounds must come down to 755 pounds: 1,010 − 755 = 255 pounds. 295 pounds is the whole drop in useful load (1,050 − 755) and ignores the 40-pound margin the plan already had. 335 pounds adds that margin instead of subtracting it.",
+    "reasons": [
+      "The planned 1,010 pounds must come down to 755: 1,010 − 755 = 255 pounds.",
+      "295 pounds is the whole drop in useful load (1,050 − 755) and ignores the 40-pound margin the plan already had.",
+      "335 pounds adds the 40-pound margin instead of subtracting it."
+    ],
+    "idea": "Compare the plan with the new limit directly, not with the old one.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -1132,6 +1486,12 @@
     ],
     "answer": 1,
     "explanation": "1,250 − 1,120 = 130 pounds more than the balloon is expected to lift under those limits, so the load must drop, or the planned envelope temperature or altitude limits must change while staying inside the flight manual. The top of the chart's scale is not today's lift. Gross lift is the lift for the whole balloon, so the empty weight is included in what it must carry.",
+    "reasons": [
+      "The top of the chart's scale is not today's lift. Under these limits the expected gross lift is 1,120 pounds.",
+      "1,250 − 1,120 = 130 pounds more than the balloon can lift, so the load must drop or the limits change, within the flight manual.",
+      "Gross lift is the lift for the whole balloon, so the empty weight is included in what it must carry."
+    ],
+    "idea": "The chart's gross lift must cover the whole balloon's weight, empty weight included.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning) (Fig. 3-13)",
     "figure": null,
     "difficulty": 2,
@@ -1151,6 +1511,12 @@
     ],
     "answer": 0,
     "explanation": "The chart is entered at ambient temperature, traced to envelope temperature, then to pressure altitude, and read as gross lift; any three give the fourth. Wind and fuel quantity are not chart inputs. Envelope volume and burner output are built into the chart for that balloon, and the chart reads gross lift, not payload.",
+    "reasons": [
+      "The chart links ambient temperature, envelope temperature, pressure altitude and gross lift; any three give the fourth.",
+      "Wind speed and fuel quantity are not chart inputs.",
+      "Envelope volume and burner output are built into each balloon's chart, and the chart reads gross lift, not payload."
+    ],
+    "idea": "A balloon performance chart ties together outside temperature, envelope temperature, pressure altitude and gross lift.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning) (Fig. 3-13)",
     "figure": null,
     "difficulty": 2,
@@ -1170,6 +1536,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says the chart need not be worked at the start of every flight, and a listing for the home area is acceptable as long as it is available and consulted when appropriate. Nothing requires reworking the chart each time. A card never replaces the flight manual's limits or procedures.",
+    "reasons": [
+      "The handbook says the chart need not be worked at the start of every flight.",
+      "A card never replaces the flight manual's limits or procedures.",
+      "The handbook says a home-area listing is acceptable as long as it is available and consulted when appropriate."
+    ],
+    "idea": "Precomputed load data is fine for familiar conditions, but the flight manual still governs.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 1,
@@ -1189,6 +1561,12 @@
     ],
     "answer": 2,
     "explanation": "Plan for the warmest air expected during the flight, since lift falls as the day warms: 1,510 pounds at 60°F. 1,640 pounds is good only at launch and leaves the balloon heavy later in the flight. 1,575 pounds averages the two, which still exceeds what the balloon can lift by landing time.",
+    "reasons": [
+      "1,640 pounds is good only at launch, and leaves the balloon heavy later in the flight.",
+      "1,575 pounds averages the two, which still exceeds what the balloon can lift by landing time.",
+      "Lift falls as the day warms, so plan for the warmest air expected: 1,510 pounds at 60°F."
+    ],
+    "idea": "Plan the load for the warmest air the flight will meet, not the launch conditions.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -1208,6 +1586,12 @@
     ],
     "answer": 0,
     "explanation": "Lifting capacity falls with altitude, so plan for the highest altitude in the flight: 1,340 pounds at 5,000 feet. 1,560 pounds works only near the launch altitude. 1,450 pounds is the 3,000-foot value and would leave the balloon unable to hold 5,000 feet within its limit.",
+    "reasons": [
+      "Lifting capacity falls with altitude, so plan for the highest altitude in the flight: 1,340 pounds at 5,000 feet.",
+      "1,450 pounds is the 3,000-foot value and would leave the balloon unable to hold 5,000 feet within its limit.",
+      "1,560 pounds works only near the launch altitude."
+    ],
+    "idea": "Plan the load for the highest altitude the flight will reach.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -1227,6 +1611,12 @@
     ],
     "answer": 2,
     "explanation": "Lift comes from the temperature difference, so more weight needs more heat; once the envelope reaches its limit, no more lift is available. The burner's output does not depend on the basket load. The limit is a flight manual operating limitation that applies throughout the flight.",
+    "reasons": [
+      "The limit is a flight manual operating limitation that applies throughout the flight.",
+      "The burner's output does not depend on the basket load.",
+      "More weight needs more heat, and once the envelope reaches its limit, no more lift is available."
+    ],
+    "idea": "The envelope temperature limit is effectively a lift limit, so it caps the load.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); 14 CFR 91.9(a)",
     "figure": null,
     "difficulty": 1,
@@ -1246,6 +1636,12 @@
     ],
     "answer": 2,
     "explanation": "With the envelope near its limit just for level flight, the pilot cannot add heat to climb over an obstacle, stop a descent or answer a shear without exceeding the limit; the handbook warns that shear is very dangerous to the low-level flight of a fully loaded balloon. A hot, heavy balloon descends readily once heat is held back. Propane pressure rises with temperature, not falls.",
+    "reasons": [
+      "A hot, heavy balloon descends readily once heat is held back, so a slow descent is not the problem.",
+      "Propane pressure rises with temperature, not falls.",
+      "Near the limit just to hold level, the pilot cannot add heat to climb, stop a descent or answer a shear without exceeding it."
+    ],
+    "idea": "Keep a reserve of heat between what the load needs and the envelope's limit.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); FAA-H-8083-11B Ch. 6 (Diminished Capacity)",
     "figure": null,
     "difficulty": 2,
@@ -1265,6 +1661,12 @@
     ],
     "answer": 0,
     "explanation": "The maximum envelope temperature is a manufacturer's limitation in the flight manual (the handbook calls going past it an overtemp), and 91.9 requires staying within it; the handbook gives 250°F as the maximum continuous temperature for most balloons and warns that heat degrades fabric coatings and shortens fabric life. The damage builds up without showing, so neither visible scorching nor a short burn is a safe test. Instructor's note (Brian Lynch): most envelopes are limited to 250°F; older polyester envelopes such as Firefly's were 300°F, and Kubicek's is 275°F. Running hot slowly weakens the fabric: what isn't apparent right away becomes weak fabric long term.",
+    "reasons": [
+      "Heat degrades fabric coatings and shortens fabric life, and the damage builds up without showing. The limit is in the flight manual: 250°F for most balloons, 275°F for Kubicek, 300°F for older Firefly polyester.",
+      "The damage builds up without showing, so visible scorching is not a safe test.",
+      "A short burn is not a safe test; the damage adds up. Exceeding the limit also breaks 91.9, which requires operating within the flight manual's limitations."
+    ],
+    "idea": "The envelope temperature limit is a flight manual limitation; going over it (an overtemp) weakens fabric unseen, so treat it as a hard ceiling.",
     "ref": "FAA-H-8083-11B Glossary (Limitations; Overtemp); FAA-H-8083-11B Ch. 3 (Weather: flying in precipitation); 14 CFR 91.9(a); 14 CFR 31.81(a)(1)",
     "figure": null,
     "difficulty": 2,
@@ -1284,6 +1686,12 @@
     ],
     "answer": 0,
     "explanation": "Useful load is the potential weight of the pilot, passengers, equipment and fuel, found by subtracting the basic empty weight from the maximum gross weight. The basic empty weight in the flight manual does not include the pilot or the fuel. Leaving either out makes the balloon heavier than the pilot thinks.",
+    "reasons": [
+      "Useful load is the pilot, passengers, equipment and fuel: maximum gross weight minus basic empty weight.",
+      "The basic empty weight does not include the pilot. Leaving the pilot out makes the balloon heavier than planned.",
+      "The basic empty weight includes neither the pilot nor the fuel."
+    ],
+    "idea": "Everything not in the basic empty weight, pilot and fuel included, comes out of the useful load.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 1,
@@ -1303,6 +1711,12 @@
     ],
     "answer": 2,
     "explanation": "Fuel is 45 × 4.2 = 189 pounds. From the chart's 1,430: 1,430 − 700 − 189 − 180 − 21 = 340 pounds, and 340 ÷ 165 = 2.06, so 2. 4 uses the 1,900-pound maximum, which today's air cannot lift. 3 leaves out the fuel.",
+    "reasons": [
+      "4 uses the 1,900-pound maximum, which today's air cannot lift.",
+      "3 leaves out the 189 pounds of fuel.",
+      "Fuel is 189 pounds. 1,430 − 700 − 189 − 180 − 21 = 340, and 340 ÷ 165 = 2.06, so 2."
+    ],
+    "idea": "On hot days the chart's gross lift, not the maximum gross weight, usually sets the passenger count.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": null,
     "difficulty": 2,
@@ -1322,6 +1736,12 @@
     ],
     "answer": 2,
     "explanation": "The handbook says the performance chart is in the flight manual for the particular balloon, and 91.9 requires operating within that balloon's limits. A smaller balloon's chart is not conservative for a different envelope; the numbers simply do not apply. Charts differ by envelope size and model, so one chart cannot serve them all.",
+    "reasons": [
+      "A smaller balloon's chart is not conservative for a different envelope; its numbers simply do not apply.",
+      "Charts differ by envelope size and model, so one chart cannot serve them all.",
+      "The performance chart is in the flight manual for that particular balloon, and 91.9 requires operating within its limits."
+    ],
+    "idea": "Performance data belongs to one specific balloon; use the flight manual for the one you fly.",
     "ref": "FAA-H-8083-11B Ch. 3 (Performance Planning); 14 CFR 91.9(a)",
     "figure": null,
     "difficulty": 1,
@@ -1341,6 +1761,12 @@
     ],
     "answer": 1,
     "explanation": "Pressure altitude is 1,200 + 112 = 1,312 feet. On the chart, go up from 34°C to the 1,312-foot pressure altitude line, then straight across: about 3,800 feet. Standard temperature at 1,312 feet is about 12°C, so the air is about 22° warmer than standard, which is why the density altitude is above the pressure altitude. 1,300 feet is the pressure altitude alone, with no temperature correction. 5,100 feet treats the whole 34°C as the amount above standard, instead of the 22° difference.",
+    "reasons": [
+      "1,300 feet is the pressure altitude alone (1,200 + 112), with no temperature correction.",
+      "Pressure altitude is 1,312 feet. 34°C is about 22° above the 12°C standard there, and the chart gives about 3,800 feet.",
+      "5,100 feet treats the whole 34°C as the amount above standard, instead of the 22° difference."
+    ],
+    "idea": "Find pressure altitude first, then correct for how far the temperature is from standard at that altitude.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 2,
@@ -1363,6 +1789,12 @@
     ],
     "answer": 1,
     "explanation": "Pressure altitude is 3,500 − 165 = 3,335 feet. On the chart, go up from 28°C to the 3,335-foot pressure altitude line, then straight across: about 5,600 feet. Standard temperature at 3,335 feet is about 8°C, so the air is about 20° warmer than standard, which is why the density altitude is above the pressure altitude. 3,300 feet is the pressure altitude alone, with no temperature correction. 6,500 feet treats the whole 28°C as the amount above standard, instead of the 20° difference.",
+    "reasons": [
+      "3,300 feet is the pressure altitude alone (3,500 − 165), with no temperature correction.",
+      "Pressure altitude is 3,335 feet. 28°C is about 20° above the 8°C standard there, and the chart gives about 5,600 feet.",
+      "6,500 feet treats the whole 28°C as the amount above standard, instead of the 20° difference."
+    ],
+    "idea": "High pressure lowers pressure altitude, but heat can still push density altitude well above the field.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 2,
@@ -1385,6 +1817,12 @@
     ],
     "answer": 2,
     "explanation": "Pressure altitude is 5,350 − 73 = 5,277 feet. On the chart, go up from 30°C to the 5,277-foot pressure altitude line, then straight across: about 8,100 feet. Standard temperature at 5,277 feet is about 5°C, so the air is about 25° warmer than standard, which is why the density altitude is above the pressure altitude. 5,300 feet is the pressure altitude alone, with no temperature correction. 7,000 feet uses 15°C as standard instead of the standard temperature at that altitude (about 5°C).",
+    "reasons": [
+      "5,300 feet is the pressure altitude alone (5,350 − 73), with no temperature correction.",
+      "7,000 feet uses 15°C as standard instead of about 5°C, the standard temperature at 5,277 feet.",
+      "Pressure altitude is 5,277 feet. 30°C is about 25° above the 5°C standard there, and the chart gives about 8,100 feet."
+    ],
+    "idea": "Standard temperature drops with altitude, so compare with the standard at that pressure altitude, not 15°C.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 2,
@@ -1407,6 +1845,12 @@
     ],
     "answer": 0,
     "explanation": "Pressure altitude is 1,650 − 257 = 1,393 feet. On the chart, go up from 2°C to the 1,393-foot pressure altitude line, then straight across: about 200 feet. Standard temperature at 1,393 feet is about 12°C, so the air is about 10° colder than standard, which is why the density altitude is below the pressure altitude. 1,400 feet is the pressure altitude alone, with no temperature correction. 2,600 feet puts the correction on the wrong side: the air is colder than standard, so density altitude is below pressure altitude, not above it.",
+    "reasons": [
+      "Pressure altitude is 1,393 feet. 2°C is about 10° colder than the 12°C standard there, so the chart gives about 200 feet.",
+      "1,400 feet is the pressure altitude alone (1,650 − 257), with no temperature correction.",
+      "2,600 feet puts the correction on the wrong side. Colder than standard means density altitude is below pressure altitude."
+    ],
+    "idea": "Air colder than standard gives a density altitude below the pressure altitude.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1429,6 +1873,12 @@
     ],
     "answer": 2,
     "explanation": "Pressure altitude is 6,200 + 298 = 6,498 feet. On the chart, go up from 18°C to the 6,498-foot pressure altitude line, then straight across: about 8,300 feet. Standard temperature at 6,498 feet is about 2°C, so the air is about 16° warmer than standard, which is why the density altitude is above the pressure altitude. 6,500 feet is the pressure altitude alone, with no temperature correction. 6,900 feet uses 15°C as standard instead of the standard temperature at that altitude (about 2°C).",
+    "reasons": [
+      "6,500 feet is the pressure altitude alone (6,200 + 298), with no temperature correction.",
+      "6,900 feet uses 15°C as standard instead of about 2°C, the standard temperature at 6,498 feet.",
+      "Pressure altitude is 6,498 feet. 18°C is about 16° above the 2°C standard there, and the chart gives about 8,300 feet."
+    ],
+    "idea": "At mountain sites even a mild morning is well above standard temperature, so density altitude climbs fast.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 2,
@@ -1451,6 +1901,12 @@
     ],
     "answer": 1,
     "explanation": "With the altimeter at 29.92, pressure altitude equals field elevation, 2,000 feet. On the chart, go up from 35°C to the 2,000-foot pressure altitude line, then straight across: about 4,700 feet. Standard temperature at 2,000 feet is about 11°C, so the air is about 24° warmer than standard, which is why the density altitude is above the pressure altitude. 2,000 feet is the pressure altitude alone, with no temperature correction. 5,900 feet treats the whole 35°C as the amount above standard, instead of the 24° difference.",
+    "reasons": [
+      "2,000 feet is the pressure altitude alone, with no temperature correction.",
+      "At 29.92, pressure altitude equals the 2,000-foot field elevation. 35°C is about 24° above the 11°C standard, giving about 4,700 feet.",
+      "5,900 feet treats the whole 35°C as the amount above standard, instead of the 24° difference."
+    ],
+    "idea": "A standard altimeter setting removes only the pressure correction; temperature still moves density altitude.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 2,
@@ -1473,6 +1929,12 @@
     ],
     "answer": 0,
     "explanation": "Pressure altitude is 8,100 − 73 = 8,027 feet. On the chart, go up from 20°C to the 8,027-foot pressure altitude line, then straight across: about 10,400 feet. Standard temperature at 8,027 feet is about −1°C, so the air is about 21° warmer than standard, which is why the density altitude is above the pressure altitude. 8,600 feet uses 15°C as standard instead of the standard temperature at that altitude (about −1°C). 8,000 feet is the pressure altitude alone, with no temperature correction.",
+    "reasons": [
+      "Pressure altitude is 8,027 feet. 20°C is about 21° above the −1°C standard there, and the chart gives about 10,400 feet.",
+      "8,600 feet uses 15°C as standard instead of about −1°C, the standard temperature at 8,027 feet.",
+      "8,000 feet is the pressure altitude alone (8,100 − 73), with no temperature correction."
+    ],
+    "idea": "High launch sites on warm days can have density altitudes thousands of feet above the field.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1495,6 +1957,12 @@
     ],
     "answer": 0,
     "explanation": "Pressure altitude is 4,400 − 440 = 3,960 feet. On the chart, go up from −8°C to the 3,960-foot pressure altitude line, then straight across: about 2,100 feet. Standard temperature at 3,960 feet is about 7°C, so the air is about 15° colder than standard, which is why the density altitude is below the pressure altitude. 3,200 feet applies the altimeter conversion factor with the wrong sign (4,400 + 440 = 4,840 feet). 5,800 feet puts the correction on the wrong side: the air is colder than standard, so density altitude is below pressure altitude, not above it.",
+    "reasons": [
+      "Pressure altitude is 4,400 − 440 = 3,960 feet. −8°C is about 15° colder than the 7°C standard, so the chart gives about 2,100 feet.",
+      "3,200 feet starts from the wrong pressure altitude: the conversion factor applied with the wrong sign (4,400 + 440 = 4,840 feet).",
+      "5,800 feet puts the correction on the wrong side. Colder than standard means density altitude is below pressure altitude."
+    ],
+    "idea": "High pressure and cold air both make the air denser, pulling density altitude below field elevation.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1517,6 +1985,12 @@
     ],
     "answer": 1,
     "explanation": "Pressure altitude is 300 + 485 = 785 feet. On the chart, go up from 38°C to the 785-foot pressure altitude line, then straight across: about 3,600 feet. Standard temperature at 785 feet is about 13°C, so the air is about 25° warmer than standard, which is why the density altitude is above the pressure altitude. 800 feet is the pressure altitude alone, with no temperature correction. 5,000 feet treats the whole 38°C as the amount above standard, instead of the 25° difference.",
+    "reasons": [
+      "800 feet is the pressure altitude alone (300 + 485), with no temperature correction.",
+      "Pressure altitude is 785 feet. 38°C is about 25° above the 13°C standard there, and the chart gives about 3,600 feet.",
+      "5,000 feet treats the whole 38°C as the amount above standard, instead of the 25° difference."
+    ],
+    "idea": "Even near sea level, strong heat and low pressure can raise density altitude by thousands of feet.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 2,
@@ -1539,6 +2013,12 @@
     ],
     "answer": 2,
     "explanation": "Pressure altitude is 7,000 + 579 = 7,579 feet. On the chart, go up from 10°C to the 7,579-foot pressure altitude line, then straight across: about 8,700 feet. Standard temperature at 7,579 feet is about −0°C, so the air is about 10° warmer than standard, which is why the density altitude is above the pressure altitude. 7,600 feet is the pressure altitude alone, with no temperature correction. 8,000 feet skips the altimeter correction and uses the 7,000-foot line for field elevation instead of the pressure altitude line.",
+    "reasons": [
+      "7,600 feet is the pressure altitude alone (7,000 + 579), with no temperature correction.",
+      "8,000 feet skips the altimeter correction, entering the chart at the 7,000-foot field elevation instead of the 7,579-foot pressure altitude.",
+      "Pressure altitude is 7,579 feet. 10°C is about 10° above the roughly 0°C standard there, and the chart gives about 8,700 feet."
+    ],
+    "idea": "Enter the chart with pressure altitude, never field elevation, especially when a low lowers the altimeter setting.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1561,6 +2041,12 @@
     ],
     "answer": 0,
     "explanation": "Pressure altitude is 3,800 − 622 = 3,178 feet. On the chart, go up from −12°C to the 3,178-foot pressure altitude line, then straight across: about 600 feet. Standard temperature at 3,178 feet is about 9°C, so the air is about 21° colder than standard, which is why the density altitude is below the pressure altitude. 3,200 feet is the pressure altitude alone, with no temperature correction. 5,800 feet puts the correction on the wrong side: the air is colder than standard, so density altitude is below pressure altitude, not above it.",
+    "reasons": [
+      "Pressure altitude is 3,800 − 622 = 3,178 feet. −12°C is about 21° colder than the 9°C standard, so the chart gives about 600 feet.",
+      "3,200 feet is the pressure altitude alone, with no temperature correction.",
+      "5,800 feet puts the correction on the wrong side. Colder than standard means density altitude is below pressure altitude."
+    ],
+    "idea": "When the air is colder than standard, the temperature correction lowers density altitude instead of raising it.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1583,6 +2069,12 @@
     ],
     "answer": 2,
     "explanation": "Pressure altitude is 9,000 + 112 = 9,112 feet. On the chart, go up from 20°C to the 9,112-foot pressure altitude line, then straight across: about 11,700 feet. Standard temperature at 9,112 feet is about −3°C, so the air is about 23° warmer than standard, which is why the density altitude is above the pressure altitude. 9,100 feet is the pressure altitude alone, with no temperature correction. 9,700 feet uses 15°C as standard instead of the standard temperature at that altitude (about −3°C).",
+    "reasons": [
+      "9,100 feet is the pressure altitude alone (9,000 + 112), with no temperature correction.",
+      "9,700 feet uses 15°C as standard instead of about −3°C, the standard temperature at 9,112 feet.",
+      "Pressure altitude is 9,112 feet. 20°C is about 23° above the −3°C standard there, and the chart gives about 11,700 feet."
+    ],
+    "idea": "High up, standard temperature is near or below freezing, so a warm day is far above standard.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1605,6 +2097,12 @@
     ],
     "answer": 2,
     "explanation": "Pressure altitude is 3,000 + 957 = 3,957 feet. On the chart, go up from 22°C to the 3,957-foot pressure altitude line, then straight across: about 5,700 feet. Standard temperature at 3,957 feet is about 7°C, so the air is about 15° warmer than standard, which is why the density altitude is above the pressure altitude. 3,300 feet applies the altimeter conversion factor with the wrong sign (3,000 − 957 = 2,043 feet). 4,000 feet is the pressure altitude alone, with no temperature correction.",
+    "reasons": [
+      "3,300 feet starts from the wrong pressure altitude: the conversion factor applied with the wrong sign (3,000 − 957 = 2,043 feet).",
+      "4,000 feet is the pressure altitude alone (3,000 + 957), with no temperature correction.",
+      "Pressure altitude is 3,957 feet. 22°C is about 15° above the 7°C standard there, and the chart gives about 5,700 feet."
+    ],
+    "idea": "A low altimeter setting adds to field elevation; a high one subtracts from it.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1627,6 +2125,12 @@
     ],
     "answer": 0,
     "explanation": "Pressure altitude is field elevation plus the conversion factor for 30.30: 2,750 − 348 = 2,402, about 2,400 feet; temperature plays no part. 3,100 feet applies the factor with the wrong sign. 3,500 feet is the density altitude, which adds the temperature correction the question did not ask for.",
+    "reasons": [
+      "2,750 − 348 = 2,402, about 2,400 feet. Temperature plays no part in pressure altitude.",
+      "3,100 feet applies the conversion factor for 30.30 with the wrong sign.",
+      "3,500 feet is the density altitude, which adds a temperature correction the question did not ask for."
+    ],
+    "idea": "Pressure altitude uses only field elevation and the altimeter setting; temperature enters only for density altitude.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 1,
@@ -1649,6 +2153,12 @@
     ],
     "answer": 1,
     "explanation": "Pressure altitude is field elevation plus the conversion factor for 29.20: 5,100 + 673 = 5,773, about 5,800 feet; temperature plays no part. 4,400 feet applies the factor with the wrong sign. 7,200 feet is the density altitude, which adds the temperature correction the question did not ask for.",
+    "reasons": [
+      "4,400 feet applies the conversion factor for 29.20 with the wrong sign.",
+      "5,100 + 673 = 5,773, about 5,800 feet. Temperature plays no part in pressure altitude.",
+      "7,200 feet is the density altitude, which adds a temperature correction the question did not ask for."
+    ],
+    "idea": "An altimeter setting below 29.92 makes pressure altitude higher than field elevation.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 1,
@@ -1671,6 +2181,12 @@
     ],
     "answer": 0,
     "explanation": "Pressure altitude is field elevation plus the conversion factor for 30.80: 900 − 803 = 97, about 100 feet; temperature plays no part. 1,700 feet applies the factor with the wrong sign. 900 feet is the density altitude (here it happens to equal the field elevation), which adds the temperature correction the question did not ask for.",
+    "reasons": [
+      "900 − 803 = 97, about 100 feet. Temperature plays no part in pressure altitude.",
+      "900 feet is the density altitude here, which adds a temperature correction the question did not ask for.",
+      "1,700 feet applies the conversion factor for 30.80 with the wrong sign."
+    ],
+    "idea": "An altimeter setting above 29.92 makes pressure altitude lower than field elevation.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 1,
@@ -1693,6 +2209,12 @@
     ],
     "answer": 1,
     "explanation": "Pressure altitude is field elevation plus the conversion factor for 28.70: 6,800 + 1,148 = 7,948, about 7,900 feet; temperature plays no part. 5,700 feet applies the factor with the wrong sign. 9,100 feet is the density altitude, which adds the temperature correction the question did not ask for.",
+    "reasons": [
+      "5,700 feet applies the conversion factor for 28.70 with the wrong sign.",
+      "6,800 + 1,148 = 7,948, about 7,900 feet. Temperature plays no part in pressure altitude.",
+      "9,100 feet is the density altitude, which adds a temperature correction the question did not ask for."
+    ],
+    "idea": "Pressure altitude stops after the altimeter correction; don't carry on to density altitude unless asked.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 1,
@@ -1715,6 +2237,12 @@
     ],
     "answer": 2,
     "explanation": "At 7 AM: pressure altitude 1,427 feet, density altitude about 1,200 feet. At 10 AM: pressure altitude 1,427 feet, density altitude about 3,100 feet. The difference is a rise of about 2,000 feet. 3,600 feet treats the 31° change in °F as if it were 31 degrees Celsius; the change is only 17°C. 3,100 feet is the 10 AM density altitude itself, not the change.",
+    "reasons": [
+      "3,600 feet treats the 31° change in °F as if it were 31°C. The change is only 17°C.",
+      "3,100 feet is the 10 AM density altitude itself, not the change.",
+      "Pressure altitude stays 1,427 feet; density altitude goes from about 1,200 to about 3,100 feet, a rise of about 2,000 feet."
+    ],
+    "idea": "Morning warming alone can raise density altitude by thousands of feet in a few hours.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1737,6 +2265,12 @@
     ],
     "answer": 1,
     "explanation": "At 7 AM: pressure altitude 3,835 feet, density altitude about 3,900 feet. At 10 AM: pressure altitude 4,020 feet, density altitude about 6,000 feet. The difference is a rise of about 2,100 feet. 1,600 feet applies the altimeter conversion factors with the wrong sign. 3,700 feet treats the 29° change in °F as if it were 29 degrees Celsius; the change is only 16°C.",
+    "reasons": [
+      "1,600 feet applies the altimeter conversion factors with the wrong sign.",
+      "Density altitude goes from about 3,900 feet at 7 AM to about 6,000 feet at 10 AM, a rise of about 2,100 feet.",
+      "3,700 feet treats the 29° change in °F as if it were 29°C. The change is only 16°C."
+    ],
+    "idea": "Falling pressure and rising temperature both raise density altitude, so their effects add up.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1759,6 +2293,12 @@
     ],
     "answer": 0,
     "explanation": "At 7 AM: pressure altitude 2,252 feet, density altitude about 500 feet. At 10 AM: pressure altitude 2,252 feet, density altitude about 2,400 feet. The difference is a rise of about 2,000 feet. 500 feet is the 7 AM density altitude itself, not the change. 3,500 feet treats the 29° change in °F as if it were 29 degrees Celsius; the change is only 16°C.",
+    "reasons": [
+      "Pressure altitude stays 2,252 feet; density altitude goes from about 500 to about 2,400 feet, a rise of about 2,000 feet.",
+      "500 feet is the 7 AM density altitude itself, not the change.",
+      "3,500 feet treats the 29° change in °F as if it were 29°C. The change is only 16°C."
+    ],
+    "idea": "To find a change, work both density altitudes, then subtract.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1781,6 +2321,12 @@
     ],
     "answer": 2,
     "explanation": "At 7 AM: pressure altitude 3,198 feet, density altitude about 3,900 feet. At 10 AM: pressure altitude 3,012 feet, density altitude about 5,500 feet. The difference is a rise of about 1,600 feet. 2,800 feet treats the 29° change in °F as if it were 29 degrees Celsius; the change is only 16°C. 5,500 feet is the 10 AM density altitude itself, not the change.",
+    "reasons": [
+      "2,800 feet treats the 29° change in °F as if it were 29°C. The change is only 16°C.",
+      "5,500 feet is the 10 AM density altitude itself, not the change.",
+      "Density altitude goes from about 3,900 feet at 7 AM to about 5,500 feet at 10 AM, a rise of about 1,600 feet."
+    ],
+    "idea": "Rising pressure lowers pressure altitude, which offsets part of the rise that warming causes.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1803,6 +2349,12 @@
     ],
     "answer": 0,
     "explanation": "At 5 PM: pressure altitude 3,320 feet, density altitude about 6,100 feet. At 7 PM: pressure altitude 3,227 feet, density altitude about 4,400 feet. The difference is a drop of about 1,700 feet. 3,000 feet treats the 25° change in °F as if it were 25 degrees Celsius; the change is only 14°C. 4,400 feet is the 7 PM density altitude itself, not the change.",
+    "reasons": [
+      "Density altitude goes from about 6,100 feet at 5 PM to about 4,400 feet at 7 PM, a drop of about 1,700 feet.",
+      "3,000 feet treats the 25° change in °F as if it were 25°C. The change is only 14°C.",
+      "4,400 feet is the 7 PM density altitude itself, not the change."
+    ],
+    "idea": "Evening cooling lowers density altitude, so waiting can give back lift.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1825,6 +2377,12 @@
     ],
     "answer": 1,
     "explanation": "Site A: pressure altitude 4,743 feet, density altitude about 4,600 feet. Site B: pressure altitude 4,005 feet, density altitude about 6,600 feet. Site C: pressure altitude 5,660 feet, density altitude about 5,400 feet. So Site B is highest. Site C has the highest elevation, but elevation alone does not decide density altitude.",
+    "reasons": [
+      "Site A's cool air keeps its density altitude about 4,600 feet, below its 4,743-foot pressure altitude.",
+      "Site B: pressure altitude 4,005 feet and 30°C give about 6,600 feet, the highest of the three.",
+      "Site C has the highest elevation, but high pressure (pressure altitude 5,660 feet) and cold air keep its density altitude about 5,400 feet."
+    ],
+    "idea": "Elevation alone does not decide density altitude; temperature and pressure can outweigh it.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1847,6 +2405,12 @@
     ],
     "answer": 1,
     "explanation": "Site A: pressure altitude 1,312 feet, density altitude about 4,000 feet. Site B: pressure altitude 2,252 feet, density altitude about 2,700 feet. Site C: pressure altitude 420 feet, density altitude about 3,300 feet. So Site B is lowest. Site C has the lowest elevation, but its warmer air outweighs that.",
+    "reasons": [
+      "Site A's 36°C air gives a density altitude of about 4,000 feet, the highest of the three.",
+      "Site B: pressure altitude 2,252 feet and 14°C give about 2,700 feet, the lowest of the three.",
+      "Site C has the lowest elevation, but its 40°C air gives about 3,300 feet, higher than Site B."
+    ],
+    "idea": "A higher but cooler site can have a lower density altitude than a low, hot one.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1869,6 +2433,12 @@
     ],
     "answer": 2,
     "explanation": "Site A: pressure altitude 7,035 feet, density altitude about 6,300 feet. Site B: pressure altitude 5,927 feet, density altitude about 7,200 feet. Site C: pressure altitude 4,798 feet, density altitude about 7,800 feet. So Site C is highest. Site A has the highest elevation, but elevation alone does not decide density altitude.",
+    "reasons": [
+      "Site A has the highest elevation, but at −5°C its density altitude is only about 6,300 feet.",
+      "Site B works out to about 7,200 feet, below Site C's 7,800 feet.",
+      "Site C: pressure altitude 4,798 feet and 32°C give about 7,800 feet, the highest of the three."
+    ],
+    "idea": "Work density altitude for each site; the highest field is not always the worst.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1891,6 +2461,12 @@
     ],
     "answer": 0,
     "explanation": "Site A: pressure altitude 3,863 feet, density altitude about 5,300 feet. Site B: pressure altitude 2,560 feet, density altitude about 4,400 feet. Site C: pressure altitude 3,527 feet, density altitude about 3,500 feet. So Site A is highest. Site C has the highest elevation, but elevation alone does not decide density altitude.",
+    "reasons": [
+      "Site A's low 29.00 setting gives pressure altitude 3,863 feet, and with 20°C density altitude is about 5,300 feet, the highest.",
+      "Site B's high 30.40 setting cuts pressure altitude to 2,560 feet, so it works out to only about 4,400 feet.",
+      "Site C has the highest elevation, but its 8°C air gives only about 3,500 feet."
+    ],
+    "idea": "At the same elevation, a much lower altimeter setting can outweigh warmer air and give the higher density altitude.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1913,6 +2489,12 @@
     ],
     "answer": 1,
     "explanation": "Pressure altitude is 5,000 feet. On the chart, follow the 5,000-foot pressure altitude line up to where it reaches 8,000 feet of density altitude, then read straight down: about 32°C. Standard temperature there is about 5.1°C, so that is about 27° above standard. 27°C is only the difference from standard, not the temperature. 42°C adds that difference to the sea level standard of 15°C instead of the standard temperature at that altitude.",
+    "reasons": [
+      "27°C is only the difference from standard, not the temperature itself.",
+      "On the 5,000-foot pressure altitude line, density altitude reaches 8,000 feet at about 32°C, about 27° above the 5.1°C standard.",
+      "42°C adds the 27° difference to the 15°C sea-level standard instead of the standard at 5,000 feet."
+    ],
+    "idea": "Turn a density altitude limit into a temperature limit, so you know when the day gets too warm.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1932,6 +2514,12 @@
     ],
     "answer": 1,
     "explanation": "Pressure altitude is 2,500 + 205 = 2,705 feet. On the chart, follow the 2,705-foot pressure altitude line up to where it reaches 6,000 feet of density altitude, then read straight down: about 39°C. Standard temperature there is about 9.6°C, so that is about 30° above standard. 30°C is only the difference from standard, not the temperature. 45°C adds that difference to the sea level standard of 15°C instead of the standard temperature at that altitude.",
+    "reasons": [
+      "30°C is only the difference from standard, not the temperature itself.",
+      "Pressure altitude is 2,705 feet. Density altitude reaches 6,000 feet at about 39°C, about 30° above the 9.6°C standard there.",
+      "45°C adds the 30° difference to the 15°C sea-level standard instead of the standard at that altitude."
+    ],
+    "idea": "A load plan carries a hidden temperature limit; find it before the day warms up.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
@@ -1951,6 +2539,12 @@
     ],
     "answer": 1,
     "explanation": "Density altitude equals pressure altitude when the temperature is standard. Pressure altitude is 3,035 feet, and standard temperature there is 15 − 1.98 × 3.04 ≈ 9.0°C, about 9°C. 15°C is standard only at sea level. 4°C uses the 3.5° per 1,000 feet Fahrenheit lapse rate on a Celsius temperature.",
+    "reasons": [
+      "4°C uses the 3.5° per 1,000 feet Fahrenheit lapse rate on a Celsius temperature.",
+      "Density altitude equals pressure altitude at standard temperature. At 3,035 feet that is 15 − 1.98 × 3.04, about 9°C.",
+      "15°C is standard only at sea level."
+    ],
+    "idea": "Density altitude equals pressure altitude only when the temperature is exactly standard for that altitude.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 2,
@@ -1970,6 +2564,12 @@
     ],
     "answer": 2,
     "explanation": "On the chart, the point at 30°C and 4,800 feet of density altitude sits on about the 2,500-foot pressure altitude line (standard temperature there is about 10°C, so 30°C is about 20° warmer than standard). Field elevation = pressure altitude − factor = 2,526 + 531 = 3,057, about 3,100 feet. 2,500 feet stops at pressure altitude. 2,000 feet applies the factor with the wrong sign.",
+    "reasons": [
+      "2,000 feet applies the conversion factor with the wrong sign.",
+      "2,500 feet stops at pressure altitude without converting back to field elevation.",
+      "30°C and 4,800 feet sit on about the 2,500-foot pressure altitude line; 2,526 + 531 = 3,057, about 3,100 feet."
+    ],
+    "idea": "Working backward, reverse each step: chart to pressure altitude, then undo the altimeter correction.",
     "ref": "FAA-H-8083-25C Ch. 11 (Pressure Altitude; Density Altitude; Density Altitude Charts, Fig. 11-22); FAA-H-8083-11B Ch. 3 (Performance Planning)",
     "figure": "density-altitude",
     "difficulty": 3,
