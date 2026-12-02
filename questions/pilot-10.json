@@ -11,6 +11,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 3 defines learning as a change in the behavior of the learner as a result of experience; the behavior can be physical and overt, or intellectual or attitudinal, and other definitions call the change relatively permanent. Recalling facts is only the rote level, so storing facts is too narrow. A short-term rise from repeating the same drill is what the handbook says blocked practice produces, and it can fool both student and instructor into thinking a skill is learned.",
+  "reasons": [
+   "Recalling facts is only the rote level of learning. Storing what the instructor presents is too narrow to define learning.",
+   "A short-term rise from repeating one drill is what blocked practice produces. The handbook warns it can fool student and instructor into thinking a skill is learned.",
+   "Every definition comes back to this: learning is a change in the learner's behavior, physical, intellectual or attitudinal, that results from experience."
+  ],
+  "idea": "Learning shows up as a lasting change in what the learner does, thinks or values, not as recall or a quick practice gain.",
   "ref": "FAA-H-8083-9B Ch. 3 (What is Learning?; Blocked Practice)",
   "figure": null,
   "difficulty": 1,
@@ -30,6 +36,12 @@
   ],
   "answer": 0,
   "explanation": "Readiness: learners acquire new knowledge best when they see a clear reason for it, and tend to set aside things for which they see no immediate need (FAA-H-8083-9B Ch. 3, the trim example). The instructor keeps students ready by stating clear objectives and relating each new topic to them. Recency says the most recently learned is best remembered, and intensity says vivid, dramatic experiences teach more than routine ones; neither explains why her interest switched on.",
+  "reasons": [
+   "She studies hard only once she sees a clear reason. Readiness says learners learn best when they see a need, and set aside what seems unneeded.",
+   "Recency says the most recently learned things are best remembered. It doesn't explain why her interest suddenly switched on.",
+   "Intensity says vivid, dramatic experiences teach more than routine ones. Nothing dramatic happened here; she simply saw a need."
+  ],
+  "idea": "Give students a clear reason for each topic, by stating objectives and tying lessons to them, and they will be ready to learn it.",
   "ref": "FAA-H-8083-9B Ch. 3 (Thorndike and the Laws of Learning: Readiness)",
   "figure": null,
   "difficulty": 1,
@@ -49,6 +61,12 @@
   ],
   "answer": 0,
   "explanation": "The law of primacy: what is learned first often creates a strong, almost unshakable impression, so undoing and correcting it is harder than doing it right the first time, like the concrete foundation in FAA-H-8083-9B Ch. 3. The habit formation section repeats it: insist on correct technique from the outset. Early skills are not the first forgotten; forgetting comes from disuse and interference. Nothing in the handbook makes a first lesson a bad time to learn; it should be positive and lay the foundation for what follows.",
+  "reasons": [
+   "This is the law of primacy. A first impression is hard to undo, so correcting a bad habit later is harder than learning it right from the start.",
+   "Early skills aren't the first forgotten. Forgetting comes from disuse and interference, not from being learned first.",
+   "Nothing in the handbook makes the first lesson a bad time to learn. It should be positive and lay the foundation for what follows."
+  ],
+  "idea": "Insist on correct technique from the first exposure, because first impressions set habits that are hard to correct later.",
   "ref": "FAA-H-8083-9B Ch. 3 (Primacy; Habit Formation)",
   "figure": null,
   "difficulty": 1,
@@ -68,6 +86,12 @@
   ],
   "answer": 2,
   "explanation": "The law of effect: behaviors that lead to satisfying outcomes tend to be repeated, and those that lead to undesired outcomes are less likely to recur. The handbook's own example is teaching landings on the first flight, which leaves the learner feeling inferior and frustrated and weakens the intended connection, so the instructor should create situations that promote success. Exercise is about practice strengthening connections and disuse weakening them. Readiness is about the learner's needs and reason to learn being in place before the lesson.",
+  "reasons": [
+   "Exercise is about practice strengthening connections and disuse weakening them. It says nothing about how a frustrating outcome affects learning.",
+   "Readiness is about the learner having a need and reason to learn in place before the lesson, not about how the lesson turns out.",
+   "Effect says satisfying outcomes tend to be repeated and unpleasant ones don't. The handbook's own example is teaching landings on a first flight."
+  ],
+  "idea": "Set up early tasks so the student can succeed; feelings of failure weaken what she learns.",
   "ref": "FAA-H-8083-9B Ch. 3 (Effect)",
   "figure": null,
   "difficulty": 2,
@@ -87,6 +111,12 @@
   ],
   "answer": 2,
   "explanation": "Recency: things most recently learned are best remembered, so instructors plan a summary that repeats, restates or reemphasizes the key points at the end of a ground lesson or postflight critique (FAA-H-8083-9B Ch. 3). Primacy is about the first exposure to a subject, not the end of a lesson. Effect is about satisfying or unpleasant outcomes, not timing.",
+  "reasons": [
+   "Primacy is about a student's first exposure to a subject. A summary at the end of a lesson is about what comes last.",
+   "Effect is about whether an outcome feels satisfying or unpleasant, not about when in the lesson something is said.",
+   "Recency: what was learned most recently is best remembered. So instructors end a ground lesson or critique by repeating or restating the key points."
+  ],
+  "idea": "Put the key points at the end of a lesson too, because the most recent material is the best remembered.",
   "ref": "FAA-H-8083-9B Ch. 3 (Recency)",
   "figure": null,
   "difficulty": 1,
@@ -106,6 +136,12 @@
   ],
   "answer": 1,
   "explanation": "Intensity: immediate, exciting or dramatic learning connected to a real situation teaches more than a routine or boring experience, and realistic scenarios make the most vivid impression (FAA-H-8083-9B Ch. 3). Readings spaced over weeks rely on exercise and spaced study, not intensity. Teaching a topic before everything else is primacy.",
+  "reasons": [
+   "Readings spread over weeks rely on exercise and spaced study. They are routine, not the vivid, real experience intensity calls for.",
+   "Intensity favors immediate, exciting learning tied to a real situation. A realistic scenario the student must handle leaves the most vivid impression.",
+   "Teaching a topic before everything else is the law of primacy, not intensity."
+  ],
+  "idea": "Realistic, vivid experiences teach more than routine ones, so use real scenarios for the lessons that matter most.",
   "ref": "FAA-H-8083-9B Ch. 3 (Intensity)",
   "figure": null,
   "difficulty": 2,
@@ -125,6 +161,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 3, under readiness: a teachable moment is a moment of educational opportunity when a person is particularly responsive to being taught, because the learner can clearly see how the information applies in the real world. The handbook's example is deer crossing the runway on final, used to stress readiness for a go-around, and it calls recognizing these moments one of the most important instructor skills. Insight is the grouping of perceptions into meaningful wholes, something the learner reaches, not the opportunity the instructor seizes. Saving it for the debrief wastes the moment.",
+  "reasons": [
+   "Insight is the learner grouping perceptions into meaningful wholes. It is something she reaches, not an opportunity the instructor seizes.",
+   "Saving it for the debrief wastes the moment. The handbook calls spotting these moments one of an instructor's most important skills.",
+   "A teachable moment comes when a learner is especially responsive because she can see how the lesson applies in the real world. The handbook places it under readiness."
+  ],
+  "idea": "Watch for real events that show why a lesson matters, and teach on the spot while the student is most receptive.",
   "ref": "FAA-H-8083-9B Ch. 3 (Readiness: teachable moments)",
   "figure": null,
   "difficulty": 1,
@@ -144,6 +186,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 3: the element of threat does not promote learning; fear narrows the perceptual field, and a threatened learner limits attention to the threatening object or condition, like Beverly fixed on the altimeter in steep turns. The handbook adds that frightening a learner with threats of unsatisfactory reports may seem logical but is not effective psychologically. Goals and values color how experiences are interpreted, but they don't explain a sudden narrowing of attention under threat.",
+  "reasons": [
+   "Threat doesn't sharpen attention. The handbook says it does not promote learning; a threatened learner limits attention to the threatening thing.",
+   "Goals and values color how experiences are interpreted, but they don't explain a sudden narrowing of attention under threat.",
+   "Fear narrows the perceptual field. Threatened with a bad report, she fixed on one instrument, like Beverly on the altimeter in steep turns."
+  ],
+  "idea": "Threats and fear shrink what a student can see and take in, so they work against learning.",
   "ref": "FAA-H-8083-9B Ch. 3 (Factors that Affect Perception: Element of Threat)",
   "figure": null,
   "difficulty": 2,
@@ -163,6 +211,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3: insight is the grouping of perceptions into meaningful wholes, understanding how each factor affects all the others (the handbook's example ties rpm, power, airspeed and attitude together). Creating insight is one of the instructor's major responsibilities. Transfer is applying learning from one context to another. Rote is repeating something without understanding it, the opposite of what she has reached.",
+  "reasons": [
+   "Transfer is applying learning from one context to another, not grouping perceptions into a meaningful whole.",
+   "Insight is grouping perceptions into meaningful wholes, seeing how each factor affects the others. Creating insight is one of the instructor's major responsibilities.",
+   "Rote is repeating something without understanding it, the opposite of what she has reached."
+  ],
+  "idea": "Help students see how the factors connect into one picture; building that insight is a major part of the instructor's job.",
   "ref": "FAA-H-8083-9B Ch. 3 (Insight)",
   "figure": null,
   "difficulty": 1,
@@ -182,6 +236,12 @@
   ],
   "answer": 2,
   "explanation": "The four practical levels in FAA-H-8083-9B Ch. 3 are rote, understanding, application and correlation. Rote is the ability to repeat what was taught without understanding or being able to apply it, as when Beverly repeats the turn procedure. Application means she can perform it consistently, and correlation means she can relate it to other blocks of learning; she has reached neither.",
+  "reasons": [
+   "Application means she can perform the procedure consistently. Reciting the steps without knowing why doesn't show that.",
+   "Correlation means relating the procedure to other blocks of learning. She can't even say why a step matters, so she is far below it.",
+   "Rote is repeating what was taught without understanding it or being able to apply it. Word-for-word recall with no 'why' is exactly that."
+  ],
+  "idea": "The four practical levels run rote, understanding, application, correlation; recitation alone shows only the lowest.",
   "ref": "FAA-H-8083-9B Ch. 3 (Cognitive Domain: practical learning levels)",
   "figure": null,
   "difficulty": 1,
@@ -201,6 +261,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3: correlation, where the learner can associate what was taught with other segments or blocks of learning, past or future, should be the objective of aviation instruction. Understanding is basic but may not let the student do the task. Application is a major level, and one at which the instructor is too often willing to stop; stopping there and moving on is what the handbook calls piecemeal instruction, which is usually inefficient.",
+  "reasons": [
+   "Understanding is basic, but it may not let the student actually do the task, so it can't be the goal.",
+   "Correlation, linking what was taught to other blocks of learning past or future, is the level the handbook names as the objective of aviation instruction.",
+   "Application is a major level, but instructors too often stop there. Moving on from it is piecemeal instruction, which the handbook calls usually inefficient."
+  ],
+  "idea": "Aim beyond doing the task: students should connect each lesson to their other knowledge and future flights.",
   "ref": "FAA-H-8083-9B Ch. 3 (Cognitive Domain: correlation)",
   "figure": null,
   "difficulty": 1,
@@ -220,6 +286,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3: Bloom's three domains are cognitive (thinking), affective (feeling) and psychomotor (doing). The affective domain covers feelings, values, motivation and attitudes, including the handbook's question, 'Does the learner display a positive attitude towards safety and risk mitigation?' Knowing the limits is cognitive, but the willingness to act on them is an attitude. The psychomotor domain is physical skill and coordination, not decisions.",
+  "reasons": [
+   "Knowing the wind limits is cognitive, but the question is about willingness to act on them, which is an attitude.",
+   "The affective domain covers feelings, values, motivation and attitudes, including a positive attitude toward safety and risk. Willingness to cancel is that attitude.",
+   "The psychomotor domain is physical skill and coordination. A decision to act isn't a motor skill."
+  ],
+  "idea": "Bloom's domains: cognitive is thinking, affective is feeling and attitude, psychomotor is doing; safety attitudes are affective.",
   "ref": "FAA-H-8083-9B Ch. 3 (Domains of Learning; Affective Domain)",
   "figure": null,
   "difficulty": 2,
@@ -239,6 +311,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3: the taxonomy runs knowledge, comprehension, application, analysis, synthesis and evaluation, and HOTS are the last three, which aviation calls aeronautical decision-making. Knowledge, comprehension and application are generally gained from ground school, reading and briefings. The middle set straddles both groups. The handbook says the HOTS levels are best reached through scenario-based training.",
+  "reasons": [
+   "Knowledge, comprehension and application are the lower three levels, generally gained from ground school, reading and briefings.",
+   "HOTS are the top three levels of the taxonomy. Aviation calls them aeronautical decision-making, and they are best reached through scenario-based training.",
+   "This set straddles both groups: comprehension and application are lower levels, and only analysis is a higher order skill."
+  ],
+  "idea": "Bloom's six levels run from knowledge to evaluation; the top three are higher order thinking, built best with scenarios.",
   "ref": "FAA-H-8083-9B Ch. 3 (Higher Order Thinking Skills; Cognitive Domain)",
   "figure": null,
   "difficulty": 2,
@@ -258,6 +336,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3 lists four characteristics: learning is purposeful, a result of experience, multifaceted, and an active process. The sponge line explains the active process: an instructor can't assume students remember something because they were present, or can apply it because they can quote it; they need to react and respond. Purposeful means each learner's own goals shape what is learned. Multifaceted means verbal, conceptual, emotional and other kinds of learning happen at once.",
+  "reasons": [
+   "Purposeful means each learner's own goals shape what she learns. The sponge line is about learners needing to react and respond.",
+   "Learners don't absorb knowledge just by being present. They must react and respond, so an instructor can't assume attendance means learning.",
+   "Multifaceted means verbal, conceptual, emotional and other kinds of learning happen at once, not that learners must take an active part."
+  ],
+  "idea": "Being present isn't learning; plan lessons that make students respond and do something with the material.",
   "ref": "FAA-H-8083-9B Ch. 3 (Characteristics of Learning)",
   "figure": null,
   "difficulty": 1,
@@ -277,6 +361,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 3: everyone has a mixture of strengths and preferences, not one style to the exclusion of others, and learners use visual, auditory and kinesthetic channels depending on the task; 'the key to meeting individual needs is to ensure a variety of learning styles are addressed in every lesson.' The handbook notes that most people are statistically visual learners, but not as a reason to drop the other channels, and it says the scientific value of learning styles is disputed, so it never says to teach to one style only.",
+  "reasons": [
+   "The handbook says everyone mixes styles, and the scientific value of learning styles is disputed. It never says to teach to one style only.",
+   "Most people are statistically visual learners, but the handbook doesn't treat that as a reason to drop the other channels.",
+   "Everyone mixes visual, auditory and kinesthetic channels depending on the task. The key, the handbook says, is addressing a variety of styles in every lesson."
+  ],
+  "idea": "Use several channels, seeing, hearing and doing, in each lesson rather than labeling a student with one style.",
   "ref": "FAA-H-8083-9B Ch. 3 (Learning Styles; Visual, Auditory, Kinesthetic Learners)",
   "figure": null,
   "difficulty": 2,
@@ -296,6 +386,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 3: skills pass through cognitive, associative and automatic response stages. In the automatic response stage performance is rapid and smooth, needs much less deliberate attention, allows conversation or other tasks, and adjustments are few and small. In the cognitive stage the skill takes all the learner's attention and distractions make it fall apart. In the associative stage the learner can assess and adjust but still needs deliberate attention.",
+  "reasons": [
+   "In the cognitive stage the skill takes all her attention, and a distraction like conversation would make it fall apart.",
+   "In the associative stage she can assess and adjust, but still needs deliberate attention. Flying smoothly while chatting is past that.",
+   "Smooth flying with few, small adjustments while holding a conversation marks the automatic response stage, where the skill needs much less deliberate attention."
+  ],
+  "idea": "Skills move from cognitive to associative to automatic; the sign of the last is doing other things without performance falling apart.",
   "ref": "FAA-H-8083-9B Ch. 3 (Stages of Skill Acquisition)",
   "figure": null,
   "difficulty": 1,
@@ -315,6 +411,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3 (Cognitive Stage): the best way to prepare the learner is a clear, step-by-step example, usually the instructor's demonstration, so the learner has a model to follow. The handbook warns that a long, detailed explanation is confusing before the learner begins performing; specific comments become useful once the skill is partly mastered. In this stage distractions make performance deteriorate or stop, so they come much later.",
+  "reasons": [
+   "A long, detailed explanation confuses a learner before she starts performing. Detailed comments help later, once the skill is partly mastered.",
+   "A beginner needs a model to follow. A clear step-by-step example, usually the instructor's demonstration, is the handbook's best preparation.",
+   "In the cognitive stage, distractions make performance deteriorate or stop. They belong much later in training."
+  ],
+  "idea": "Start a new skill with a clear demonstration; save details and distractions for after the basics take hold.",
   "ref": "FAA-H-8083-9B Ch. 3 (Cognitive Stage; Associative Stage)",
   "figure": null,
   "difficulty": 1,
@@ -334,6 +436,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 3 (Knowledge of Results): learners should be told as soon after the performance as possible and should not be allowed to practice mistakes, because unlearning a mistake is harder than learning correctly in the first place. It is as important to know when they are right as when they are wrong. Waiting for the end of a stage lets the error become habit. Some errors are easy to discover alone, but in complex skills a learner may know something is wrong without knowing how to fix it.",
+  "reasons": [
+   "Tell her as soon after the performance as possible, so she doesn't practice the mistake. Unlearning an error is harder than learning it right the first time.",
+   "Waiting until the end of a stage lets her keep practicing the error until it becomes a habit.",
+   "Some errors are easy to find alone, but in complex skills a learner may know something is wrong without knowing how to fix it."
+  ],
+  "idea": "Give knowledge of results right away, both errors and successes, so mistakes never get practiced into habits.",
   "ref": "FAA-H-8083-9B Ch. 3 (Knowledge of Results)",
   "figure": null,
   "difficulty": 1,
@@ -353,6 +461,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3: a plateau is normal after an initial period of rapid improvement, and an apparent lack of progress does not necessarily mean learning has ceased. The instructor should explain that the plateau is normal and temporary, can move the learner to a different place in the curriculum and give the task a break, or can explain the lesson and its purpose better. The handbook warns that over-practice can itself bring on a plateau, so piling on more of the same is the wrong cure. It does list reaching capability limits among the things a plateau may signify, but its advice is to explain and adjust, not to tell the learner she has hit her limit.",
+  "reasons": [
+   "The handbook warns that over-practice can itself bring on a plateau. Piling on more of the same is the wrong cure.",
+   "A plateau after fast progress is normal and doesn't mean learning has stopped. Explain that, and move her to other work for a while.",
+   "Reaching capability limits is one thing a plateau may signify, but the handbook's advice is to explain and adjust, not tell her she has hit her limit."
+  ],
+  "idea": "A plateau is a normal pause in learning; explain it and vary the work rather than drilling harder.",
   "ref": "FAA-H-8083-9B Ch. 3 (Learning Plateaus); Ch. 2 (Drops in Motivation)",
   "figure": null,
   "difficulty": 2,
@@ -372,6 +486,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3: blocked practice, the same drill over and over, gives better short-term performance but poorer long-term learning, and can fool both learner and instructor into thinking the skill is learned. Random practice mixes the skills, scores worse during the session but better on a test the next day, because the learner must retrieve steps from long-term memory and sees the similarities and differences. Equal total time does not make the two equal.",
+  "reasons": [
+   "This reverses the research. Mixed (random) practice is the one that scores worse during the session but better on a test the next day.",
+   "Blocked practice, the same drill over and over, looks better during the session but gives poorer long-term learning. It can fool both student and instructor.",
+   "Equal total time doesn't make them equal. Random practice makes the learner retrieve steps from long-term memory, which builds better long-term learning."
+  ],
+  "idea": "Mixing tasks feels harder during practice but builds stronger skills; repeating one drill only looks better at the time.",
   "ref": "FAA-H-8083-9B Ch. 3 (Types of Practice: Blocked Practice, Random Practice)",
   "figure": null,
   "difficulty": 2,
@@ -391,6 +511,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 3: short-term memory stores information for roughly 30 seconds and usually holds about seven bits or chunks, like a seven-digit phone number. Properly coding the information takes 5 to 10 seconds, and an interrupted coding is easily lost, but that is the coding time, not the storage time. Rehearsal and chunking help, and meaningful coding is what moves information on to long-term memory.",
+  "reasons": [
+   "Short-term memory holds information for roughly 30 seconds and about seven bits or chunks, like a seven-digit phone number.",
+   "Five seconds is closer to the 5 to 10 seconds it takes to code information, not how long it is stored. Capacity is about seven chunks, not three.",
+   "Both numbers are too high. Short-term memory lasts roughly 30 seconds and holds about seven chunks."
+  ],
+  "idea": "Short-term memory is brief and small, so chunk information and code it meaningfully to move it into long-term memory.",
   "ref": "FAA-H-8083-9B Ch. 3 (Memory: Short-Term Memory)",
   "figure": null,
   "difficulty": 2,
@@ -410,6 +536,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 3: interference theory says something is forgotten because another experience overshadowed it or learning of similar things intervened; similar material interferes more than dissimilar material, and material not well learned suffers most. Fading, or decay, blames long disuse. Repression pushes an uncomfortable memory out of reach without the person being aware of it.",
+  "reasons": [
+   "Fading, or decay, blames long disuse. Her confusion comes from learning a similar second system, not from not using the first.",
+   "Repression pushes an uncomfortable memory out of reach without the person being aware of it. Nothing here is uncomfortable.",
+   "Interference: learning similar things can overshadow what was learned before. Two burners with differently working valves are a classic case."
+  ],
+  "idea": "Similar material interferes more than different material, so teach the differences clearly when students learn similar systems.",
   "ref": "FAA-H-8083-9B Ch. 3 (Forgetting: Interference)",
   "figure": null,
   "difficulty": 2,
@@ -429,6 +561,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 3 (Meaningful Repetition Aids Recall): each repetition gives the learner a chance at a clearer, more accurate perception, but mere repetition does not guarantee retention; practice provides an opportunity for learning but does not cause it. Some research indicates three or four repetitions provide the maximum effect, after which the rate of learning and probability of retention fall off rapidly.",
+  "reasons": [
+   "Some research shows three or four repetitions give the maximum effect. After that, the rate of learning and the chance of retention fall off rapidly.",
+   "The handbook says the returns do fall off: past about three or four repetitions, learning and retention drop rapidly.",
+   "Mere repetition doesn't guarantee retention. Practice gives a chance to learn but doesn't cause learning by itself."
+  ],
+  "idea": "Repetition helps only when it is meaningful and limited; endless drilling adds little.",
   "ref": "FAA-H-8083-9B Ch. 3 (Retention of Learning)",
   "figure": null,
   "difficulty": 2,
@@ -448,6 +586,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 3 (How Usage Affects Memory): knowledge with recency only, recently used but not used much in the past, has only just been acquired and is particularly vulnerable to being forgotten; remembering it takes a program of regular rehearsal to build up its frequency. Frequency without recency describes old, well-used knowledge that has gone unused lately. Nothing about recent learning makes it safe for months.",
+  "reasons": [
+   "Nothing about recent learning makes it safe for months. Knowledge with only recency is especially vulnerable to being forgotten.",
+   "Recently learned and little used, the checklist is only just acquired and easily forgotten. Regular rehearsal builds up its frequency.",
+   "Frequency without recency describes old, well-used knowledge that hasn't been used lately. This checklist is new, not old."
+  ],
+  "idea": "Memory needs both recency and frequency; newly learned material needs regular rehearsal before it is secure.",
   "ref": "FAA-H-8083-9B Ch. 3 (How Usage Affects Memory)",
   "figure": null,
   "difficulty": 2,
@@ -467,6 +611,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 3 (Remembering during Training): learners should be made aware that shorter and regularly spaced study sessions produce memory results that far exceed those from cramming, and the chapter's summary of instructor actions includes explaining the benefits of regularly spaced study and the disadvantages of cramming. The handbook makes no exception for sleep or for factual material.",
+  "reasons": [
+   "Shorter, regularly spaced study sessions give memory results that far exceed cramming, and the handbook says instructors should explain this.",
+   "The handbook makes no exception for sleep. Spaced study sessions beat cramming.",
+   "The handbook makes no exception for factual material. Spaced study beats cramming for facts too."
+  ],
+  "idea": "Spread study over shorter, regular sessions; spacing beats cramming for remembering anything.",
   "ref": "FAA-H-8083-9B Ch. 3 (Remembering during Training; Summary of Instructor Actions)",
   "figure": null,
   "difficulty": 1,
@@ -486,6 +636,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 3 (Kinds of Errors): a slip is planning to do one thing but inadvertently doing something else; slips are errors of action, often from confusing similar things or from doing a routine task a slightly different way, like Beverly turning for runway 30 out of habit. A mistake is planning the wrong thing and succeeding, an error of thought. The handbook's two kinds of error are slips and mistakes.",
+  "reasons": [
+   "She planned the right action but did something else out of habit. Slips are errors of action, often from confusing similar things.",
+   "A mistake is planning the wrong thing and carrying it out. She planned to work the right valve, so this isn't a mistake.",
+   "The handbook names two kinds of error, slips and mistakes. 'An error of attitude' isn't one of them."
+  ],
+  "idea": "Ask whether the plan was right: a right plan done wrong is a slip; a wrong plan done right is a mistake.",
   "ref": "FAA-H-8083-9B Ch. 3 (Errors: Slip, Mistake)",
   "figure": null,
   "difficulty": 2,
@@ -505,6 +661,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 3: a mistake is planning to do the wrong thing and doing it successfully; mistakes are errors of thought, often from gaps or misconceptions in understanding, and the handbook's own example is an overly simplistic understanding of weather leading inexperienced learners into unexpected situations. The speed-accuracy tradeoff and interruptions are sources of slips, which are errors of action.",
+  "reasons": [
+   "She carried out a wrong plan built on too simple a picture of the weather. Mistakes are errors of thought from gaps in understanding.",
+   "The speed-accuracy tradeoff causes slips, which are errors of action. Her problem was the plan itself, an error of thought.",
+   "Interruptions also cause slips. Nothing interrupted her; the plan rested on a misunderstanding of the weather."
+  ],
+  "idea": "Mistakes come from gaps in understanding and are fixed by better teaching; slips come from how a plan is carried out.",
   "ref": "FAA-H-8083-9B Ch. 3 (Errors: Mistake)",
   "figure": null,
   "difficulty": 2,
@@ -524,6 +686,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 3 (Distractions and Interruptions): an interruption is an unexpected event for which the learner voluntarily suspends one task to complete a different one; interruptions are a significant source of errors, and the classic example is returning to a checklist at a later point and omitting steps. A distraction only momentarily diverts attention. Fixation is becoming absorbed in one task to the exclusion of others.",
+  "reasons": [
+   "A distraction only momentarily diverts attention. Here the pilot chose to stop the checklist, do something else, then lost her place.",
+   "Fixation is becoming absorbed in one task and ignoring others. She didn't fixate; she left the checklist and came back at the wrong point.",
+   "She chose to suspend one task to do another: an interruption. Returning to a checklist at a later point and omitting steps is the classic resulting error."
+  ],
+  "idea": "After any interruption, go back to where you actually left off; interruptions are a major source of skipped steps.",
   "ref": "FAA-H-8083-9B Ch. 3 (Distractions and Interruptions)",
   "figure": null,
   "difficulty": 2,
@@ -543,6 +711,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 3: fixation is becoming absorbed in one task to the exclusion of other tasks, and it is often a sign the task has not received enough practice in isolation, so it can't yet be done alongside others. Boredom leads to inattention, a different problem in which attention drifts. At the habit level a task takes little attention, the opposite of fixation.",
+  "reasons": [
+   "Fixation often means the task hasn't had enough practice in isolation, so it can't yet be done alongside other tasks.",
+   "Boredom leads to inattention, where attention drifts. Fixation is the opposite: attention locked on one task.",
+   "At the habit level a task takes little attention. Fixation shows it still takes all of it."
+  ],
+  "idea": "When a student fixates on one task, practice that task alone until it no longer takes all her attention.",
   "ref": "FAA-H-8083-9B Ch. 3 (Fixation and Inattention)",
   "figure": null,
   "difficulty": 2,
@@ -562,6 +736,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 2: Maslow's order is physiological, security, belonging, esteem, and self-actualization, with cognitive and aesthetic needs added later. Once the physiological needs are met, the need for security becomes active, and an instructor who stresses flight safety mitigates feelings of insecurity. Belonging and esteem come after security. The handbook also notes later research questioning how strict the order is.",
+  "reasons": [
+   "Maslow's order runs physiological, security, belonging, esteem, then self-actualization. Security becomes active once physiological needs are met.",
+   "Belonging comes after security in Maslow's order, not right after physiological needs.",
+   "Esteem comes after both security and belonging in Maslow's order."
+  ],
+  "idea": "Students attend to higher needs only after basic ones are met; stressing flight safety meets the security need.",
   "ref": "FAA-H-8083-9B Ch. 2 (Human Needs and Motivation)",
   "figure": null,
   "difficulty": 1,
@@ -581,6 +761,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 2: through projection a person relegates the blame for personal shortcomings to others; the handbook's own example is the learner who says he failed because he had a poor examiner. Rationalization is a sincere, plausible excuse for one's own action, such as not having had enough time. Compensation disguises a weakness by emphasizing strength in another area.",
+  "reasons": [
+   "Projection shifts the blame for one's own shortcomings to others. The handbook's example is a learner who blames a poor examiner.",
+   "Rationalization is a sincere, plausible excuse for one's own action, such as not having had enough time. Blaming the examiner puts it on someone else.",
+   "Compensation disguises a weakness by stressing strength in another area. Blaming the examiner doesn't do that."
+  ],
+  "idea": "Learn defense mechanisms by what they do: projection blames others, rationalization excuses oneself, compensation shifts to a strength.",
   "ref": "FAA-H-8083-9B Ch. 2 (Defense Mechanisms: Projection)",
   "figure": null,
   "difficulty": 1,
@@ -600,6 +786,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 2: rationalization is a subconscious way of justifying otherwise unacceptable actions with plausible excuses the person sincerely believes, like the mechanic who blames lack of time and doesn't admit skipping the study group. Projection puts the blame on another person. Reaction formation is faking a belief opposite to the true one because the true belief causes anxiety.",
+  "reasons": [
+   "Projection puts the blame on another person. She blames lack of time, not anyone else.",
+   "She justifies her result with a plausible excuse she sincerely believes, while not admitting she skipped the review. That is rationalization.",
+   "Reaction formation is faking a belief opposite to the true one because the true belief causes anxiety. She isn't faking a belief."
+  ],
+  "idea": "A sincere but self-serving excuse is rationalization; putting the blame on someone else is projection.",
   "ref": "FAA-H-8083-9B Ch. 2 (Defense Mechanisms: Rationalization)",
   "figure": null,
   "difficulty": 2,
@@ -619,6 +811,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 2: displacement is an unconscious shift of emotion from the original object to a more acceptable, less threatening substitute; the handbook's example is a learner angry with the instructor over a grade who directs the anger elsewhere. Fantasy is daydreaming about how things should be instead of acting. Denial is refusing to accept an external reality that is too threatening.",
+  "reasons": [
+   "Displacement shifts emotion from its real target to a safer substitute. Afraid to show anger to her instructor, she aims it at her crew.",
+   "Fantasy is daydreaming about how things should be instead of acting. She acted, just toward the wrong people.",
+   "Denial is refusing to accept a reality that is too threatening. She accepts the grade; she is redirecting her anger."
+  ],
+  "idea": "Emotion aimed at a safer target than its real cause is displacement; suspect it when a reaction doesn't fit the situation.",
   "ref": "FAA-H-8083-9B Ch. 2 (Defense Mechanisms: Displacement)",
   "figure": null,
   "difficulty": 1,
@@ -638,6 +836,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 2: anxiety is probably the most significant psychological factor affecting flight instruction, because flying is potentially threatening to those not used to it and the fear of falling is universal. An effective technique is to treat fears as a normal reaction rather than ignoring them, introduce maneuvers so students know what to expect, and stress the pleasures of flying rather than the unhappy consequences of faulty performance. Impatience and apathy are other learner reactions in the same chapter.",
+  "reasons": [
+   "Impatience is a learner reaction in the same chapter, but anxiety is named the most significant factor. Rushing ahead doesn't address fear.",
+   "Apathy is another learner reaction, not the most significant one. And the handbook says to stress the pleasures of flying, not the cost of errors.",
+   "Anxiety is probably the most significant psychological factor in flight instruction. Treat fears as normal, tell students what to expect, and stress flying's pleasures."
+  ],
+  "idea": "Expect anxiety in new students, and ease it by acknowledging fears and previewing what comes next.",
   "ref": "FAA-H-8083-9B Ch. 2 (Learner Emotional Reactions: Anxiety)",
   "figure": null,
   "difficulty": 2,
@@ -657,6 +861,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 2 (Apathy Due to Inadequate Instruction): creating the impression of talking down to the learner is one of the fastest ways for an instructor to lose learner confidence and attention, and once lost it is difficult to regain. Poor preparation and disorganized lessons also breed apathy. Admitting errors wins respect (Ch. 8), and a short review of earlier lessons is usually part of a well-planned lesson (Ch. 7).",
+  "reasons": [
+   "Admitting errors wins a student's respect, according to the handbook. It builds confidence rather than losing it.",
+   "A short review of earlier lessons is usually part of a well-planned lesson, not a cause of lost attention.",
+   "Seeming to talk down to a learner is one of the fastest ways to lose confidence and attention, and once lost it is hard to regain."
+  ],
+  "idea": "Treat learners with respect and come prepared; condescension and disorganized lessons breed apathy.",
   "ref": "FAA-H-8083-9B Ch. 2 (Apathy Due to Inadequate Instruction); Ch. 7; Ch. 8",
   "figure": null,
   "difficulty": 2,
@@ -676,6 +886,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 2 lists abnormal reactions to stress: inappropriate reactions such as extreme over-cooperation, painstaking self-control, inappropriate laughter or singing, and very rapid changes in emotion; marked mood changes from lesson to lesson; and severe anger toward the instructor or others. Responding rapidly and exactly within the limits of one's training and being extremely sensitive to the surroundings are the handbook's description of normal reactions to stress.",
+  "reasons": [
+   "Responding rapidly and exactly within one's training is the handbook's description of a normal reaction to stress.",
+   "Being extremely sensitive to one's surroundings is a normal reaction to stress, not an abnormal one.",
+   "Inappropriate laughter or singing is on the handbook's list of abnormal reactions, along with extreme over-cooperation and very rapid changes in emotion."
+  ],
+  "idea": "Normal stress sharpens a student; odd, inappropriate or swinging reactions are warning signs to evaluate carefully.",
   "ref": "FAA-H-8083-9B Ch. 2 (Normal Reactions to Stress; Abnormal Reactions to Stress)",
   "figure": null,
   "difficulty": 2,
@@ -695,6 +911,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 2: the instructor should arrange for another instructor, not acquainted with the learner, to conduct an evaluation flight, and the two should then confer. If both believe a serious deficiency may exist, solo endorsements and practical test recommendations should be withheld; the handbook calls that endorsement decision the instructor's primary legal responsibility, so passing the problem to an examiner is wrong. It also says an instructor who believes a learner may have a serious abnormality has a responsibility to stop instructing that learner.",
+  "reasons": [
+   "Passing the problem to an examiner is wrong. Withholding the endorsement when a serious deficiency may exist is the instructor's primary legal responsibility.",
+   "Another instructor who doesn't know the student flies an evaluation, then the two confer. If both see a serious deficiency, endorsements are withheld.",
+   "Keeping on training is wrong. The handbook says an instructor who believes a learner may have a serious abnormality has a responsibility to stop instructing that learner."
+  ],
+  "idea": "When you suspect a serious problem, get an unbiased second evaluation and withhold endorsements; that decision is yours.",
   "ref": "FAA-H-8083-9B Ch. 2 (Flight Instructor Actions Regarding Seriously Abnormal Learners)",
   "figure": null,
   "difficulty": 2,
@@ -714,6 +936,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 2: fatigue is the primary consideration in determining the length and frequency of flight instruction periods, and instruction should continue only as long as the learner is alert, receptive and performing at a level consistent with experience. Complex operations tend to bring on fatigue faster than simple ones, regardless of physical effort. Cost and the syllabus matter, but the handbook names fatigue.",
+  "reasons": [
+   "Fatigue is the primary consideration. Instruction should continue only while the learner is alert, receptive and performing at her usual level.",
+   "Cost matters, but the handbook names fatigue as the primary consideration for lesson length and frequency.",
+   "The syllabus matters, but the handbook names fatigue, not the schedule, as the primary consideration."
+  ],
+  "idea": "End a lesson when the student stops being alert and receptive; complex tasks bring fatigue on faster than simple ones.",
   "ref": "FAA-H-8083-9B Ch. 2 (Fatigue)",
   "figure": null,
   "difficulty": 1,
@@ -733,6 +961,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 2 (Teaching the Adult Learner): adults seek out learning because they have a use for it, so learning is a means to an end; they are relevancy-oriented, moving from postponed application to immediate application, and they are autonomous and self-directed. Instructors should refrain from spoon-feeding and recognize the adult's need to control pace. Postponed application is exactly what the handbook says adults move away from.",
+  "reasons": [
+   "Adults seek learning because they have a use for it. They are relevancy-oriented and want to apply it right away.",
+   "Adults are autonomous and self-directed. The handbook tells instructors to avoid spoon-feeding and recognize the adult's need to control pace.",
+   "Postponed application is exactly what the handbook says adults move away from, toward immediate application."
+  ],
+  "idea": "Show adults how each lesson applies now, and give them a say in pace and direction.",
   "ref": "FAA-H-8083-9B Ch. 2 (Teaching the Adult Learner)",
   "figure": null,
   "difficulty": 1,
@@ -752,6 +986,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 4: communication takes place when one person transmits ideas to another, and its effectiveness is measured by the similarity between the idea transmitted and the idea received. Communication succeeds only in relation to the receiver's reaction. Confidence matters for a source, and the amount of information sent is not the measure.",
+  "reasons": [
+   "Effectiveness is measured by how similar the idea received is to the idea sent. Communication succeeds only in relation to the receiver's reaction.",
+   "Confidence matters for a source, but the measure is what the receiver ends up with, not how the instructor sounds.",
+   "The amount of information sent is not the measure. What counts is whether the receiver got the same idea that was sent."
+  ],
+  "idea": "Judge communication at the receiver's end: check what the student understood, not what you said.",
   "ref": "FAA-H-8083-9B Ch. 4 (Basic Elements of Communication)",
   "figure": null,
   "difficulty": 1,
@@ -771,6 +1011,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 4 lists four barriers: lack of common experience, confusion between the symbol and the symbolized object, overuse of abstractions, and external factors. Lack of common experience is probably the greatest single barrier, because words don't carry meaning unless the learner has some experience with what they refer to. Noise is an external, environmental factor, and abstractions are a separate barrier.",
+  "reasons": [
+   "Noise is an external factor, one of the four barriers, but not the greatest one.",
+   "Overuse of abstractions is a separate barrier on the list, but the handbook names lack of common experience as the greatest.",
+   "Words carry meaning only if the learner has some experience with what they refer to. That makes lack of common experience probably the greatest barrier."
+  ],
+  "idea": "Tie new words to things the student has actually experienced; without shared experience, words carry little meaning.",
   "ref": "FAA-H-8083-9B Ch. 4 (Barriers to Effective Communication)",
   "figure": null,
   "difficulty": 1,
@@ -790,6 +1036,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 4 (Overuse of Abstractions): abstract words don't call up the same specific picture in every mind; the handbook's example is telling a learner to 'take appropriate measures' on a bad approach when 'conduct a go-around' has one clear meaning. Whenever possible, reduce the level of abstraction with concrete, specific terms. A general principle is more abstract still, and silence during a fast descent is not the handbook's advice.",
+  "reasons": [
+   "A general principle is even more abstract than 'do something.' The handbook says to lower the level of abstraction, not raise it.",
+   "Silence during a fast descent is not the handbook's advice. It calls for clear, concrete words.",
+   "Abstract words don't call up the same picture in every mind. A specific term, like the handbook's 'conduct a go-around,' has one clear meaning."
+  ],
+  "idea": "In the air, give concrete, specific instructions; abstract words leave the student guessing what you mean.",
   "ref": "FAA-H-8083-9B Ch. 4 (Overuse of Abstractions)",
   "figure": null,
   "difficulty": 1,
@@ -809,6 +1061,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 4: to avoid embarrassing a learner, use negative feedback only in private, delivered as a description of actual performance in a nonjudgmental manner. The handbook's example: it is appropriate to tell a maintenance learner that a safety wire installation is not satisfactory, but calling the work careless could harm the learner's feeling of self-worth.",
+  "reasons": [
+   "Negative feedback goes in private, as a nonjudgmental description of the actual performance, like calling safety wire work not satisfactory.",
+   "Criticism in front of the crew embarrasses the learner. The handbook says to use negative feedback only in private.",
+   "Calling the work careless judges the person and could harm her feeling of self-worth. Describe the performance instead."
+  ],
+  "idea": "Criticize the work, not the person, and do it in private.",
   "ref": "FAA-H-8083-9B Ch. 4 (Symbols: feedback); Ch. 6 (Thoughtful)",
   "figure": null,
   "difficulty": 1,
@@ -828,6 +1086,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 4 and Ch. 6: instructors should ask focused, open-ended questions, which typically begin with why or how and draw full answers; closed-ended questions that can be answered yes or no tend to check only the rote level. 'Do you understand?' is listed among the questions to avoid. The parachute question is a closed fact question.",
+  "reasons": [
+   "'Do you understand?' is on the handbook's list of questions to avoid. A yes or no doesn't show what the student knows.",
+   "An open-ended why or how question draws a full answer that shows real understanding, not just recall.",
+   "This is a closed fact question with a yes-or-no answer, which tends to check only the rote level."
+  ],
+  "idea": "Check understanding with open why and how questions; yes-or-no questions test only recall.",
   "ref": "FAA-H-8083-9B Ch. 4 (Questioning); Ch. 6 (Types of Questions to Avoid)",
   "figure": null,
   "difficulty": 1,
@@ -847,6 +1111,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 5: the teaching process consists of preparation, presentation, application and assessment, and the overall sequence stays the same whatever delivery method is used. Explanation, demonstration, performance with supervision and evaluation are the phases of the demonstration-performance method. Introduction, development and conclusion are how a single lesson is organized.",
+  "reasons": [
+   "Explanation, demonstration, performance and evaluation are phases of the demonstration-performance method, not the overall teaching process.",
+   "The teaching process is preparation, presentation, application and assessment, and that sequence stays the same whatever delivery method is used.",
+   "Introduction, development and conclusion are how a single lesson is organized, not the steps of the teaching process."
+  ],
+  "idea": "Keep the frameworks apart: the teaching process, the demonstration-performance phases and the parts of a lesson are three different lists.",
   "ref": "FAA-H-8083-9B Ch. 5 (Process)",
   "figure": null,
   "difficulty": 1,
@@ -866,6 +1136,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 5: the introduction is made up of attention (focus everyone on the subject), motivation (specific reasons the lesson matters, which ensures readiness) and an overview (a road map of what will be covered). Objective, content and completion standards are what every lesson plan contains (Ch. 7). Review, new material and summary are not the handbook's elements of an introduction.",
+  "reasons": [
+   "An introduction gets attention, gives motivation (reasons the lesson matters, which builds readiness) and offers an overview, a road map of the lesson.",
+   "Objective, content and completion standards are what every lesson plan contains, not the parts of an introduction.",
+   "Review, new material and summary are not the handbook's elements of a lesson introduction."
+  ],
+  "idea": "Open every lesson by focusing attention, giving a reason to care, and showing the road map.",
   "ref": "FAA-H-8083-9B Ch. 5 (Lesson Introduction)",
   "figure": null,
   "difficulty": 1,
@@ -885,6 +1161,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 5: the development patterns are past to present, simple to complex, known to unknown, and most frequently used to least used. Starting from something the learner already knows and leading into new ideas is known to unknown, like the handbook's magnetic compass before gyroscopic heading indicators. Past to present is chronological, as in tracing the history of radio navigation. Most frequently used to least used starts with what every user needs.",
+  "reasons": [
+   "Starting from what she already knows, her car GPS, and leading to the new is known to unknown, like teaching the compass before the heading indicator.",
+   "Past to present is chronological, like tracing the history of radio navigation. This lesson goes from familiar to new, not old to new in time.",
+   "Most frequently used to least used starts with what every user needs. This lesson starts with what she already knows."
+  ],
+  "idea": "Build new ideas on what the student already knows; familiar examples make new material easier to grasp.",
   "ref": "FAA-H-8083-9B Ch. 5 (Development)",
   "figure": null,
   "difficulty": 2,
@@ -904,6 +1186,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 5: a lecture presents many ideas in a relatively short time and is a convenient way to instruct large groups, so those describe its advantages. Its limits are that it does not foster outcomes like motor skills, which need hands-on practice, and does not give the instructor a precise measure of learner understanding. Adding active participation in the middle of a lecture greatly increases retention.",
+  "reasons": [
+   "Presenting many ideas in a relatively short time is one of the lecture's advantages, not a limitation.",
+   "A lecture doesn't foster motor skills, which need hands-on practice, and doesn't give the instructor a precise measure of understanding.",
+   "Lectures are a convenient way to teach large groups. That is an advantage, not a limitation."
+  ],
+  "idea": "Lectures deliver lots of information to many people but don't build skills or check understanding, so add active participation.",
   "ref": "FAA-H-8083-9B Ch. 5 (Advantages and Disadvantages of the Lecture)",
   "figure": null,
   "difficulty": 2,
@@ -923,6 +1211,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 5: the goal of a guided discussion is to draw out what learners know, so they need some knowledge of the topic first, from reading before class or a short lecture; unless learners have knowledge to exchange, they can't reach the desired outcomes. Its objective is stated at the understanding level. A passed test or solo experience is not a requirement.",
+  "reasons": [
+   "No passed test is required. Students need some knowledge of the topic first, from reading before class or a short lecture.",
+   "A guided discussion draws out what learners know. Without knowledge to exchange, they can't reach the desired outcomes.",
+   "Solo experience isn't a requirement. Background knowledge from reading or a short lecture is what's needed."
+  ],
+  "idea": "A discussion can only draw out knowledge students already have, so give them background first.",
   "ref": "FAA-H-8083-9B Ch. 5 (Guided Discussion Method; Planning a Guided Discussion)",
   "figure": null,
   "difficulty": 1,
@@ -942,6 +1236,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 5: lead-off questions should usually begin with how or why, to start a discussion rather than collect a one-word answer. The handbook contrasts 'Why does an aircraft normally require a longer takeoff run at Denver than at New Orleans?' with 'Would you expect a longer run at Denver or at New Orleans?', which can be answered with one word. The other two choices invite one-word answers.",
+  "reasons": [
+   "A why question starts a discussion instead of collecting a one-word answer, like the handbook's 'Why does an aircraft need a longer takeoff run at Denver?'",
+   "This can be answered with one word, noon or dawn, just like the handbook's poor 'Denver or New Orleans?' example.",
+   "This can be answered yes or no, so it ends the discussion instead of starting it."
+  ],
+  "idea": "Start discussions with how or why questions; either-or and yes-or-no questions get one word and stop.",
   "ref": "FAA-H-8083-9B Ch. 5 (Planning a Guided Discussion: lead-off questions)",
   "figure": null,
   "difficulty": 1,
@@ -961,6 +1261,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 5 lists five phases: explanation, demonstration, learner performance, instructor supervision and evaluation, and says learner performance and instructor supervision involve separate actions that happen at the same time; Ch. 9 counts the two as one phase, giving four. Explanation comes before the demonstration, and evaluation is a separate final phase in which the learner works independently.",
+  "reasons": [
+   "Explanation comes before the demonstration; they are separate phases done in order.",
+   "The learner performs while the instructor supervises: separate actions at the same time. Chapter 9 even counts them as one phase.",
+   "Evaluation is a separate final phase, after performance, in which the learner works independently."
+  ],
+  "idea": "Demonstration-performance runs: explain, demonstrate, learner performs under supervision, then evaluate.",
   "ref": "FAA-H-8083-9B Ch. 5 (Demonstration-Performance Method); Ch. 9",
   "figure": null,
   "difficulty": 1,
@@ -980,6 +1286,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 9: in student tells, instructor does, the learner talks the instructor through the maneuver. Freed from flying it, she can organize her thoughts and perceptions begin to become insights, and the instructor can evaluate her understanding and correct a misunderstanding before she becomes absorbed in controlling the aircraft. She flies it only in the third step, student tells, student does, and the step follows the instructor's demonstration rather than replacing it.",
+  "reasons": [
+   "She doesn't fly it until the third step, student tells, student does. In this step the instructor is still flying.",
+   "This step follows the instructor's demonstration; it doesn't replace it for anyone.",
+   "Freed from flying, she can organize her thoughts and talk through the maneuver, so the instructor can check her understanding and fix misunderstandings first."
+  ],
+  "idea": "Have the student explain before she flies; it reveals misunderstandings while the instructor still has the controls.",
   "ref": "FAA-H-8083-9B Ch. 9 (The Telling-and-Doing Technique)",
   "figure": null,
   "difficulty": 2,
@@ -999,6 +1311,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 5: a good scenario is not a test, will not have one right answer, does not offer an obvious answer, should not promote errors, and should promote situational awareness and opportunities for decision-making. A scenario may have several good outcomes and some poor ones; the instructor knows them in advance and lets the learner decide without jeopardizing safety.",
+  "reasons": [
+   "A good scenario won't have one right answer or an obvious one. It may have several good outcomes and some poor ones.",
+   "A good scenario promotes situational awareness and opportunities to make decisions, while the instructor keeps it safe.",
+   "A good scenario is not a test. It is a chance for the learner to make decisions."
+  ],
+  "idea": "Good scenarios have no single answer; they build decision-making and awareness.",
   "ref": "FAA-H-8083-9B Ch. 5 (Scenario-Based Training Method)",
   "figure": null,
   "difficulty": 1,
@@ -1018,6 +1336,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 5 (Case Study Method): NTSB accident descriptions are an excellent source of real-world case studies. By removing the NTSB determination of probable cause, the instructor lets learners analyze the facts and suggest reasons without bias, then shares the NTSB's finding for further discussion of how to avoid that kind of accident. Starting with the answer removes the critical thinking, and the handbook says nothing about using only photos.",
+  "reasons": [
+   "Starting with the probable cause gives away the answer and removes the critical thinking the case study is meant to build.",
+   "The handbook says nothing about using only photos. It calls NTSB accident descriptions an excellent source of real-world case studies.",
+   "With the probable cause removed, students analyze the facts without bias. Then the NTSB's finding leads into how to avoid that kind of accident."
+  ],
+  "idea": "Let students reason from the facts before revealing the answer; that is what builds critical thinking.",
   "ref": "FAA-H-8083-9B Ch. 5 (Case Study Method)",
   "figure": null,
   "difficulty": 1,
@@ -1037,6 +1361,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 5: test prep materials may help applicants pass, but their emphasis is on rote learning, the lowest of all levels of learning, so applicants can pass yet miss knowledge critical to safe flying; inspectors and examiners report applicants who passed the knowledge test easily but showed weak knowledge in oral questioning. Instructors should stress that these materials are a supplement to instructor-led training, not stand-alone tools. Nothing makes them too hard or forbidden.",
+  "reasons": [
+   "Test prep materials stress rote learning, the lowest level. Applicants can pass yet miss knowledge critical to safe flying.",
+   "The handbook doesn't call them too hard. Its concern is that they can help applicants pass without real understanding.",
+   "They aren't forbidden. The handbook says to use them as a supplement to instructor-led training, not as stand-alone tools."
+  ],
+  "idea": "Passing a written test through drills shows rote recall; real understanding has to be built beyond it.",
   "ref": "FAA-H-8083-9B Ch. 5 (Test Preparation Material)",
   "figure": null,
   "difficulty": 1,
@@ -1056,6 +1386,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 5: the computer has no way of knowing when a learner is having difficulty, so monitoring and oversight of learner progress will always be the instructor's responsibility, through close supervision, questions, quizzes or guided discussion. A program's scores are a tool for the instructor, not a substitute, and an endorsement rests on the instructor's own evaluation.",
+  "reasons": [
+   "A computer has no way of knowing when a learner is having difficulty, so monitoring progress always stays the instructor's job.",
+   "A program's scores are a tool for the instructor, not a substitute. The instructor still supervises, questions and quizzes.",
+   "An endorsement rests on the instructor's own evaluation, not on a program's passing score."
+  ],
+  "idea": "Software can support training, but the instructor stays responsible for watching progress and judging readiness.",
   "ref": "FAA-H-8083-9B Ch. 5 (Computer-Assisted Learning Method)",
   "figure": null,
   "difficulty": 1,
@@ -1075,6 +1411,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 6: traditional assessment (multiple choice, matching, true/false) has a single correct answer and usually measures the rote and understanding levels. Authentic assessment has the learner perform real-world tasks and generate a solution instead of choosing a response, reaching the application and correlation levels, with performance criteria known in advance. Who does the grading is not the difference.",
+  "reasons": [
+   "Multiple-choice tests are traditional assessment, with a single correct answer, usually measuring only the rote and understanding levels.",
+   "Who does the grading is not the difference. Authentic assessment is about the learner performing a real task.",
+   "In authentic assessment the learner performs a real-world task and generates a solution instead of choosing a response, reaching application and correlation."
+  ],
+  "idea": "To test higher levels of learning, have students produce solutions to real tasks rather than choose answers.",
   "ref": "FAA-H-8083-9B Ch. 6 (Assessment Terminology; Authentic Assessment)",
   "figure": null,
   "difficulty": 1,
@@ -1094,6 +1436,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 6: diagnostic assessments check knowledge or skill before a course of instruction; formative assessments, which are not graded, wrap up a lesson and tell the instructor what to reinforce; summative assessments, used periodically, measure how well learning has progressed to that point, and the handbook names the stage check, chapter quiz and end-of-course test as examples.",
+  "reasons": [
+   "Diagnostic assessments check knowledge or skill before a course of instruction begins, not partway through.",
+   "Summative assessments, used periodically, measure how well learning has progressed to that point. The stage check is one of the handbook's examples.",
+   "Formative assessments are ungraded wrap-ups of a lesson that tell the instructor what to reinforce, not periodic progress checks."
+  ],
+  "idea": "Diagnostic comes before training, formative closes a lesson, and summative measures progress at set points.",
   "ref": "FAA-H-8083-9B Ch. 6 (Assessment Terminology)",
   "figure": null,
   "difficulty": 2,
@@ -1113,6 +1461,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 6: sympathy or over-identification with a learner, to the point that it influences objectivity, is known as halo error; an effective assessment must be honest and based on the facts of the performance as they were, not as they could have been. Flexibility means fitting tone, technique and content to the occasion, not changing the facts. Thoughtfulness respects the learner's feelings while staying honest.",
+  "reasons": [
+   "Flexibility means fitting tone, technique and content to the occasion. It never means changing the facts of the performance.",
+   "Thoughtfulness respects the learner's feelings while staying honest. Rating landings better than they were isn't honest.",
+   "Sympathy or over-identification that sways a rating is halo error. Assessment must rest on the performance as it was, not as it could have been."
+  ],
+  "idea": "Grade what actually happened; liking a student must never change the rating.",
   "ref": "FAA-H-8083-9B Ch. 6 (General Characteristics of Effective Assessment: Objective)",
   "figure": null,
   "difficulty": 2,
@@ -1132,6 +1486,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 6: comments and recommendations must be specific, saying why the performance fell short and how to improve, so the learner has no doubt what was done well, what poorly, and how to get better; the handbook makes the same point about a second weld. Acceptable is about the learner's confidence in the instructor. Comprehensive is about covering strengths and weaknesses to fit the situation, which need not be long.",
+  "reasons": [
+   "The comment says the landing was worse but not why or how to improve. Specific comments leave no doubt what went well, what went poorly, and how to improve.",
+   "Acceptable is about the learner's confidence in the instructor, not about how detailed a comment is.",
+   "Comprehensive is about covering strengths and weaknesses to fit the situation. What's missing here is why and how, which is specificity."
+  ],
+  "idea": "Every assessment comment should say why the performance fell short and how to fix it.",
   "ref": "FAA-H-8083-9B Ch. 6 (General Characteristics of Effective Assessment: Specific)",
   "figure": null,
   "difficulty": 1,
@@ -1151,6 +1511,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 6 lists six characteristics of effective tests: reliability, validity, usability, objectivity, comprehensiveness and discrimination. Validity, the extent to which a test measures what it is supposed to measure, is the most important consideration. Reliability (consistent results) and usability (readable print, clear directions, easy grading) matter, but the handbook ranks validity first.",
+  "reasons": [
+   "Reliability, giving consistent results, matters, but the handbook ranks validity as the most important consideration.",
+   "Usability (readable print, clear directions, easy grading) matters, but validity comes first.",
+   "Validity, the extent to which a test measures what it is supposed to measure, is the most important consideration in test evaluation."
+  ],
+  "idea": "A test is only useful if it measures what it is supposed to; consistency and convenience come after.",
   "ref": "FAA-H-8083-9B Ch. 6 (Characteristics of a Good Written Assessment)",
   "figure": null,
   "difficulty": 1,
@@ -1170,6 +1536,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 6: the steps are replay (the learner retells the flight while the instructor listens for inaccuracies), reconstruct (what would, could or should have been done differently), reflect (what was learned, the easiest and hardest parts, how it compared with the standards), and redirect (relating the lessons to other experiences and future flights, including personal minimums to establish).",
+  "reasons": [
+   "Replay is the learner retelling the flight while the instructor listens for inaccuracies, not looking ahead.",
+   "Reflect asks what was learned, the easiest and hardest parts, and how the flight compared with the standards. Looking ahead comes in the next step.",
+   "Redirect relates the lessons to other experiences and future flights, including what personal minimums to set."
+  ],
+  "idea": "The learner-centered critique runs replay, reconstruct, reflect, redirect: retell, rethink, take the lesson, then carry it forward.",
   "ref": "FAA-H-8083-9B Ch. 6 (Learner-Centered Assessment)",
   "figure": null,
   "difficulty": 2,
@@ -1189,6 +1561,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 6: the maneuver grades are describe, explain, practice, perform and not observed. Perform means the learner does the activity without instructor assistance, identifies and corrects errors expeditiously, and the outcome is never in doubt. Practice means she can plan and execute the scenario, but coaching corrects her errors. Explain means she understands the concepts but still needs help to execute.",
+  "reasons": [
+   "Perform means she does it without instructor help, identifies and corrects her own errors quickly, and the outcome is never in doubt.",
+   "Practice means she can plan and execute the scenario, but coaching still corrects her errors.",
+   "Explain means she understands the concepts but still needs help to carry them out."
+  ],
+  "idea": "Maneuver grades climb from describe to explain, practice and perform; the top grade means she catches her own errors without help.",
   "ref": "FAA-H-8083-9B Ch. 6 (Maneuver or Procedure Grades)",
   "figure": null,
   "difficulty": 2,
@@ -1208,6 +1586,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 6: a critique should come immediately after the learner's performance, while the details are easy to recall. An effective critique considers good as well as bad performance, the individual parts and the whole, and avoids embarrassing the learner.",
+  "reasons": [
+   "Waiting until the next day lets the details fade. The critique should come while they are easy to recall.",
+   "Bundling all the lessons at the end of a stage loses the details of each performance. Critique right after each one.",
+   "A critique comes immediately after the performance, while the details are easy to recall, and covers good as well as bad performance."
+  ],
+  "idea": "Critique right away, while details are fresh, and cover what went well as well as what didn't.",
   "ref": "FAA-H-8083-9B Ch. 6 (Critiques and Oral Assessments)",
   "figure": null,
   "difficulty": 1,
@@ -1227,6 +1611,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 6 lists question types to avoid: puzzle (a tangle of conditions), oversize (too broad, like 'What do you do before beginning an engine overhaul?'), toss-up (like 'In an emergency, should you squawk 7700 or pick a landing spot?'), bewilderment, trick and irrelevant questions. This one offers two actions that may both be right, just like the handbook's toss-up example.",
+  "reasons": [
+   "It offers two actions that may both be right, just like the handbook's toss-up example, 'should you squawk 7700 or pick a landing spot?'",
+   "A puzzle question is a tangle of conditions. This one is short; its flaw is offering two choices that may both be right.",
+   "An oversize question is too broad, like 'What do you do before beginning an engine overhaul?' This one is narrow but offers two possibly right options."
+  ],
+  "idea": "Avoid questions where more than one answer may be right, or that are too broad or too tangled to answer clearly.",
   "ref": "FAA-H-8083-9B Ch. 6 (Types of Questions to Avoid)",
   "figure": null,
   "difficulty": 2,
@@ -1246,6 +1636,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 6: effective questions apply to the subject, are brief, clear and definite, are adapted to the learner's stage of training, center on only one idea (who, what, when, where, how or why, not a combination), and present a challenge. Yes/no questions such as 'Do you have any questions?' are among those to avoid.",
+  "reasons": [
+   "Effective questions center on only one idea. Combining several ideas makes a question confusing, not challenging.",
+   "Yes-or-no questions like 'Do you have any questions?' are among the questions to avoid.",
+   "Each question should center on one idea (who, what, when, where, how or why), not a combination. It should also be brief, clear and challenging."
+  ],
+  "idea": "Ask brief, clear questions about one idea at a time, fitted to the student's stage of training.",
   "ref": "FAA-H-8083-9B Ch. 6 (Characteristics of Effective Questions)",
   "figure": null,
   "difficulty": 1,
@@ -1265,6 +1661,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 6 (Answering Learner Questions): the instructor should freely admit not knowing the answer and promise to get it or, if practicable, help the learner look it up in available references. Ch. 8 adds that learners quickly sense bluffing, which destroys confidence, while admitting errors wins respect. Brushing the question off wastes a chance to teach.",
+  "reasons": [
+   "Learners quickly sense bluffing, which destroys confidence. Admitting you don't know wins respect.",
+   "Brushing off the question wastes a chance to teach. Promise to find the answer instead.",
+   "Freely admit you don't know, then promise to get the answer or, if practical, help the student look it up in available references."
+  ],
+  "idea": "Honesty builds trust; an instructor who admits gaps and follows up keeps the student's confidence.",
   "ref": "FAA-H-8083-9B Ch. 6 (Answering Learner Questions); Ch. 8 (Admit errors)",
   "figure": null,
   "difficulty": 1,
@@ -1284,6 +1686,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 7: blocks of learning should be fairly consistent in scope and represent units of learning that can be measured and evaluated, not a sequence of periods of instruction. Each block is an integral part of the whole structure, like the stones of a pyramid, and extraneous blocks are expensive frills that detract from the final objective.",
+  "reasons": [
+   "Blocks represent units of learning, not a sequence of periods of instruction on the schedule.",
+   "Each block is an integral part of the whole, like a stone in a pyramid. Extraneous blocks are expensive frills that detract from the final objective.",
+   "Blocks should be fairly consistent in scope and represent units of learning that can be measured and evaluated."
+  ],
+  "idea": "Build a course from measurable units of learning that each support the final objective.",
   "ref": "FAA-H-8083-9B Ch. 7 (Blocks of Learning)",
   "figure": null,
   "difficulty": 1,
@@ -1303,6 +1711,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 7: a practical syllabus must be flexible and used primarily as a guide; under Part 61 the order of training can and should be altered to suit the learner's progress and special circumstances like weather, aircraft availability and scheduling. When departing from it, the instructor considers how the blocks relate to each other. A syllabus also serves as a recordkeeping checklist, but it is first a plan.",
+  "reasons": [
+   "Under Part 61 the order can and should change to suit the student's progress and conditions like weather, aircraft availability and scheduling.",
+   "The handbook says a practical syllabus must be flexible and used primarily as a guide. Changing its order is expected, not forbidden.",
+   "A syllabus does serve as a recordkeeping checklist, but it is first a plan for training."
+  ],
+  "idea": "A syllabus is a flexible guide; adjust it to the student while keeping in mind how the blocks connect.",
   "ref": "FAA-H-8083-9B Ch. 7 (How to Use a Training Syllabus)",
   "figure": null,
   "difficulty": 1,
@@ -1322,6 +1736,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 7: a mental outline of a lesson is not a lesson plan. It should be put in writing, so that another instructor could take it and conduct the same lesson, and so it can be analyzed for adequacy and completeness. Experience and a syllabus don't remove that need.",
+  "reasons": [
+   "A mental outline isn't a lesson plan. Written down, another instructor could teach the same lesson, and it can be checked for completeness.",
+   "Experience doesn't remove the need. Even a seasoned instructor's mental outline isn't a lesson plan; it should be in writing.",
+   "A syllabus doesn't replace a lesson plan. Each lesson still needs its own written plan."
+  ],
+  "idea": "Write every lesson plan down so it can be checked and handed to another instructor.",
   "ref": "FAA-H-8083-9B Ch. 7 (Lesson Plans)",
   "figure": null,
   "difficulty": 1,
@@ -1341,6 +1761,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 7 lists unity, content, scope, practicality, flexibility, relation to the course of training, and instructional steps. Scope: each lesson should be reasonable in scope, since a person can master only a few principles or skills at a time. Unity means one unified segment aimed at limited objectives. Practicality means planning for the conditions and aids actually available.",
+  "reasons": [
+   "Unity means each lesson is one unified segment aimed at limited objectives, not how much material it holds.",
+   "Scope: a person can master only a few principles or skills at a time, so each lesson should be reasonable in size.",
+   "Practicality means planning for the conditions and training aids actually available, not the amount of material."
+  ],
+  "idea": "Size each lesson to what a student can master at once; too much confuses and too little wastes time.",
   "ref": "FAA-H-8083-9B Ch. 7 (Characteristics of a Well-Planned Lesson)",
   "figure": null,
   "difficulty": 2,
@@ -1360,6 +1786,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 5: a performance-based objective has a description of the skill or behavior, the conditions under which it is to be demonstrated, and the criteria that measure accomplishment. Attention, motivation and overview are the lesson introduction. Objective, content and completion standards are what every lesson plan includes (Ch. 7).",
+  "reasons": [
+   "Attention, motivation and overview make up a lesson introduction, not a performance-based objective.",
+   "Objective, content and completion standards are what every lesson plan contains (Ch. 7), not the parts of an objective.",
+   "A performance-based objective describes the skill or behavior, the conditions for demonstrating it, and the criteria that measure accomplishment."
+  ],
+  "idea": "Write objectives that say what the student will do, under what conditions, and to what standard.",
   "ref": "FAA-H-8083-9B Ch. 5 (Performance-Based Objectives); Ch. 7",
   "figure": null,
   "difficulty": 1,
@@ -1379,6 +1811,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 7: a lesson plan for a flight should fit the particular learner and may have to be modified considerably in flight because of deficiencies in knowledge or poor mastery of essential elements; in some cases the entire plan may have to be abandoned in favor of review. The syllabus section gives a similar case: delay the next block and review one where the learner can succeed and regain confidence.",
+  "reasons": [
+   "A flight lesson plan may have to be changed a lot in flight. Finishing it regardless ignores the student's missing foundation.",
+   "The handbook's answer is review, not a stage check: go back to work where the student can succeed and regain confidence.",
+   "A flight lesson plan fits the learner and may be modified in flight; when essentials aren't mastered, the whole plan may be abandoned in favor of review."
+  ],
+  "idea": "Follow the student, not the paper: when basics are weak, set the plan aside and review.",
   "ref": "FAA-H-8083-9B Ch. 7 (How to Use a Lesson Plan Properly; How to Use a Training Syllabus)",
   "figure": null,
   "difficulty": 2,
@@ -1398,6 +1836,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 8 and Ch. 9: the ACS/PTS is a testing document, not a teaching document, and Ch. 5 adds that certification standards cover only the most critical tasks, so they do not represent a whole training syllabus. Instructors should not aim at the minimum standards; lesson standards should gradually reach or exceed them. The commercial lighter-than-air PTS itself says adherence is mandatory under 61.43, so it isn't optional for the examiner.",
+  "reasons": [
+   "The ACS/PTS is a testing document, not a teaching document. It covers only the most critical tasks, so it isn't a whole syllabus.",
+   "Certification standards cover only the most critical tasks, so they don't represent a complete training syllabus.",
+   "The commercial lighter-than-air PTS says adherence is mandatory under 61.43, so the examiner can't treat it as optional."
+  ],
+  "idea": "Teach beyond the test standards; lesson standards should gradually reach or exceed them, not aim at the minimum.",
   "ref": "FAA-H-8083-9B Ch. 8 (Standards of Performance); Ch. 9; Ch. 5; FAA-S-8081-18A (Foreword)",
   "figure": null,
   "difficulty": 1,
@@ -1417,6 +1861,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 8 (Helping Learners): learning should be enjoyable, but that does not mean sacrificing standards; the idea that people need to be led to learning by making it easy is a fallacy. Learners ultimately devote more effort to activities that bring rewards, and meeting standards holds its own satisfaction; people are proud of achieving difficult goals.",
+  "reasons": [
+   "Learning should be enjoyable, but not by sacrificing standards. People are proud of achieving difficult goals, and meeting standards brings its own satisfaction.",
+   "Learners put more effort into activities that bring rewards, and meeting a real standard is one. The handbook calls the make-it-easy idea a fallacy.",
+   "The handbook says enjoyable learning doesn't mean sacrificing standards. Starting them low to raise them later isn't its advice."
+  ],
+  "idea": "Keep standards high; achievement against a real standard motivates more than easy tasks do.",
   "ref": "FAA-H-8083-9B Ch. 8 (Helping Learners)",
   "figure": null,
   "difficulty": 1,
@@ -1436,6 +1886,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 8 (Emphasizing the Positive): a first lesson that stresses emergencies and how people lose their lives can make a new learner wonder whether learning to fly is a good idea. The positive approach is a normal flight, with the preflight presented as familiarization. Emergency procedures are not dropped; they come after the learner is acquainted with normal operations, when they are less likely to frighten or inhibit learning.",
+  "reasons": [
+   "A first lesson that stresses emergencies can make a new learner wonder whether learning to fly is a good idea. Emergencies come after normal operations.",
+   "A normal flight, with the preflight presented as getting to know the aircraft, is the handbook's positive first lesson.",
+   "A first lesson about how people lose their lives can make a new learner wonder whether learning to fly is a good idea at all."
+  ],
+  "idea": "Open training with a positive normal flight; bring in emergency procedures once the student knows normal operations.",
   "ref": "FAA-H-8083-9B Ch. 8 (Emphasizing the Positive)",
   "figure": null,
   "difficulty": 1,
@@ -1455,6 +1911,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 8 (Safety Practices and Accident Prevention): learners treat the instructor as a role model whose habits they imitate, consciously or not, and an instructor's advocacy of safety means little without consistent example; the handbook's maintenance learner who sees the instructor skip safety glasses won't use safety equipment when the instructor is away. One of the best things an instructor can do for safety is to emphasize it by example.",
+  "reasons": [
+   "Students imitate the instructor's habits, consciously or not. Teaching a rule she doesn't follow herself means little.",
+   "Calling gloves a personal choice misses how students learn: they copy what the instructor actually does, and advocating safety means little without a consistent example.",
+   "Learners treat the instructor as a role model and imitate her habits. The handbook's maintenance learner who sees the instructor skip safety glasses skips safety gear when the instructor is away."
+  ],
+  "idea": "Teach safety by example; students copy what the instructor does more than what she says.",
   "ref": "FAA-H-8083-9B Ch. 8 (Safety Practices and Accident Prevention)",
   "figure": null,
   "difficulty": 1,
@@ -1474,6 +1936,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 9: a positive three-step exchange of flight controls is strongly recommended ('You have the flight controls,' 'I have the flight controls,' 'You have the flight controls'), with a visual check that the other person actually has control, so there is never any doubt about who is flying. When taking over, the instructor calmly announces, 'I have the flight controls.' Silent or tap-based handoffs are what the procedure exists to prevent.",
+  "reasons": [
+   "A tap on the shoulder is the kind of silent handoff the procedure exists to prevent, because it leaves doubt about who is flying.",
+   "'You have the flight controls,' 'I have the flight controls,' 'You have the flight controls,' plus a visual check, so there is never doubt about who is flying.",
+   "Taking over silently leaves doubt. When the instructor takes control, she calmly announces, 'I have the flight controls.'"
+  ],
+  "idea": "Every change of control is spoken, acknowledged and confirmed, so someone is always clearly flying.",
   "ref": "FAA-H-8083-9B Ch. 9 (Positive Exchange of Flight Controls)",
   "figure": null,
   "difficulty": 1,
@@ -1493,6 +1961,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 10: a takeoff takes only seconds and the learner's attention is almost entirely on controlling the aircraft, so information given then may not be heard or processed; the instructor should do most of the teaching beforehand. The handbook warns against creating a hazard by trying to teach something at an inappropriate time. A debrief reinforces the lesson, but the teaching comes first.",
+  "reasons": [
+   "A launch takes seconds and the student's attention is almost all on control, so what is said then may not be heard or processed.",
+   "Most of the teaching comes beforehand. Teaching during the takeoff, at an inappropriate time, can itself create a hazard.",
+   "A debrief reinforces the lesson, but the main teaching comes first, before the launch."
+  ],
+  "idea": "Teach before high-workload moments, not during them, and reinforce afterward.",
   "ref": "FAA-H-8083-9B Ch. 10 (Notes on Instructional Risk Management in the Flight Deck; Managing Risk while Teaching Takeoffs)",
   "figure": null,
   "difficulty": 2,
@@ -1512,6 +1986,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 9 (Correction of Learner Errors): correcting errors does not mean taking over the moment a mistake is made; safety permitting, it is frequently better to let learners progress part of the way into the mistake and find a way out, because it is hard to learn a maneuver properly without the chance to correct an error. The instructor still stays ready to take control, especially on hazardous maneuvers.",
+  "reasons": [
+   "Safety permitting, letting her go part way into the error and find her way out teaches more; it's hard to learn a maneuver without correcting errors.",
+   "Error correction doesn't mean taking over the moment a mistake is made. Safety permitting, she learns more by finding her own way out.",
+   "If the error never develops, she never gets to correct one, and the handbook says that chance is needed to learn a maneuver properly."
+  ],
+  "idea": "Let students work their way out of safe errors while you stay ready to take control.",
   "ref": "FAA-H-8083-9B Ch. 9 (Correction of Learner Errors)",
   "figure": null,
   "difficulty": 2,
@@ -1531,6 +2011,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 9 (Visualization): scenario-based training lends itself to visualization. The learner describes how a flight should go, then the instructor adds unforeseen circumstances, such as undesired landing sites for balloon learner pilots, and the learner visualizes handling them while the instructor asks questions to check the thought process. Drill and practice is repeated performance of a skill. A formative assessment wraps up a lesson.",
+  "reasons": [
+   "In scenario-based training the instructor adds unforeseen circumstances, like undesired landing sites, and the learner visualizes handling them.",
+   "Drill and practice is repeated performance of a skill, not thinking through a new situation.",
+   "A formative assessment wraps up a lesson. This is a teaching technique used during scenario-based training."
+  ],
+  "idea": "Have students mentally rehearse surprises, then use questions to check their thought process.",
   "ref": "FAA-H-8083-9B Ch. 9 (Visualization)",
   "figure": null,
   "difficulty": 1,
@@ -1550,6 +2036,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 10: TEAM stands for transfer, eliminate, accept and mitigate. The final step of mitigation is deciding whether to accept the remaining risk, done consciously and on behalf of any passengers. Assess is a step of the identify, assess and mitigate process, and avoiding a risk entirely is what TEAM calls eliminating it, as in cancelling a recreational flight.",
+  "reasons": [
+   "Assess is a step in the identify, assess and mitigate process, not a letter of TEAM.",
+   "Avoiding a risk entirely is what TEAM calls eliminating it, as in cancelling a recreational flight.",
+   "TEAM is transfer, eliminate, accept and mitigate. Accepting means consciously deciding to take on the remaining risk, on behalf of any passengers."
+  ],
+  "idea": "Whatever risk is left after mitigation must be accepted on purpose, for yourself and any passengers.",
   "ref": "FAA-H-8083-9B Ch. 10 (Mitigating Risk)",
   "figure": null,
   "difficulty": 1,
@@ -1569,6 +2061,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 10: the P applies to both the learner pilot and the instructor pilot, covering qualification, currency and proficiency, and aeromedical factors through IMSAFE. The instructor monitors her own condition and builds the trust that lets students report theirs well before a flight, so it can be rescheduled if needed.",
+  "reasons": [
+   "The P isn't only the student. It covers both the learner and the instructor.",
+   "Being pilot in command doesn't make the instructor the only one covered. The P applies to both pilots.",
+   "The P covers both pilots: qualification, currency, proficiency, and aeromedical factors through IMSAFE. The instructor checks herself and builds the trust that lets students report too."
+  ],
+  "idea": "Risk checks cover everyone at the controls, instructor included; model honest self-assessment.",
   "ref": "FAA-H-8083-9B Ch. 10 (Identifying Risk; Common Flight Instruction Risks)",
   "figure": null,
   "difficulty": 1,
@@ -1588,6 +2086,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 10: a low total can still hide hazards that create unacceptable risk, because a risk on that flight isn't on the FRAT's list, or because there is only one risk but it is extreme, like a line of embedded thunderstorms that alone might not push the score to a no-go. A score above the limit calls for mitigating action, not always cancellation. Time is not the concern the handbook raises.",
+  "reasons": [
+   "Time isn't the concern the handbook raises. The concern is a low score that hides a serious risk.",
+   "A low total can hide a risk missing from the list, or one extreme risk, like embedded thunderstorms, that alone might not reach a no-go score.",
+   "A score above the limit calls for mitigating action, not always cancellation."
+  ],
+  "idea": "A risk score is a tool, not a verdict; one severe hazard can matter more than the total.",
   "ref": "FAA-H-8083-9B Ch. 10 (Risk Management Tools)",
   "figure": null,
   "difficulty": 2,
@@ -1607,6 +2111,12 @@
   ],
   "answer": 2,
   "explanation": "FAA-H-8083-9B Ch. 10: risk management should be taught at the very start of flight training and integrated into actual flights rather than taught as a separate subject, and it is even more effective if the learner receives ground instruction on it before the first flight lesson. It belongs in every preflight and postflight briefing and continues into recurrent training and flight reviews.",
+  "reasons": [
+   "Risk management isn't saved until after solo. It belongs at the very start, built into actual flights.",
+   "Checkride preparation is far too late. It should start at the beginning and continue into recurrent training and flight reviews.",
+   "Teach it from the very start, best with ground instruction before the first flight lesson, and build it into every preflight and postflight briefing."
+  ],
+  "idea": "Make risk management part of every lesson from day one, not a separate subject added later.",
   "ref": "FAA-H-8083-9B Ch. 10 (When to Teach Risk Management)",
   "figure": null,
   "difficulty": 1,
@@ -1626,6 +2136,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-H-8083-9B Ch. 9 (Practical Test Recommendations): the instructor's signature on FAA Form 8710-1 is valid for 60 days, as is the flight proficiency endorsement in the applicant's logbook (AC 61-65), and the two dates should be the same. Note that 61.39(a)(6)(i) itself now words the training window behind the logbook endorsement as the 2 calendar months preceding the month of application, so check the current AC 61-65 endorsement wording when you sign. Ninety days is the solo endorsement period in 61.87(p). Signing the recommendation imposes a serious responsibility: the applicant should first demonstrate no less than the complete procedure in the PTS.",
+  "reasons": [
+   "The handbook gives 60 days for the instructor's signature on Form 8710-1, matching the logbook endorsement. But 61.39(a)(6)(i) now words that training window as the 2 calendar months before the month of application.",
+   "Thirty days is too short. The handbook gives 60 days for the 8710-1 recommendation.",
+   "Ninety days is the solo endorsement period in 61.87(p), not the practical test recommendation."
+  ],
+  "idea": "Keep endorsement time limits apart: the practical test recommendation is not the 90-day solo endorsement.",
   "ref": "FAA-H-8083-9B Ch. 9 (Practical Test Recommendations); 14 CFR 61.39(a)(6); 14 CFR 61.87(p)",
   "figure": null,
   "difficulty": 2,
@@ -1645,6 +2161,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-H-8083-9B Ch. 7 (Lesson Plans): a training folder for each learner should hold lesson plans, training requirements, instruction received, Part 61 requirements met, solo endorsements and other training information, and these records should be kept for at least 3 years. For holders of a flight instructor certificate, 14 CFR 61.189 sets 3 years by regulation; 61.5(c) lists no balloon category or class rating for a flight instructor certificate, so for a commercial balloon pilot the 3 years is the handbook's guidance. Ten years is not in either source, and records discarded at the checkride lose the student's history.",
+  "reasons": [
+   "Records discarded at the checkride lose the student's training history. The handbook says to keep them at least 3 years.",
+   "The handbook says to keep each student's training records at least 3 years. For flight instructor certificate holders, 61.189 makes 3 years a rule.",
+   "Ten years isn't in the handbook or in 61.189. Both say 3 years."
+  ],
+  "idea": "Keep a training folder for each student and hold the records at least 3 years.",
   "ref": "FAA-H-8083-9B Ch. 7 (Lesson Plans); 14 CFR 61.189; 14 CFR 61.5(c)",
   "figure": null,
   "difficulty": 2,
@@ -1664,6 +2186,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-S-8081-18A, Area of Operation I: the tasks are A the learning process, B human behavior, C the teaching process, D teaching methods, E critique and evaluation, F flight instructor characteristics and responsibilities, and G planning instructional activity. The note says the evaluator will select Task F and at least one other task. The learning process and planning may be chosen as the other task, but only Task F is required every time.",
+  "reasons": [
+   "The learning process may be the other task the examiner picks, but it isn't required every time.",
+   "The PTS note says the evaluator will always select flight instructor characteristics and responsibilities (Task F), plus at least one other task.",
+   "Planning instructional activity may be the other task chosen, but only flight instructor characteristics and responsibilities is required every time."
+  ],
+  "idea": "On the Fundamentals of Instructing area, expect instructor characteristics and responsibilities every time, plus at least one more task.",
   "ref": "FAA-S-8081-18A, Area of Operation I (Fundamentals of Instructing)",
   "figure": null,
   "difficulty": 2,
@@ -1683,6 +2211,12 @@
   ],
   "answer": 0,
   "explanation": "FAA-S-8081-18A, Area IV (Preflight Lesson on a Maneuver to be Performed in Flight): the evaluator selects at least one maneuver from Areas VII through XI and asks the applicant to present a preflight lesson on it as it would be taught to a learner, using a lesson plan, stating the objective, describing the elements and common errors and how to correct them, and using instructional aids as appropriate. Previously developed lesson plans from the applicant's library may be used. The area comes from the 14 CFR 61.127(b)(8)(iv) list.",
+  "reasons": [
+   "The evaluator picks at least one maneuver from Areas VII through XI, and the applicant presents a preflight lesson on it, with a lesson plan, objective, elements and common errors, as she would teach a learner.",
+   "The examiner selects the maneuver, not the applicant, and the task is a preflight lesson about it, not flying it while explaining.",
+   "Area IV asks for a preflight lesson on one maneuver, not a whole course syllabus. Lesson plans from the applicant's own library may be used."
+  ],
+  "idea": "Be ready to teach any flight maneuver as a lesson: objective, elements, common errors and their fixes, with aids.",
   "ref": "FAA-S-8081-18A, Area of Operation IV; 14 CFR 61.127(b)(8)",
   "figure": null,
   "difficulty": 2,
@@ -1702,6 +2236,12 @@
   ],
   "answer": 1,
   "explanation": "FAA-S-8081-18A (Use of the PTS): in Areas I, II and IV, 'instructional knowledge' means the what, why and how of a subject, procedure or maneuver, and the applicant's discussions and explanations should follow the teaching procedures and techniques in FAA-H-8083-9, the Aviation Instructor's Handbook. Reciting rules is the rote level, and no prior student is required.",
+  "reasons": [
+   "Reciting a regulation word for word is the rote level. Instructional knowledge means the what, why and how of a topic.",
+   "In Areas I, II and IV it means the what, why and how of a subject, explained with the teaching methods of FAA-H-8083-9, the Aviation Instructor's Handbook.",
+   "No prior student is required. Instructional knowledge is about being able to teach the topic."
+  ],
+  "idea": "On the instructing areas, show you can teach a topic, its what, why and how, not just recite it.",
   "ref": "FAA-S-8081-18A (Use of the PTS)",
   "figure": null,
   "difficulty": 2,
@@ -1721,6 +2261,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 61.133(a)(2)(ii) lets a commercial balloon pilot give flight and ground training for a certificate or rating, give certificate and solo endorsements, and give the training and endorsements for a flight review, and 61.3(d)(3)(i) and (i)(3)(ii) say no flight or ground instructor certificate is needed for that training in a lighter-than-air aircraft. That is why 61.125(b)(16) adds training procedures for lighter-than-air ratings, 61.127(b)(8) opens with fundamentals of instructing, and the Balloon Flying Handbook (FAA-H-8083-11B Ch. 10) notes that commercially rated balloon pilots instruct without a CFI rating, unlike pilots of every other aircraft, and calls the Aviation Instructor's Handbook required reading. No ground instructor certificate is required, and practical tests are given by examiners.",
+  "reasons": [
+   "No ground instructor certificate is required. 61.3(i)(3)(ii) says none is needed for this training in a lighter-than-air aircraft.",
+   "Under 61.133(a)(2)(ii) commercial balloon pilots may give training and endorsements, and 61.3(d)(3)(i) says no flight instructor certificate is needed in lighter-than-air aircraft.",
+   "Practical tests are given by examiners, not instructors. The real reason is that commercial balloon pilots may teach without an instructor certificate."
+  ],
+  "idea": "In balloons, the commercial certificate carries instructing privileges, so the commercial rating covers teaching skills too.",
   "ref": "14 CFR 61.133(a)(2)(ii); 14 CFR 61.3(d)(3)(i), (i)(3)(ii); 14 CFR 61.125(b)(16); 14 CFR 61.127(b)(8); FAA-H-8083-11B Ch. 10 (Introduction)",
   "figure": null,
   "difficulty": 2,
@@ -1740,6 +2286,12 @@
   ],
   "answer": 2,
   "explanation": "14 CFR 61.51(h)(1) lets a person log training time only when it is received from an authorized instructor, and 61.3(d)(2)(iii) says only a flight instructor certificate holder may endorse a logbook to show training given, with exceptions in 61.3(d)(3) that include, in (d)(3)(i), the holder of a commercial pilot certificate with a lighter-than-air rating, training in a lighter-than-air aircraft. In balloons the authority to teach comes with the commercial certificate (61.133(a)(2)(ii)); hours and acting as PIC don't create it.",
+  "reasons": [
+   "Hours don't create the authority to teach. Logged training must come from an authorized instructor, and in balloons that authority comes with a commercial certificate.",
+   "Acting as pilot in command doesn't make him an instructor. Training counts only when given by an authorized instructor, which a private pilot is not.",
+   "61.51(h) counts training only from an authorized instructor. In balloons that authority comes with a commercial certificate (61.133(a)(2)(ii)), which a private pilot lacks."
+  ],
+  "idea": "Logged training counts only from an authorized instructor; in balloons, that authority comes with the commercial certificate.",
   "ref": "14 CFR 61.51(h); 14 CFR 61.3(d)(2)-(3); 14 CFR 61.133(a)(2)(ii)",
   "figure": null,
   "difficulty": 2,
@@ -1759,6 +2311,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 61.35(a)(1) requires an endorsement from an authorized instructor that the applicant completed the ground training or home study and is prepared for the knowledge test. 61.3(i)(2)(ii) normally limits that endorsement to ground instructors (flight instructors are excepted by (i)(3)(i)), but 61.3(i)(3)(ii) says a ground instructor certificate isn't necessary when the training is given by a commercial pilot with a lighter-than-air rating within the privileges of the certificate in a lighter-than-air aircraft (and 61.3(d)(3)(i) does the same for the flight instructor requirement). A home-study course still needs the instructor's endorsement; there is no self-certification.",
+  "reasons": [
+   "Normally a ground instructor gives it, but 61.3(i)(3)(ii) waives the ground instructor certificate for a commercial lighter-than-air pilot training in a lighter-than-air aircraft.",
+   "61.35(a)(1) requires an authorized instructor's endorsement, and 61.3(i)(3)(ii) says a commercial lighter-than-air pilot needs no ground instructor certificate to give it in balloons.",
+   "There is no self-certification. Even after a home-study course, 61.35(a)(1) requires an authorized instructor's endorsement."
+  ],
+  "idea": "For balloon students, a commercial balloon pilot can give both the ground training and the knowledge test endorsement.",
   "ref": "14 CFR 61.35(a)(1); 14 CFR 61.3(i)(2)-(3); 14 CFR 61.3(d)(3)(i); 14 CFR 61.133(a)(2)(ii)",
   "figure": null,
   "difficulty": 3,
@@ -1778,6 +2336,12 @@
   ],
   "answer": 2,
   "explanation": "14 CFR 61.39(a)(6)(i) requires an endorsement from an authorized instructor certifying that the applicant has received and logged training time within 2 calendar months preceding the month of application in preparation for the practical test. For a November application those months are September and October, so the window opens September 1. August 1 would be three months back, and October 1 only one.",
+  "reasons": [
+   "August 1 reaches three months back. The window is only the 2 calendar months before the month of application.",
+   "October 1 covers only one month. The rule reaches back 2 calendar months, September and October.",
+   "61.39(a)(6)(i) looks at the 2 calendar months before the month of application. For November those are September and October, so the window opens September 1."
+  ],
+  "idea": "Calendar-month windows count whole months before the month of application, not days back from the test date.",
   "ref": "14 CFR 61.39(a)(6)",
   "figure": null,
   "difficulty": 2,
@@ -1797,6 +2361,12 @@
   ],
   "answer": 0,
   "explanation": "14 CFR 61.39(a)(6)(iii): the endorsement certifies that the applicant has demonstrated satisfactory knowledge of the subject areas in which she was deficient on the airman knowledge test. The FAA's Learning Statement Reference Guide likewise says the instructor provides instruction on each area of deficiency on the test report and endorses it. There is no retest of a section, and a passing score does not waive the requirement.",
+  "reasons": [
+   "61.39(a)(6)(iii): the endorsement certifies she has shown satisfactory knowledge of the subject areas she was deficient in on the knowledge test.",
+   "There is no retest of a section. The instructor teaches each deficient area on the test report and endorses it.",
+   "A passing score doesn't waive this. The endorsement must still cover the areas she missed."
+  ],
+  "idea": "Every weak area on the knowledge test report must be retaught and covered in the instructor's practical test endorsement.",
   "ref": "14 CFR 61.39(a)(6)(iii); FAA Learning Statement Reference Guide (introduction)",
   "figure": null,
   "difficulty": 2,
@@ -1816,6 +2386,12 @@
   ],
   "answer": 0,
   "explanation": "14 CFR 61.56(c) requires a flight review given by an authorized instructor and a logbook endorsement from the instructor who gave it, certifying that the person has satisfactorily completed the review. In balloons, 61.133(a)(2)(ii)(D) lets a commercial balloon pilot give that training and endorsement. Nothing is filed with the FAA, and her own records don't take the place of the endorsement in the pilot's logbook.",
+  "reasons": [
+   "61.56(c) requires a logbook endorsement from the instructor who gave the review, certifying the pilot satisfactorily completed it.",
+   "Nothing is filed with the FAA. The review is completed by the endorsement in the reviewed pilot's logbook.",
+   "Her own records don't take the place of the endorsement. It must go in the logbook of the pilot who took the review."
+  ],
+  "idea": "A flight review is complete when the reviewing instructor endorses the reviewed pilot's logbook; nothing goes to the FAA.",
   "ref": "14 CFR 61.56(a), (c); 14 CFR 61.133(a)(2)(ii)(D)",
   "figure": null,
   "difficulty": 1,
@@ -1835,6 +2411,12 @@
   ],
   "answer": 0,
   "explanation": "14 CFR 61.56(c)(1) requires a flight review given in an aircraft for which that pilot is rated, by an authorized instructor. A commercial balloon pilot's instructing privileges in 61.133(a)(2)(ii) are for a balloon, and the 61.3(d)(3)(i) exception from needing a flight instructor certificate applies only to training in a lighter-than-air aircraft. She isn't rated in balloons, so a balloon review wouldn't count, and he can't instruct in her airplane.",
+  "reasons": [
+   "The review must be in an aircraft she is rated for, and his privileges, and his exemption from needing a flight instructor certificate, cover only lighter-than-air aircraft.",
+   "61.56(c)(1) requires the review in an aircraft the pilot is rated for. She isn't rated in balloons, so a balloon review wouldn't count.",
+   "His privileges in 61.133(a)(2)(ii) are for balloons only. Without a flight instructor certificate, he can't instruct in her airplane."
+  ],
+  "idea": "A flight review must be in an aircraft the pilot is rated for, given by someone authorized to instruct in it.",
   "ref": "14 CFR 61.56(c)(1); 14 CFR 61.133(a)(2)(ii); 14 CFR 61.3(d)(3)(i)",
   "figure": null,
   "difficulty": 3,
@@ -1854,6 +2436,12 @@
   ],
   "answer": 0,
   "explanation": "14 CFR 61.133(a)(2)(ii)(A) and (B) let a commercial pilot with a lighter-than-air balloon rating give flight and ground training in a balloon for the issuance of a certificate or rating and give an endorsement for a pilot certificate with a balloon rating; the rule does not limit it to the private level. The examiner gives the practical test but does not recommend the applicant; the instructor does (61.39(a)(6)).",
+  "reasons": [
+   "61.133(a)(2)(ii) lets her give training and endorsements for a pilot certificate with a balloon rating, at any level, not just private.",
+   "The rule isn't limited to the private level. It covers training and endorsements for a pilot certificate with a balloon rating, commercial included.",
+   "The examiner gives the practical test but doesn't recommend the applicant. The instructor's endorsement under 61.39(a)(6) does that."
+  ],
+  "idea": "Commercial balloon pilots may train and endorse applicants for any balloon certificate; examiners test but don't recommend.",
   "ref": "14 CFR 61.133(a)(2)(ii)(A)-(B); 14 CFR 61.39(a)(6)",
   "figure": null,
   "difficulty": 2,
@@ -1873,6 +2461,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 61.87(p): no instructor may authorize a solo unless that instructor has given the student training in the make and model (or a similar one), determined he is proficient in the required maneuvers and procedures and in the make and model, and endorsed his logbook. Another instructor's logged training doesn't meet that, and a current endorsement from his own instructor is a separate question; she can't add her authorization without the training and her own determination.",
+  "reasons": [
+   "Another instructor's logged training doesn't meet 61.87(p). The instructor who authorizes the solo must give the training and judge proficiency herself.",
+   "61.87(p) bars an instructor from authorizing solo unless she has trained him in that make and model, found him proficient, and endorsed his logbook.",
+   "His own instructor's current endorsement is a separate question. She can't add her own authorization without training him and making her own determination."
+  ],
+  "idea": "A solo authorization rests on the endorsing instructor's own training and judgment of the student, not someone else's records.",
   "ref": "14 CFR 61.87(p); 14 CFR 61.87(k), (n)",
   "figure": null,
   "difficulty": 3,
@@ -1892,6 +2486,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 61.3(a)(1) and (a)(2) require the pilot certificate and a photo ID in physical possession or readily accessible. 61.3(c)(2)(vi)(B) and 61.23(b)(5) say no medical certificate is needed for a commercial balloon pilot giving flight training under 61.133(a)(2)(ii); a second-class medical is needed for other balloon flights for compensation or hire (61.23(a)(2)(iii)). 61.5(c) lists no balloon category or class rating for a flight instructor certificate, and 61.3(d)(3)(i) says none is needed for this training.",
+  "reasons": [
+   "No medical is needed when a commercial balloon pilot gives flight training (61.23(b)(5)). The second-class medical is for other balloon flying for hire.",
+   "61.3(a) requires the pilot certificate and a photo ID, and 61.23(b)(5) says no medical is needed when a commercial balloon pilot gives flight training.",
+   "61.5(c) lists no balloon rating for a flight instructor certificate, and 61.3(d)(3)(i) says none is needed for this training."
+  ],
+  "idea": "Giving balloon flight training needs no medical or instructor certificate, but other paid balloon flying needs a second-class medical.",
   "ref": "14 CFR 61.3(a), (c)(2)(vi)(B), (d)(3)(i); 14 CFR 61.23(a)(2)(iii), (b)(5); 14 CFR 61.5(c)",
   "figure": null,
   "difficulty": 2,
@@ -1911,6 +2511,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 61.113(a): a private pilot may not act as pilot in command for compensation or hire, and the paragraph (b) exception covers only flights that are merely incidental to the pilot's business or employment and carry no passengers or property for hire. Here the flying is the service being paid for, not incidental to another job. Acting as pilot in command for compensation or hire is the commercial privilege in 61.133(a)(1)(ii), and a commercial balloon pilot flying for hire (other than giving flight training) also needs at least a second-class medical (61.23(a)(2)(iii)). 61.113(c) cost sharing covers a pro rata share of expenses with passengers, not a fee.",
+  "reasons": [
+   "Having no passengers doesn't make it legal. A private pilot may not act as PIC for hire; the exception covers only flying incidental to other business.",
+   "A private pilot may not act as pilot in command for compensation or hire (61.113(a)). Being paid to fly is the commercial privilege in 61.133(a)(1)(ii).",
+   "Cost sharing under 61.113(c) covers a pro rata share of expenses with passengers, not a $300 fee from a sponsor."
+  ],
+  "idea": "When the flying itself is what you are paid for, you need a commercial certificate, and in balloons a second-class medical too.",
   "ref": "14 CFR 61.113(a)-(c); 14 CFR 61.133(a)(1)(ii); 14 CFR 61.23(a)(2)(iii)",
   "figure": null,
   "difficulty": 2,
@@ -1930,6 +2536,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 1.1 defines a commercial operator as a person who, for compensation or hire, engages in the carriage by aircraft in air commerce of persons or property, and says that where it is doubtful, the test is whether the carriage by air is merely incidental to the person's other business or is, in itself, a major enterprise for profit. The definition sets no passenger count, and it does not turn on money alone.",
+  "reasons": [
+   "The definition doesn't turn on money alone. Where it is doubtful, the test is whether air carriage is incidental or a major enterprise for profit.",
+   "14 CFR 1.1 says that where it is doubtful, the test is whether carriage by air is merely incidental to other business or is itself a major enterprise for profit.",
+   "The definition sets no passenger count. It looks at whether carriage by air is incidental or a major enterprise for profit."
+  ],
+  "idea": "To judge 'for compensation or hire,' ask whether flying is incidental to another business or is the business itself.",
   "ref": "14 CFR 1.1 (Commercial operator)",
   "figure": null,
   "difficulty": 2,
@@ -1949,6 +2561,12 @@
   ],
   "answer": 2,
   "explanation": "14 CFR 119.1(e)(5) lists sightseeing flights conducted in hot air balloons or gliders among the operations Part 119 does not apply to, so they are flown under Part 91 by a pilot with a commercial certificate. Part 91 still applies in full. Part 119's applicability is not set by a nine-passenger limit.",
+  "reasons": [
+   "Balloon rides are not exempt from Part 91. They are flown under Part 91 in full, by a pilot with a commercial certificate.",
+   "Part 119's applicability isn't set by a nine-passenger limit. Balloon sightseeing is excluded by name in 119.1(e)(5).",
+   "119.1(e)(5) lists sightseeing flights in hot air balloons among the operations Part 119 doesn't apply to, so they are flown under Part 91 by a commercial pilot."
+  ],
+  "idea": "Balloon ride operations need no air operator certificate, but Part 91 and the commercial certificate still apply.",
   "ref": "14 CFR 119.1(e)(5); 14 CFR 61.133(a)(1)",
   "figure": null,
   "difficulty": 2,
@@ -1968,6 +2586,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 136.1(a) applies subpart A to commercial air tours in an airplane, powered-lift or rotorcraft, and 136.1(c) says it does not apply to operations conducted in balloons, gliders, parachutes, gyroplanes or airships. The definition of a commercial air tour in 136.1(d) also names only airplanes, powered-lifts and rotorcraft, and sets no duration.",
+  "reasons": [
+   "Subpart A covers commercial air tours in airplanes, powered-lifts and rotorcraft. 136.1(c) excludes operations in balloons.",
+   "136.1(c) says subpart A does not apply to operations in balloons, gliders, parachutes, gyroplanes or airships.",
+   "The commercial air tour definition in 136.1(d) sets no duration, and balloons are excluded whatever the length of the ride."
+  ],
+  "idea": "Check a rule's applicability section first; balloons are often excluded from rules written for powered aircraft.",
   "ref": "14 CFR 136.1(a), (c), (d)",
   "figure": null,
   "difficulty": 2,
@@ -1987,6 +2611,12 @@
   ],
   "answer": 2,
   "explanation": "14 CFR 61.125(b)(16) is 'Procedures for flight and ground training for lighter-than-air ratings,' and 61.125(a) applies the areas that fit the category and class sought, so it is for lighter-than-air applicants. It matches 61.133(a)(2), which lets commercial LTA pilots give training. Fundamentals of instructing is a commercial balloon area of operation in 61.127(b)(8), not a knowledge area for every commercial certificate, and 61.125 has no training-device area.",
+  "reasons": [
+   "Fundamentals of instructing is a commercial balloon area of operation in 61.127(b)(8), not a knowledge area for every commercial certificate.",
+   "61.125 has no training-device knowledge area. Its lighter-than-air item is procedures for flight and ground training.",
+   "61.125(b)(16) is procedures for flight and ground training for lighter-than-air ratings, matching 61.133(a)(2), which lets commercial lighter-than-air pilots give training."
+  ],
+  "idea": "Because commercial lighter-than-air pilots may teach, both the knowledge areas and the practical test for that rating include instructing.",
   "ref": "14 CFR 61.125(a), (b)(16); 14 CFR 61.127(b)(8)",
   "figure": null,
   "difficulty": 2,
@@ -2006,6 +2636,12 @@
   ],
   "answer": 1,
   "explanation": "14 CFR 61.129(h)(4)(ii)(A) requires two training flights of 1 hour each in a balloon with an airborne heater, with an authorized instructor, in preparation for the practical test, within the preceding 2 calendar months from the month of the test, so for a June test the window opens April 1. Two solo flights are a separate requirement in (h)(4)(ii)(B), not tied to that window. Two-hour training flights are the gas balloon version in (h)(4)(i)(A).",
+  "reasons": [
+   "The two solo flights are a separate requirement in 61.129(h)(4)(ii)(B), not tied to the pre-test window. The window flights are with an instructor, and the window is 2 calendar months, not 60 days.",
+   "61.129(h)(4)(ii)(A) requires two 1-hour flights with an authorized instructor within the 2 calendar months before the test month, so for June the window opens April 1.",
+   "Two-hour training flights are the gas balloon version in 61.129(h)(4)(i)(A). For a hot air balloon it is two 1-hour flights, in the window that opens April 1 for June."
+  ],
+  "idea": "Practical test prep windows count calendar months before the test month; know which numbers are for gas and which for hot air balloons.",
   "ref": "14 CFR 61.129(h)(4)(i)-(ii)",
   "figure": null,
   "difficulty": 2,
