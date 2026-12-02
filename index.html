@@ -744,6 +744,8 @@ body.nofig .wk-bar{max-width:760px;width:100%;margin-inline:auto}
 .sym{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center;min-height:46px;border-top:1px solid var(--line);padding:6px 0;font-size:.92rem;line-height:1.35}
 .sym svg{width:64px;height:auto}
 .legimg{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.qfaa{margin:10px 0 0}.qfaa .legimg{max-height:70vh;object-fit:contain}
+.kind.faa{border-color:var(--good);color:var(--good)}
 .rfoot{font-size:.8rem;color:var(--muted)}
 #refPrint{display:none}
 /* saved-progress notices (fixed, bottom) and the export/import line under the footer. Scoped names: .ntcs .ntc .pgx */
@@ -776,6 +778,7 @@ body{padding-bottom:calc(32px + var(--ntch,0px))}
   #refPrint .entry{padding:6px}
   #refPrint .rbody p{margin:3px 0}
   #refPrint .legimg{max-height:4.9in;width:auto;max-width:100%;margin:0 auto}
+  #refPrint .pbrk{break-before:page}
   #refPrint .rbody table{font-size:10.5px;margin:3px 0}
   #refPrint .rbody th,#refPrint .rbody td{padding:2px 5px}
   #refPrint .rbody thead th{font-size:11px}
@@ -860,6 +863,7 @@ body{padding-bottom:calc(32px + var(--ntch,0px))}
       <div class="tqup" id="tqup" role="alert" hidden><span id="tqupT"></span><div class="row-btns"><button class="btn primary" id="tqSee">See my results</button><button class="btn" id="tqGo">Keep going untimed</button></div></div>
       <div class="meta" id="meta"></div>
       <p class="qtext"><span class="qref" id="qfig"></span><span id="qbody"></span></p>
+      <div id="qimg" hidden></div>
       <ul class="given" id="given" hidden></ul>
       <div class="choices" id="choices"></div>
       <div class="fb" id="fb" tabindex="-1"></div>
@@ -918,7 +922,7 @@ body{padding-bottom:calc(32px + var(--ntch,0px))}
     </section>
   </div>
 
-  <footer><nav class="hlpf" aria-label="Help"><button data-help>Help &amp; FAQ</button><button data-news>What's new</button><a href="privacy.html">Privacy</a></nav>Prototype, October 2026. Questions are original practice questions written from FAA handbooks and regulations, not FAA test questions, and they are still being reviewed. The density altitude chart is computed from the standard atmosphere, the same math behind the FAA's worked examples, so it reads close to the FAA's density altitude chart but is not a copy of it. Keyboard: <span class="kbd">A</span> <span class="kbd">B</span> <span class="kbd">C</span> to answer, <span class="kbd">←</span> <span class="kbd">→</span> to move, <span class="kbd">F</span> to flag. <button id="wipe">Reset my progress</button></footer>
+  <footer><nav class="hlpf" aria-label="Help"><button data-help>Help &amp; FAQ</button><button data-news>What's new</button><a href="privacy.html">Privacy</a></nav>Prototype, October 2026. Questions are original practice questions written from FAA handbooks and regulations, not today's FAA test questions, and they are still being reviewed. A few marked “FAA wording, 2008” come word for word from the FAA's own 2008 Private Pilot question bank (US government work, public domain), checked against today's rules. The two balloon performance graphs are the FAA's own Figures 56 and 57 from the testing supplement. The density altitude chart is computed from the standard atmosphere, the same math behind the FAA's worked examples, so it reads close to the FAA's density altitude chart but is not a copy of it. Keyboard: <span class="kbd">A</span> <span class="kbd">B</span> <span class="kbd">C</span> to answer, <span class="kbd">←</span> <span class="kbd">→</span> to move, <span class="kbd">F</span> to flag. <button id="wipe">Reset my progress</button></footer>
   <p class="tipf" id="tipFoot" hidden>Free for every student. Like it? <button class="lnk" data-tip>Leave a tip</button></p>
   <div class="pgx" id="pgx">
     <p><b>Your progress</b> is saved in this browser on this device<span class="pgxon">, and in your account</span>. <span class="pgxin"><button class="lnk" data-acct>Sign in</button> to keep it on every device, or export a copy now and then so you can move it or get it back if the browser clears it.</span><span class="pgxon">You can also export a copy as a file.</span> <button class="lnk" data-info="save">How saving works</button></p>
@@ -979,15 +983,23 @@ body{padding-bottom:calc(32px + var(--ntch,0px))}
 <script>
 (function(){
 // ---------- data ----------
-const FILES=['questions/pilot-1.json','questions/pilot-2.json','questions/pilot-3.json','questions/pilot-4.json','questions/pilot-5.json','questions/pilot-6.json','questions/pilot-7.json','questions/pilot-8.json','questions/pilot-9.json','questions/pilot-10.json'];
+const FILES=['questions/pilot-1.json','questions/pilot-2.json','questions/pilot-3.json','questions/pilot-4.json','questions/pilot-5.json','questions/pilot-6.json','questions/pilot-7.json','questions/pilot-8.json','questions/pilot-9.json','questions/pilot-10.json','questions/pilot-11.json'];
 const AREAS=[['REG','Regulations'],['AIR','Airspace & navigation'],['WXS','Weather services'],['WXT','Weather theory'],['THY','Balloon theory & performance'],['OPS','Operations & systems'],['ADM','Decision making & physiology'],['DAC','Density altitude chart'],['FOI','Teaching & the learning process']];  // FOI is Commercial-only (tracks.json, lessons.json topic track:'C')
 const AREA=Object.fromEntries(AREAS);
+// FAA testing-supplement figures a question can point to (q.figure). Images are the FAA's pages, cropped (Fig. 57 turned upright).
+const FAAFIG={'faa-56':{n:56,src:'refs/img/faa-fig56.webp',alt:'FAA Figure 56, Hot Air Balloon Performance Graph: air temperature up the side, gross weight in pounds across the bottom, red lines for sea level, 5,000, 10,000 and 15,000 feet, a max gross weight limit and a worked sample.'},
+ 'faa-57':{n:57,src:'refs/img/faa-fig57.webp',alt:'FAA Figure 57, Hot Air Balloon Performance Graph: gross weight in pounds up the side, ambient temperature in °F across the bottom, red lines for sea level, 5,000, 10,000 and 15,000 feet pressure altitude, and a dashed standard-temperature line. Balloon volume 56,400 cubic feet, internal temperature 250°F.'}};
+const FAASRC='FAA-CT-8080-2H, Airman Knowledge Testing Supplement';
+const faaFigH=q=>{const f=FAAFIG[q&&q.figure];return f?`<figure class="qfaa"><a href="${f.src}" target="_blank" rel="noopener"><img class="legimg" src="${f.src}" alt="${esc(f.alt)}" loading="lazy"></a><figcaption class="rcap">FAA Figure ${f.n}, Hot Air Balloon Performance Graph (${FAASRC}). Tap to open full size and zoom.</figcaption></figure>`:'';};
+const faaTag=q=>q&&q.source==='FAA 2008'?`<span class="kind faa" title="This question's wording comes from the FAA's own 2008 Private Pilot question bank${q.faa?` (question ${q.faa.no}, ${q.faa.plt})`:''}, checked against today's rules${q.adapted?'; lightly updated':''}.">FAA wording, 2008</span>`:'';
 // What's new, newest first. When you ship a big update students should hear about, add an entry at the TOP:
 //   {v:'YYYY-MM-DD',items:['short plain sentence a student understands', …]}  (2-4 items; small fixes need no entry).
 // Anyone who used the app before (any progress, or S.newsSeen set) sees the newest entry once, on their next visit; a new student never does.
 // S.newsSeen = the newest v seen; it syncs with the account like the rest of S. The footer's What's new link shows the last few entries.
 const NEWS=[
  {v:'2026-12-01',items:[
+  'New: the balloon questions from the FAA’s own 2008 question bank that still hold today, marked “FAA wording, 2008”.',
+  'The FAA’s balloon performance graphs (Figures 56 and 57), exactly as printed for the test: on their questions and in Reference.',
   'After you answer, each choice now shows its own reason right under it: why the right one is right and what’s wrong with the others.',
   'Below the choices, The idea sums up the main point to carry to other questions. Thanks to a student for the suggestion.']},
  {v:'2026-11-22',items:[
@@ -1117,7 +1129,8 @@ function renderQ(){
   const kd=kindOf(q.id);if(KINDS[kd]){const b=document.createElement('span');b.className='kind';b.textContent=KINDS[kd];b.title=kd==='bonus'?'Deeper understanding; not likely on the test':'Airmanship from real flying; not a regulation';$('meta').appendChild(b);}
   $('meta').classList.toggle('wk-m',mode==='wk');document.body.classList.toggle('wkmode',mode==='wk');
   if(mode==='wk'){const w=WK.why[q.id];$('meta').innerHTML=`<span class="wk-c">${esc(AREA[q.area]||q.area)}</span>${w==='due'?'<span class="wk-c due">Due for review</span>':w==='miss'?'<span class="wk-c due">Missed before</span>':''}<span class="wk-id">${esc(q.id)}</span>`;}
-  $('qbody').textContent=q.stem;$('qfig').textContent='';
+  if(q.source==='FAA 2008'&&mode!=='wk')$('meta').insertAdjacentHTML('beforeend',faaTag(q));
+  $('qbody').textContent=q.stem;$('qfig').textContent='';{const fi=$('qimg');fi.innerHTML=faaFigH(q);fi.hidden=!fi.innerHTML;}
   const g=$('given');if(fig&&q.elev!==undefined){g.hidden=false;g.innerHTML=`<li><span>Field elevation</span><span>${fmt(q.elev)} ft MSL</span></li><li><span>Altimeter setting</span><span>${(+q.alt).toFixed(2)} in Hg</span></li><li><span>Outside air temperature</span><span>${q.oat}°C (${toF(q.oat).toFixed(0)}°F)</span></li>`;}else g.hidden=true;
   $('mini').textContent=fig&&q.elev!==undefined?`${q.id} · elev ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · OAT ${q.oat}°C (${toF(q.oat).toFixed(0)}°F)`:q.id;
   const p=picked(q.id),rev=revealed(q.id),box=$('choices');box.innerHTML='';
@@ -1726,7 +1739,7 @@ function hubRead(v){v=String(v||'').replace(/\s+/g,'');const i=v.indexOf('#hub='
 const hubLinkHTML=()=>`<details class="hlk"><summary>Instructors: have a hub link? Paste it here</summary><div class="hlkf"><p class="mut sm" style="margin:0">On an iPad or iPhone, the Home Screen app keeps its own copy, so a hub link opened in Safari doesn’t reach it. Paste the link once and the app remembers your hub.</p><label class="fld">Your hub link<input id="hlkIn" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="https://…#hub=… or CODE.KEY"></label><button class="btn primary big" data-act="hublink">Open my hub</button><div class="mut sm" id="hlkMsg" role="status"></div></div></details>`;
 
 function checkQ(id){const q=byId[id],p=S.study[id],rev=p!==undefined,fig=q.figure==='density-altitude'&&q.elev!==undefined;
-  return `<div class="cq"><p>${esc(q.stem)}</p>${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}<div class="choices">${q.choices.map((c,i)=>`<button class="choice ${rev?(i===q.answer?'right':i===p?'wrong':''):''}${rev&&hasW(q)?' hasw':''}" data-ans="${id}:${i}" ${rev?'disabled':''}><b>${L[i]}</b><span>${esc(c)}</span>${rev&&hasW(q)?whyH(q,i,p):rev&&i===q.answer?`<em class="tag ok">${ICON.check}Correct</em>`:rev&&i===p?`<em class="tag no">${ICON.x}Your pick</em>`:''}</button>`).join('')}</div>
+  return `<div class="cq"><p>${esc(q.stem)}</p>${faaFigH(q)}${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}<div class="choices">${q.choices.map((c,i)=>`<button class="choice ${rev?(i===q.answer?'right':i===p?'wrong':''):''}${rev&&hasW(q)?' hasw':''}" data-ans="${id}:${i}" ${rev?'disabled':''}><b>${L[i]}</b><span>${esc(c)}</span>${rev&&hasW(q)?whyH(q,i,p):rev&&i===q.answer?`<em class="tag ok">${ICON.check}Correct</em>`:rev&&i===p?`<em class="tag no">${ICON.x}Your pick</em>`:''}</button>`).join('')}</div>
   ${rev?`<div class="fb"><div class="verdict ${p===q.answer?'ok':'no'}">${p===q.answer?'Correct.':`Not this time. The answer is ${L[q.answer]}.`}</div>${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>`:''}
   ${fig?`<button class="btn" data-go="q:${id}">${ICON.chart}Work it on the full-size chart</button>`:''}</div>`;}
 
@@ -1871,7 +1884,7 @@ function askCard(t,qid){const C=S.cls;
 function practiceQ(qid,picked,who){const q=byId[qid];if(!q)return qid?`<div class="mut sm">Practice question ${esc(qid)} (not in this version of the bank)</div>`:'';
   const fig=q.figure==='density-altitude'&&q.elev!==undefined;
   return `<details class="pq" open><summary>Practice question ${esc(q.id)} · ${esc(AREA[q.area]||q.area)}${picked!=null?` · ${who} picked ${L[picked]}, the answer is ${L[q.answer]}`:''}</summary>
-    <p>${esc(q.stem)}</p>${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}
+    <p>${esc(q.stem)}</p>${faaFigH(q)}${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}
     <div class="choices">${q.choices.map((c,i)=>`<div class="choice ${i===q.answer?'right':i===picked?'wrong':''}${hasW(q)?' hasw':''}"><b>${L[i]}</b><span>${esc(c)}</span>${hasW(q)?whyH(q,i,picked,who):i===q.answer?`<em class="tag ok">${ICON.check}Answer</em>`:i===picked?`<em class="tag no">${ICON.x}${who} picked</em>`:''}</div>`).join('')}</div>
     <div class="fb">${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>
     <button class="btn" data-go="q:${esc(q.id)}">Open it in Study${fig?' with the chart':''}</button></details>`;}
@@ -2458,25 +2471,33 @@ function card5(){const defs='<svg width="0" height="0" style="position:absolute"
 <div class="rcap">FAA-CT-8080-1E, Legend 1 (2018).</div>
 <div class="call"><b>Changed since 2018:</b> the Airport/Facility Directory is now the Chart Supplement, and a real chart's isogonic lines follow the current five-year magnetic variation model. The test still uses this page.</div>
 <h3>Symbols a balloon pilot reads most</h3><div class="syms">${SYM.map(([g,h,a,b])=>g?`<div class="sym"><svg viewBox="0 0 64 ${h}" aria-hidden="true">${g}</svg><div>${a}</div></div>`:`<div class="sym"><div style="text-align:center">${a}</div><div>${b}</div></div>`).join('')}</div>`;}
+function cardPerf(){return `<p>These are the two balloon performance graphs printed in the FAA testing supplement for the private test, exactly as you will see them at the test center.<span class="scr"> Tap a graph to open it full size and zoom.</span></p>
+<h3>Figure 56: how heavy, how high, how hot</h3>${faaFigH({figure:'faa-56'}).replace(' loading="lazy"','').replace(/<figcaption[^]*<\/figcaption>/,'')}
+<div class="rcap">${FAASRC}, Figure 56.</div>
+<p>Air temperature runs up the side and gross weight across the bottom. Each red line is an altitude. Find the gross weight, go straight up to the temperature, and see which altitude line you are under. The box shows the FAA's own worked sample.</p>
+<h3 class="pbrk">Figure 57: gross weight limits</h3>${faaFigH({figure:'faa-57'}).replace(' loading="lazy"','').replace(/<figcaption[^]*<\/figcaption>/,'')}
+<div class="rcap">${FAASRC}, Figure 57.</div>
+<p>Gross weight runs up the side and ambient temperature across the bottom, for one 56,400 cubic foot balloon at 250°F inside. Go up from the temperature to the altitude line, then across to read the most the balloon can weigh. The dashed line is standard temperature at each altitude.</p>`;}
 const BUILT=[{n:1,id:'airspace',group:'rules',title:'Airspace at a glance',sub:'Classes A to G, VFR minimums, entry rules, balloon notes',html:card1,sources:['14 CFR 91.113','91.126–91.135','91.155','91.157','61.95','91.215','91.225','AIM 3-2','PHAK FAA-H-8083-25C Ch. 15']},
-  {n:5,id:'legend',group:'charts',title:'Sectional chart legend',sub:'The legend on your test, plus the symbols balloon pilots read',html:card5,sources:['FAA-CT-8080-1E Legend 1','FAA Aeronautical Chart Users’ Guide (Jul 2026)']}];
+  {n:5,id:'legend',group:'charts',title:'Sectional chart legend',sub:'The legend on your test, plus the symbols balloon pilots read',html:card5,sources:['FAA-CT-8080-1E Legend 1','FAA Aeronautical Chart Users’ Guide (Jul 2026)']},
+  {n:13,id:'perf',group:'charts',faadoc:1,title:'Balloon performance graphs',sub:'FAA Figures 56 and 57, as printed on your test',html:cardPerf,sources:['FAA-CT-8080-2H Figures 56 and 57']}];
 const allCards=()=>[...BUILT,...(REFS||[])].sort((a,b)=>a.n-b.n);
 const cardHTML=c=>typeof c.html==='function'?c.html():c.html;
-const REFIMG=['refs/img/sectional-legend-8080-1E.png','refs/img/phak-fig15-1-airspace-profile.png'];let refPre=null;
+const REFIMG=['refs/img/sectional-legend-8080-1E.png','refs/img/phak-fig15-1-airspace-profile.png','refs/img/faa-fig56.webp','refs/img/faa-fig57.webp'];let refPre=null;
 function renderRef(){const el=$('ref');if(!refPre)refPre=REFIMG.map(u=>{const i=new Image();i.src=u;return i;});
   if(REFS===null){REFS=[];getJ('refs/cards.json').then(x=>{REFS=Array.isArray(x)?x:[];if(mode==='ref')renderRef();});}
   const cards=allCards();
   if(RV.v==='card'){const c=cards.find(x=>x.id===RV.id);if(!c){if(REFS.length||RV.tried){RV={v:'home'};if(location.hash.startsWith('#ref='))history.replaceState({...viewNow(),prev:(history.state||{}).prev},'','#ref');}/* no such card: the Reference home, under its own address */else{RV.tried=1;el.innerHTML='<p>Loading…</p>';return;}}
     else{el.innerHTML=`<div class="rtop"><button class="linkb" data-ref="home">‹ Quick reference</button><a class="btn" href="refs/pdf/${c.id}.pdf" target="_blank" rel="noopener">Print this card</a></div>
 <div><div class="eyebrow">Card ${c.n}</div><h2 tabindex="-1">${esc(c.title)}</h2></div><article class="rcard rbody">${cardHTML(c)}</article>
-<p class="rfoot">${EDITION} · Sources: ${esc(c.sources.join(', '))} · Original card, not an FAA document. Study aid, not for navigation.</p>${reportHTML('card:'+c.id,'card')}`;scrollTo(0,0);el.querySelector('h2').focus({preventScroll:true});return;}}
+<p class="rfoot">${EDITION} · Sources: ${esc(c.sources.join(', '))} · ${c.faadoc?'The graphs are FAA pages; the notes are ours.':'Original card, not an FAA document.'} Study aid, not for navigation.</p>${reportHTML('card:'+c.id,'card')}`;scrollTo(0,0);el.querySelector('h2').focus({preventScroll:true});return;}}
   el.innerHTML=`<div><h2>Quick reference</h2><p class="mut" style="margin:4px 0 0">Pocket cards built from FAA sources. Read them here, or print them for your oral and your flight bag.</p></div>
 <div class="rcard" style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><div style="flex:1;min-width:200px"><b>Print the whole set</b><div class="mut sm">${cards.length} cards, one per Letter page. Opens a PDF: use Share, then Print.</div></div><a class="btn primary" href="refs/pdf/all.pdf" target="_blank" rel="noopener">Print all</a></div>
 ${RGROUPS.filter(([g])=>cards.some(c=>c.group===g)).map(([g,name])=>`<section class="rgrp"><h3>${name}</h3>${cards.filter(c=>c.group===g).map(c=>`<button class="rrow" data-ref="${c.id}"><span class="rn">${c.n}</span><span style="flex:1"><b>${esc(c.title)}</b><small>${esc(c.sub)}</small></span><span aria-hidden="true">›</span></button>`).join('')}</section>`).join('')}
 <p class="rfoot" style="text-align:center">${EDITION} · every card names its FAA source · study aid, not for navigation</p>`;}
 function printRef(which){const cards=allCards().filter(c=>which==='all'||c.id===which);
   $('refPrint').innerHTML=cards.map(c=>`<section class="rpage"><div class="phead"><div><div style="font:600 10px var(--f-display);letter-spacing:.08em;text-transform:uppercase">Balloon Written Prep · Card ${c.n}</div><h2>${esc(c.title)}</h2></div><div style="font:10px var(--f-num);text-align:right">${EDITION}</div></div>
-<div class="rbody">${cardHTML(c)}</div><div class="pfoot"><span>Sources: ${esc(c.sources.join(', '))}. Original card, not an FAA document. Study aid, not for navigation.</span><span style="white-space:nowrap">brianfliesballoons.github.io/balloon-prep</span></div></section>`).join('');
+<div class="rbody">${cardHTML(c)}</div><div class="pfoot"><span>Sources: ${esc(c.sources.join(', '))}. ${c.faadoc?'The graphs are FAA pages; the notes are ours.':'Original card, not an FAA document.'} Study aid, not for navigation.</span><span style="white-space:nowrap">brianfliesballoons.github.io/balloon-prep</span></div></section>`).join('');
   document.documentElement.classList.add('printing');const done=()=>{document.documentElement.classList.remove('printing');removeEventListener('afterprint',done);};addEventListener('afterprint',done);
   // iOS Safari only opens the print sheet when print() runs inside the tap itself, so call it now (the images are preloaded by renderRef)
   if(!/HeadlessChrome/.test(navigator.userAgent))print();}  // headless Chrome renders the PDF itself
@@ -2588,8 +2609,10 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
     <li>If you turn on <b>Share my progress</b> (Learn page, under Your questions): the questions you flagged and the questions due for review, each with the answer you last picked, and your readiness score. It updates as you study. Turn it off and your instructor’s copy is deleted.</li></ul>
     <p>Nothing else. Unless you turn on Share my progress, your instructor doesn’t see which questions you flagged or your review list. They never see the rest of your study answers or any score you didn’t send.</p>`]]],
   ['The questions',[
-   ['Where do the questions come from? Are they real FAA test questions?',`<p>No, they aren’t real FAA test questions, and they aren’t copied from other study apps or books. ${ALLQ.length?'All '+ALLQ.length:'They all'} were written for this app from free FAA sources: the Balloon Flying Handbook, the Pilot’s Handbook of Aeronautical Knowledge, the Aeronautical Information Manual, the Aviation Instructor’s Handbook and the regulations (such as 14 CFR parts 61 and 91). Each one was then fact-checked against those sources separately, and every explanation names its reference.</p>
-    <p>They cover the same knowledge as the real test, so they’re good practice, but they’re not a preview of the exact questions you’ll see.</p>`],
+   ['Where do the questions come from? Are they real FAA test questions?',`<p>Almost all of them aren’t real FAA test questions, and they aren’t copied from other study apps or books. ${ALLQ.length?ALLQ.filter(q=>q.source!=='FAA 2008').length+' of them':'Nearly all'} were written for this app from free FAA sources: the Balloon Flying Handbook, the Pilot’s Handbook of Aeronautical Knowledge, the Aeronautical Information Manual, the Aviation Instructor’s Handbook and the regulations (such as 14 CFR parts 61 and 91). Each one was then fact-checked against those sources separately, and every explanation names its reference.</p>
+    <p>They cover the same knowledge as the real test, so they’re good practice, but they’re not a preview of the exact questions you’ll see.</p>
+    <p><b>The exception: questions marked “FAA wording, 2008”.</b> The FAA used to publish its question banks, and its July 2008 Private Pilot bank is still online. The balloon questions from it that still hold under today’s rules are here word for word (a few lightly updated, and each says so). The FAA no longer releases the live test questions to anyone, so today’s test may word things differently. Work by the US government isn’t under copyright, so these can be shared freely.</p>
+    <p>The two balloon performance graphs (Figures 56 and 57) are the FAA’s own pages from the testing supplement, the same ones printed for the test. Find them in Reference.</p>`],
    ['What do “Bonus · conceptual” and “From the field” mean?',`<p>Most questions are <b>test-style</b>, like the real test. Two other kinds are marked:</p>
     <ul><li><b>Bonus · conceptual</b>: deeper physics or math. Good for understanding, unlikely on the test.</li><li><b>From the field</b>: airmanship and custom from real flying, not regulation.</li></ul>
     <p>Only test-style questions go into practice tests and count toward your mastery levels. Study shows all three, and you can filter by kind.</p>`],
