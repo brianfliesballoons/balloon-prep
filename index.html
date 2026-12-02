@@ -990,16 +990,20 @@ const AREA=Object.fromEntries(AREAS);
 const FAAFIG={'faa-56':{n:56,src:'refs/img/faa-fig56.webp',alt:'FAA Figure 56, Hot Air Balloon Performance Graph: air temperature up the side, gross weight in pounds across the bottom, red lines for sea level, 5,000, 10,000 and 15,000 feet, a max gross weight limit and a worked sample.'},
  'faa-57':{n:57,src:'refs/img/faa-fig57.webp',alt:'FAA Figure 57, Hot Air Balloon Performance Graph: gross weight in pounds up the side, ambient temperature in °F across the bottom, red lines for sea level, 5,000, 10,000 and 15,000 feet pressure altitude, and a dashed standard-temperature line. Balloon volume 56,400 cubic feet, internal temperature 250°F.'}};
 const FAASRC='FAA-CT-8080-2H, Airman Knowledge Testing Supplement';
+// questions/plt.json {code: learning statement} from the FAA Learning Statement Reference Guide (Aug 1, 2023); q.plt = the code the FAA would most likely give this question.
+// A missed question on the real test shows up on the score report as its code, so the code is shown with the reference.
+let PLT={};
+const pltH=q=>q&&q.plt?`<div class="refl pltl">FAA topic code ${esc(q.plt)}${PLT[q.plt]?`: ${esc(PLT[q.plt])}`:''}</div>`:'';
 const faaFigH=q=>{const f=FAAFIG[q&&q.figure];return f?`<figure class="qfaa"><a href="${f.src}" target="_blank" rel="noopener"><img class="legimg" src="${f.src}" alt="${esc(f.alt)}" loading="lazy"></a><figcaption class="rcap">FAA Figure ${f.n}, Hot Air Balloon Performance Graph (${FAASRC}). Tap to open full size and zoom.</figcaption></figure>`:'';};
-const faaTag=q=>q&&q.source==='FAA 2008'?`<span class="kind faa" title="This question's wording comes from the FAA's own 2008 Private Pilot question bank${q.faa?` (question ${q.faa.no}, ${q.faa.plt})`:''}, checked against today's rules${q.adapted?'; lightly updated':''}.">FAA wording, 2008</span>`:'';
+const faaTag=q=>q&&q.source==='FAA 2008'?`<span class="kind faa" title="This question's wording comes from the FAA's own 2008 Private Pilot question bank${q.faa?` (question ${q.faa.no})`:''}, checked against today's rules${q.adapted?'; lightly updated':''}.">FAA wording, 2008</span>`:'';
 // What's new, newest first. When you ship a big update students should hear about, add an entry at the TOP:
 //   {v:'YYYY-MM-DD',items:['short plain sentence a student understands', …]}  (2-4 items; small fixes need no entry).
 // Anyone who used the app before (any progress, or S.newsSeen set) sees the newest entry once, on their next visit; a new student never does.
 // S.newsSeen = the newest v seen; it syncs with the account like the rest of S. The footer's What's new link shows the last few entries.
 const NEWS=[
  {v:'2026-12-01',items:[
-  'New: the balloon questions from the FAA’s own 2008 question bank that still hold today, marked “FAA wording, 2008”.',
-  'The FAA’s balloon performance graphs (Figures 56 and 57), exactly as printed for the test: on their questions and in Reference.',
+  'New: the balloon questions from the FAA’s own 2008 question bank that still hold today, marked “FAA wording, 2008”, and the FAA’s balloon performance graphs (Figures 56 and 57) exactly as printed for the test.',
+  'Every question now shows its FAA topic code, the code a missed question gets on your real test’s score report.',
   'After you answer, each choice now shows its own reason right under it: why the right one is right and what’s wrong with the others.',
   'Below the choices, The idea sums up the main point to carry to other questions. Thanks to a student for the suggestion.']},
  {v:'2026-11-22',items:[
@@ -1145,6 +1149,7 @@ function renderQ(){
     if(!GRADE){const v=document.createElement('div');v.className='verdict '+(p===undefined?'':ok?'ok':'no');v.textContent=mode==='wk'?wkVerdict(q,p):p===undefined?`Not answered. The answer is ${L[q.answer]}.`:ok?'Correct.':`Not this time. The answer is ${L[q.answer]}.`;fb.appendChild(v);}
     fb.insertAdjacentHTML('beforeend',expH(q));
     if(q.ref){const r=document.createElement('div');r.className='refl';r.textContent='Reference: '+q.ref;fb.appendChild(r);}
+    if(q.plt)fb.insertAdjacentHTML('beforeend',pltH(q));
     fb.insertAdjacentHTML('beforeend',qLinks(q,rev));}
   $('howRow').hidden=!(fig&&q.elev!==undefined&&rev);
   $('flag').setAttribute('aria-pressed',String(!!S.flags[q.id]));
@@ -1740,7 +1745,7 @@ const hubLinkHTML=()=>`<details class="hlk"><summary>Instructors: have a hub lin
 
 function checkQ(id){const q=byId[id],p=S.study[id],rev=p!==undefined,fig=q.figure==='density-altitude'&&q.elev!==undefined;
   return `<div class="cq"><p>${esc(q.stem)}</p>${faaFigH(q)}${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}<div class="choices">${q.choices.map((c,i)=>`<button class="choice ${rev?(i===q.answer?'right':i===p?'wrong':''):''}${rev&&hasW(q)?' hasw':''}" data-ans="${id}:${i}" ${rev?'disabled':''}><b>${L[i]}</b><span>${esc(c)}</span>${rev&&hasW(q)?whyH(q,i,p):rev&&i===q.answer?`<em class="tag ok">${ICON.check}Correct</em>`:rev&&i===p?`<em class="tag no">${ICON.x}Your pick</em>`:''}</button>`).join('')}</div>
-  ${rev?`<div class="fb"><div class="verdict ${p===q.answer?'ok':'no'}">${p===q.answer?'Correct.':`Not this time. The answer is ${L[q.answer]}.`}</div>${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>`:''}
+  ${rev?`<div class="fb"><div class="verdict ${p===q.answer?'ok':'no'}">${p===q.answer?'Correct.':`Not this time. The answer is ${L[q.answer]}.`}</div>${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}${pltH(q)}</div>`:''}
   ${fig?`<button class="btn" data-go="q:${id}">${ICON.chart}Work it on the full-size chart</button>`:''}</div>`;}
 
 function widget(w){
@@ -1886,7 +1891,7 @@ function practiceQ(qid,picked,who){const q=byId[qid];if(!q)return qid?`<div clas
   return `<details class="pq" open><summary>Practice question ${esc(q.id)} · ${esc(AREA[q.area]||q.area)}${picked!=null?` · ${who} picked ${L[picked]}, the answer is ${L[q.answer]}`:''}</summary>
     <p>${esc(q.stem)}</p>${faaFigH(q)}${fig?`<div class="given2">Field ${fmt(q.elev)} ft · altimeter ${(+q.alt).toFixed(2)} · ${q.oat}°C</div>`:''}
     <div class="choices">${q.choices.map((c,i)=>`<div class="choice ${i===q.answer?'right':i===picked?'wrong':''}${hasW(q)?' hasw':''}"><b>${L[i]}</b><span>${esc(c)}</span>${hasW(q)?whyH(q,i,picked,who):i===q.answer?`<em class="tag ok">${ICON.check}Answer</em>`:i===picked?`<em class="tag no">${ICON.x}${who} picked</em>`:''}</div>`).join('')}</div>
-    <div class="fb">${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}</div>
+    <div class="fb">${expH(q)}${q.ref?`<div class="refl">Reference: ${esc(q.ref)}</div>`:''}${pltH(q)}</div>
     <button class="btn" data-go="q:${esc(q.id)}">Open it in Study${fig?' with the chart':''}</button></details>`;}
 
 function vAsk(qid){const q=byId[qid],t=MAP[qid];return `<button class="back" data-go="${LV.back||'home'}">${ICON.back}Back</button><h2 class="lt big">Ask about this question</h2>${practiceQ(qid,lastAns(qid),'You')}${askCard(t,qid)}`;}
@@ -2613,6 +2618,8 @@ function helpQs(){const P=TRACKS.P,C=TRACKS.C,dur=x=>tDurS(x.n*x.per).replace(/ 
     <p>They cover the same knowledge as the real test, so they’re good practice, but they’re not a preview of the exact questions you’ll see.</p>
     <p><b>The exception: questions marked “FAA wording, 2008”.</b> The FAA used to publish its question banks, and its July 2008 Private Pilot bank is still online. The balloon questions from it that still hold under today’s rules are here word for word (a few lightly updated, and each says so). The FAA no longer releases the live test questions to anyone, so today’s test may word things differently. Work by the US government isn’t under copyright, so these can be shared freely.</p>
     <p>The two balloon performance graphs (Figures 56 and 57) are the FAA’s own pages from the testing supplement, the same ones printed for the test. Find them in Reference.</p>`],
+   ['What is the “FAA topic code” under each answer?',`<p>The FAA sorts every knowledge test question under a learning statement code, like PLT177 (balloon flight operations). If you miss questions on the real test, your score report lists their codes, not the questions. Your instructor reviews those areas with you and signs that they did, and the examiner checks them again on your oral.</p>
+    <p>Each question here shows the code the FAA would most likely give it, with the FAA’s wording for that code, so you can match your score report to practice questions. The codes come from the FAA’s <a href="https://www.faa.gov/training_testing/testing/LearningStatementReferenceGuide.pdf" target="_blank" rel="noopener">Learning Statement Reference Guide</a> (August 1, 2023); which code fits each question is our best match, not an FAA listing.</p>`],
    ['What do “Bonus · conceptual” and “From the field” mean?',`<p>Most questions are <b>test-style</b>, like the real test. Two other kinds are marked:</p>
     <ul><li><b>Bonus · conceptual</b>: deeper physics or math. Good for understanding, unlikely on the test.</li><li><b>From the field</b>: airmanship and custom from real flying, not regulation.</li></ul>
     <p>Only test-style questions go into practice tests and count toward your mastery levels. Study shows all three, and you can filter by kind.</p>`],
@@ -3261,7 +3268,8 @@ addEventListener('popstate',e=>{if(!BANK.length)return;const s=e.state;if(s&&s.m
  addEventListener('scroll',()=>{const c=document.documentElement.classList,y=scrollY;if(y>90&&!c.contains('compact'))c.add('compact');else if(y<20&&c.contains('compact'))c.remove('compact');},{passive:true});}
 
 // tracks.json is optional: a missing or broken file means no Commercial-only questions (a quiet fetch, so it never holds a saved test or shows the load notice)
-const BOOT=Promise.all([Promise.all(FILES.map(f=>getJ(f).then(x=>x||[]))),getJ('lessons/lessons.json'),getJ('lessons/map.json'),getJ('questions/kinds.json'),fetch('questions/tracks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([sets,les,map,kinds,trks])=>{
+const BOOT=Promise.all([Promise.all(FILES.map(f=>getJ(f).then(x=>x||[]))),getJ('lessons/lessons.json'),getJ('lessons/map.json'),getJ('questions/kinds.json'),fetch('questions/tracks.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),fetch('questions/plt.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([sets,les,map,kinds,trks,plt])=>{
+  if(plt&&typeof plt==='object')PLT=plt;
   if(les&&les.topics)LES=LESALL=les;if(map)MAP=map;if(kinds)KIND=kinds;if(trks&&Array.isArray(trks.C))TRC=new Set(trks.C.filter(x=>typeof x==='string'));
   const order=Object.fromEntries(AREAS.map(([k],i)=>[k,i]));
   ALLQ=[...sets.flat(),...BUILTIN].filter(q=>q&&q.id&&Array.isArray(q.choices)&&q.choices.length===3);
