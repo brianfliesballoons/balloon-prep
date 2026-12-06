@@ -9,6 +9,7 @@ const PROG_MAX = 1_000_000;                    // bytes of progress JSON per acc
 const SESSION_IDLE = 400 * DAY;                // a session unused this long stops working
 const CODE_TTL = 10 * MIN, CODE_TRIES = 5, CODE_GAP = 60e3;
 const HAND_TTL = 15 * MIN;                     // a Google sign-in must finish within this
+const LINK_TTL = 10 * MIN;                     // a code for the iPhone app works this long, once
 const CHAL_TTL = 5 * MIN;
 const GOOGLE_AUTH = 'https://accounts.google.com/o/oauth2/v2/auth';
 const GOOGLE_TOKEN = 'https://oauth2.googleapis.com/token';
@@ -20,12 +21,14 @@ export const AUTH_RATE = {
   email: [[36e5, 10], [DAY, 30]],              // codes emailed
   google: [[36e5, 30], [DAY, 100]],            // Google sign-ins started
   pk: [[36e5, 60], [DAY, 300]],                // passkey challenges
+  link: [[36e5, 20], [DAY, 60]],               // codes for the iPhone app, made or tried
 };
 export const AUTH_SLOW = {
   acct: 'A lot of accounts have been made from this network today. Please try again later.',
   email: 'We have sent a lot of codes to this network. Please wait an hour and try again.',
   google: 'A lot of Google sign-ins have been started from this network. Please wait a few minutes.',
   pk: 'Too many tries from this network. Please wait a few minutes.',
+  link: 'Too many codes from this network. Please wait an hour and try again.',
 };
 
 const enc = new TextEncoder(), dec = new TextDecoder();
@@ -34,6 +37,7 @@ const unb64u = s => { s = String(s || '').replace(/-/g, '+').replace(/_/g, '/');
 const sha = async s => [...new Uint8Array(await crypto.subtle.digest('SHA-256', typeof s === 'string' ? enc.encode(s) : s))].map(x => x.toString(16).padStart(2, '0')).join('');
 const shaBytes = async b => new Uint8Array(await crypto.subtle.digest('SHA-256', b));
 const rand = n => b64u(crypto.getRandomValues(new Uint8Array(n)));
+const digits8 = () => String(crypto.getRandomValues(new Uint32Array(1))[0] % 1e8).padStart(8, '0');
 const digits6 = () => String(crypto.getRandomValues(new Uint32Array(1))[0] % 1e6).padStart(6, '0');
 const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
 const EMAIL_RE = /^[^\s@]{1,64}@[^\s@]{1,190}\.[^\s@]{2,}$/;
@@ -238,6 +242,20 @@ export async function authRoute(req, env, p, tools) {
       } catch (e) { return err(400, 'Face ID sign-in failed. Please try again.'); }
     }
 
+    // ----- a code from the signed-in website, typed into the iPhone app (added 2026-12-06) -----
+    // POST /api/auth/link {code} -> {token}. One use; the website made it while signed in (POST /api/me/link).
+    if (p[2] === 'link' && req.method === 'POST') {
+      const code = String((await body()).code || '').replace(/\D/g, '');
+      const slow = await limited(env, req, 'link'); if (slow) return err(429, slow);
+      if (code.length !== 8) return err(400, 'The code has 8 digits. Check the website and try again.');
+      const ch = await sha('link|' + await A.salt() + '|' + code);
+      const row = await env.DB.prepare('SELECT * FROM links WHERE ch=?').bind(ch).first();
+      if (!row || row.exp < now) return err(400, 'That code is not right, or it ran out. Get a new one on the website.');
+      await env.DB.prepare('DELETE FROM links WHERE ch=?').bind(ch).run();
+      if (!await env.DB.prepare('SELECT 1 FROM users WHERE uid=?').bind(row.uid).first()) return err(400, 'That account was deleted.');
+      return json({ token: await A.newSession(row.uid) });
+    }
+
     // ----- Google -----
     // GET /api/auth/google/go?hh=<sha256 hex of the app's secret hand-off id>[&setup=gmail] -> 302 to Google.
     // A plain link, so the app can open it straight from a tap. The secret itself never leaves the app (it polls with it);
@@ -328,6 +346,16 @@ export async function authRoute(req, env, p, tools) {
     const cur = await env.DB.prepare('SELECT prog,ver,updated FROM users WHERE uid=?').bind(u.uid).first();
     return json({ error: 'Saved from another device first', prog: cur.prog ? JSON.parse(cur.prog) : null, ver: cur.ver, updated: cur.updated }, 409);
   }
+  // POST /api/me/link -> {code, exp}: a one-time code that signs the iPhone app in to this account (any older code is replaced)
+  if (p[2] === 'link' && req.method === 'POST') {
+    const slow = await limited(env, req, 'link'); if (slow) return err(429, slow);
+    const code = digits8(), ch = await sha('link|' + await A.salt() + '|' + code);
+    await env.DB.batch([
+      env.DB.prepare('DELETE FROM links WHERE exp<? OR uid=?').bind(now, u.uid),
+      env.DB.prepare('INSERT INTO links(ch,uid,exp,made) VALUES(?,?,?,?)').bind(ch, u.uid, now + LINK_TTL, now),
+    ]);
+    return json({ code, exp: now + LINK_TTL });
+  }
   // POST /api/me/signout -> this session ends
   if (p[2] === 'signout' && req.method === 'POST') {
     await env.DB.prepare('DELETE FROM sessions WHERE th=?').bind(u.th).run();
@@ -338,6 +366,7 @@ export async function authRoute(req, env, p, tools) {
     const ids = (await env.DB.prepare('SELECT cid FROM passkeys WHERE uid=?').bind(u.uid).all()).results.map(r => r.cid);
     await env.DB.batch([
       env.DB.prepare('DELETE FROM sessions WHERE uid=?').bind(u.uid),
+      env.DB.prepare('DELETE FROM links WHERE uid=?').bind(u.uid),
       env.DB.prepare('DELETE FROM passkeys WHERE uid=?').bind(u.uid),
       env.DB.prepare('DELETE FROM users WHERE uid=?').bind(u.uid),
     ]);

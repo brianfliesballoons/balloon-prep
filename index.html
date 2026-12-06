@@ -82,6 +82,7 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-conten
 .acctok.bad{background:var(--bad-bg);color:var(--bad)}
 .acctm{background:var(--chip);border-radius:8px;padding:8px 12px;margin:0}
 .acctcode{font-family:var(--f-num)!important;font-size:28px!important;letter-spacing:.15em;text-align:center}
+.acctlink{font-weight:700;padding:6px 0;color:var(--ink);-webkit-user-select:all;user-select:all}
 .acctrow{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px}.acctrow .lnk:disabled{color:var(--muted);text-decoration:none;cursor:default}
 .acctcmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.acctcmp>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--paper);font-size:.95rem;line-height:1.5}
 .acctcmp b{display:block;font-family:var(--f-display);text-transform:uppercase;letter-spacing:.04em;font-size:.82rem;color:var(--muted)}
@@ -2306,6 +2307,7 @@ function acctPaint(){if(AV.v==='acct'&&!ACCT)AV.v='start';const d=$('acctD'),c=A
     h=`<h2 id="acctH">Your account</h2>${m}<div class="acctbox"><div class="mut sm">Signed in with</div><div class="acctwho">${acctWho()}</div><div class="acctok${SY.err?' bad':''}">${SY.err?ICON.x:ICON.check}${st}</div>
       <p class="sm">Sign in the same way on any phone, tablet or computer, or in the Home Screen app, and pick up right here.</p></div>
       ${S.cls?`<div class="acctbox"><div class="mut sm">Class</div><div>${esc(S.cls.name)}</div><p class="mut sm">Your class comes with you when you sign in. Your instructor sees your questions, and a practice test score only when you send it (or turn on Always send). Your flagged questions, review list and readiness score only if you turn on Share my progress. Never the rest of your answers or study history.</p></div>`:''}
+      <div class="acctbox"><b>Using the Pilot Test Prep iPhone app?</b>${AV.link&&AV.link.exp>Date.now()?`<p class="sm">In the app, go to Progress, tap Sync with the website, and type this code:</p><div class="acctcode acctlink" aria-label="Code ${esc(AV.link.code.split('').join(' '))}">${esc(AV.link.code.slice(0,4)+' '+AV.link.code.slice(4))}</div><p class="mut sm">It works once, for 10 minutes. The app then keeps your progress in step with this account.</p>`:`<p class="sm">Get a one-time code, type it into the app, and the app signs in to this same account, so your progress stays in step.</p><button class="btn big" data-ac="link"${busy}>Get a code for the iPhone app</button>`}</div>
       ${pkOK()&&ACCT.how!=='passkey'&&me.passkeys===0?`<div class="acctbox"><b>Sign in faster next time</b><p class="sm">Add ${BIOA} to this account. Next time it's one tap, no email or Google.</p><button class="btn big" data-ac="pkadd"${busy}>${ICON.key}Add ${BIOA}${BIO==='passkey'?'':' (passkey)'}</button></div>`:''}
       <button class="btn big" data-ac="signout"${busy}>Sign out on this device</button><p class="mut sm">Signing out keeps a copy of your progress on this device. Your account keeps it too.</p>
       <button class="lnk acctdel" data-ac="del">${AV.delArmed?'Tap again to delete your account and the progress saved in it':'Delete my account and saved progress'}</button>
@@ -2371,6 +2373,7 @@ $('acctD').addEventListener('click',async e=>{const d=$('acctD');if(e.target===d
     AV.busy=true;acctPaint();try{const r=await api('/auth/google/poll',{method:'POST',body:{h:AV.gh,code}});AV.busy=false;AV.gh=null;return signedIn(r,'google',r.email);}catch(err){AV.busy=false;AV.msg=qaMsg(err);acctPaint();}return;}
   if(a==='mcombine'||a==='maccount'){if(!AV.P)return;const M=a==='mcombine'?mergeProg(null,progLocal(),AV.R):AV.R;ACCT=AV.P;ACCT.base=AV.R;acctKeep();progApply(M);AV.P=AV.R=null;acctBtn();AV.v='acct';AV.msg=a==='mcombine'?'Combined. Your account has everything now.':'Done. This device now has your account\'s progress.';acctPaint();syncNow();return;}
   if(a==='mcancel'){mergeCancel();AV.v='start';AV.msg='You are not signed in. Nothing was changed.';return acctPaint();}
+  if(a==='link'){AV.busy=true;AV.msg='';acctPaint();try{const r=await api('/me/link',{method:'POST',tok:ACCT.tok});AV.link={code:String(r.code),exp:r.exp};}catch(err){AV.msg=qaMsg(err);}AV.busy=false;return acctPaint();}
   if(a==='signout'){AV.busy=true;acctPaint();await signOut();AV.busy=false;AV.v='start';AV.msg='Signed out. Your progress is still on this device.';acctBtn();return acctPaint();}
   if(a==='del'){if(!AV.delArmed){AV.delArmed=true;return acctPaint();}AV.delArmed=false;AV.busy=true;acctPaint();
     try{const r=await api('/me',{method:'DELETE',tok:ACCT.tok});

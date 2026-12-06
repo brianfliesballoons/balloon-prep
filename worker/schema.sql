@@ -154,3 +154,10 @@ CREATE TABLE IF NOT EXISTS shares (
   updated INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS shares_code ON shares(code);
+CREATE TABLE IF NOT EXISTS links (
+  ch TEXT PRIMARY KEY,
+  uid TEXT NOT NULL REFERENCES users(uid),
+  exp INTEGER NOT NULL,
+  made INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS links_uid ON links(uid);
