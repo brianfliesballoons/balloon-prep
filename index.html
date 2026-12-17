@@ -413,6 +413,20 @@ b.tdue{color:var(--flag-ink)} .tile .rsoon{font-size:.85rem;font-weight:600;colo
 .box svg{width:14px;height:14px}
 .learn details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 18px}
 .learn summary{min-height:48px;display:flex;align-items:center;font-family:var(--f-display);font-weight:700;font-size:1.1rem;cursor:pointer}
+/* Lesson bites: one summary line per paragraph that opens to the full text (2026-12-16) */
+.learn details.bite{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:0}
+.learn details.bite>summary{min-height:44px;display:flex;align-items:flex-start;gap:12px;padding:12px 0;font-family:inherit;font-weight:400;font-size:1rem;line-height:1.45;list-style:none;cursor:pointer}
+.learn details.bite>summary::-webkit-details-marker{display:none}
+.learn details.bite>summary:focus-visible{outline:2px solid var(--user);outline-offset:2px;border-radius:6px}
+.bnum{flex:none;width:26px;height:26px;border-radius:50%;background:var(--chip);display:grid;place-items:center;font-weight:700;font-size:.85rem;margin-top:1px}
+.bsx{flex:1;display:grid;gap:2px}.bsx b{font-family:var(--f-display);font-weight:700}
+.bgist{color:var(--muted)}details.bite[open] .bgist{color:inherit}
+.bchev{flex:none;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);margin:8px 4px 0;transition:transform .2s}
+details.bite[open]>summary .bchev{transform:rotate(225deg);margin-top:12px}
+.bmore{padding:0 0 10px 38px}.bmore p{margin:0 0 8px}.bmore .wsteps{margin-top:4px}
+.bitebar{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px}
+.exg{font-weight:600;margin-bottom:4px}
+@media (prefers-reduced-motion:reduce){.bchev{transition:none}}
 .srow{display:flex;align-items:center;gap:10px;font-size:.92rem;padding-bottom:8px}
 .srow .meter{width:90px;flex:none}
 .wdg{background:var(--paper);border:1px solid var(--grid);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
@@ -1002,6 +1016,9 @@ const faaTag=q=>q&&q.source==='FAA 2008'?`<span class="kind faa" title="This que
 // Anyone who used the app before (any progress, or S.newsSeen set) sees the newest entry once, on their next visit; a new student never does.
 // S.newsSeen = the newest v seen; it syncs with the account like the rest of S. The footer's What's new link shows the last few entries.
 const NEWS=[
+ {v:'2026-12-16',items:[
+  'Lessons are easier to take in: each part is now one short line. Tap a line to read the full detail, or tap Open all.',
+  'Worked examples start with one line saying what they show; tap Work through it for the steps.']},
  {v:'2026-12-01',items:[
   'New: the balloon questions from the FAA’s own 2008 question bank that still hold today, marked “FAA wording, 2008”, and the FAA’s balloon performance graphs (Figures 56 and 57) exactly as printed for the test.',
   'Every question now shows its FAA topic code, the code a missed question gets on your real test’s score report.',
@@ -1767,12 +1784,18 @@ function nextPlanBtn(t){const p=buildPlan();if(p){const all=p.steps.flatMap(s=>s
   if(n)return `<button class="btn primary big" data-go="topic:${n}">Next in my plan</button>`;}
   const c=(TQ[t]||[]).length;return c?`<button class="btn primary big" data-go="practice:${t}">Practice all ${c}</button>`:`<button class="btn primary big" data-go="home">All topics</button>`;}
 
+// Lesson bites (2026-12-16): lesson.bites[i] = {h, gist} for body[i]; shown as summary lines that open. Lessons without bites keep plain paragraphs.
+function biteText(p,h){const m=p.match(/^\*\*(.+?)\*\*\s*/);return m&&m[1].replace(/\.$/,'').trim().toLowerCase()===String(h).trim().toLowerCase()?p.slice(m[0].length):p;}
+function biteRow(n,h,gist,inner){return `<details class="bite"><summary><span class="bnum">${n}</span><span class="bsx"><b>${esc(h)}</b><span class="bgist">${esc(gist)}</span></span><span class="bchev" aria-hidden="true"></span></summary><div class="bmore">${inner}</div></details>`;}
+function lessonBody(LS){const B=LS.body||[],bt=LS.bites;
+  if(!Array.isArray(bt)||bt.length!==B.length||!B.length)return B.map(p=>`<p>${md(p)}</p>`).join('');
+  return `<div class="bitebar"><span class="mut sm">${B.length} ${B.length===1?'part':'parts'} · tap one to open it</span><button type="button" class="linkb sm" data-act="biteall">Open all</button></div>`+B.map((p,i)=>biteRow(i+1,bt[i].h,bt[i].gist,`<p>${md(biteText(p,bt[i].h))}</p>`)).join('');}
 function vTopic(t){const T=LES.topics[t],LS=T.lesson,ids=TQ[t]||[],grp=LES.groups.find(g=>g.topics.includes(t)),checks=LV.checks||[];let n=0;const sec=s=>LS?`${++n} · ${s}`:s;
   let h=`<button class="back" data-go="home">${ICON.back}Learn</button><div><div class="eyebrow">${esc(grp?grp.name:'')}</div><h2 class="lt big">${esc(T.title)}</h2><div class="mut sm">${LS?'About '+T.minutes+' min · ':''}${nq(ids.length)} · ${LEVELS[level(t)]}${dueIn(t)?` · <b class="tdue">${dueIn(t)} due for review</b>`:''}</div></div>`;
   if(S.lessons[t])h+=`<div class="done-chip">${ICON.check}Lesson done</div>`;
-  if(LS){h+=`<section class="card lc"><div class="eyebrow">${sec('The one idea')}</div><p class="idea">${md(LS.idea)}</p>${widget(LS.widget)}${(LS.body||[]).map(p=>`<p>${md(p)}</p>`).join('')}</section>`;
+  if(LS){h+=`<section class="card lc"><div class="eyebrow">${sec('The one idea')}</div><p class="idea">${md(LS.idea)}</p>${widget(LS.widget)}${lessonBody(LS)}</section>`;
     if(LS.basics)h+=`<button class="dash" data-go="basics:${t}">I don't get this at all · start from the basics</button>`;
-    if(LS.example)h+=`<section class="card lc"><div class="eyebrow">${sec('Worked example')}</div><p>${md(LS.example.setup)}</p><ol class="wsteps">${LS.example.steps.map((s,i)=>`<li><span class="numc">${i+1}</span><div><b>${md(s[0])}</b> ${md(s[1])}</div></li>`).join('')}</ol>${LS.example.chart?`<button class="btn outline big" data-go="chart:${t}">${ICON.chart}Do it on the full-size chart</button>`:''}</section>`;
+    if(LS.example)h+=`<section class="card lc"><div class="eyebrow">${sec('Worked example')}</div>${(()=>{const E=LS.example,inner=`<p>${md(E.setup)}</p><ol class="wsteps">${E.steps.map((s,i)=>`<li><span class="numc">${i+1}</span><div><b>${md(s[0])}</b> ${md(s[1])}</div></li>`).join('')}</ol>`;return E.gist?`<p class="exg">${esc(E.gist)}</p>`+biteRow('✦','Work through it',`${E.steps.length} steps`,inner):inner;})()}${LS.example.chart?`<button class="btn outline big" data-go="chart:${t}">${ICON.chart}Do it on the full-size chart</button>`:''}</section>`;
     if(LS.pilotNote)h+=`<section class="card lc note"><div class="who"><span class="av">BL</span><div><b>Pilot's note</b><div class="mut sm">${esc(LS.pilotBy||'Brian Lynch, commercial balloon pilot')}</div></div></div><p>${md(LS.pilotNote)}</p></section>`;}
   else h+=`<section class="card lc"><p>The lesson for this topic is still being written. ${ids.length?'Meanwhile, practice its questions':'Its questions arrive with the next batch'}, and the official sources below cover it in full.</p></section>`;
   if(checks.length)h+=`<section class="card lc"><div class="eyebrow">${sec('Check yourself')}</div>${checks.map(checkQ).join('<hr>')}</section>`;
@@ -1831,7 +1854,10 @@ function goLearn(g){const [k,a]=g.split(/:(.*)/);
   else if(k==='wklook'){if(!WK)return;const m=WK.list.filter(id=>WK.ans[id]!==undefined&&WK.ans[id]!==byId[id].answer);if(!m.length)return;WK.look=true;mode='wk';list=m;pos=0;}
   else if(k==='kcles'){const ts=kcTopics(a);if(!ts.length)return;mode='learn';LV={v:'topic',t:ts[0],checks:pickChecks(ts[0])};}
   renderAll();window.scrollTo(0,0);if(k==='chart'&&window.innerWidth<860&&!$('bench').hidden)$('bench').scrollIntoView({block:'start'});}
+function biteSync(){const b=$('learn').querySelector('[data-act="biteall"]');if(!b)return;const ds=[...$('learn').querySelectorAll('.lc > details.bite')];b.textContent=ds.length&&ds.every(d=>d.open)?'Close all':'Open all';}
+$('learn').addEventListener('toggle',biteSync,true);
 $('learn').addEventListener('click',e=>{const t=e.target.closest('[data-go],[data-ans],[data-basic],[data-act]');if(!t)return;
+  if(t.dataset.act==='biteall'){const ds=[...$('learn').querySelectorAll('.lc > details.bite')],o=!ds.every(d=>d.open);ds.forEach(d=>d.open=o);biteSync();return;}
   if(t.dataset.act){qaAct(t);return;}
   if(t.dataset.go){goLearn(t.dataset.go);return;}
   if(t.dataset.ans){const [id,i]=t.dataset.ans.split(':'),q=byId[id];if(!q||S.study[id]!==undefined)return;S.study[id]=+i;stamp(id);sched(id,+i===q.answer);laSet(id,+i);

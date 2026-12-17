@@ -181,7 +181,8 @@
        "So the answer.",
        "Turn 18, finish the list, pass both tests. To fly paying passengers she also needs a second-class medical."
       ]
-     ]
+     ],
+     "gist": "Lena, 17 with 26 hours, must turn 18, finish the 35-hour list and both tests, and hold a second-class medical before carrying paying passengers."
     },
     "basics": [
      {
@@ -219,7 +220,25 @@
      "14 CFR 61.51(a)",
      "14 CFR 61.23(a)(2)(iii)"
     ],
-    "pilotNote": "There's no balloon CFI like there is for fixed wing. When I sign off a student, I write my name, my commercial LTA pilot certificate number, my signature, the date and notes on the lesson."
+    "pilotNote": "There's no balloon CFI like there is for fixed wing. When I sign off a student, I write my name, my commercial LTA pilot certificate number, my signature, the date and notes on the lesson.",
+    "bites": [
+     {
+      "h": "Certificate steps",
+      "gist": "Student at 14, private at 16, commercial at 18. A student carries no passengers and solos only with a make-and-model endorsement renewed every 90 days."
+     },
+     {
+      "h": "Commercial experience",
+      "gist": "Commercial needs 35 hours as pilot, two solo flights and a climb to 3,000 feet above launch; private needs one solo and 2,000 feet."
+     },
+     {
+      "h": "What a commercial pilot may do",
+      "gist": "You may fly for hire and teach in balloons without an instructor certificate. A hot air test limits you to balloons with an airborne heater."
+     },
+     {
+      "h": "Papers and records",
+      "gist": "Carry your certificate, a photo ID and any needed medical, and show them when asked. Report a new address in writing within 30 days."
+     }
+    ]
    }
   },
   "reg-medical": {
@@ -264,7 +283,8 @@
        "So the answer.",
        "New second-class exam, and three takeoffs and landings without passengers before the ride. Flight review before December."
       ]
-     ]
+     ],
+     "gist": "Dana's October 30 paid flight needs a new second-class exam and three fresh takeoffs and landings, though her flight review is good through November."
     },
     "basics": [
      {
@@ -295,6 +315,24 @@
      "14 CFR 61.56(a), (c), (d)",
      "14 CFR 61.57(a)(1)-(2), (b)(1)",
      "14 CFR 91.17(a)-(b)"
+    ],
+    "bites": [
+     {
+      "h": "Second-class for paid flights",
+      "gist": "Paid commercial flights need at least a second-class medical, good to the end of the 12th month after the exam month. Students, private flying and giving balloon flight training need none."
+     },
+     {
+      "h": "Flight review",
+      "gist": "To act as pilot in command you need one within 24 calendar months: at least 1 hour of flight and 1 hour of ground training."
+     },
+     {
+      "h": "Passenger currency",
+      "gist": "Passengers need three takeoffs and landings in a balloon within 90 days, to a full stop for night. Not current means day flights without passengers."
+     },
+     {
+      "h": "Alcohol",
+      "gist": "No crew duty within 8 hours of a drink, under the influence, or at 0.04 or more, and no visibly drunk passengers except in an emergency."
+     }
     ]
    }
   },
@@ -340,7 +378,8 @@
        "So the answer.",
        "Inspect before next weekend. The 10-hour allowance is for getting to the inspection, not for more rides."
       ]
-     ]
+     ],
+     "gist": "With 97.5 of 100 hours used, a ride balloon can fly tomorrow's 2.0 hours but needs its inspection before next weekend's 3.0; the 10-hour allowance isn't for rides."
     },
     "basics": [
      {
@@ -382,6 +421,24 @@
      "14 CFR 91.7(a)-(b)",
      "FAA-H-8083-11B Ch. 2 (Aircraft Documents; Balloon Inspections)",
      "14 CFR 47.40(a)"
+    ],
+    "bites": [
+     {
+      "h": "Papers and instruments",
+      "gist": "Carry the displayed airworthiness certificate and the 7-year registration. For a hot air balloon, Part 31 requires an altimeter, rate-of-climb indicator, fuel gauge and envelope temperature indicator."
+     },
+     {
+      "h": "Annual and 100-hour",
+      "gist": "Every balloon needs an annual within 12 calendar months; flying people for hire also needs an inspection every 100 hours, with up to 10 over only to reach it."
+     },
+     {
+      "h": "Owner duties and ADs",
+      "gist": "The owner or operator keeps it airworthy, and flying out of compliance with an applicable AD is a violation. Records stay until repeated, superseded or 1 year."
+     },
+     {
+      "h": "Preventive maintenance",
+      "gist": "An owner or operator pilot may do preventive maintenance, signed off with at least a private certificate: small fabric repairs needing no load tape work, nozzle cleaning, listed basket or burner swaps."
+     }
     ]
    }
   },
@@ -423,7 +480,8 @@
        "Past the town.",
        "Over sparse fields, keep 500 feet from any person, vehicle, vessel or structure, farm buildings included. The landing exception covers the landing itself, not a low cruise."
       ]
-     ]
+     ],
+     "gist": "Crossing a town past a 140-foot water tower means at least 1,140 feet above the ground there, then 500 feet from farm buildings beyond."
     },
     "basics": [
      {
@@ -461,7 +519,25 @@
      "14 CFR 91.107(a)(1)-(3)",
      "14 CFR 91.147(a)-(b)"
     ],
-    "pilotNote": "The lower balloon has the right-of-way. It isn't a written rule, but it's as serious as any legal rule, because the balloon below can't see you. Don't abuse it either: before a steep climb, check with your crew or other pilots that it's clear above you, unless you're absolutely sure."
+    "pilotNote": "The lower balloon has the right-of-way. It isn't a written rule, but it's as serious as any legal rule, because the balloon below can't see you. Don't abuse it either: before a steep climb, check with your crew or other pilots that it's clear above you, unless you're absolutely sure.",
+    "bites": [
+     {
+      "h": "Pilot in command duties",
+      "gist": "In an emergency you may deviate from any Part 91 rule as far as needed. Before flying away from an airport, learn the weather, fuel needs and alternatives."
+     },
+     {
+      "h": "Right-of-way",
+      "gist": "Balloons have it over every other category, and an aircraft in distress over all; between converging balloons, the one on the right has it."
+     },
+     {
+      "h": "Minimum altitudes",
+      "gist": "Over congested areas, 1,000 feet above the highest obstacle within 2,000 feet. Elsewhere 500 feet up, or 500 feet from any person, vehicle or structure in sparse areas."
+     },
+     {
+      "h": "Lights",
+      "gist": "Position lights are required sunset to sunrise, so a pre-sunrise launch needs them; night VFR minimums use civil twilight, and night currency starts 1 hour after sunset."
+     }
+    ]
    }
   },
   "reg-ntsb": {
@@ -498,7 +574,8 @@
        "So the answer.",
        "No notification required. Had a passenger broken an ankle, that is a serious injury: an accident, so notify the NTSB at once and file the report within 10 days."
       ]
-     ]
+     ],
+     "gist": "A dragged landing with stitches and a simple finger fracture needs no NTSB call, but a broken ankle would make it an accident with a 10-day report."
     },
     "basics": [
      {
@@ -529,6 +606,24 @@
      "49 CFR 830.6",
      "49 CFR 830.10(a)-(d)",
      "49 CFR 830.15(a) (Board Form 6120.1/2)"
+    ],
+    "bites": [
+     {
+      "h": "What counts as an accident",
+      "gist": "An accident happens between anyone boarding with intent to fly and everyone getting off, and involves a death, a serious injury, or substantial damage to the aircraft."
+     },
+     {
+      "h": "Serious injury and damage",
+      "gist": "Serious injury includes over 48 hours in hospital, most broken bones (not simple finger, toe or nose fractures) and any second- or third-degree burn. Small fabric holes aren't substantial damage."
+     },
+     {
+      "h": "Notify immediately",
+      "gist": "Call the NTSB at once after an accident or a listed incident, such as an in-flight fire, a collision in flight, or over $25,000 of other property damage."
+     },
+     {
+      "h": "Written report and wreckage",
+      "gist": "File the written report within 10 days of an accident; for an incident, only if asked. Move wreckage only to free people, protect it, or protect the public."
+     }
     ]
    }
   },
@@ -574,7 +669,8 @@
        "The cloud limit.",
        "Stay at or below about 2,500 feet AGL, and 2,000 feet sideways from any cloud you pass."
       ]
-     ]
+     ],
+     "gist": "Under a Class E floor at 700 feet AGL, 4 miles visibility works both below and above it, but clouds near 3,000 feet cap you at about 2,500 feet AGL."
     },
     "basics": [
      {
@@ -623,6 +719,24 @@
      "AIM 7-5-6",
      "AIM 3-4-5 (MOA: contact the controlling agency for traffic advisories)",
      "AIM 3-5-2 (MTR: four-digit routes; status from Flight Service)"
+    ],
+    "bites": [
+     {
+      "h": "The classes",
+      "gist": "A is IFR only; B needs a clearance; C and D need two-way radio contact; E is the other controlled airspace; G is the rest."
+     },
+     {
+      "h": "VFR minimums",
+      "gist": "Low Class G by day: 1 mile, clear of clouds. Class C, D and E below 10,000 MSL: 3 miles, 500 below, 1,000 above, 2,000 horizontal."
+     },
+     {
+      "h": "Transponders",
+      "gist": "In the Mode C veil, a balloon with no engine-driven electrical system needs no transponder or ADS-B Out if it stays outside Class A, B and C and below their ceiling or 10,000 MSL, whichever is lower."
+     },
+     {
+      "h": "Special use airspace",
+      "gist": "Prohibited areas are off-limits and restricted areas need the controlling agency's permission; an active MOA needs no clearance but calls for extreme caution."
+     }
     ]
    }
   },
@@ -664,7 +778,8 @@
        "The shelf.",
        "3,000 to 5,800 feet MSL. At 2,500 you're under it; a climb past 3,000 takes you in."
       ]
-     ]
+     ],
+     "gist": "Cruising at 2,500 MSL, find what makes the 2,900 MEF, climb or pass to one side of a tower topping 2,140 MSL (360 feet is under 500), and stay below the Class C shelf at 3,000."
     },
     "basics": [
      {
@@ -698,6 +813,24 @@
      "AIM 3-2-6",
      "14 CFR 91.119(c)",
      "FAA Chart Users' Guide (Mode C & ADS-B Out 30 NM label; MEF calculation)"
+    ],
+    "bites": [
+     {
+      "h": "Airspace",
+      "gist": "Class B is solid blue, C solid magenta, D blue dashed, an E surface area magenta dashed. A shaded magenta band means Class E starts at 700 feet AGL."
+     },
+     {
+      "h": "Airports",
+      "gist": "Towered airports are blue, others magenta, and a star after the tower frequency means part-time. A thin magenta circle marks the 30 NM Mode C veil."
+     },
+     {
+      "h": "Obstacles and terrain",
+      "gist": "An obstacle shows its top in MSL with its height above ground in parentheses. A Maximum Elevation Figure of large 4, small 7 means 4,700 feet MSL."
+     },
+     {
+      "h": "Special use airspace",
+      "gist": "Prohibited, restricted and warning areas are outlined in blue, MOAs and alert areas in magenta. Most TFRs aren't charted, so always check NOTAMs."
+     }
     ]
    }
   },
@@ -743,7 +876,8 @@
        "Fuel.",
        "30 minutes at 18 gallons an hour is about 9 gallons, before any reserve."
       ]
-     ]
+     ],
+     "gist": "A 3014 wind with 12° east variation carries you toward 108° magnetic, reaching a field 7 NM away in about 30 minutes on about 9 gallons."
     },
     "basics": [
      {
@@ -776,6 +910,24 @@
      "AIM 1-1-17 (VFR Operations: RAIM)",
      "FAA-H-8083-11B Ch. 4 (Atmospheric Circulation: balloons steer by wind layers)",
      "FAA-H-8083-25C Ch. 16 (one minute of latitude = 1 NM)"
+    ],
+    "bites": [
+     {
+      "h": "Variation and deviation",
+      "gist": "Charts use true north, compasses magnetic; the difference is variation. True to magnetic: subtract east, add west. Deviation comes from metal or radios near the compass."
+     },
+     {
+      "h": "Wind direction",
+      "gist": "Winds aloft forecasts are true, spoken broadcasts magnetic. Wind is named for where it comes from, so a 270° wind carries you toward 090°."
+     },
+     {
+      "h": "Dead reckoning",
+      "gist": "Distance equals ground speed times time. A sectional is 1:500,000, about 6.86 NM per inch, and range is usable time minus reserve, times ground speed."
+     },
+     {
+      "h": "VOR and GPS",
+      "gist": "A VOR radial runs out from the station, so the 180° radial is south of it. A low balloon may lose VOR signals, and handheld GPS lacks RAIM."
+     }
     ]
    }
   },
@@ -817,7 +969,8 @@
        "The airport.",
        "The Chart Supplement says the tower opens at 0800 local, “other times CLASS E.” If your field is inside that surface area, you need a 1,000-foot ceiling and 3 miles to launch at 7:00."
       ]
-     ]
+     ],
+     "gist": "For a 7:00 a.m. PDT launch (1400Z), tonight's fireworks NOTAM doesn't matter, but a closed part-time tower's Class E surface area still needs a 1,000-foot ceiling and 3 miles."
     },
     "basics": [
      {
@@ -850,6 +1003,24 @@
      "AIM 3-2-5 (part-time Class D)",
      "14 CFR 91.155(c)-(d)",
      "FAA Chart Users' Guide (TFR depiction)"
+    ],
+    "bites": [
+     {
+      "h": "What a NOTAM is",
+      "gist": "NOTAMs carry temporary or not-yet-charted information, can be issued up to 7 days early, and come from FAA NOTAM Search or Flight Service."
+     },
+     {
+      "h": "NOTAM types",
+      "gist": "NOTAM (D)s cover navaids, airports and airspace activity; FDC NOTAMs carry regulatory information, including TFRs. Check the whole ARTCC area, not just the nearest airport."
+     },
+     {
+      "h": "TFRs and Zulu time",
+      "gist": "A clear sectional proves nothing, because most TFRs aren't on it. NOTAM times are UTC: add 8 hours to Pacific Standard, 7 to Pacific Daylight."
+     },
+     {
+      "h": "Chart Supplement",
+      "gist": "The FAA's airport directory, reissued every 56 days, lists frequencies and weather sources, plus part-time tower hours and the airspace when the tower is closed."
+     }
     ]
    }
   },
@@ -895,7 +1066,8 @@
        "The crew.",
        "Move crew talk to 123.3 or 123.5 and keep it short. The airport frequency is for traffic."
       ]
-     ]
+     ],
+     "gist": "Eight miles from nontowered Pine Valley, the balloon self-announces on the CTAF and moves crew talk to 123.3 or 123.5."
     },
     "basics": [
      {
@@ -936,6 +1108,24 @@
      "14 CFR 91.113(b)",
      "AIM 4-1-11 (TBL 4-1-11, other FCC frequency usage)",
      "FAA-H-8083-11B Ch. 7 (Use of a VHF Radio: 123.3/123.5 for chase crew)"
+    ],
+    "bites": [
+     {
+      "h": "Frequencies",
+      "gist": "Within about 10 miles of a nontowered airport use the CTAF; with no tower, FSS or UNICOM, self-announce on MULTICOM 122.9. Many balloonists reach crew on 123.3 or 123.5."
+     },
+     {
+      "h": "Self-announcing",
+      "gist": "Say who you're calling, who you are, where, your altitude and intentions, then the airport again. Say 12,500 as 'one two thousand five hundred.'"
+     },
+     {
+      "h": "Radio contact and light signals",
+      "gist": "Hearing your call sign, even with 'standby,' means contact for Class C or D; 'Aircraft calling, standby' does not. Steady green means cleared to land."
+     },
+     {
+      "h": "Scanning",
+      "gist": "Scan in steps of 10° or less, looking at least 1 second each. An aircraft that holds still in view but grows larger is on a collision course."
+     }
     ]
    }
   },
@@ -977,7 +1167,8 @@
        "So the plan.",
        "Thermals are coming. Fly early and be on the ground before the surface heats up."
       ]
-     ]
+     ],
+     "gist": "A 6 a.m. inversion is absolutely stable, but a 4° drop in 1,000 feet by 10 a.m. is absolutely unstable, so fly early and land before the heating."
     },
     "basics": [
      {
@@ -1007,6 +1198,24 @@
      "FAA-H-8083-11B Ch. 3 (Weather: fly within two hours after sunrise or before sunset)",
      "FAA-H-8083-11B Ch. 8 (Thermal Flight)",
      "FAA-H-8083-11B Ch. 4 (moist adiabatic rate 1.1 to 2.8 °C per 1,000 ft)"
+    ],
+    "bites": [
+     {
+      "h": "Lapse rates",
+      "gist": "The standard atmosphere cools about 2 °C per 1,000 feet; a rising dry bubble cools 3 °C, and saturated air about 1.1 to 2.8 °C."
+     },
+     {
+      "h": "Stable or unstable",
+      "gist": "A lifted bubble colder than its surroundings sinks back (stable); warmer, it keeps rising (unstable). Inversions count as absolutely stable."
+     },
+     {
+      "h": "Weather and time of day",
+      "gist": "Stable air is smooth and often hazy; unstable air brings cumulus and turbulence. Sun heats the ground, so balloons fly soon after sunrise or before sunset."
+     },
+     {
+      "h": "Thermals",
+      "gist": "Watch for dust devils or a climb you didn't burn for. In a thermal, keep the envelope at or above level-flight temperature, don't vent down, and wait."
+     }
     ]
    }
   },
@@ -1047,7 +1256,8 @@
        "So the plan.",
        "Expect fog around sunrise. Check the spread before dawn, and have a higher launch site in mind or plan to wait for it to burn off."
       ]
-     ]
+     ],
+     "gist": "A 7° spread on a clear, calm evening with a forecast low at the dew point means likely valley fog by sunrise, so check before dawn and have a backup."
     },
     "basics": [
      {
@@ -1081,7 +1291,21 @@
      "FAA-H-8083-11B Ch. 4 (Fog: spread over 2.2 °C rare, under 1.1 °C most frequent)",
      "FAA-H-8083-28B 18.1.1.1.2 (advection fog deepens with wind up to about 15 kt)"
     ],
-    "pilotNote": "Watch for the morning wind to come down. The inversion keeps the faster wind above at bay, and as the sun mixes it out, that wind reaches the ground. I wouldn't call it a rule of thumb, but it's a trend to watch for every morning."
+    "pilotNote": "Watch for the morning wind to come down. The inversion keeps the faster wind above at bay, and as the sun mixes it out, that wind reaches the ground. I wouldn't call it a rule of thumb, but it's a trend to watch for every morning.",
+    "bites": [
+     {
+      "h": "How fog forms",
+      "gist": "Fog forms when air cools to its dew point or gains moisture. It rarely forms with a spread over about 2 °C and is most frequent under 1 °C."
+     },
+     {
+      "h": "Fog types",
+      "gist": "Radiation fog forms on clear, calm nights and is densest near sunrise; advection fog is moist air over a colder surface; upslope fog is moist air climbing a slope."
+     },
+     {
+      "h": "Inversions",
+      "gist": "On clear, light-wind nights a surface inversion traps fog and haze like a lid. Climbing out, expect sudden wind changes, turbulence and less lift above."
+     }
+    ]
    }
   },
   "wx-fronts": {
@@ -1122,7 +1346,8 @@
        "So the answer.",
        "Don't launch. A balloon can't outrun the front, and landing in gusty, shifting wind is what you most want to avoid."
       ]
-     ]
+     ],
+     "gist": "A cold front 45 miles away could arrive in 1½ to 2 hours, or 45 minutes if fast, with a gust front up to 15 miles ahead of the rain, so the pilot doesn't launch."
     },
     "basics": [
      {
@@ -1155,6 +1380,24 @@
      "FAA-H-8083-28B Ch. 19 (gust front up to 15 mi ahead; dust line)",
      "FAA-H-8083-11B Ch. 4 (Convective Currents: sea and land breeze; Anabatic and Katabatic Winds)",
      "FAA-H-8083-11B Ch. 4 (Mature Stage: begins with downdraft and surface rain)"
+    ],
+    "bites": [
+     {
+      "h": "Cold and warm fronts",
+      "gist": "Cold fronts move about 25 to 30 mph with storms, gusty shifting wind and quick clearing; warm fronts move 10 to 25 mph with layer clouds, fog and poor visibility."
+     },
+     {
+      "h": "Highs, lows and friction",
+      "gist": "In the Northern Hemisphere, wind circles a high clockwise and outward, a low counterclockwise and inward. Near the ground friction turns it toward low pressure, so expect changes as you climb."
+     },
+     {
+      "h": "Thunderstorm stages",
+      "gist": "A storm goes cumulus, mature, then dissipating, and mature is the most dangerous. Its gust front can run up to 15 miles ahead of the rain."
+     },
+     {
+      "h": "Sea and slope breezes",
+      "gist": "By day a sea breeze blows onshore and air flows upslope; at night a land breeze blows offshore and cold air drains downslope."
+     }
     ]
    }
   },
@@ -1199,7 +1442,8 @@
        "FM141600 23012G20KT.",
        "From 1600Z, 9 a.m. local, wind from 230° at 12 gusting 20 knots."
       ]
-     ]
+     ],
+     "gist": "A sunrise METAR shows light wind, mist, a 2,500-foot ceiling and a 1° spread, and the TAF brings wind at 12 gusting 20 knots from 9 a.m. local."
     },
     "basics": [
      {
@@ -1229,6 +1473,20 @@
      "FAA-H-8083-28B 27.4 (TAF: 24/30-hour periods, FM and TEMPO groups, P6SM)",
      "FAA-H-8083-28B 24.5.1.1 (urgent and routine PIREPs)",
      "14 CFR 1.1 (Ceiling)"
+    ],
+    "bites": [
+     {
+      "h": "Reading a METAR",
+      "gist": "It runs station, UTC time, wind, visibility, weather, sky, temperature/dewpoint, altimeter. Wind is where it blows from, in degrees true and knots."
+     },
+     {
+      "h": "Sky cover and ceiling",
+      "gist": "FEW, SCT, BKN and OVC give cloud amounts, with bases in hundreds of feet above ground. The ceiling is the lowest broken or overcast layer."
+     },
+     {
+      "h": "TAFs and PIREPs",
+      "gist": "A TAF's FM group replaces everything before it; TEMPO is a brief change that's more likely than not. Urgent PIREPs (UUA) report hazards like severe turbulence."
+     }
     ]
    }
   },
@@ -1273,7 +1531,8 @@
        "Choose a layer.",
        "The two layers carry you 130° apart. Pick the one heading toward good fields, plotted from true north."
       ]
-     ]
+     ],
+     "gist": "At 3,000 feet 0807 carries you toward 260° at 7 knots, while 6,000 feet carries you toward 130° at 14, so pick the layer heading to good fields."
     },
     "basics": [
      {
@@ -1305,6 +1564,20 @@
      "AIM 7-1-4 (GFA replaces the legacy FA)",
      "AIM 7-1-5 (standard, abbreviated and outlook briefings)",
      "FAA-H-8083-11B Ch. 3 (Navigation: directional control through differing wind directions at different altitudes)"
+    ],
+    "bites": [
+     {
+      "h": "FB winds aloft",
+      "gist": "Each code gives direction in tens of degrees true, speed in knots and temperature in °C; 9900 means light and variable. Levels near the station stay blank."
+     },
+     {
+      "h": "AIRMETs and SIGMETs",
+      "gist": "AIRMET Sierra covers IFR and mountain obscuration, Tango moderate turbulence and strong surface wind, Zulu icing. SIGMETs cover severe hazards; Convective SIGMETs, thunderstorms."
+     },
+     {
+      "h": "GFA and briefings",
+      "gist": "The GFA replaced the text area forecast. Get an outlook briefing 6 or more hours ahead, a standard one if you've had none, an abbreviated one to update."
+     }
     ]
    }
   },
@@ -1345,7 +1618,8 @@
        "Back under the inversion.",
        "The colder air widens the difference again, and the extra lift can stall your descent. Start down early."
       ]
-     ]
+     ],
+     "gist": "Climbing through a 12° inversion shrinks your temperature difference so you burn more, and coming back under it can stall your descent, so start down early."
     },
     "basics": [
      {
@@ -1375,6 +1649,20 @@
      "FAA-H-8083-11B Ch. 7 (Straight & Level Flight: an equilibrium temperature for every altitude; Descents: fast descents accelerate cooling)",
      "FAA-H-8083-11B Ch. 6 (Uncommanded (False) Lift; False Heavy; Diminished Capacity)",
      "FAA-H-8083-11B Ch. 4 (Temperature Variation with Altitude: inversions)"
+    ],
+    "bites": [
+     {
+      "h": "Why it rises",
+      "gist": "Lift equals the weight of outside air the envelope displaces. A bigger inside-outside temperature difference gives more lift, so cold mornings lift more on less fuel."
+     },
+     {
+      "h": "Equilibrium temperature",
+      "gist": "Higher air is thinner, so a climb needs a hotter envelope plus extra heat to start. Sun and shade change a dark envelope's heat, and fast descents cool it."
+     },
+     {
+      "h": "False lift and false heavy",
+      "gist": "Wind over the top on the ground gives false lift that vanishes after lift-off, so launching at bare equilibrium in a breeze can mean sinking. False heavy is the reverse."
+     }
     ]
    }
   },
@@ -1414,7 +1702,8 @@
        "Go up from 32 °C to the 2,805 ft line, then straight across: about 5,400 ft. The balloon performs as if the field were about 2,800 ft higher. A flight computer (E6B) also works."
       ]
      ],
-     "chart": true
+     "chart": true,
+     "gist": "A 2,600-foot field at 32 °C with 29.70 has a density altitude of about 5,400 feet, so the balloon performs as if the field were about 2,800 feet higher."
     },
     "basics": [
      {
@@ -1437,6 +1726,12 @@
       "title": "Density altitude puts it together",
       "body": "Density altitude is the height in that standard atmosphere where the air would be as thin as the air you have right now. A hot day at your field can match air thousands of feet higher, and that means less lift.",
       "alt": "Ask: if today were a standard day, how high would I have to go to find air this thin? That height is the density altitude."
+     }
+    ],
+    "bites": [
+     {
+      "h": "Thin air lifts less",
+      "gist": "With thin outside air the same envelope temperature lifts less, so you need more heat and fuel, closer to the temperature limit, or a lighter load."
      }
     ]
    }
@@ -1474,7 +1769,8 @@
        "What's left for people.",
        "1,160 − 168 = 992 lb, if today's load chart allows that much."
       ]
-     ]
+     ],
+     "gist": "A balloon with 1,800 pounds maximum gross, 640 pounds empty and 40 gallons of propane leaves 992 pounds for people, if the load chart allows."
     },
     "basics": [
      {
@@ -1496,6 +1792,20 @@
       "title": "Fuel isn't free",
       "body": "Propane weighs about 4.2 pounds per gallon. Three 15-gallon tanks are almost 190 pounds, about one extra passenger.",
       "alt": "Every gallon you carry is weight a passenger can't use. Full tanks are part of the load, not a bonus."
+     }
+    ],
+    "bites": [
+     {
+      "h": "Gross weight",
+      "gist": "It is the whole balloon in flight: envelope, basket, burner, tanks, fuel, pilot, passengers and gear."
+     },
+     {
+      "h": "Empty weight and useful load",
+      "gist": "Empty weight has no fuel or people. Useful load, maximum gross weight minus empty weight, is what's left for fuel and people."
+     },
+     {
+      "h": "Fuel and the load chart",
+      "gist": "Propane weighs about 4.2 pounds a gallon. The load chart shows what the balloon lifts at a given temperature and elevation, sometimes well under the maximum."
      }
     ]
    }
@@ -1534,7 +1844,8 @@
        "Flight cancelled.",
        "The afternoon will reach 55 °F, a 35° rise. That is over 30°, so bleed the extra pressure through the fixed liquid level gauge."
       ]
-     ]
+     ],
+     "gist": "Tanks at 20 °F hold only about 42 psi however full, so nitrogen raises the pressure, and if the flight is cancelled a 35° warm-up means bleeding it off."
     },
     "basics": [
      {
@@ -1565,6 +1876,24 @@
      "FAA-H-8083-11B Ch. 6 (Burner Check: parallel tanks one at a time)",
      "FAA-H-8083-11B Ch. 7 (The Standard Burn: blast valve fully open)",
      "FAA-H-8083-11B Ch. 8 (Refueling: sequence and safety rules)"
+    ],
+    "bites": [
+     {
+      "h": "Pressure and temperature",
+      "gist": "With only liquid and vapor in the tank, pressure depends on the liquid's temperature: about 25 psi at 0 °F, 93 at 60 °F, 150 at 90 °F. Butane blends give less pressure."
+     },
+     {
+      "h": "Nitrogen on cold mornings",
+      "gist": "Nitrogen, added as the manual directs, raises pressure without warming the fuel. If cancelled and it will warm over 30°, bleed it off through the fixed liquid level gauge."
+     },
+     {
+      "h": "Gauges and burning",
+      "gist": "The spit valve marks 80 percent full; float gauges can be wrong, so plan a reserve. Burn with the blast valve fully open, and check tanks one at a time."
+     },
+     {
+      "h": "Safe refueling",
+      "gist": "Propane vapor pools low, so refuel in open air with no smoking, strikers disabled and the chase vehicle off. When the spit valve spits, close the main tank valve first."
+     }
     ]
    }
   },
@@ -1605,7 +1934,8 @@
        "Top.",
        "Check the parachute or deflation panel and its line, and that the temperature sensor is fitted and reads correctly."
       ]
-     ]
+     ],
+     "gist": "A layout walk checks the skirt for scorching, the cables for damage, any tears against the manual's limits, and the top panel and temperature sensor."
     },
     "basics": [
      {
@@ -1639,7 +1969,21 @@
      "FAA-H-8083-11B Glossary (Limitations; Overtemp; Temperature recorder)",
      "Temperature flag inspection: manufacturer documents (as for THY-009), not an FAA handbook"
     ],
-    "pilotNote": "Most envelopes today are limited to 250°F. Older polyester envelopes, like Firefly's, were rated 300°F, and Kubicek's is 275°F. Your flight manual's number is the one that counts. Running hot slowly weakens the fabric and shortens its life. What isn't apparent right away becomes weak fabric long term."
+    "pilotNote": "Most envelopes today are limited to 250°F. Older polyester envelopes, like Firefly's, were rated 300°F, and Kubicek's is 275°F. Your flight manual's number is the one that counts. Running hot slowly weakens the fabric and shortens its life. What isn't apparent right away becomes weak fabric long term.",
+    "bites": [
+     {
+      "h": "Envelope parts",
+      "gist": "Load tapes sewn into the nylon or Dacron gores run to a top load ring; the mouth has a fire-resistant skirt. Partly opening a parachute top is the normal descent."
+     },
+     {
+      "h": "Required instruments",
+      "gist": "Part 31 requires an altimeter, variometer, fuel gauge and pyrometer. The variometer shows a climb or descent starting before the altimeter changes much."
+     },
+     {
+      "h": "Temperature limit",
+      "gist": "The flight manual's maximum envelope temperature is the limit; the handbook gives 250 °F for most balloons. If a recorder shows it was passed, reduce heat and get an inspection."
+     }
+    ]
    }
   },
   "ops-launch": {
@@ -1679,7 +2023,8 @@
        "Leave cleanly.",
        "If a gust shoves the basket while you're far from equilibrium, deflate. Within 5 or 10 seconds of heat from lift-off you may launch instead: add heat for the false lift you'll lose and climb over the line with room to spare."
       ]
-     ]
+     ],
+     "gist": "In an 8-knot wind toward a power line, set up at least 800 feet upwind, brief the new crew fully, and deflate if a gust moves you while far from equilibrium."
     },
     "basics": [
      {
@@ -1706,6 +2051,20 @@
     "sources": [
      "FAA-H-8083-11B Ch. 6 (The Crew Briefing; Launch Site: 100 ft per knot; Layout; Inflator Fan Placement, Fig. 6-14; The Crown Line; Safety Restraint/Quick-Release; The Inflation; Prelaunch Check; Launch: floating the top; Uncommanded (False) Lift)",
      "FAA-P-8740-34 (Powerlines and Thunderstorms: 100 ft of separation per knot of wind)"
+    ],
+    "bites": [
+     {
+      "h": "Site and briefing",
+      "gist": "Set up upwind of obstacles at least 100 feet per knot of wind, brief the crew every flight, and rig the quick-release with little or no slack."
+     },
+     {
+      "h": "Cold inflation",
+      "gist": "Handle the load tapes, not the fabric, and fan to at least 75 percent full. After eye contact with the mouth crew, make the first burn short."
+     },
+     {
+      "h": "Launch or deflate",
+      "gist": "If a standing balloon far from equilibrium starts moving, deflate; launching is an option only within 5 or 10 seconds of lift-off. Climbing far too fast can float the top."
+     }
     ]
    }
   },
@@ -1750,7 +2109,8 @@
        "Brief and flare.",
        "Passengers face forward, feet and knees together, knees bent, holding on. Slow to about 100 fpm, eyes outside below 200 feet."
       ]
-     ]
+     ],
+     "gist": "From 400 feet at 12 mph, take the first field, add heat if the wires rise or stand still in view, and allow about 175 feet of drift for a 10-second burn response."
     },
     "basics": [
      {
@@ -1778,6 +2138,20 @@
      "FAA-H-8083-11B Ch. 1 (Risk Assessment Analysis: landings over 90 percent of balloon accidents)",
      "FAA-H-8083-11B Ch. 8 (Landing Considerations; Some Basic Rules of Landing; Obstacles and Approach Angles; High-Wind Landing: 10-second response, 73 ft at 5 mph, 220 ft at 15 mph; Passenger Briefings & Management; Landowner Relations)",
      "FAA-H-8083-11B Ch. 7 (Descents, Fig. 7-5: classic flare; Minimum Safe Altitude Requirements: crossing obstacles; Contour Flying Techniques, Fig. 7-10: wires against the background; Tethering/Mooring)"
+    ],
+    "bites": [
+     {
+      "h": "Choosing a field",
+      "gist": "Choose for safety first, then landowner relations, then easy recovery. Take the first good field and keep the rest for a miscalculation."
+     },
+     {
+      "h": "The flare",
+      "gist": "Descend no faster than 500 fpm from 500 feet, slowing to about 100 fpm. If wires rise or hold still in your view, you're descending toward them."
+     },
+     {
+      "h": "Passenger briefing",
+      "gist": "Passengers face the direction of travel, feet and knees together, knees bent, holding on in two places. Don't say 'brace.' In high wind they stand at the front."
+     }
     ]
    }
   },
@@ -1818,7 +2192,8 @@
        "Land, then read.",
        "Pick a good field and land soon. Afterward, review your flight manual's procedure."
       ]
-     ]
+     ],
+     "gist": "A hissing, frosting hose fitting in a dual-burner balloon means keep flying, close that tank's valve, fly on the other burner, and land soon."
     },
     "basics": [
      {
@@ -1847,6 +2222,20 @@
      "14 CFR 91.3(b)-(c)",
      "FAA-P-8740-34 (Powerlines and Thunderstorms: contact above the equator less hazardous; secure fuel and pilot light; venting the safer decision)",
      "FAA-H-8083-11B Ch. 6 (preflight: manufacturer's maximum allowable damage)"
+    ],
+    "bites": [
+     {
+      "h": "Three common emergencies",
+      "gist": "Lost vent line: stay low and land in the biggest area. Pilot light out: fly on the other burner or relight. Fuel leak: shut off the fuel source."
+     },
+     {
+      "h": "Control first",
+      "gist": "Reach for the checklist once things are in hand. The pilot in command may deviate from any rule as far as the emergency requires, and may owe a written report."
+     },
+     {
+      "h": "Power lines",
+      "gist": "They're seen as ballooning's greatest danger. If contact can't be avoided, shut off fuel and pilot lights and vent so the envelope, not the basket, meets the wires."
+     }
     ]
    }
   },
@@ -1891,7 +2280,8 @@
        "Your passenger.",
        "You never pass 15,000, so oxygen need not be provided. With the AIM urging it above 10,000 by day, offering it is still the safer choice."
       ]
-     ]
+     ],
+     "gist": "A pre-sunrise launch needs position lights, and 50 minutes above 12,500 plus 10 at 14,300 means 30 minutes of pilot oxygen, but none required for the passenger."
     },
     "basics": [
      {
@@ -1921,6 +2311,20 @@
      "AIM 8-1-2 (supplemental oxygen encouraged above 10,000 ft by day and 5,000 ft at night)",
      "FAA-H-8083-11B Ch. 3 (Performance Planning: lift falls with altitude; heater loses 4 percent per 1,000 ft, 88 percent at 3,000 ft)",
      "FAA-H-8083-11B Ch. 2 (Heater System: power loss with altitude)"
+    ],
+    "bites": [
+     {
+      "h": "Position lights",
+      "gist": "Under 91.209 a launch before official sunrise needs them lit, and any anticollision lights must be on too unless the pilot judges it safer off."
+     },
+     {
+      "h": "Oxygen",
+      "gist": "Above 12,500 feet up to 14,000, the pilot uses oxygen after 30 minutes; above 14,000, the whole time. Above 15,000, every occupant must be provided oxygen."
+     },
+     {
+      "h": "Altitude and performance",
+      "gist": "The burner loses about 4 percent of its output per 1,000 feet and the envelope lifts less, so plan more fuel and a lighter load for a high flight."
+     }
     ]
    }
   },
@@ -1961,7 +2365,8 @@
        "If it were a river.",
        "Stay with the basket as the current carries it, unless the bank is close and everyone swims well."
       ]
-     ]
+     ],
+     "gist": "Drifting toward a reservoir, try to avoid it, brief passengers early to get clear and then hold the basket, and keep everyone with it on the water."
     },
     "basics": [
      {
@@ -1989,6 +2394,20 @@
      "FAA-H-8083-11B Ch. 8 (Water Landings)",
      "FAA-H-8083-11B Ch. 3 (Mountain Flying: line-of-sight radios, lost-balloon contact, suggested provisions)",
      "FAA-H-8083-11B Ch. 3 (Navigation: directional control through differing wind directions at different altitudes)"
+    ],
+    "bites": [
+     {
+      "h": "Water landing briefing",
+      "gist": "Tell passengers to get clear of the basket in case it inverts, then hold on, since it floats. Fuel tanks float too; a deflated envelope sinks."
+     },
+     {
+      "h": "Rivers",
+      "gist": "The current may drag the balloon downstream. Stay with the basket unless you're near the bank and everyone swims well."
+     },
+     {
+      "h": "Remote survival",
+      "gist": "For long mountain flights carry water, warm clothes, a strobe, radio, compass, shelter and maps, and set a 'lost balloon' phone contact for pilot and crew."
+     }
     ]
    }
   },
@@ -2029,7 +2448,8 @@
        "Decide and check.",
        "The decision is yours as pilot in command. Afterward, evaluate how it worked out."
       ]
-     ]
+     ],
+     "gist": "Facing building gusts and a group that leaves tomorrow, the pilot spots macho pressure and mitigates by landing early or eliminates the risk by not flying."
     },
     "basics": [
      {
@@ -2057,6 +2477,20 @@
      "FAA-H-8083-11B Ch. 1 (Aeronautical Decision-Making: 90 percent human factors; Hazardous Attitudes & Antidotes, Fig. 1-5; Risk Management, Fig. 1-8; DECIDE Model, Fig. 1-9; OODA Loop; Single-Pilot Resource Management; Positive Transfer of Controls)",
      "FAA-H-8083-25C Ch. 2 (PAVE Checklist; 3P Model; CARE and TEAM Checklists; Risk Matrix; Operational Pitfalls)",
      "14 CFR 91.3(a)"
+    ],
+    "bites": [
+     {
+      "h": "Hazardous attitudes",
+      "gist": "Anti-authority, impulsivity, invulnerability, macho and resignation each have an antidote, like 'It could happen to me.' Recognize the thought, label it, say the antidote."
+     },
+     {
+      "h": "Finding and weighing risk",
+      "gist": "PAVE finds hazards: pilot, aircraft, environment, external pressures. 3P perceives, processes with CARE and performs with TEAM; a risk matrix weighs likelihood against severity."
+     },
+     {
+      "h": "In-flight decisions",
+      "gist": "Use DECIDE or OODA for changes in flight and beware get-there-itis. Hand over control in a three-step exchange; the pilot in command has final say."
+     }
     ]
    }
   },
@@ -2105,7 +2539,8 @@
        "Decision.",
        "Today you crew instead of fly."
       ]
-     ]
+     ],
+     "gist": "A 9 p.m. beer meets the 8-hour rule, but a first dose of a new allergy pill last night means you crew instead of fly."
     },
     "basics": [
      {
@@ -2137,6 +2572,20 @@
      "FAA-H-8083-11B Ch. 9 (Hypoxia types; Hyperventilation; Alcohol; Dehydration: first noticeable effect is fatigue; Night Vision: 5° to 10° off center, close one eye during a burn)",
      "AIM 8-1-4, 8-1-5 (spatial disorientation; autokinesis), 8-1-6 (dark adaptation: 30 minutes)",
      "14 CFR 91.17(a)(3) (drugs affecting faculties)"
+    ],
+    "bites": [
+     {
+      "h": "I'M SAFE",
+      "gist": "Check illness, medication, stress, alcohol, fatigue, and eating or emotion. Wait at least 48 hours after a new medication's first dose, and no flying within 8 hours of alcohol."
+     },
+     {
+      "h": "Hypoxia and carbon monoxide",
+      "gist": "There are four kinds of hypoxia. Carbon monoxide from fans and vehicles binds hemoglobin about 200 times more easily than oxygen and takes up to 48 hours to clear."
+     },
+     {
+      "h": "Night vision",
+      "gist": "Dark adaptation takes at least 30 minutes and the burner flame undoes it in seconds, so close one eye when you burn. Look 5° to 10° off center."
+     }
     ]
    }
   },
@@ -2182,7 +2631,8 @@
        "What to say.",
        "On the CTAF: “Oak Valley traffic, balloon four four one seven Bravo, launching from the grass north of Runway 27, drifting east just north of the Runway 27 final, Oak Valley.” Keep listening until you're 10 miles away."
       ]
-     ]
+     ],
+     "gist": "With the wind sock's large end pointing west, the wind is from the west, so you drift east near the Runway 27 final; watch for landing traffic and announce on the CTAF."
     },
     "basics": [
      {
@@ -2223,6 +2673,24 @@
      "14 CFR 91.129(c)",
      "14 CFR 91.155(c)-(d)",
      "FAA Chart Users' Guide (Right Traffic Patterns; airport beacon)"
+    ],
+    "bites": [
+     {
+      "h": "Markings and signs",
+      "gist": "Runway numbers are magnetic direction to the nearest 10°; runway markings are white, taxiway and hold markings yellow. Red signs are mandatory; the solid-line side of a hold line stops."
+     },
+     {
+      "h": "Lights",
+      "gist": "Runway edges are white, taxiway edges blue, and a white-and-green beacon means a civil airport. On path: VASI far bar red, near bar white; PAPI two white, two red."
+     },
+     {
+      "h": "Wind, patterns and radio",
+      "gist": "A wind sock's large end points into the wind. Patterns are left-hand unless the chart or segmented circle says otherwise, flown at about 1,000 feet AGL and joined at midfield, where a balloon may drift."
+     },
+     {
+      "h": "Wake turbulence",
+      "gist": "Vortices sink and drift sideways near the ground. Stay out from below and behind airplane paths, and wait at least 2 minutes after a larger airplane's low approach."
+     }
     ]
    }
   },
@@ -2265,7 +2733,8 @@
        "Aim for correlation.",
        "Later, ask how the same fuel system knowledge changes what she does in cold weather or after a hard landing."
       ]
-     ]
+     ],
+     "gist": "A student who recites the checklist but freezes when the pilot light fails is at rote, so trace the fuel path and practice troubleshooting toward correlation."
     },
     "basics": [
      {
@@ -2294,6 +2763,24 @@
      "FAA-H-8083-9B Ch. 3 (Thorndike and the Laws of Learning)",
      "FAA-H-8083-9B Ch. 3 (Domains of Learning; Cognitive Domain)",
      "FAA-H-8083-9B Ch. 3 (Characteristics of Learning; Learning Styles)"
+    ],
+    "bites": [
+     {
+      "h": "Perception",
+      "gist": "Learning starts with perception, fastest through more than one sense; sight and hearing carry about 88 percent. Fear narrows what a student perceives."
+     },
+     {
+      "h": "Laws of learning",
+      "gist": "Readiness, exercise and effect, plus primacy, intensity and recency: teach it right the first time, make it vivid and real, and end with a summary."
+     },
+     {
+      "h": "Domains and levels",
+      "gist": "The domains are thinking, attitudes and doing. Levels run rote, understanding, application and correlation; correlation is the goal."
+     },
+     {
+      "h": "Nature of learning",
+      "gist": "Learning is purposeful, experience-based, multifaceted and active. Mix seeing, hearing and doing in every lesson instead of teaching to one style."
+     }
     ]
    }
   },
@@ -2336,7 +2823,8 @@
        "Watch the cause.",
        "If she is fixating on one instrument, practice that piece on its own first."
       ]
-     ]
+     ],
+     "gist": "A student stuck after fast progress has hit a normal plateau, so reassure her, switch to another block, and mix approaches in with other tasks."
     },
     "basics": [
      {
@@ -2365,6 +2853,24 @@
      "FAA-H-8083-9B Ch. 3 (Types of Practice)",
      "FAA-H-8083-9B Ch. 3 (Memory; Forgetting; Retention of Learning; Transfer of Learning)",
      "FAA-H-8083-9B Ch. 3 (Errors; Distractions and Interruptions; Fixation and Inattention)"
+    ],
+    "bites": [
+     {
+      "h": "Three skill stages",
+      "gist": "Skills go cognitive, associative, then automatic. Give feedback as soon after the performance as possible, and treat a plateau as normal and temporary."
+     },
+     {
+      "h": "Kinds of practice",
+      "gist": "Blocked practice looks good on the day but is learned worse; random practice looks worse but is remembered better. Deliberate practice targets one goal with feedback."
+     },
+     {
+      "h": "Memory and forgetting",
+      "gist": "Short-term memory holds about seven chunks for 30 seconds. Forgetting comes from retrieval failure, fading, interference and repression; spaced study beats cramming."
+     },
+     {
+      "h": "Slips and mistakes",
+      "gist": "A slip is doing something other than you meant; a mistake is planning the wrong thing. Interruptions mid-checklist are a big source of skipped steps."
+     }
     ]
    }
   },
@@ -2407,7 +2913,8 @@
        "Rebuild confidence.",
        "Give her the next approach in calm conditions so she can succeed (law of effect)."
       ]
-     ]
+     ],
+     "gist": "A student blaming the crew chief for a hard landing is projecting, so ask open questions, describe the error privately, and set up a calm next approach."
     },
     "basics": [
      {
@@ -2436,6 +2943,24 @@
      "FAA-H-8083-9B Ch. 2 (Defense Mechanisms; Learner Emotional Reactions)",
      "FAA-H-8083-9B Ch. 2 (Teaching the Adult Learner)",
      "FAA-H-8083-9B Ch. 4 (Basic Elements; Barriers to Effective Communication; Questioning)"
+    ],
+    "bites": [
+     {
+      "h": "Needs and motivation",
+      "gist": "A hungry, tired or scared student can't focus, so check readiness first. Positive motivation works, and adults want to use what they learn right away."
+     },
+     {
+      "h": "Defense mechanisms",
+      "gist": "Often unconscious, they distort reality: projection blames others, rationalization offers plausible excuses, compensation hides a weakness behind a strength, denial refuses the facts."
+     },
+     {
+      "h": "Anxiety and stress",
+      "gist": "Anxiety is probably training's biggest psychological factor, so treat fears as normal. Abnormal stress shows as odd laughter, over-cooperation, mood swings or severe anger."
+     },
+     {
+      "h": "Communication",
+      "gist": "The biggest barrier is lack of common experience. Give negative feedback in private, and ask open how or why questions, not 'Do you understand?'"
+     }
     ]
    }
   },
@@ -2478,7 +3003,8 @@
        "Evaluate.",
        "Afterward, compare her approach with the standard and with how it was taught."
       ]
-     ]
+     ],
+     "gist": "A first approach lesson runs telling-and-doing, from instructor tells and does to student tells and does, then compares her approach with the standard."
     },
     "basics": [
      {
@@ -2507,6 +3033,24 @@
      "FAA-H-8083-9B Ch. 5 (Lecture Method; Guided Discussion Method)",
      "FAA-H-8083-9B Ch. 5 (Demonstration-Performance Method); Ch. 9 (The Telling-and-Doing Technique)",
      "FAA-H-8083-9B Ch. 5 (Problem-Based Learning; E-Learning; Instructional Aids; Test Preparation Material); Ch. 7 (scenario planning by the learner)"
+    ],
+    "bites": [
+     {
+      "h": "Lesson structure",
+      "gist": "Introduction, development and conclusion. Develop simple to complex or known to unknown, and end by retracing the key points with nothing new."
+     },
+     {
+      "h": "Lecture and discussion",
+      "gist": "A lecture covers much quickly but builds no motor skills and doesn't show what students understood. A guided discussion draws on what they know, opened with how or why."
+     },
+     {
+      "h": "Demonstration-performance",
+      "gist": "Explain, demonstrate, let the student perform under supervision, then evaluate. In the air: you tell and do, she tells while you do, then she tells and does."
+     },
+     {
+      "h": "Scenarios and aids",
+      "gist": "Scenario-based training puts skills into a real flight story with no single right answer. Test-prep material is rote, so use it only as a supplement."
+     }
     ]
    }
   },
@@ -2549,7 +3093,8 @@
        "Redirect.",
        "'What will you watch for at the next field? Does this change your wind limit?'"
       ]
-     ]
+     ],
+     "gist": "A debrief of a slightly long landing runs replay, reconstruct, reflect and redirect, each step opened with a question to the student."
     },
     "basics": [
      {
@@ -2578,6 +3123,24 @@
      "FAA-H-8083-9B Ch. 6 (General Characteristics of Effective Assessment)",
      "FAA-H-8083-9B Ch. 6 (Characteristics of a Good Written Assessment)",
      "FAA-H-8083-9B Ch. 6 (Learner-Centered Assessment; Critiques and Oral Assessments)"
+    ],
+    "bites": [
+     {
+      "h": "Kinds of assessment",
+      "gist": "Traditional tests check rote and understanding; authentic tasks reach application and correlation. Diagnostic comes before training, formative ends a lesson, summative measures progress."
+     },
+     {
+      "h": "Effective assessment",
+      "gist": "Be objective, flexible, constructive, specific and more, with criticism in private. A good test is valid above all: it measures what it should."
+     },
+     {
+      "h": "Collaborative critique",
+      "gist": "The student replays the flight, reconstructs what could have gone differently, reflects on what she learned, and redirects it to future flights."
+     },
+     {
+      "h": "Timing and questions",
+      "gist": "Critique right after the performance with challenging one-idea questions, never trick questions or 'Do you understand?' Practical tests are criterion-referenced."
+     }
     ]
    }
   },
@@ -2620,7 +3183,8 @@
        "Check it.",
        "If someone asks 'but what if...?', the conditions need more detail."
       ]
-     ]
+     ],
+     "gist": "An approach-to-landing objective states the behavior, the conditions, and a measurable criterion such as touchdown within 100 feet of the chosen point."
     },
     "basics": [
      {
@@ -2649,6 +3213,24 @@
      "FAA-H-8083-9B Ch. 7 (Training Syllabus; Lesson Plans)",
      "FAA-H-8083-9B Ch. 5 (Performance-Based Objectives)",
      "FAA-H-8083-9B Ch. 8 (Standards of Performance); Ch. 9 (lesson completion standards reach or exceed the ACS/PTS)"
+    ],
+    "bites": [
+     {
+      "h": "Course of training",
+      "gist": "A course leads to a goal like a certificate and is built from measurable blocks, simple to complex; blocks that don't serve the goal are expensive frills."
+     },
+     {
+      "h": "Syllabus",
+      "gist": "It's a brief lesson-by-lesson outline with objectives and standards. Under Part 61 it's a flexible guide, reordered for progress, weather and the balloon."
+     },
+     {
+      "h": "Lesson plan",
+      "gist": "Write it clearly enough for another instructor to teach from, tie new content to the last lesson, and change it or drop it in flight when needed."
+     },
+     {
+      "h": "Performance-based objectives",
+      "gist": "State the behavior, conditions and criteria in measurable words. The PTS is a testing document, so build lessons to meet or exceed it."
+     }
     ]
    }
   },
@@ -2691,7 +3273,8 @@
        "Teach it.",
        "Let her make the call, with your guidance, and talk about it in the debrief."
       ]
-     ]
+     ],
+     "gist": "A tired student, rising wind and a watching friend call for an earlier, shorter flight or a ground lesson, with the student making the call."
     },
     "basics": [
      {
@@ -2720,6 +3303,24 @@
      "FAA-H-8083-9B Ch. 8 (Emphasizing the Positive; Safety Practices and Accident Prevention; Professionalism)",
      "FAA-H-8083-9B Ch. 9 (Positive Exchange of Flight Controls; Sterile Flight Deck Rule; Correction of Learner Errors; Pilot Supervision; Practical Test Recommendations)",
      "FAA-H-8083-9B Ch. 10 (When to Teach Risk Management; Identifying Risk; Assessing Risk; Mitigating Risk; Risk Management Tools); Ch. 1 (PAVE)"
+    ],
+    "bites": [
+     {
+      "h": "Instructor duties",
+      "gist": "Train to real standards, stress the positive and minimize frustration: be consistent, give due credit, criticize constructively and admit your errors."
+     },
+     {
+      "h": "Modeling safety",
+      "gist": "Teach normal flights before emergencies, use a positive exchange of flight controls briefed on the ground, and keep launch and landing talk to essentials."
+     },
+     {
+      "h": "Risk management",
+      "gist": "Teach it from the very start, ideally on the ground before the first flight, using PAVE to find hazards and TEAM to handle them. A low risk-score total can hide one extreme risk."
+     },
+     {
+      "h": "Solo and test recommendations",
+      "gist": "Supervising solo is your most important duty. Recommend for a practical test only after seeing the whole PTS; the handbook says the signature is good 60 days."
+     }
     ]
    }
   },
@@ -2766,7 +3367,8 @@
        "Keep the record.",
        "File the endorsement and your lesson notes in her training folder."
       ]
-     ]
+     ],
+     "gist": "For a March practical test, her test-prep training must fall in January and February; then cover her knowledge-test gaps, endorse her and file the records."
     },
     "basics": [
      {
@@ -2799,7 +3401,25 @@
      "FAA-H-8083-9B Ch. 7 (Lesson Plans: training records)",
      "FAA-S-8081-18A, Areas I and IV; Use of the PTS"
     ],
-    "pilotNote": "There's no balloon CFI like there is for fixed wing. When I sign off a student, I write my name, my commercial LTA pilot certificate number, my signature, the date and notes on the lesson."
+    "pilotNote": "There's no balloon CFI like there is for fixed wing. When I sign off a student, I write my name, my commercial LTA pilot certificate number, my signature, the date and notes on the lesson.",
+    "bites": [
+     {
+      "h": "Teaching privileges",
+      "gist": "A commercial balloon pilot may train, endorse solo and certificates, and give flight reviews with no flight or ground instructor certificate, in balloons only."
+     },
+     {
+      "h": "Medical for teaching",
+      "gist": "Giving balloon flight training needs no medical, but other paid flying, like carrying passengers, needs at least a second-class. Carry your certificate and photo ID."
+     },
+     {
+      "h": "Endorsements and records",
+      "gist": "You sign solo (renewed every 90 days), knowledge test, practical test and flight review endorsements. Practical test training falls in the 2 calendar months before the month of application."
+     },
+     {
+      "h": "The commercial practical test",
+      "gist": "Area I always includes Task F, instructor responsibilities, plus at least one other task. In Area IV you give a preflight lesson on a maneuver the examiner picks."
+     }
+    ]
    }
   }
  }
